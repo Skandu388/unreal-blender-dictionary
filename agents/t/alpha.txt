@@ -1,9 +1,0 @@
-Alpha [General, core, Useful]
-PLAIN: A greyscale picture used as the shape of a brush so each dab stamps a pattern such as skin or rock.
-DO: Enable a transparent background and save an image format that keeps the alpha channel.
-NAMES: Blender prop RenderSettings.film_transparent; Blender prop ImageFormatSettings.color_mode; Blender value color_mode RGBA
-VERIFY: Open the saved file: it has 4 channels, and the background pixels have alpha 0.
-AVOID: Never save to JPEG or RGB when transparency must survive.
-names checked in: the manual
-SEE: Matte; Film transparent; Premultiplied alpha
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Alpha

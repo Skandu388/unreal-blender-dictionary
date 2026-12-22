@@ -1,9 +1,0 @@
-Static switch [Unreal, pro, Useful]
-PLAIN: A material option that is fixed when the material is compiled, not changed while the game plays.
-DO: Use a static switch parameter in a material to pick a branch at compile time.
-NAMES: UE class UMaterialExpressionStaticSwitch
-VERIFY: Each switch setting compiles to its own material instance; the shader count rises.
-AVOID: Do not use it where a runtime lerp is enough.
-names checked in: the installed engine
-SEE: Shader permutation; Material instance
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Static%20switch

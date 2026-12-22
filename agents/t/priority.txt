@@ -1,9 +1,0 @@
-Priority [Unreal, pro, Useful]
-PLAIN: A number deciding which Post Process Volume wins when several overlap.
-DO: Set Priority on post process volumes; the higher value wins where volumes overlap.
-NAMES: UE class APostProcessVolume; UE property Priority; UE property BlendRadius; UE property BlendWeight; UE property bUnbound
-VERIFY: Read Priority back; the grade seen inside the overlap matches the higher-priority volume.
-AVOID: Do not give two overlapping volumes the same priority.
-names checked in: the installed engine
-SEE: Post Process Volume; Unbound; Blend weight
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Priority

@@ -1,9 +1,0 @@
-Walk navigation [Blender, pro, Reference]
-PLAIN: Moving through the viewport like in a game, using the mouse to look and WASD keys to walk or fly.
-DO: Start Walk navigation with View > Navigation > Walk Navigation and move with WASD and the mouse.
-NAMES: Blender operator bpy.ops.view3d.walk
-VERIFY: The viewport camera moves at eye height; leaving with Enter or Esc keeps or restores the view.
-AVOID: Never use it for exact framing; use camera view.
-names checked in: both
-SEE: 3D Viewport; Camera view; Local view
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Walk%20navigation

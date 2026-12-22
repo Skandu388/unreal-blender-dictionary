@@ -1,9 +1,0 @@
-Face [General, core, Reference]
-PLAIN: A flat surface bounded by three or more edges.
-DO: Select faces and operate on them directly.
-NAMES: Blender operator mesh.select_mode; Blender operator mesh.select_face_by_sides
-VERIFY: Statistics shows the selected face count.
-AVOID: Never leave overlapping faces at the same position.
-names checked in: the manual
-SEE: Tri; Quad; N-gon
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Face

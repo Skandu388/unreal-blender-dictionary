@@ -1,9 +1,0 @@
-Time [Unreal, core, Useful]
-PLAIN: A node giving seconds since the game started, used to animate things.
-DO: Add a Time node as the animation clock for scroll, pulse or rotation inputs.
-NAMES: UE class UMaterialExpressionTime
-VERIFY: In play, the connected effect moves; in a paused editor preview it holds still.
-AVOID: Do not use it for gameplay timing; it is a shader clock.
-names checked in: the installed engine
-SEE: Sine; Panner
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Time

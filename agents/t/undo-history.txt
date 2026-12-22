@@ -1,9 +1,0 @@
-Undo history [Blender, core, Reference]
-PLAIN: A list of everything you did, from which you can jump back to a given step.
-DO: Open Edit > Undo History and jump to the last good step instead of redoing edits.
-NAMES: Blender menu Edit > Undo History; Blender operator bpy.ops.ed.undo_history; Blender operator bpy.ops.ed.undo
-VERIFY: The history list shows the chosen step as active, and the scene state matches that step.
-AVOID: Do not use undo to recover data across a file save and reopen.
-names checked in: both
-SEE: Operator; Autosave; Preferences
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Undo%20history

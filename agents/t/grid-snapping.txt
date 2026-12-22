@@ -1,9 +1,0 @@
-Grid snapping [General, core, Useful]
-PLAIN: Making moves land on fixed steps of a grid.
-DO: Enable snapping to grid or increments while moving.
-NAMES: Blender prop ToolSettings.use_snap; Blender prop ToolSettings.snap_elements
-VERIFY: Read tool_settings.use_snap as True; moved locations are exact multiples of the grid step.
-AVOID: Never mix unit scale and grid size; set the scene unit scale first.
-names checked in: the manual
-SEE: Snapping; Modular kit; Metrics sheet
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Grid%20snapping

@@ -1,9 +1,0 @@
-Extrude along normals [Blender, pro, Reference]
-PLAIN: Extruding each face in the direction it faces, so every face moves outward separately.
-DO: Extrude faces along their normals for even thickness.
-NAMES: Blender operator mesh.extrude_region_shrink_fatten; Blender operator mesh.extrude_faces_move
-VERIFY: The new faces keep an even distance from the original surface.
-AVOID: Never extrude at sharp corners without a bevel.
-names checked in: the manual
-SEE: Extrude; Normal
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Extrude%20along%20normals

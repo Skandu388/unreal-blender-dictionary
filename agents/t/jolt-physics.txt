@@ -1,9 +1,0 @@
-Jolt Physics [Other engines and libraries, pro, Reference]
-PLAIN: An open-source physics engine (a library that makes boxes fall, stack and collide) that other game engines can use.
-DO: Switch Godot's physics engine to Jolt in Project Settings; in Unreal the built-in Chaos is used instead.
-NAMES: Godot setting Physics > 3D > Physics Engine = Jolt Physics; UE physics Chaos
-VERIFY: Project setting reads Jolt Physics after restart; rigid bodies still behave in a test scene.
-AVOID: Do not look for a Jolt setting in Unreal; there is none.
-names checked in: the manual
-SEE: Chaos Physics; Rigid body; Collision
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Jolt%20Physics

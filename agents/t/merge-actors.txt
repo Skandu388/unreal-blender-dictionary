@@ -1,9 +1,0 @@
-Merge Actors [Unreal, pro, Useful]
-PLAIN: An editor tool that combines several placed meshes into one mesh and one set of materials, with the option to bake materials together.
-DO: Merge static mesh actors into one mesh asset.
-NAMES: UE module MergeActors
-VERIFY: A new Static Mesh asset exists and replaces the actors.
-AVOID: Never merge when instancing would be cheaper.
-names checked in: the installed engine
-SEE: Join; Instance; Draw call
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Merge%20Actors

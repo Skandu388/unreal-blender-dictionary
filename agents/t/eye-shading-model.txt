@@ -1,9 +1,0 @@
-Eye shading model [Unreal, expert, Useful]
-PLAIN: A shading model made for eyeballs, with separate handling for the iris and the cornea.
-DO: Set the shading model to Eye and wire the iris, sclera and the eye's normal inputs.
-NAMES: UE enum EMaterialShadingModel MSM_Eye; UE class UMaterialExpressionSubstrateEyeBSDF
-VERIFY: The eye shows a glossy cornea over the iris under a point light.
-AVOID: Never use the default lit model; the cornea is lost.
-names checked in: the installed engine
-SEE: Shading model; Subsurface profile
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Eye%20shading%20model

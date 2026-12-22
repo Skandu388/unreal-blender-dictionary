@@ -1,9 +1,0 @@
-Pin group [Blender, pro, Useful]
-PLAIN: A vertex group that keeps part of a cloth fixed, such as the top of a flag.
-DO: Select the vertex group in Cloth > Shape > Pin Group so those vertices stay fixed.
-NAMES: Blender panel Physics > Cloth > Shape > Pin Group
-VERIFY: The pinned vertices stay on the body while the rest moves.
-AVOID: Do not leave Pin Group empty; the cloth falls.
-names checked in: the manual
-SEE: Cloth (Blender); Vertex group
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pin%20group

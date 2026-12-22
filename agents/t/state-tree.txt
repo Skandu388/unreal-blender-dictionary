@@ -1,9 +1,0 @@
-State Tree [Unreal, pro, Useful]
-PLAIN: A visual tool mixing a state machine and a Behavior Tree idea: states with tasks, and conditions that move between them.
-DO: Enable the StateTree plugin and build states with tasks and transition conditions in a State Tree asset.
-NAMES: UE plugin StateTree; UE class UStateTree; UE class UStateTreeComponent
-VERIFY: Run the asset on an Actor: the debugger shows the active state and transitions.
-AVOID: Do not rebuild old Behavior Trees blindly; check what the tree needs.
-names checked in: the installed engine
-SEE: Behavior Tree; State machine; AI Controller
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=State%20Tree

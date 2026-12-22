@@ -1,9 +1,0 @@
-Render region [Blender, pro, Reference]
-PLAIN: A rectangle that limits rendering to part of the image, to save time while tweaking.
-DO: Draw the region with Ctrl+B in the viewport; clear with Ctrl+Alt+B.
-NAMES: Blender operator bpy.ops.view3d.render_border; Blender prop RenderSettings.use_border; Blender prop RenderSettings.use_crop_to_border
-VERIFY: scene.render.use_border prints True; the render only covers the rectangle.
-AVOID: Never forget to clear it before the final render.
-names checked in: both
-SEE: Camera view; Frame range; Scene statistics
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Render%20region

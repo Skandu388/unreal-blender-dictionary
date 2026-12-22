@@ -1,9 +1,0 @@
-ID name [Blender, pro, Reference]
-PLAIN: The unique name of a data-block.
-DO: Give every data-block a unique, final name before export and rename any default or '.001' name.
-NAMES: Blender prop ID.name; Blender class bpy.types.ID
-VERIFY: Loop bpy.data.objects, meshes and materials: no name matches the regex \.\d{3}$ and no default names like Cube remain.
-AVOID: Never rely on a name staying free: a second data-block of the same type silently gets a .001 suffix.
-names checked in: both
-SEE: Data-block; Duplicate vs linked duplicate; Outliner
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ID%20name

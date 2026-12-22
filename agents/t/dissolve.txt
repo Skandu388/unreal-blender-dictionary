@@ -1,5 +1,0 @@
-Dissolve [Blender, core, Reference]
-PLAIN: Removing edges or points while keeping the surface closed, merging faces.
-ASK: Dissolve the extra edge loops on the flat wall.
-SEE: Delete; Limited dissolve; Merge
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dissolve

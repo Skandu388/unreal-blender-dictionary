@@ -1,9 +1,0 @@
-Texture channel [General, core, Useful]
-PLAIN: A texture holds a few numbers per pixel: red, green, blue and often alpha (transparency).
-DO: Name channels R, G, B and A and use each for one kind of number.
-NAMES: Blender node ShaderNodeSeparateColor; Blender node ShaderNodeCombineColor
-VERIFY: Separate the image: each output channel shows its own grey picture.
-AVOID: Do not guess which channel holds what; check the pack format.
-names checked in: the manual
-SEE: Channel packing; Non-colour data; Alpha channel
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20channel

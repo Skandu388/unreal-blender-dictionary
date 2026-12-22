@@ -1,9 +1,0 @@
-UENUM [Unreal, core, Useful]
-PLAIN: A macro that makes a list of named options (an enum) visible to Blueprints and the editor.
-DO: Declare UENUM(BlueprintType) enum class EName : uint8 with UMETA names.
-NAMES: UE macro UENUM; UE macro UMETA; UE specifier BlueprintType
-VERIFY: The enum shows in Blueprint variable type dropdowns.
-AVOID: Do not use a non-uint8 base for Blueprint-exposed enums.
-names checked in: the installed engine
-SEE: USTRUCT; UPROPERTY; Specifier
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UENUM

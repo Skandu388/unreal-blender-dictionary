@@ -1,9 +1,0 @@
-Texture space [Blender, expert, Reference]
-PLAIN: The box that generated textures use to know how to wrap an object.
-DO: Adjust the texture space in Properties > Object Data > Texture Space, or with Move/Scale Texture Space.
-NAMES: Blender prop use_auto_texspace; Blender prop texspace_location; Blender prop texspace_size; Blender operator bpy.ops.curve.match_texture_space
-VERIFY: Read back texspace_location and texspace_size.
-AVOID: Never leave Auto Texture Space on when a fixed box is needed.
-names checked in: both
-SEE: Material; UV unwrap; Image Texture node
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20space

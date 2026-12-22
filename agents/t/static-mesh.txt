@@ -1,9 +1,0 @@
-Static Mesh [Unreal, core, Essential]
-PLAIN: A model asset that does not bend or animate, such as a rock, wall or prop.
-DO: Import an FBX, assign it to a Static Mesh Component, and set collision.
-NAMES: UE class UStaticMesh; UE class UStaticMeshComponent; UE function UStaticMeshComponent::SetStaticMesh
-VERIFY: The mesh renders in the viewport; Static Mesh Editor Show Collision draws the shape.
-AVOID: Do not use a mesh with no LODs for many instances.
-names checked in: the installed engine
-SEE: Primitive Component; Collision preset; Skeletal mesh
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Static%20Mesh

@@ -1,9 +1,0 @@
-Region [Blender, pro, Reference]
-PLAIN: A named part inside an area, such as its header, toolbar, sidebar or main part.
-DO: Name the UI part by its region type (header, tool, sidebar, main window) and read it from the area.
-NAMES: Blender class bpy.types.Region; Blender prop Region.type; Blender prop Area.regions
-VERIFY: print([r.type for r in bpy.context.area.regions]) lists the regions, among them 'WINDOW' and 'HEADER'.
-AVOID: Never assume a region exists; it can be hidden.
-names checked in: both
-SEE: Area; Header; Sidebar
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Region

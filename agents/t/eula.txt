@@ -1,9 +1,0 @@
-EULA [General, core, Reference]
-PLAIN: A legal contract between a software supplier and the user about how the software may be used.
-DO: Show the licence text on first start, store the accepted version, and block play until it is accepted.
-NAMES: none needed
-VERIFY: A fresh install shows the text; the accepted version is stored and not shown again.
-AVOID: Never write legal text; ask the owner or a lawyer for the wording.
-no names checked
-SEE: Open-source licence; Licence tracking; Store
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=EULA

@@ -1,9 +1,0 @@
-Log [Unreal, core, Essential]
-PLAIN: A text record of what the program says while running.
-DO: Read the log file and grep for Error and Warning lines with their category before guessing at a cause.
-NAMES: UE folder Saved/Logs; UE console command Log
-VERIFY: The log file ends with the run's final line and a count of errors is reported.
-AVOID: Never ignore a warning on a repeated line; count repeats.
-names checked in: the installed engine
-SEE: Crash dump; Crash reporter; Bug
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Log

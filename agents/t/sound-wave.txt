@@ -1,9 +1,0 @@
-Sound Wave [Unreal, core, Essential]
-PLAIN: An imported audio file asset in Unreal.
-DO: Import the audio file as a Sound Wave asset and check its channels and rate.
-NAMES: UE class USoundWave; UE prop USoundWave.NumChannels; UE prop USoundWave.SampleRate
-VERIFY: The asset opens and plays; NumChannels and SampleRate read the expected values.
-AVOID: Never import a file that is already clipped.
-names checked in: the installed engine
-SEE: Sound Cue; MetaSounds; Compression format
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sound%20Wave

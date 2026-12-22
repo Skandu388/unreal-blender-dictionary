@@ -1,9 +1,0 @@
-Spline component [Unreal, pro, Reference]
-PLAIN: A component that holds a curve inside an Unreal actor, used to place roads, rails or meshes along a path.
-DO: Use a Spline Component to follow a path.
-NAMES: UE class USplineComponent
-VERIFY: The spline shows in the viewport with its points.
-AVOID: Never place points off the intended plane.
-names checked in: the installed engine
-SEE: Spline; Curve
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spline%20component

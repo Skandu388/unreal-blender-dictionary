@@ -1,9 +1,0 @@
-Info Editor [Blender, pro, Reference]
-PLAIN: An editor that prints a log of the operators you run, as Python-like lines.
-DO: Open an Info editor (Scripting workspace), run the action by hand and read the logged line.
-NAMES: Blender workspace Scripting; Blender editor Info
-VERIFY: The Info editor lists a Python-like line for the action just done; the same line pasted into the Text editor repeats it.
-AVOID: Never paste a logged line without checking which object was selected or active when it ran.
-names checked in: the manual
-SEE: Operator; Python API; Python Console
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Info%20Editor

@@ -1,9 +1,0 @@
-Mass entity framework [Unreal, core, Reference]
-PLAIN: A data-oriented system for simulating huge numbers of simple agents, such as crowds and traffic, far beyond what Actors allow.
-DO: Define Fragments for the data, write processors that run over them, and spawn entities.
-NAMES: UE struct FMassFragment; UE class UMassProcessor; UE class FMassEntityManager; UE class UMassEntitySubsystem
-VERIFY: Spawn thousands of entities: the processor runs once per query and stat unit stays steady.
-AVOID: Do not store per-entity logic in Actors.
-names checked in: the installed engine
-SEE: Mass AI; Smart Object; Actor
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mass%20entity%20framework

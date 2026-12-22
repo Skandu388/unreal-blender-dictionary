@@ -1,9 +1,0 @@
-3D cursor [Blender, core, Useful]
-PLAIN: A crosshair marker in the 3D viewport that sets where new objects appear and can act as a pivot point.
-DO: Set the 3D cursor to the wanted spot before adding objects, or snap it back to the world origin.
-NAMES: Blender operator bpy.ops.view3d.snap_cursor_to_center; Blender operator bpy.ops.view3d.snap_cursor_to_selected; Blender API Scene.cursor
-VERIFY: Read bpy.context.scene.cursor.location; it equals the intended vector.
-AVOID: Do not assume new objects appear at the origin; read the cursor location first.
-names checked in: both
-SEE: Pivot point; Origin; Snapping
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=3D%20cursor

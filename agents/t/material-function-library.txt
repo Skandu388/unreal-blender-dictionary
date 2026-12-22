@@ -1,9 +1,0 @@
-Material function library [Unreal, pro, Useful]
-PLAIN: A shared collection of reusable Material Functions that a team keeps in one place.
-DO: Collect reusable nodes as Material Functions with Expose to Library on, in one shared folder.
-NAMES: UE class UMaterialFunction; UE prop UMaterialFunction::bExposeToLibrary; UE class UMaterialExpressionMaterialFunctionCall
-VERIFY: Find the function in the Material palette search; a call node resolves without errors.
-AVOID: Never copy node groups between Materials; one fix then needs many edits.
-names checked in: the installed engine
-SEE: Material Function
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20function%20library

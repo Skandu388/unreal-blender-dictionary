@@ -1,9 +1,0 @@
-Triangle fan [Blender, expert, Reference]
-PLAIN: Triangles that all share one central point, like pizza slices.
-DO: Replace a triangle fan with a grid fill.
-NAMES: Blender operator mesh.fill_grid
-VERIFY: The fan became quads.
-AVOID: Never use a fan on a deforming area.
-names checked in: the manual
-SEE: Triangulate; N-gon
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Triangle%20fan

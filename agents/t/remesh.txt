@@ -1,9 +1,0 @@
-Remesh [Blender, core, Useful]
-PLAIN: A command that rebuilds the whole model as an even grid of small cells and a new surface, ignoring the old topology.
-DO: Remesh to rebuild even topology from a sculpt.
-NAMES: Blender modifier Remesh; Blender operator object.voxel_remesh; Blender operator object.quadriflow_remesh
-VERIFY: The mesh shows even density in the wireframe.
-AVOID: Never remesh a rigged mesh.
-names checked in: the manual
-SEE: Retopology; Decimate; Quad remesh
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Remesh

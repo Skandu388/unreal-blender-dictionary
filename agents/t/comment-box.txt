@@ -1,9 +1,0 @@
-Comment box [Unreal, core, Reference]
-PLAIN: A coloured frame with a title that groups nodes in a graph.
-DO: Wrap related nodes in a Comment box with a short title so a material graph reads in blocks.
-NAMES: UE class UMaterialExpressionComment
-VERIFY: The comment appears in the saved material graph around the grouped nodes with its text.
-AVOID: Do not leave unlabelled node clusters in a shared master material.
-names checked in: the installed engine
-SEE: Named reroute; Material editor
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Comment%20box

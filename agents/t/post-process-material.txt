@@ -1,9 +1,0 @@
-Post process material [Unreal, pro, Useful]
-PLAIN: A Material that runs over the whole finished picture, used for outlines, colour effects or a custom look.
-DO: Create a Material with the Post Process domain, choose a Blendable Location, and add it to a Post Process Volume's blendables.
-NAMES: UE enum EMaterialDomain MD_PostProcess; UE prop UMaterial::BlendableLocation; UE class UMaterialExpressionSceneTexture; UE enum PPI_PostProcessInput0
-VERIFY: Enable the volume: the full-screen effect shows; disabling it restores the image.
-AVOID: Never read scene textures at a blendable location that does not hold them.
-names checked in: the installed engine
-SEE: Scene colour; Scene depth; Material domain
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Post%20process%20material

@@ -1,9 +1,0 @@
-Game feel [General, core, Essential]
-PLAIN: How the game feels to control: how quickly it reacts, and the small effects such as sound, animation and camera shake that make actions satisfying.
-DO: Tune response in these order: input latency, animation snap, camera reaction, sound and hit effects; measure by playtest.
-NAMES: UE function UGameplayStatics::SetGlobalTimeDilation; UE class UCameraShakeBase; UE function APlayerController::ClientStartCameraShake
-VERIFY: A recorded clip shows reaction within 3 frames of input.
-AVOID: Do not add effects before input response is right.
-names checked in: the installed engine
-SEE: Hit stop; Camera shake; Coyote time
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Game%20feel

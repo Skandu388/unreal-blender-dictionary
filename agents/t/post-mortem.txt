@@ -1,9 +1,0 @@
-Post-mortem [General, core, Reference]
-PLAIN: A review after a project to find the causes of what went wrong, so they can be prevented next time.
-DO: Write what went well, what went wrong and the cause of each, with one action per cause.
-NAMES: none needed
-VERIFY: Each wrong item has a cause and a named action.
-AVOID: Never name people as causes; name processes.
-no names checked
-SEE: Milestone; Production; Producer
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Post-mortem

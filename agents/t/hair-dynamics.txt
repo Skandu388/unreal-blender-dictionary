@@ -1,9 +1,0 @@
-Hair Dynamics [Blender, pro, Reference]
-PLAIN: A Geometry Nodes node that moves hair curves, either following the animated surface or simulated as thin flexible rods.
-DO: Move hair with Geometry Nodes simulation nodes on the Hair Curves object.
-NAMES: Blender object Hair Curves; Blender editor Geometry Nodes
-VERIFY: The curves move per frame on the timeline and keep their root points fixed.
-AVOID: Do not move the roots; they must stay on the scalp.
-names checked in: the manual
-SEE: XPBD Solver; Hair curves; Cloth Dynamics
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hair%20Dynamics

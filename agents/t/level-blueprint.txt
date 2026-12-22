@@ -1,9 +1,0 @@
-Level Blueprint [Unreal, core, Reference]
-PLAIN: A Blueprint that belongs to one level and runs logic for just that level, working on the specific Actors placed in it.
-DO: Use the Level Blueprint for one-off level scripting; open via Blueprints > Open Level Blueprint.
-NAMES: UE class ALevelScriptActor; UE class ULevelScriptBlueprint
-VERIFY: The level's events run in PIE; the Level Blueprint cannot be referenced from other classes.
-AVOID: Do not put reusable logic there.
-names checked in: the installed engine
-SEE: Blueprint class; Trigger volume; Level
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Level%20Blueprint

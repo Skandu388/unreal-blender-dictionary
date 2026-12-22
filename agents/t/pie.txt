@@ -1,9 +1,0 @@
-PIE [Unreal, core, Useful]
-PLAIN: Play In Editor: running the game inside the editor with the Play button, for quick tests.
-DO: Run with the Play button; set Number of Players and Net Mode in Advanced Settings > Multiplayer Options.
-NAMES: UE class ULevelEditorPlaySettings; UE property ULevelEditorPlaySettings::PlayNumberOfClients
-VERIFY: The Output Log prints 'PIE: Play in editor start time' and the viewport runs the game.
-AVOID: Do not edit placed Actors expecting them to persist during PIE.
-names checked in: the installed engine
-SEE: Packaging; Game target; Editor target
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PIE

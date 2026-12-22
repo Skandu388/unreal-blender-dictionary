@@ -1,9 +1,0 @@
-Skeletal mesh [Unreal, core, Essential]
-PLAIN: A 3D model in Unreal that is bound to a skeleton so its surface bends when the bones move.
-DO: Import a skinned mesh as a Skeletal Mesh.
-NAMES: UE class USkeletalMesh
-VERIFY: The asset opens in the Skeletal Mesh Editor with its skeleton and bones listed.
-AVOID: Never import a skinned mesh as a Static Mesh.
-names checked in: the installed engine
-SEE: Static mesh; Retopology; Skeleton
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skeletal%20mesh

@@ -1,9 +1,0 @@
-Axis convention [Both, pro, Useful]
-PLAIN: Which direction counts as up and forward, and whether the axes are right-handed or left-handed.
-DO: Set the exporter axes to match the target engine.
-NAMES: Blender operator export_scene.fbx; Blender prop axis_forward; Blender prop axis_up
-VERIFY: Importing the exported file shows the model upright and facing forward.
-AVOID: Never guess the axes; test with an asymmetric mesh.
-names checked in: the manual
-SEE: Units; Pivot / origin
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Axis%20convention

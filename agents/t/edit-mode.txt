@@ -1,9 +1,0 @@
-Edit mode [Blender, core, Essential]
-PLAIN: The mode where you change vertices, edges and faces of a mesh.
-DO: Enter Edit mode before changing vertices, then leave it before reading mesh data.
-NAMES: Blender operator bpy.ops.object.mode_set; Blender prop Object.mode; Blender API bmesh.from_edit_mesh
-VERIFY: obj.mode prints 'EDIT' while editing and 'OBJECT' afterward.
-AVOID: Do not read mesh.vertices in Edit mode; call obj.update_from_editmode() or use bmesh.
-names checked in: both
-SEE: Mesh; Object mode; Proportional editing
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edit%20mode

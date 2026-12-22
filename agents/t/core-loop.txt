@@ -1,9 +1,0 @@
-Core loop [General, core, Useful]
-PLAIN: The main activity a player repeats over and over, such as explore, fight, loot, upgrade.
-DO: Write the loop as three verbs (do, get, spend) and build a playable version before anything else.
-NAMES: none needed
-VERIFY: A tester completes one loop turn in under a minute without explanation.
-AVOID: Do not add features before the loop is fun alone.
-no names checked
-SEE: Prototype; Vertical slice; MVP
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Core%20loop

@@ -1,9 +1,0 @@
-bpy.ops [Blender, core, Useful]
-PLAIN: The Python way to run operators: actions that finish the moment they are started, such as adding an object, deleting it or setting smooth shading.
-DO: Call operators as bpy.ops.<group>.<name>(...) with the right context and mode.
-NAMES: Blender API bpy.ops; Blender method Operator.poll
-VERIFY: The call returns {'FINISHED'}; {'CANCELLED'} means the poll or context failed.
-AVOID: Do not use operators where a direct data edit works; operators depend on context.
-names checked in: both
-SEE: Operator; bpy.data; Info Editor
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=bpy.ops

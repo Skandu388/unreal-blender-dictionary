@@ -1,9 +1,0 @@
-Quad remesh [Blender, core, Useful]
-PLAIN: Blender's built-in automatic tool that rebuilds a mesh as quads using the Quadriflow algorithm; you set the target by ratio, edge length or face count.
-DO: Quad remesh to build an evenly flowing quad mesh.
-NAMES: Blender operator object.quadriflow_remesh
-VERIFY: Statistics shows the target face count; the wireframe shows quads.
-AVOID: Never remesh a mesh that already has good UVs.
-names checked in: the manual
-SEE: Remesh; Retopology; Auto-retopology
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quad%20remesh
