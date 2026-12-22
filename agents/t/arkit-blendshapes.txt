@@ -1,0 +1,5 @@
+ARKit blendshapes [General, pro]
+PLAIN: A standard set of 52 named face-movement values (such as EyeBlinkLeft and JawOpen) that Apple's face tracking reports each frame; a character with matching shapes can be driven by them.
+ASK: Add the 52 ARKit blend shapes to the face mesh, named exactly as the ARKit list.
+SEE: Live Link; FACS; Blend shape
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ARKit%20blendshapes

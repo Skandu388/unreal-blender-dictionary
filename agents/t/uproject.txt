@@ -1,0 +1,5 @@
+.uproject [Unreal, core]
+PLAIN: The small text file that defines an Unreal project: its engine version, plugins and modules.
+ASK: Open the .uproject with engine 5.8.
+SEE: Content Browser; .uplugin
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=.uproject

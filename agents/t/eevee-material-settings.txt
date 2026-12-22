@@ -1,0 +1,5 @@
+EEVEE material settings [Blender, pro]
+PLAIN: The options on a Blender Material for the realtime renderer EEVEE: how transparency is drawn (Render Method), whether backs are hidden, how displacement is applied, and how thick the object is treated.
+ASK: In the EEVEE material settings set Render Method to Dithered and turn on Backface Culling for the leaves.
+SEE: Backface culling; Blend mode; Displacement
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=EEVEE%20material%20settings

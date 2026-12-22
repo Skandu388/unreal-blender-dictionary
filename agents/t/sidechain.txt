@@ -1,0 +1,5 @@
+Sidechain [General, pro]
+PLAIN: Using the level of one sound to control the processing of another sound.
+ASK: Sidechain the bass to the kick so the bass dips on each hit.
+SEE: Ducking; Compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sidechain

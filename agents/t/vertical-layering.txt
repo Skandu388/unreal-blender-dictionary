@@ -1,0 +1,5 @@
+Vertical layering [General, pro]
+PLAIN: Adding and removing layers of the same piece of music as the game's intensity changes.
+ASK: Use vertical layering so extra drums fade in as enemies get closer.
+SEE: Dynamic music; Horizontal re-sequencing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertical%20layering

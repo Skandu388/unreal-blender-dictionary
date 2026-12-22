@@ -1,0 +1,5 @@
+Test build [Unreal, pro]
+PLAIN: Like Shipping, but with some console commands, stats and profiling tools left in.
+ASK: Profile on a Test build, not Development.
+SEE: Development build; Shipping build; Build configuration
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Test%20build

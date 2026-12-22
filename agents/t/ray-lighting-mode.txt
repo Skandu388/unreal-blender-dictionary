@@ -1,0 +1,5 @@
+Ray lighting mode [Unreal, expert]
+PLAIN: A hardware Lumen option: either read lighting from the cheap stored surface cache when a ray hits something, or light the hit point properly (Hit Lighting) for higher quality at much higher...
+ASK: Set Ray Lighting Mode to Hit Lighting for Reflections on the cinematic Post Process Volume.
+SEE: Lumen; Surface cache; Hardware ray tracing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ray%20lighting%20mode

@@ -1,0 +1,5 @@
+Particle System modifier [Blender, pro]
+PLAIN: The container that runs a particle system (such as emitted particles or hair) on an object.
+ASK: Add a Particle System modifier set to emit 1000 particles.
+SEE: Force field; Bake; Modifier stack
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle%20System%20modifier

@@ -1,0 +1,5 @@
+Sparse volume [Unreal, expert]
+PLAIN: A volume stored so that empty space takes no memory, which makes big volumes possible in real time.
+ASK: Import the VDB as a sparse volume texture and play it in the smoke material.
+SEE: VDB; Heterogeneous volume; Voxel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sparse%20volume

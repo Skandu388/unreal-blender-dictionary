@@ -1,0 +1,5 @@
+Thread-safe update [Unreal, expert]
+PLAIN: Updating Animation Blueprint variables on a worker thread instead of the game thread to save time on many characters.
+ASK: Move the speed calculation to a thread-safe update function.
+SEE: Animation Blueprint; Event Graph (Animation); Animation Budget Allocator
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Thread-safe%20update

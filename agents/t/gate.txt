@@ -1,0 +1,5 @@
+Gate [Unreal, pro]
+PLAIN: A node that opens and closes a stream of execution: signals pass through only while it is open.
+ASK: Put a Gate so firing works only while aiming.
+SEE: Do Once; Branch; Execution pin
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gate

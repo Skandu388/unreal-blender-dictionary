@@ -1,0 +1,5 @@
+Set extension [General, pro]
+PLAIN: Making a partly built real set look bigger by adding the missing parts digitally.
+ASK: Do a set extension above the street so the building looks ten floors tall.
+SEE: Matte painting; Plate; Compositing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Set%20extension

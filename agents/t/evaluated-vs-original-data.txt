@@ -1,0 +1,5 @@
+Evaluated vs original data [Blender, expert]
+PLAIN: The original data is what you edit; the evaluated data is the scene after Blender has worked out the final state.
+ASK: Read vertex positions from the evaluated mesh, not the original.
+SEE: Dependency graph; Python API; Modifier stack
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Evaluated%20vs%20original%20data

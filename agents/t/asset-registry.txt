@@ -1,0 +1,5 @@
+Asset registry [Unreal, pro]
+PLAIN: Unreal's index of every asset in the project, with its type, tags and references, which can be searched without loading the assets.
+ASK: Query the asset registry for every static mesh without collision.
+SEE: Content Browser; Reference Viewer; Primary asset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20registry

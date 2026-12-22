@@ -1,0 +1,5 @@
+ICVFX [Unreal, pro]
+PLAIN: In-Camera Visual Effects: filming actors in front of an LED wall that shows the Unreal world so the final image is recorded live.
+ASK: Configure ICVFX with an inner frustum for the tracked camera.
+SEE: LED volume; Inner frustum; Outer frustum
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ICVFX

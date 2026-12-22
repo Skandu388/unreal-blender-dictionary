@@ -1,0 +1,5 @@
+oneAPI [Blender, expert]
+PLAIN: Intel's GPU compute interface used by Cycles on Intel Arc cards.
+ASK: Pick oneAPI for the Arc GPU.
+SEE: HIP; CUDA; Metal
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=oneAPI

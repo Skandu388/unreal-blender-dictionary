@@ -1,0 +1,5 @@
+Pivot offset [General, core]
+PLAIN: Moving the pivot away from where the object's centre is without moving the shape.
+ASK: Use a pivot offset so the tree rotates from its roots, not its middle.
+SEE: Pivot; Origin; Joint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pivot%20offset

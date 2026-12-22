@@ -1,0 +1,5 @@
+Texture paint mode [Blender, core]
+PLAIN: The mode where you paint directly on the model surface into an image texture.
+ASK: Enter texture paint mode and paint dirt on the wall into a new image.
+SEE: UV Editor; Image Editor; Vertex paint mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20paint%20mode

@@ -1,0 +1,5 @@
+Preserve Volume [Blender, pro]
+PLAIN: An option on the Armature modifier that uses quaternions so geometry is not scaled down at twisted joints.
+ASK: Enable Preserve Volume on the Armature modifier of the arms.
+SEE: Armature modifier; Volume preservation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Preserve%20Volume

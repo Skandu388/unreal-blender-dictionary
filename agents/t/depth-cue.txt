@@ -1,0 +1,5 @@
+Depth cue [General, pro]
+PLAIN: A hint in an image, such as haze, contrast or size, that tells the eye how far away something is.
+ASK: Add haze as a depth cue behind the hills.
+SEE: Aerial perspective; Exponential Height Fog; Value structure
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Depth%20cue

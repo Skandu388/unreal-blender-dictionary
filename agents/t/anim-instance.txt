@@ -1,0 +1,5 @@
+Anim Instance [Unreal, pro]
+PLAIN: The object made from an Animation Blueprint that runs on a character's mesh and drives its animation.
+ASK: Make a C++ AnimInstance class that exposes speed and direction.
+SEE: Animation Blueprint; Skeletal Mesh; Event Graph (Animation)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Anim%20Instance

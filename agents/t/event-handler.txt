@@ -1,0 +1,5 @@
+Event Handler [Unreal, pro]
+PLAIN: A stack group that reacts to something another emitter did, such as a particle dying or colliding, by spawning new particles there.
+ASK: Add an event handler so each spark that hits the floor spawns a tiny dust puff.
+SEE: Events; Collision; Particle Spawn
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Event%20Handler

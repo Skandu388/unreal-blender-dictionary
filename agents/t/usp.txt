@@ -1,0 +1,5 @@
+USP_ [Unreal, pro]
+PLAIN: The prefix for a SPHERE collision shape in the FBX, as in USP_Ball_01_00.
+ASK: Name the collision sphere USP_Ball_01.
+SEE: UCX_; UBX_; UCP_
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=USP_

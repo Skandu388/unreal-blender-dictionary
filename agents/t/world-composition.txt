@@ -1,0 +1,5 @@
+World Composition [Unreal, pro]
+PLAIN: The older Unreal system for big worlds made of hand-placed tiles.
+ASK: Convert this old World Composition project to World Partition.
+SEE: World Partition; Sublevel; Level Streaming
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20Composition

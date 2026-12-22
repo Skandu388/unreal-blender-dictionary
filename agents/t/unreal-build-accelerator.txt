@@ -1,0 +1,5 @@
+Unreal Build Accelerator [Unreal, expert]
+PLAIN: A tool included with Horde that lets a build run C++ compiler work on other computers, so the build finishes sooner.
+ASK: Enable Unreal Build Accelerator to share compile work.
+SEE: Distributed build; Incremental build; Build machine
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unreal%20Build%20Accelerator

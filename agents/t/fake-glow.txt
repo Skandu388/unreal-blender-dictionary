@@ -1,0 +1,5 @@
+Fake glow [General, pro]
+PLAIN: A glowing picture (a sprite) drawn where a light would be, instead of adding a real light.
+ASK: Use a fake glow sprite instead of a light for the embers.
+SEE: Light renderer; Emissive
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fake%20glow

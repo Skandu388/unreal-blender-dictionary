@@ -1,0 +1,5 @@
+Wetness [General, pro]
+PLAIN: Making a surface look wet, as after rain.
+ASK: Add a wetness effect with a puddle mask that darkens the base colour and lowers roughness.
+SEE: Roughness; Base colour; Height lerp
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wetness

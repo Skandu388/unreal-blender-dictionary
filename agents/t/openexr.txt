@@ -1,0 +1,5 @@
+OpenEXR [Blender, core]
+PLAIN: A high-quality image format that keeps full floating-point colour and can hold many render passes.
+ASK: Save the render as multilayer OpenEXR at 32-bit float.
+SEE: Render pass; Compositor; Color management (Blender)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=OpenEXR

@@ -1,0 +1,5 @@
+Volume scatter [Blender, pro]
+PLAIN: A Blender shader that makes light bounce inside a volume such as fog or smoke.
+ASK: Use a Volume Scatter for the fog box.
+SEE: Volume absorption; Light shafts; Principled Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volume%20scatter

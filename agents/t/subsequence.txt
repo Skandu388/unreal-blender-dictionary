@@ -1,0 +1,5 @@
+Subsequence [Unreal, pro]
+PLAIN: A sequence placed inside another sequence, so a big timeline is built from smaller ones.
+ASK: Put the explosion in its own Subsequence so I can reuse it in two shots.
+SEE: Subsequence Track; Master Sequence; Shot Track
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subsequence

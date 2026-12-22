@@ -1,0 +1,5 @@
+Bit depth [General, core]
+PLAIN: How many bits are used for each audio sample, which sets how finely each sample is measured.
+ASK: Use 16-bit depth for the height map to avoid banding.
+SEE: Sample rate; Banding; HDR
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bit%20depth

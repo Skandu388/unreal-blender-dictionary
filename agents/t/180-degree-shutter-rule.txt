@@ -1,0 +1,5 @@
+180-degree shutter rule [General, pro]
+PLAIN: Setting the shutter open for half of each frame time, which gives normal-looking motion blur.
+ASK: Follow the 180-degree shutter rule at 24 fps.
+SEE: Shutter angle; Frame rate; Motion blur
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=180-degree%20shutter%20rule

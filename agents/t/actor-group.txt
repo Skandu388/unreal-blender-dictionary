@@ -1,0 +1,5 @@
+Actor group [Unreal, pro]
+PLAIN: A way to tie several placed objects together as one group.
+ASK: Group the table and chairs so they move together.
+SEE: Level Instance; Blueprint actor; Prefab
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Actor%20group

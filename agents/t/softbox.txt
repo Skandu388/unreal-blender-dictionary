@@ -1,0 +1,5 @@
+Softbox [General, pro]
+PLAIN: A box over a light with a diffusing front that makes the light bigger and softer.
+ASK: Use a softbox above the product.
+SEE: Rect light; Area light; Soft shadows
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Softbox

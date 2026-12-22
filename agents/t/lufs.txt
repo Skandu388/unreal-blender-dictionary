@@ -1,0 +1,5 @@
+LUFS [General, pro]
+PLAIN: Loudness Units relative to Full Scale: a standard unit for how loud audio is perceived to be, used to keep programmes at a similar loudness.
+ASK: Measure the mix in LUFS and tell me how far it is from the platform target.
+SEE: Limiter; Mix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=LUFS

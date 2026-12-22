@@ -1,0 +1,5 @@
+Update Rate Optimizations [Unreal, expert]
+PLAIN: Updating the animation of far-away characters only every few frames and interpolating in between.
+ASK: Turn on update rate optimisations for distant NPCs.
+SEE: LOD for skeletal meshes; Skeletal Mesh; Animation Budget Allocator
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Update%20Rate%20Optimizations

@@ -1,0 +1,10 @@
+Test an app on a slow phone and a slow network [General, core]
+PLAIN: An app tuned on a fast computer can feel broken on a weak phone.
+DO: In Chrome DevTools run CPU Calibrate once, set a slowed CPU rate and a slow network profile, reload, note stalls and jumps, fix them, and repeat under the same limits.
+NAMES: none needed
+VERIFY: The reload under the same throttling shows no stall or layout jump; load time compared before and after.
+AVOID: Repeat under the same limits after each fix.
+NEEDS: Core Web Vitals
+no names checked
+SEE: Thermal throttling; Profile first; Texture streaming
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Test%20an%20app%20on%20a%20slow%20phone%20and%20a%20slow%20network

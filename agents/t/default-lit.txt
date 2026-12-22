@@ -1,0 +1,11 @@
+Default Lit [Unreal, core]
+PLAIN: The standard shading model for ordinary solid objects such as walls, metal and plastic.
+DO: Keep the Shading Model on Default Lit for ordinary opaque surfaces and change it only for skin, hair, cloth or glass.
+NAMES: UE enum EMaterialShadingModel MSM_DefaultLit; UE prop UMaterial::ShadingModel
+SET: ShadingModel = MSM_DefaultLit
+VERIFY: Read back the shading model; Base Color, Metallic, Specular, Roughness, Normal inputs are the active pins.
+AVOID: Do not switch to a special shading model to fix a look that roughness and metallic can fix.
+NEEDS: Shading model
+names checked in: the installed engine
+SEE: Shading model; Roughness; Metallic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Default%20Lit

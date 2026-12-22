@@ -1,0 +1,5 @@
+Action slot [Blender, pro]
+PLAIN: The part of an action that says what the animation is for, so one action can animate several things, such as an object and its material.
+ASK: Assign the action slot for the armature in the action editor.
+SEE: Action; NLA Editor; Keyframe
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Action%20slot

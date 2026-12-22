@@ -1,0 +1,5 @@
+USD cache [General, pro]
+PLAIN: Using the USD scene format to hold baked animation or simulation for sharing between tools.
+ASK: Export the baked simulation as a USD file.
+SEE: Alembic; Mesh Sequence Cache
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=USD%20cache

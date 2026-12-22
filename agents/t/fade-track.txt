@@ -1,0 +1,5 @@
+Fade Track [Unreal, core]
+PLAIN: A track that fades the picture to or from a colour.
+ASK: Add a Fade Track and fade from black over the first second.
+SEE: Camera Cut Track; Transition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fade%20Track

@@ -1,0 +1,5 @@
+Lightning [General, pro]
+PLAIN: A branching bolt of light, made in a game with beams or ribbons that wobble and flash.
+ASK: Make lightning from a jittering ribbon with two branches and a one-frame flash.
+SEE: Beam; Ribbon renderer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lightning

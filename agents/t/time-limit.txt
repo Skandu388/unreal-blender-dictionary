@@ -1,0 +1,5 @@
+Time limit [Blender, pro]
+PLAIN: A cap in time on a Cycles render, after which it stops even if the sample count is not reached.
+ASK: Set a time limit of 5 minutes per frame.
+SEE: Max samples; Render farm
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Time%20limit

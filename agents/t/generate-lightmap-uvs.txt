@@ -1,0 +1,5 @@
+Generate lightmap UVs [Unreal, pro]
+PLAIN: An import and build option that makes the second UV set for baked lighting automatically.
+ASK: Turn off generate lightmap UVs for Nanite and Lumen meshes.
+SEE: Lightmap UVs; Build settings
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Generate%20lightmap%20UVs

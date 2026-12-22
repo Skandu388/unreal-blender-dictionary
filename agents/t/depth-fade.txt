@@ -1,0 +1,10 @@
+Depth fade [Unreal, core]
+PLAIN: A node that fades a translucent surface where it touches other geometry, avoiding hard intersections.
+DO: Add a Depth Fade node to the opacity of a translucent particle or water sheet so its edge softens where it meets geometry.
+NAMES: UE class UMaterialExpressionDepthFade
+VERIFY: In the viewport the hard intersection line with nearby geometry is gone.
+AVOID: Use it only on Translucent materials; it has no effect on Opaque or Masked.
+NEEDS: Translucent; Scene depth
+names checked in: the installed engine
+SEE: Scene depth; Translucent; Soft particles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Depth%20fade

@@ -1,0 +1,11 @@
+Parenting [Both, core]
+PLAIN: Attaching an object to another so the child moves, rotates and scales with the parent.
+DO: Attach one actor or component to another with explicit attachment rules, never a bare attach.
+NAMES: UE struct FAttachmentTransformRules; UE enum EAttachmentRule; UE function AttachToComponent
+SET: rule Keep Relative; rule Keep World; rule Snap to Target
+VERIFY: Read back the child's parent (GetAttachParentActor) and confirm its world transform matches the chosen rule.
+AVOID: Do not attach without choosing a rule; the default moves the child.
+NEEDS: Details panel
+names checked in: the installed engine
+SEE: Empty; Armature; Bone
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Parenting

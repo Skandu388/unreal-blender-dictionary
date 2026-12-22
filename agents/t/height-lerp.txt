@@ -1,0 +1,10 @@
+Height lerp [Unreal, pro]
+PLAIN: A blend that uses a height texture so one surface shows through the other like real piles: dirt fills cracks first.
+DO: Call the HeightLerp Material Function with two textures and their height maps to blend by height.
+NAMES: UE asset HeightLerp
+VERIFY: The blend edge follows the height of the heightmap, not a straight fade.
+AVOID: Feed a real height map, not the colour texture, into the height inputs.
+NEEDS: Height map
+names checked in: the installed engine
+SEE: Lerp; Material Layer Blend; Landscape layer blend
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Height%20lerp

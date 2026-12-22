@@ -1,0 +1,9 @@
+Art director [General, core]
+PLAIN: The person who oversees the art production and so decides how the game looks.
+DO: Put the colour direction and style references in one approval note and require sign-off before assets are final.
+NAMES: none needed
+VERIFY: The note names palette values, 3 to 5 reference images and the approver; new assets cite it.
+AVOID: Never change the look of finished assets without a new approval.
+no names checked
+SEE: Lighting artist; Character artist; Technical director
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Art%20director

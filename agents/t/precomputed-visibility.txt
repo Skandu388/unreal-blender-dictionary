@@ -1,0 +1,5 @@
+Precomputed visibility [Unreal, expert]
+PLAIN: Visibility data calculated before the game runs, telling which areas can see which.
+ASK: Use precomputed visibility for the mobile build of this indoor level.
+SEE: Occlusion culling; Frustum culling; Draw call
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Precomputed%20visibility

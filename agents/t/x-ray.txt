@@ -1,0 +1,5 @@
+X-ray [Blender, core]
+PLAIN: A viewport option that makes objects see-through so you can select and see hidden parts.
+ASK: Turn on X-ray and box-select the vertices at the back too.
+SEE: Viewport shading; Edit mode; Local view
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=X-ray

@@ -1,0 +1,10 @@
+Landscape [Unreal, core]
+PLAIN: Unreal's terrain system for hills, valleys and ground, built from a grid of height values.
+DO: Create a Landscape actor in Landscape mode with component size, sections and scale set before creation.
+NAMES: UE class ALandscape; UE class ALandscapeStreamingProxy; UE property ComponentSizeQuads; UE property SubsectionSizeQuads; UE property NumSubsections; UE menu Modes > Landscape > Manage
+VERIFY: A Landscape actor appears in the Outliner; read back ComponentSizeQuads and the actor scale.
+AVOID: Do not change component size after sculpting; recreate instead.
+NEEDS: Landscape resolution rules; Terrain scale
+names checked in: the installed engine
+SEE: Heightmap; Landscape Component; Landscape Material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Landscape

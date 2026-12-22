@@ -1,0 +1,5 @@
+RenderDoc [General, pro]
+PLAIN: A free tool that captures one frame of a game and lets you step through every draw call.
+ASK: Capture the glitchy frame in RenderDoc and check the draw that makes it.
+SEE: PIX; Vendor GPU profiler; ProfileGPU
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=RenderDoc

@@ -1,0 +1,5 @@
+Place Actors panel [Unreal, core]
+PLAIN: The panel of things you can drag into the level, sorted into tabs such as Lights, Shapes and Volumes.
+ASK: From the Place Actors panel, drag in a Player Start.
+SEE: Actor; Trigger Volume; Nav Mesh Bounds Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Place%20Actors%20panel

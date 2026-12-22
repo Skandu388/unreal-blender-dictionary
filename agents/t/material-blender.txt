@@ -1,0 +1,9 @@
+Material (Blender) [Blender, core]
+PLAIN: A data-block that describes how a surface looks: colour, shininess, transparency.
+DO: Create a material with nodes and assign it to a slot of the object.
+NAMES: Blender API bpy.data.materials.new; Blender prop Material.use_nodes; Blender prop Object.material_slots
+VERIFY: obj.material_slots[0].material.name prints the intended material.
+AVOID: Do not append to data.materials in a loop without checking for duplicates.
+names checked in: both
+SEE: Principled BSDF; Shader Editor; Data-block
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20%28Blender%29

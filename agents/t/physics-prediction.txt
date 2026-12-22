@@ -1,0 +1,5 @@
+Physics prediction [Unreal, expert]
+PLAIN: A way for online games to guess and correct physics, so objects move smoothly for every player.
+ASK: Use physics prediction so the shared ball does not stutter online.
+SEE: Async physics; Rigid body
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physics%20prediction

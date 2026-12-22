@@ -1,0 +1,10 @@
+UCLASS [Unreal, core]
+PLAIN: The macro placed above a class so Unreal knows it exists and can create, save and show it.
+DO: Annotate a class with UCLASS(Blueprintable) and put GENERATED_BODY() in it.
+NAMES: UE macro UCLASS; UE macro GENERATED_BODY; UE specifier Blueprintable; UE specifier BlueprintType; UE specifier Abstract
+VERIFY: Class Viewer or the Add Blueprint dialog lists it.
+AVOID: Do not use UCLASS without a UObject-derived parent.
+NEEDS: generated.h
+names checked in: the installed engine
+SEE: UPROPERTY; UFUNCTION; Reflection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UCLASS

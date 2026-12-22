@@ -1,0 +1,5 @@
+Shelve [General, pro]
+PLAIN: In Perforce, storing files from a pending changelist on the server without submitting them.
+ASK: Shelve my changes so the reviewer can look before I submit.
+SEE: Changelist; Code review; Perforce
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shelve

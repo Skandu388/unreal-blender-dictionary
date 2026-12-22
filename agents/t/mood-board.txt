@@ -1,0 +1,10 @@
+Mood board [General, core]
+PLAIN: A collage of images, text and samples that conveys a general idea or feeling about a topic.
+DO: Collect a small set of reference images with a palette strip and a keyword line for the scene.
+NAMES: none needed
+VERIFY: A single image file or board exists with at most 12 references and a named palette.
+AVOID: Do not mix unrelated styles on one board.
+NEEDS: Reference board
+no names checked
+SEE: Reference board; Art bible
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mood%20board

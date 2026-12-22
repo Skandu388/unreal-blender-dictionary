@@ -1,0 +1,5 @@
+Retarget pose [Unreal, pro]
+PLAIN: A pose stored in an IK Rig or Retargeter that matches the target's stance to the source, for example A pose to T pose.
+ASK: Edit the retarget pose so both characters stand in the same A-pose.
+SEE: IK Retargeter; T-pose; Reference pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Retarget%20pose

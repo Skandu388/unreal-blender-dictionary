@@ -1,0 +1,5 @@
+Audit tools [Unreal, pro]
+PLAIN: A systematic check of all assets for broken rules: wrong names, over-budget sizes, missing collision, unused files.
+ASK: Run an asset audit for wrong names and oversized textures.
+SEE: Memory budget; Texture compression; Guard rail
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Audit%20tools

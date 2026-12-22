@@ -1,0 +1,5 @@
+Game-ready rig [Blender, pro]
+PLAIN: A simplified skeleton of only the deforming bones, without helper or control bones, which is what gets sent to a game engine.
+ASK: Make a game-ready rig from the Rigify deform bones.
+SEE: Deform bone; Rigify; FBX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Game-ready%20rig

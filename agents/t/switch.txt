@@ -1,0 +1,5 @@
+Switch [Unreal, pro]
+PLAIN: A node that picks between inputs based on a condition.
+ASK: Use a Switch to choose between day and night textures.
+SEE: Static switch parameter; Quality switch
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Switch

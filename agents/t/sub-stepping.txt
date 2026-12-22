@@ -1,0 +1,5 @@
+Sub-stepping [General, pro]
+PLAIN: Running the physics several smaller times within one frame to keep fast or stiff things stable.
+ASK: Turn on physics sub-stepping with 4 sub-steps, because the ragdoll is jittering.
+SEE: Time step; CCD; Solver
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sub-stepping

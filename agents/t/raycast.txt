@@ -1,0 +1,5 @@
+Raycast [Blender, pro]
+PLAIN: A node that shoots rays from each element at a target shape and tells whether and where they hit.
+ASK: Raycast downwards from each point onto the terrain to place the houses.
+SEE: Geometry Proximity; Sample nodes; Instance on Points
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Raycast

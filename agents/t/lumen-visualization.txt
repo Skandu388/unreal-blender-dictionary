@@ -1,0 +1,5 @@
+Lumen visualization [Unreal, pro]
+PLAIN: View modes showing Lumen's internal data, such as its scene representation and reflection and GI sources.
+ASK: Check the Lumen visualization for the dark room.
+SEE: Lumen; Global illumination; View mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lumen%20visualization

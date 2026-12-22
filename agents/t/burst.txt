@@ -1,0 +1,10 @@
+Burst [Unreal, core]
+PLAIN: Making a whole batch of particles at one moment, such as an explosion's debris.
+DO: Add the module Spawn Burst Instantaneous to Emitter Update and set its Spawn Count for a one-shot puff.
+NAMES: UE module SpawnBurst_Instantaneous; UE group EmitterUpdateScript
+VERIFY: In the Niagara preview the particle count jumps to the Spawn Count at once and returns to zero after the particle lifetime.
+AVOID: Never use Spawn Rate for a one-shot; it keeps spawning for the whole emitter life.
+NEEDS: Particle Spawn
+names checked in: the installed engine
+SEE: Spawn rate; Impact; Muzzle flash
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Burst

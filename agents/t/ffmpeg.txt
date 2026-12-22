@@ -1,0 +1,5 @@
+FFmpeg [Blender, core]
+PLAIN: The free video tool built into Blender, used to write MP4, MOV and other video files.
+ASK: Encode the preview as MP4 with FFmpeg.
+SEE: Image sequence; Frame range
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FFmpeg

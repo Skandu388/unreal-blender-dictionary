@@ -1,0 +1,5 @@
+Biome [General, pro]
+PLAIN: A region defined by its climate, plants and animals, such as forest, desert or swamp.
+ASK: Blend the pine forest biome into the meadow biome over 100 metres.
+SEE: PCG; PCG Biome Core; Scatter rules
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Biome

@@ -1,0 +1,5 @@
+Guard rail [General, pro]
+PLAIN: An automatic check that stops something bad from entering the project, such as a texture over its size limit.
+ASK: Add a guard rail that rejects textures over 4096.
+SEE: Audit tools; Performance budget; CI/CD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Guard%20rail

@@ -1,0 +1,5 @@
+Input Action value type [Unreal, pro]
+PLAIN: The kind of value an Input Action carries: yes/no, one number, two numbers or three numbers.
+ASK: Make the Move Input Action an Axis2D and the Jump Input Action Digital.
+SEE: Input Action; Input Modifier; Enhanced Input
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Input%20Action%20value%20type

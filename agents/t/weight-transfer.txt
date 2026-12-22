@@ -1,0 +1,5 @@
+Weight transfer [Blender, pro]
+PLAIN: Copying skin weights from one mesh onto another, such as from a body to clothing.
+ASK: Transfer the body's skin weights onto the jacket so it deforms with the same bones.
+SEE: Skin weights; Vertex group; Data Transfer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weight%20transfer

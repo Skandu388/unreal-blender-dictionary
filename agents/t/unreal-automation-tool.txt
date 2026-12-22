@@ -1,0 +1,5 @@
+Unreal Automation Tool [Unreal, pro]
+PLAIN: Unreal's command-line tool that automates building, cooking, packaging and testing.
+ASK: Use the Unreal Automation Tool to package from a script.
+SEE: BuildCookRun; BuildGraph; CI/CD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unreal%20Automation%20Tool

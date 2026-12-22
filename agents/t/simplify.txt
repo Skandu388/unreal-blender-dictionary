@@ -1,0 +1,5 @@
+Simplify [Blender, pro]
+PLAIN: A set of global limits to speed up rendering, such as lower subdivision, texture size and particle count.
+ASK: Use simplify to cap subdivision at 1 for the preview.
+SEE: Viewport shading; Subdivision Surface; Render pass
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Simplify

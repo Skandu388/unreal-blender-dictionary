@@ -1,0 +1,5 @@
+Simple collision [Unreal, core]
+PLAIN: Collision made of basic shapes (boxes, spheres, capsules and convex hulls) that is fast to test.
+ASK: Use simple collision with one box for the crate.
+SEE: Complex collision; Convex hull; Auto convex collision
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Simple%20collision

@@ -1,0 +1,5 @@
+Sound Mix [Unreal, pro]
+PLAIN: A set of changes applied to sound classes when activated.
+ASK: Use a Sound Mix to lower effects in dialogue.
+SEE: Sound Class; Ducking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sound%20Mix

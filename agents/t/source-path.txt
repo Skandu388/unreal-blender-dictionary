@@ -1,0 +1,5 @@
+Source path [Unreal, pro]
+PLAIN: The location of the original file stored with each imported asset, used by Reimport.
+ASK: Fix the source path and reimport.
+SEE: Reimport; Source asset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Source%20path

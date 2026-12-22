@@ -1,0 +1,5 @@
+Asset pipeline [General, core]
+PLAIN: The series of steps that carries assets from the artists and their art programs into the game.
+ASK: Set up an asset pipeline that exports from Blender and imports into Unreal with no manual steps.
+SEE: DCC; Export preset; Automation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20pipeline

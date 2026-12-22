@@ -1,0 +1,5 @@
+Missing material checker [Unreal, pro]
+PLAIN: The plain default surface Unreal puts on a mesh that has no material assigned.
+ASK: The mesh shows the default checker, check the material slot.
+SEE: Missing texture pink; Material slots
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Missing%20material%20checker

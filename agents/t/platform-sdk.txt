@@ -1,0 +1,5 @@
+Platform SDK [General, pro]
+PLAIN: The software kit for building programs for one platform, such as a console.
+ASK: Install the platform SDK for the console build.
+SEE: Platform; Certification; Build
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Platform%20SDK

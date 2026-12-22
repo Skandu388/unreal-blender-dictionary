@@ -1,0 +1,5 @@
+Crash reporter [Unreal, pro]
+PLAIN: A small program that starts after a crash, shows the crash data and lets the player choose whether to send it, with optional comments.
+ASK: Enable the crash reporter and tell me where reports go.
+SEE: Crash dump; Debug symbols; Log
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Crash%20reporter

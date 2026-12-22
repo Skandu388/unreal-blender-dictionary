@@ -1,0 +1,5 @@
+World Partition Editor [Unreal, pro]
+PLAIN: The map view panel for World Partition where you see the grid and choose which regions to load in the editor.
+ASK: Open the World Partition Editor and load only the region around the harbour.
+SEE: World Partition; Cell; Editor loading
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20Partition%20Editor

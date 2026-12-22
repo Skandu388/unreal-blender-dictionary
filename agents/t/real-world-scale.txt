@@ -1,0 +1,5 @@
+Real-world scale [General, core]
+PLAIN: Making objects the size they would be in real life.
+ASK: Model the chair at real-world scale, with a seat height of a real chair, in centimetres.
+SEE: Units; Greybox; Mannequin scale
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Real-world%20scale

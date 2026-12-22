@@ -1,0 +1,5 @@
+Soft Body modifier [Blender, expert]
+PLAIN: Simulates a bendy object that wobbles and sags.
+ASK: Add a Soft Body modifier to the sphere so it wobbles like jelly.
+SEE: Force field; Bake; Modifier stack
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Soft%20Body%20modifier

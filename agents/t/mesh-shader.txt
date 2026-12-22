@@ -1,0 +1,5 @@
+Mesh shader [General, expert]
+PLAIN: A modern graphics-card stage where a small program builds the vertices and triangles of a chunk of geometry itself.
+ASK: Does the target GPU support mesh shaders for the cluster path?
+SEE: Nanite cluster; Culling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20shader

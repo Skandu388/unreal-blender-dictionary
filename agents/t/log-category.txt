@@ -1,0 +1,5 @@
+Log category [Unreal, pro]
+PLAIN: A named channel for log messages, such as LogMyGame, so you can filter or change it.
+ASK: Define a LogInventory category.
+SEE: UE_LOG; Console command
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Log%20category

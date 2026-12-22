@@ -1,0 +1,5 @@
+Unit scale [Blender, core]
+PLAIN: A factor Blender uses to convert its internal units to the numbers you see in the interface.
+ASK: Keep the Blender scene scale at 1 metric so the export matches Unreal.
+SEE: Unit system; Apply transforms; FBX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unit%20scale

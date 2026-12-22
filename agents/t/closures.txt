@@ -1,0 +1,5 @@
+Closures [Blender, expert]
+PLAIN: A zone that wraps a small piece of node logic as a reusable function, which can be passed to other node groups and run there.
+ASK: Use a Closure so the caller can pass the falloff function into the group.
+SEE: Bundles; Node group; Geometry Nodes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Closures

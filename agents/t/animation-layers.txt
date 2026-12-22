@@ -1,0 +1,5 @@
+Animation layers [Blender, pro]
+PLAIN: Stacking several animations so that each one adds to or changes the ones beneath it.
+ASK: Add an animation layer to adjust the head turn without touching the mocap.
+SEE: Additive animation; NLA editor; Layered blend per bone
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20layers

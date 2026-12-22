@@ -1,0 +1,5 @@
+Volume absorption [Blender, pro]
+PLAIN: A Blender shader that makes a volume swallow light, giving dark smoke or tinted liquid.
+ASK: Add Volume Absorption to the liquid for a tint.
+SEE: Volume scatter; Principled Volume; Light paths
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volume%20absorption

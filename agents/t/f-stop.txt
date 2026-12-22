@@ -1,0 +1,5 @@
+F-stop [General, core]
+PLAIN: The number that sets how wide the lens opening is: a small number means a wide opening.
+ASK: Set it to f/2.8.
+SEE: Aperture; T-stop; Depth of field
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=F-stop

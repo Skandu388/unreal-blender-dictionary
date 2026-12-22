@@ -1,0 +1,5 @@
+Input lag [General, core]
+PLAIN: The delay between pressing a button and seeing the result on screen.
+ASK: Cut the input lag: turn off the screen's motion smoothing and use a wired controller.
+SEE: Latency; Vsync
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Input%20lag

@@ -1,0 +1,5 @@
+Snapping [Both, core]
+PLAIN: A way to make things jump to points such as vertices, edges, faces or grid increments while you move them.
+ASK: Turn on vertex snapping and move this corner onto that one.
+SEE: Proportional editing; 3D cursor; Transform orientation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Snapping

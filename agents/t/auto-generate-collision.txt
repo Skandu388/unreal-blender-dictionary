@@ -1,0 +1,5 @@
+Auto generate collision [Unreal, pro]
+PLAIN: An import option that makes simple collision for the mesh on import.
+ASK: On import, keep Import Collision According To Mesh Name on, because the FBX has UBX_ shapes.
+SEE: UCX_; Simple collision; Import settings
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Auto%20generate%20collision

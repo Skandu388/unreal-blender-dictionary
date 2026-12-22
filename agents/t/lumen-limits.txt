@@ -1,0 +1,5 @@
+Lumen limits [Unreal, pro]
+PLAIN: The known weak points of Lumen: no Static-mobility lights, noise from small very bright emissive surfaces, light leaks when Max Trace Distance is small or walls are thin, and slow settling after...
+ASK: Thicken the walls because of Lumen limits with thin geometry.
+SEE: Light leak; Lumen scene; Software ray tracing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lumen%20limits

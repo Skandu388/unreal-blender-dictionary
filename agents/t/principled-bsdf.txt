@@ -1,0 +1,5 @@
+Principled BSDF [Blender, core]
+PLAIN: Blender's main all-purpose material node, combining base colour, metallic, roughness, transmission, coat, sheen, emission and more.
+ASK: Plug the textures into the Principled BSDF: base colour, roughness and normal.
+SEE: Material; Shader Editor; glTF
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Principled%20BSDF

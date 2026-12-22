@@ -1,0 +1,5 @@
+LOD for skeletal meshes [Unreal, pro]
+PLAIN: Simpler versions of a character used at a distance, with fewer triangles and often fewer bones.
+ASK: Generate 3 LODs for the character and remove the finger bones at LOD 2.
+SEE: LOD; Skeletal Mesh; Animation Budget Allocator
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=LOD%20for%20skeletal%20meshes

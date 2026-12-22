@@ -1,0 +1,5 @@
+Gravity [Blender, core]
+PLAIN: A sculpt option that adds a gravity pull to brush strokes for a draping effect, with an optional object to set its direction.
+ASK: Add a Gravity factor to the strokes so the drips hang down.
+SEE: Cloth brush; Brush; Force
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gravity

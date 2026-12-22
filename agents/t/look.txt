@@ -1,0 +1,5 @@
+Look [Blender, pro]
+PLAIN: A film-style adjustment applied together with the view transform.
+ASK: Pick a high contrast look.
+SEE: View transform; Colour grading; AgX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Look

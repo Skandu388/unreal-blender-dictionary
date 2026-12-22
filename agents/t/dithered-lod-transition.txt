@@ -1,0 +1,5 @@
+Dithered LOD transition [Unreal, expert]
+PLAIN: Fading from one detail level of a model to the next with a screen-door pattern instead of a sudden pop.
+ASK: Turn on the dithered LOD transition.
+SEE: LOD; LOD selection; Nanite
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dithered%20LOD%20transition

@@ -1,0 +1,5 @@
+SSD streaming [General, core]
+PLAIN: Loading parts of the world or textures while the game runs, instead of everything at the start.
+ASK: Stream the textures from the SSD as the player moves instead of loading them all at start.
+SEE: VRAM; RAM; Texture streaming pool
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=SSD%20streaming

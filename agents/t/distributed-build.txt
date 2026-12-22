@@ -1,0 +1,5 @@
+Distributed build [General, pro]
+PLAIN: Splitting the work of a build across several machines to finish sooner.
+ASK: Set up a distributed build for the nightly job.
+SEE: Unreal Build Accelerator; Build machine; Incremental build
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distributed%20build

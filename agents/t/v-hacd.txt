@@ -1,0 +1,5 @@
+V-HACD [General, expert]
+PLAIN: A well-known method that breaks a concave shape into several convex pieces, called convex decomposition.
+ASK: Use V-HACD to split this bowl into convex pieces.
+SEE: Auto convex collision; Convex hull
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=V-HACD

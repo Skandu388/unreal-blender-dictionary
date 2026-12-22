@@ -1,0 +1,10 @@
+Lightmap Pack [Blender, pro]
+PLAIN: A Blender unwrap that gives every face its own place in the UV map, as baked lighting needs.
+DO: Run Lightmap Pack to give each face its own cell in the UV square.
+NAMES: Blender operator bpy.ops.uv.lightmap_pack
+VERIFY: Open the UV Editor: faces sit in cells without overlap.
+AVOID: Do not use it for textured surfaces; it breaks continuity.
+NEEDS: Packing
+names checked in: the manual
+SEE: Lightmap UV; Smart UV Project; Overlapping UVs
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lightmap%20Pack

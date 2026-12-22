@@ -1,0 +1,10 @@
+Soft light [General, core]
+PLAIN: Light from a large source, which wraps around objects and gives soft-edged shadows.
+DO: Use a large light source so shadow edges blur.
+NAMES: UE prop SourceRadius; Blender prop AreaLight.size; Blender prop PointLight.shadow_soft_size
+VERIFY: Shadow penumbra must widen as the object leaves the surface.
+AVOID: Do not use a small source and then blur the shadow in post.
+NEEDS: Hard light
+names checked in: both
+SEE: Hard light; Softbox; Penumbra
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Soft%20light

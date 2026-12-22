@@ -1,0 +1,5 @@
+Level set [General, expert]
+PLAIN: A surface defined as the places where a function equals a chosen value, usually zero.
+ASK: Treat the surface as the level set where the distance field equals 0.
+SEE: Signed distance field; Implicit surface
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Level%20set

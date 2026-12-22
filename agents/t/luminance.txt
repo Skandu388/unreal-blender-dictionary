@@ -1,0 +1,5 @@
+Luminance [General, core]
+PLAIN: How bright light from a surface looks: light per area travelling in one direction.
+ASK: Use luminance to pick the brightest pixels for the bloom.
+SEE: Luminance weights; Nit; Radiance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Luminance

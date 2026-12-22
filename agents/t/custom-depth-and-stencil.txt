@@ -1,0 +1,5 @@
+Custom depth and stencil [Unreal, pro]
+PLAIN: Extra depth and mask images that you choose which objects to write into, used for outlines and effects.
+ASK: Write the enemies into custom stencil and highlight them through walls.
+SEE: Stencil buffer; Outline; Post process material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Custom%20depth%20and%20stencil

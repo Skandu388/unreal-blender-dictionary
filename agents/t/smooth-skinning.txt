@@ -1,0 +1,5 @@
+Smooth skinning [General, pro]
+PLAIN: The standard method of moving each vertex by blending the movements of the bones that influence it, using weights.
+ASK: Use normal smooth skinning for the body and fix twists with extra bones.
+SEE: Dual quaternion skinning; Candy-wrapper artefact; Skin weights
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smooth%20skinning

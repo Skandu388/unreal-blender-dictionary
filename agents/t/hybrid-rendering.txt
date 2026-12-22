@@ -1,0 +1,5 @@
+Hybrid rendering [General, pro]
+PLAIN: Drawing most of the picture with fast rasterisation and using ray tracing only for selected effects such as reflections.
+ASK: Use hybrid rendering: raster for the world, ray tracing only for reflections.
+SEE: Rasterisation; Ray tracing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hybrid%20rendering

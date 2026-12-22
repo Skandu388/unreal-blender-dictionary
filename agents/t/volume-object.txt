@@ -1,0 +1,5 @@
+Volume object [Blender, pro]
+PLAIN: A Blender object type that holds volume data such as smoke, read from VDB or made by a simulation.
+ASK: Import the VDB file as a volume object and render it as smoke.
+SEE: Volume to Mesh modifier; Fluid modifier; Mesh to Volume modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volume%20object

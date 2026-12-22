@@ -1,0 +1,10 @@
+Smooth brush [General, core]
+PLAIN: A brush that evens out irregularities by averaging vertex positions, which also shrinks volume a little.
+DO: Relax noise and bumps with the Smooth brush asset, or hold Shift with any brush.
+NAMES: Blender brush asset Smooth
+VERIFY: Test stroke softens bumps without moving the overall shape of the form.
+AVOID: Never smooth the whole mesh after detail work; use a small radius.
+NEEDS: Brush; Strength
+names checked in: the manual
+SEE: Flatten; Detail pass
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smooth%20brush

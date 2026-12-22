@@ -1,0 +1,5 @@
+Value structure [General, pro]
+PLAIN: How the light and dark shapes are arranged across a picture, ignoring colour.
+ASK: Check the value structure in greyscale so the doorway stands out.
+SEE: Readability; Leading the eye; Contrast ratio
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Value%20structure

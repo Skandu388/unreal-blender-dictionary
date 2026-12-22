@@ -1,0 +1,5 @@
+Shot list [General, core]
+PLAIN: A list of every shot planned for a scene, with notes such as shot size, angle and movement.
+ASK: Write a shot list of the five views of the town that go in the trailer.
+SEE: Storyboard; Coverage; Slate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shot%20list

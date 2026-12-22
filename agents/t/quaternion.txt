@@ -1,0 +1,5 @@
+Quaternion [General, pro]
+PLAIN: A four-number way of storing a rotation that never gets stuck and blends smoothly.
+ASK: Animate the head with quaternion rotation to avoid flips and gimbal lock.
+SEE: Euler angles; Slerp; Gimbal lock
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quaternion

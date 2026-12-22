@@ -1,0 +1,5 @@
+Local fog volume [Unreal, pro]
+PLAIN: A fog shape you can place in a limited area for local mist, like a valley or a room.
+ASK: Place a local fog volume in the valley.
+SEE: Exponential Height Fog; Volumetric fog; Heterogeneous volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Local%20fog%20volume

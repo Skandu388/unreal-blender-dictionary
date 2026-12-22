@@ -1,0 +1,5 @@
+Chroma key [General, core]
+PLAIN: Making one colour range in a picture transparent, usually a green or blue backdrop, so another picture can show through behind the subject.
+ASK: Chroma key the green background and keep the hair edges soft.
+SEE: Matte; Garbage matte; Roto
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Chroma%20key

@@ -1,0 +1,5 @@
+Round trip [General, pro]
+PLAIN: Sending something from one program to another and then back again, for example from Blender to Unreal and back to Blender after a fix.
+ASK: Make sure the round trip from Blender to Unreal and back keeps the object names.
+SEE: Source asset; Reimport; FBX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Round%20trip

@@ -1,0 +1,5 @@
+Translucency sorting [Unreal, pro]
+PLAIN: The problem of deciding which see-through objects draw first so they layer correctly.
+ASK: Fix the translucency sorting between the two glass panes with sort priority.
+SEE: Translucent; Dithered opacity; Overdraw
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Translucency%20sorting

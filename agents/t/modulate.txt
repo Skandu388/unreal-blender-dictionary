@@ -1,0 +1,5 @@
+Modulate [Unreal, expert]
+PLAIN: A blend mode that multiplies the Material with the background, so it only darkens or tints.
+ASK: Use Modulate for a dark smudge overlay on the particle.
+SEE: Blend mode; Additive; Translucent
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Modulate

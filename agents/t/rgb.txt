@@ -1,0 +1,5 @@
+RGB [General, core]
+PLAIN: Describing a colour as a mix of red, green and blue light.
+ASK: Set the colour to RGB 255, 128, 0.
+SEE: Additive mixing; HSV; Hex colour
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=RGB

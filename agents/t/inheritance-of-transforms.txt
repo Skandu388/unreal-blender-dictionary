@@ -1,0 +1,5 @@
+Inheritance of transforms [General, pro]
+PLAIN: A child takes on its parent's move, turn and size on top of its own.
+ASK: The child inherits the parent's transform, so scaling the parent shrinks it too.
+SEE: Parenting; Parent space; Matrix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Inheritance%20of%20transforms

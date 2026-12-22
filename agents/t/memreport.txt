@@ -1,0 +1,5 @@
+memreport [Unreal, pro]
+PLAIN: A console command that writes a text report of what is in memory.
+ASK: Run memreport -full at the main menu and after the level.
+SEE: Memory leak; stat memory; Size Map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=memreport

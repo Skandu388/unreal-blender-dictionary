@@ -1,0 +1,5 @@
+Bendy Bones [Blender, pro]
+PLAIN: A Blender bone that can bend smoothly along its own length using segments.
+ASK: Use Bendy Bones with 6 segments for the tail.
+SEE: Twist bone; Spline IK; Deform bone
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bendy%20Bones

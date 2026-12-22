@@ -1,0 +1,5 @@
+Clipmap [Unreal, expert]
+PLAIN: Nested shadow maps for a directional light centred on the camera, each level covering twice the area of the one before.
+ASK: Limit the clipmap last level so the far sun shadow costs less.
+SEE: Virtual Shadow Maps; VSM pages; Directional light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Clipmap

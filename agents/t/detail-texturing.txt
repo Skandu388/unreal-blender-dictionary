@@ -1,0 +1,5 @@
+Detail texturing [General, pro]
+PLAIN: Adding a small, tiling texture on top of a larger one so close-up views have fine grain.
+ASK: Add a detail texture to the concrete so it stays sharp when the camera is close.
+SEE: Tiling breakup; Macro variation; Texture sample
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Detail%20texturing

@@ -1,0 +1,5 @@
+stat game [Unreal, pro]
+PLAIN: Shows how long the various gameplay ticks take.
+ASK: Run stat game to see which ticking costs most.
+SEE: Game thread; Tick; stat unit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20game

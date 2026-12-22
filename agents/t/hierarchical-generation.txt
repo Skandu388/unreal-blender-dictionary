@@ -1,0 +1,5 @@
+Hierarchical generation [Unreal, expert]
+PLAIN: Running parts of a PCG graph at different cell sizes, such as large rocks at a big scale and grass at a small one.
+ASK: Use hierarchical generation so trees generate in large cells and grass in small ones.
+SEE: PCG; PCG Partitioned generation; PCG Graph
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hierarchical%20generation

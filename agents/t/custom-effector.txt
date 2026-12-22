@@ -1,0 +1,5 @@
+Custom Effector [Blender, expert]
+PLAIN: A Geometry Nodes node that adds your own rule to a simulation, running at a chosen stage of each time step.
+ASK: Create a Custom Effector that runs before the solve to freeze points under the floor.
+SEE: Custom Force; Set Effector; XPBD Solver
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Custom%20Effector

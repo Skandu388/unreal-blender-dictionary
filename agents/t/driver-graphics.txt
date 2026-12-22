@@ -1,0 +1,5 @@
+Driver (graphics) [General, core]
+PLAIN: Software that operates and controls a device attached to the computer.
+ASK: Update the graphics driver before reporting the crash.
+SEE: GPU; Graphics API
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Driver%20%28graphics%29

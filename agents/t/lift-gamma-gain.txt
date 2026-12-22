@@ -1,0 +1,5 @@
+Lift gamma gain [Both, pro]
+PLAIN: Three controls that adjust the dark, middle and bright tones separately.
+ASK: Lift the shadows slightly blue using lift gamma gain.
+SEE: Colour grading; Saturation; Contrast
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lift%20gamma%20gain

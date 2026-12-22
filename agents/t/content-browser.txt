@@ -1,0 +1,5 @@
+Content Browser [Unreal, core]
+PLAIN: The editor panel that shows all the project's assets in folders, like a file explorer for the game's content.
+ASK: Create a Content Browser folder Environment/Props for the new rocks.
+SEE: Content Drawer; Asset registry; Redirector
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Content%20Browser

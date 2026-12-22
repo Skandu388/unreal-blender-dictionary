@@ -1,0 +1,5 @@
+UV Editor [Blender, core]
+PLAIN: The editor that shows a flattened version of a mesh's surface, so you can lay it out for painting and textures.
+ASK: In the UV Editor, scale the face islands so texture density is even.
+SEE: Seam; UV unwrap; UV map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UV%20Editor

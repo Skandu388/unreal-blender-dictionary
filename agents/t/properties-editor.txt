@@ -1,0 +1,5 @@
+Properties editor [Blender, core]
+PLAIN: The editor that shows all the settings of the active object, material, scene, world and more, as a column of tabs.
+ASK: Open the Output tab of the Properties editor and set the resolution to 1920 by 1080.
+SEE: Outliner; Modifier; Data-block
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Properties%20editor

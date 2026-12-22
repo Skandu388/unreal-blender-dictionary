@@ -1,0 +1,5 @@
+Scatter on Surface modifier [Blender, pro]
+PLAIN: A Blender modifier that spreads points or copies of objects across the surface of a mesh, with density and random controls.
+ASK: Add the Scatter on Surface modifier to the ground mesh and set it to scatter my rock collection.
+SEE: Instance; Modifier; Geometry Nodes (modifier)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scatter%20on%20Surface%20modifier

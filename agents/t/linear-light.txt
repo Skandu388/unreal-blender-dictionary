@@ -1,0 +1,5 @@
+Linear light [General, core]
+PLAIN: Colour values that are proportional to the amount of light, used for lighting maths.
+ASK: Keep the emissive values in linear colour and do not apply gamma to them.
+SEE: Gamma; sRGB; Emissive
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Linear%20light

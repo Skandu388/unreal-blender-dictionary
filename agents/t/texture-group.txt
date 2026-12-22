@@ -1,0 +1,5 @@
+Texture group [Unreal, pro]
+PLAIN: A label on an Unreal texture that selects shared rules such as maximum size, mip settings, filtering and streaming for that kind of texture.
+ASK: Put this in the Character texture group to set its size limit.
+SEE: Mipmaps; Texture streaming; Texture compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20group

@@ -1,0 +1,5 @@
+Shadow bias [General, pro]
+PLAIN: A small offset that pushes shadow tests away from the surface to avoid false self-shadowing.
+ASK: Raise the shadow bias slightly to remove the stripes.
+SEE: Slope bias; Shadow acne; Peter-panning
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadow%20bias

@@ -1,0 +1,5 @@
+Convert scene unit [Unreal, pro]
+PLAIN: An FBX import option that tells Unreal to convert the file's own unit to centimetres.
+ASK: Turn on convert scene unit.
+SEE: Scale and units; FBX; Unit scale
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Convert%20scene%20unit

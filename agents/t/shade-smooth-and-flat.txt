@@ -1,0 +1,5 @@
+Shade smooth and flat [Blender, core]
+PLAIN: Switching how faces are shaded: smooth blends the shading across faces, flat shows each face as a flat tile.
+ASK: Shade smooth the whole body but keep the panel lines sharp.
+SEE: Smooth by Angle; Normals; Edge Split modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shade%20smooth%20and%20flat

@@ -1,0 +1,5 @@
+NLA Editor [Blender, pro]
+PLAIN: An editor that stacks whole actions as strips, like clips in a video editor, so they can be repeated, blended and layered.
+ASK: Push the walk action down to an NLA strip and repeat it three times.
+SEE: Action; Action slot; Dope Sheet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=NLA%20Editor

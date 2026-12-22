@@ -1,0 +1,5 @@
+Status bar [Blender, core]
+PLAIN: The thin bar at the bottom of the window that shows the mouse and key hints, scene statistics and messages.
+ASK: Turn on scene statistics in the status bar.
+SEE: Scene statistics; Header; Info Editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Status%20bar

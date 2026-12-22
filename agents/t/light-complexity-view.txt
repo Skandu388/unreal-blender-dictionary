@@ -1,0 +1,5 @@
+Light Complexity view [Unreal, pro]
+PLAIN: A view that colours the screen by how many lights hit each pixel.
+ASK: Open the Light Complexity view and find red areas.
+SEE: Overlapping light complexity; Shadowed light count; Light culling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20Complexity%20view

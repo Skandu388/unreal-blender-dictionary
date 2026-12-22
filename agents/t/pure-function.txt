@@ -1,0 +1,10 @@
+Pure function [Unreal, core]
+PLAIN: A Blueprint function node that only calculates a result and promises not to change anything.
+DO: Mark a function Pure with BlueprintPure so it has no execution pins and no side effects.
+NAMES: UE specifier BlueprintPure; UE specifier BlueprintCallable
+VERIFY: The node has no white pins; it is re-run for each use.
+AVOID: Do not change state in a Pure function.
+NEEDS: Impure function
+names checked in: the installed engine
+SEE: Impure function; Execution pin; Function (Blueprint)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pure%20function

@@ -1,0 +1,11 @@
+HDR texture [Unreal, pro]
+PLAIN: An image that can store brightness above normal white, such as a photo of the sun in a sky.
+DO: Import high-dynamic-range images with an HDR compression setting and sRGB off.
+NAMES: UE value TC_HDR; UE value TC_HDR_Compressed; UE property UTexture::SRGB
+SET: SRGB = false
+VERIFY: Read compression_settings back: TC_HDR or TC_HDR_COMPRESSED.
+AVOID: Do not tone-map before import.
+NEEDS: BC6H
+names checked in: the installed engine
+SEE: EXR; HDRI; Bit depth
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HDR%20texture

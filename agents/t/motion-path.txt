@@ -1,0 +1,5 @@
+Motion path [Blender, pro]
+PLAIN: A line drawn in the viewport showing where an object or bone travels over a range of frames.
+ASK: Show a motion path for the hand bone over 50 frames.
+SEE: Keyframe; Pose mode; Graph Editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motion%20path

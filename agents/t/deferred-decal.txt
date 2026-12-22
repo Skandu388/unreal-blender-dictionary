@@ -1,0 +1,11 @@
+Deferred decal [Unreal, pro]
+PLAIN: A Material projected like a stamp onto surfaces in the scene, used for bullet holes, blood, dirt and signs.
+DO: Set Material Domain to Deferred Decal and place a decal actor over the surface.
+NAMES: UE enum EMaterialDomain MD_DeferredDecal
+SET: MaterialDomain = MD_DeferredDecal
+VERIFY: Read back the domain; the decal draws on the nearby surface within the actor's box.
+AVOID: Do not use it on a mesh; it projects onto others.
+NEEDS: Material domain
+names checked in: the installed engine
+SEE: DBuffer decal; Mesh decal; Material domain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Deferred%20decal

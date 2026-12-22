@@ -1,0 +1,5 @@
+Undo history [Blender, core]
+PLAIN: A list of everything you did, from which you can jump back to a given step.
+ASK: Open the Undo History and jump back to before the boolean.
+SEE: Operator; Autosave; Preferences
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Undo%20history

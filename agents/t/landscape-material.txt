@@ -1,0 +1,5 @@
+Landscape material [Unreal, core]
+PLAIN: The master Material applied to terrain, mixing many paint layers by weight maps.
+ASK: Build the landscape material with three layers and a distance-based tiling fade.
+SEE: Landscape layer blend; Runtime virtual texturing; Macro variation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Landscape%20material

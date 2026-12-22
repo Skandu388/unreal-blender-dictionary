@@ -1,0 +1,5 @@
+I/O [General, pro]
+PLAIN: Reading from and writing to storage.
+ASK: Check if I/O is the limit when this level loads.
+SEE: Streaming; Loading time
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=I%2FO

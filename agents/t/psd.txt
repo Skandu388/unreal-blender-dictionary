@@ -1,0 +1,5 @@
+PSD [General, core]
+PLAIN: The Photoshop document: Photoshop's own layered image file.
+ASK: Keep the PSD as the source and export a PNG for the engine.
+SEE: PNG; TGA; Source asset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PSD

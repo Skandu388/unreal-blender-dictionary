@@ -1,0 +1,5 @@
+Armature modifier [Blender, core]
+PLAIN: Bends a mesh by the pose of an armature.
+ASK: Add an Armature modifier pointing at the rig so the mesh follows the bones.
+SEE: Armature; Weight paint mode; Vertex group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Armature%20modifier

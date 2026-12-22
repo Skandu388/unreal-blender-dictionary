@@ -1,0 +1,5 @@
+Landscape resolution rules [Unreal, pro]
+PLAIN: A landscape only comes in certain sizes, so the heightmap picture must match one of them exactly, such as 1009 x 1009, 2017 x 2017, 4033 x 4033 or 8129 x 8129.
+ASK: Export the heightmap as a 16-bit 2017 by 2017 image so it fits the landscape size rules.
+SEE: Heightmap; Landscape; Landscape Component
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Landscape%20resolution%20rules

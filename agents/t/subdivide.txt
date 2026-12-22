@@ -1,0 +1,9 @@
+Subdivide [Blender, core]
+PLAIN: Cuts selected edges or faces into smaller pieces.
+DO: Subdivide selected edges or faces with the cut count set.
+NAMES: Blender operator mesh.subdivide
+VERIFY: Face count rises by the expected multiple.
+AVOID: Never subdivide to add detail on a poor base; fix the base first.
+names checked in: the manual
+SEE: Subdivision surface; Loop cut
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subdivide

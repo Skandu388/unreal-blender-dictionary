@@ -1,0 +1,5 @@
+SPH [General, expert]
+PLAIN: A fluid method where the fluid is a cloud of particles that influence their neighbours, with no grid.
+ASK: Use SPH for the particle water in the real-time effect.
+SEE: Neighbor Grid; Particles vs grids; FLIP
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=SPH

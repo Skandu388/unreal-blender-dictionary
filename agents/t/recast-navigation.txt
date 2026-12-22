@@ -1,0 +1,5 @@
+Recast Navigation [Other engines and libraries, pro]
+PLAIN: An open-source library that builds a walkable map (navigation mesh) from level geometry (Recast) and finds paths across it (Detour).
+ASK: Is Unreal's NavMesh built on Recast, and what do Recast and Detour each do?
+SEE: NavMesh; Nav Mesh Bounds Volume; Pathfinding
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Recast%20Navigation

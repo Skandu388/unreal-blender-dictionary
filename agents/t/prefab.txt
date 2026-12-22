@@ -1,0 +1,5 @@
+Prefab [General, core]
+PLAIN: A pre-built bundle of objects saved so you can place copies of it.
+ASK: Build the market stall as a reusable prefab using a Blueprint actor.
+SEE: Blueprint actor; Level Instance; Packed Level Actor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Prefab

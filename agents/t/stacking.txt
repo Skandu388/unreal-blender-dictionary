@@ -1,0 +1,10 @@
+Stacking [General, pro]
+PLAIN: Placing identical UV islands exactly on top of each other so they share one piece of texture.
+DO: Place identical islands exactly on top of each other for shared texture space.
+NAMES: Blender operator bpy.ops.uv.select_overlap; Blender operator bpy.ops.uv.copy_mirrored_faces
+VERIFY: select_overlap selects only the intended stacked islands.
+AVOID: Do not stack islands that must bake different detail.
+NEEDS: Overlapping UVs
+names checked in: the manual
+SEE: Overlapping UVs; Island; Texel density
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stacking

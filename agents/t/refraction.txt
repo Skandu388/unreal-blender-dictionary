@@ -1,0 +1,5 @@
+Refraction [Unreal, core]
+PLAIN: The bending of light through glass or water, which distorts what you see behind.
+ASK: Give the energy shield a refraction so the background bends a little.
+SEE: Index of refraction; Transmission; Translucent
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Refraction

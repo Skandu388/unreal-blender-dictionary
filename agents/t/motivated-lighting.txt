@@ -1,0 +1,5 @@
+Motivated lighting [General, pro]
+PLAIN: Lighting that looks like it comes from a source in the scene, such as a window or lamp.
+ASK: Use motivated lighting so the window is the source of the key light.
+SEE: Practical light; Key light; Mood
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motivated%20lighting

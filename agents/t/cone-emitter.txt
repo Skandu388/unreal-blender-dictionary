@@ -1,0 +1,10 @@
+Cone emitter [Unreal, core]
+PLAIN: Particles sent out inside a cone shape, like a spray or a torch beam.
+DO: Place particles with ConeLocation in Particle Spawn and aim them with AddVelocityInCone using the same angle.
+NAMES: UE module ConeLocation; UE module AddVelocityInCone
+VERIFY: In the preview particles fan out inside the cone and none leave its angle.
+AVOID: Never set the cone angle in only one of the two modules; location and velocity must agree.
+NEEDS: Particle Spawn; Initial velocity
+names checked in: the installed engine
+SEE: Initial velocity; Niagara Emitter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cone%20emitter

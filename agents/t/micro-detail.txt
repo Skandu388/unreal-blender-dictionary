@@ -1,0 +1,5 @@
+Micro detail [General, pro]
+PLAIN: Very fine surface detail: pores, fine wrinkles and grain.
+ASK: Add micro detail with a pore alpha, then bake it into a normal map.
+SEE: Alpha; Normal map; Displacement map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Micro%20detail

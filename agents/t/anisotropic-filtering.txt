@@ -1,0 +1,5 @@
+Anisotropic filtering [General, core]
+PLAIN: Extra sampling that keeps textures sharp when seen at a steep angle, like a road stretching to the horizon.
+ASK: Turn on 16x anisotropic filtering so the road stays sharp.
+SEE: Trilinear filtering; Bandwidth; Mipmaps
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Anisotropic%20filtering

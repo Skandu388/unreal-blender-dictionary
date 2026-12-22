@@ -1,0 +1,5 @@
+Node tree [Blender, core]
+PLAIN: All the connected nodes of one kind in one editor, for example one shader, one geometry or one compositing setup.
+ASK: Rename this node tree to ScatterRocks.
+SEE: Node group; Node; Geometry Nodes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Node%20tree

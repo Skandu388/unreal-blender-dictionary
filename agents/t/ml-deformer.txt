@@ -1,0 +1,5 @@
+ML Deformer [Unreal, expert]
+PLAIN: An Unreal plugin that learns from high-quality simulated or sculpted movement, then adds that deformation to a game character in real time.
+ASK: Train an ML Deformer from the simulated muscle data for the arms.
+SEE: Corrective shape; Skeletal Mesh; Pose Driver
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ML%20Deformer

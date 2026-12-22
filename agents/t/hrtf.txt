@@ -1,0 +1,5 @@
+HRTF [General, expert]
+PLAIN: Head-Related Transfer Function: a description of how the head and ears change a sound coming from a point in space.
+ASK: Use HRTF spatialisation so footsteps seem to come from behind.
+SEE: Binaural; Spatialisation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HRTF

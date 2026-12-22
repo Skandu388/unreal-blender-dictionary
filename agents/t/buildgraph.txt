@@ -1,0 +1,5 @@
+BuildGraph [Unreal, expert]
+PLAIN: An Unreal scripting system, written in XML, that describes a build pipeline as steps and dependencies.
+ASK: Write a BuildGraph script that builds, tests and packages.
+SEE: Unreal Automation Tool; Horde; Build machine
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BuildGraph

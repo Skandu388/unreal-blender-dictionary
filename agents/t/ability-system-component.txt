@@ -1,0 +1,10 @@
+Ability System Component [Unreal, pro]
+PLAIN: The Component an Actor needs to hold abilities, attributes and active effects.
+DO: Add UAbilitySystemComponent to the Pawn or Player State and call InitAbilityActorInfo.
+NAMES: UE class UAbilitySystemComponent; UE function UAbilitySystemComponent::InitAbilityActorInfo; UE function UAbilitySystemComponent::GiveAbility; UE function UAbilitySystemComponent::TryActivateAbility
+VERIFY: showdebug abilitysystem in PIE lists granted abilities and attributes.
+AVOID: Do not call InitAbilityActorInfo before possession on the client.
+NEEDS: Gameplay Ability System
+names checked in: the installed engine
+SEE: Gameplay Ability System; Player State; Component
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ability%20System%20Component

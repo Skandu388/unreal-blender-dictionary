@@ -1,0 +1,5 @@
+Shell [General, pro]
+PLAIN: An outer skin of a model, or a surface given thickness.
+ASK: Give the model a 2 mm shell for printing.
+SEE: Thickness; Watertight
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shell

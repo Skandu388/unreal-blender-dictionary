@@ -1,0 +1,10 @@
+Camera vector [Unreal, pro]
+PLAIN: A node giving the direction from a surface point to the camera.
+DO: Add a Camera Vector node for view-dependent effects such as Fresnel or parallax.
+NAMES: UE class UMaterialExpressionCameraVectorWS
+VERIFY: The vector's colour in the preview changes as the camera orbits.
+AVOID: Do not treat it as the camera position; it is a direction.
+NEEDS: Pixel normal
+names checked in: the installed engine
+SEE: Fresnel; Parallax occlusion mapping; Bump offset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20vector

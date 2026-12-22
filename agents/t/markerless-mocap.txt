@@ -1,0 +1,5 @@
+Markerless mocap [General, pro]
+PLAIN: Motion capture that does not need the performer to wear special equipment or markers; software works out the body movement from camera images.
+ASK: Get markerless mocap from this phone video and retarget it.
+SEE: Motion capture; Mocap cleanup; Solving
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Markerless%20mocap

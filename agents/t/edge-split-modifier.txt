@@ -1,0 +1,5 @@
+Edge Split modifier [Blender, pro]
+PLAIN: Splits edges that are sharper than a set angle, so they look hard.
+ASK: Use Smooth by Angle at 30 degrees instead of an Edge Split modifier.
+SEE: Bevel modifier; Smooth by Angle; Normal Edit modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edge%20Split%20modifier

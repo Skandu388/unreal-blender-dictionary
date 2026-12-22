@@ -1,0 +1,10 @@
+Milestone [General, core]
+PLAIN: A development stage that the developer must reach, with an agreed list of what must be finished.
+DO: Define each milestone as a dated list of checkable deliverables and tick them from build evidence.
+NAMES: none needed
+VERIFY: Every deliverable has a yes/no check tied to a build or a file.
+AVOID: Never accept a milestone with a deliverable that cannot be tested.
+NEEDS: Backlog
+no names checked
+SEE: Sprint; Alpha; Beta
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Milestone

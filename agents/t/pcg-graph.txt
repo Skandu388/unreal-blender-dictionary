@@ -1,0 +1,5 @@
+PCG Graph [Unreal, pro]
+PLAIN: The network of connected nodes that defines what PCG generates.
+ASK: Build a PCG graph that samples the landscape, filters by slope and spawns rocks.
+SEE: PCG; PCG Point; PCG Sampler
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Graph

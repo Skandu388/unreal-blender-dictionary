@@ -1,0 +1,5 @@
+Relax Slide [Blender, expert]
+PLAIN: A brush that slides the mesh topology along the stroke without changing the shape, to move detail where it is needed; with Shift it relaxes the topology evenly.
+ASK: Use Relax Slide to move more faces into the eye area.
+SEE: Multiresolution; Voxel remesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Relax%20Slide

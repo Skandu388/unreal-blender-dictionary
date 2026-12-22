@@ -1,0 +1,5 @@
+DebugGame build [Unreal, pro]
+PLAIN: A build that leaves the engine optimised but builds only the game's own code without optimisation.
+ASK: Build DebugGame so I can debug the gameplay module.
+SEE: Debug build; Development build; Build configuration
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=DebugGame%20build

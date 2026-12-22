@@ -1,0 +1,10 @@
+Blue hour [General, core]
+PLAIN: The twilight just before sunrise or after sunset, when the sky turns a deep blue.
+DO: Set a dim sun just below the horizon with a cool tinted sky and warm practical lights.
+NAMES: UE class UDirectionalLightComponent; UE class USkyAtmosphereComponent; UE class USkyLightComponent
+VERIFY: Take a screenshot; the sky must be mostly blue with low contrast and visible lamp glows, and no hard sun shadows.
+AVOID: Do not leave the sun above the horizon; shadows turn hard and warm.
+NEEDS: Sky Atmosphere; Directional light
+names checked in: the installed engine
+SEE: Golden hour; Colour temperature; Warm and cool contrast
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blue%20hour

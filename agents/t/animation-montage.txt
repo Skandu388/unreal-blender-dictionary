@@ -1,0 +1,10 @@
+Animation Montage [Unreal, core]
+PLAIN: An Unreal asset that plays one or several clips as an event, such as an attack or a reload, with sections and slots, triggered from code or Blueprint.
+DO: Create an Animation Montage from an Animation Sequence and play it from Blueprint with Play Montage or Montage_Play.
+NAMES: UE class UAnimMontage; UE function Montage_Play; UE function Montage_JumpToSection; UE function Montage_Stop; UE node Play Montage; UE struct FCompositeSection
+VERIFY: Call Montage_IsPlaying on the Anim Instance; it returns true while the montage plays, and OnMontageEnded fires after.
+AVOID: Do not play a montage whose slot is missing in the AnimGraph; nothing shows.
+NEEDS: Animation Sequence; Slot
+names checked in: the installed engine
+SEE: Slot; Animation Notify; Montage section
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20Montage

@@ -1,0 +1,5 @@
+MetaSound graph [Unreal, pro]
+PLAIN: The network of connected nodes inside a MetaSound, where sound and control data flow from inputs to outputs.
+ASK: Open the MetaSound graph and add a low-pass filter before the output.
+SEE: MetaSounds; MetaSound Patch
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=MetaSound%20graph

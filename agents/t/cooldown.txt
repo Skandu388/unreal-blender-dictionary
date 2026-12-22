@@ -1,0 +1,10 @@
+Cooldown [General, core]
+PLAIN: The minimum time a player must wait after using an ability before using it again.
+DO: Assign a Cooldown Gameplay Effect to the ability, or use a Timer in plain Blueprints.
+NAMES: UE property UGameplayAbility::CooldownGameplayEffectClass; UE function UGameplayAbility::CommitAbilityCooldown; UE function UGameplayAbility::CheckCooldown
+VERIFY: Activating twice in a row fails the second time until the cooldown tag is gone.
+AVOID: Do not track cooldown with a local float on a replicated actor.
+NEEDS: Gameplay Ability
+names checked in: the installed engine
+SEE: Gameplay Effect; Timer; Do Once
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cooldown

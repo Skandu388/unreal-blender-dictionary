@@ -1,0 +1,5 @@
+Text Editor [Blender, core]
+PLAIN: A simple editor inside Blender for text and Python scripts, with a Run Script button.
+ASK: Paste this script into the Text Editor and run it.
+SEE: Python Console; bpy.data; Add-on
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Text%20Editor

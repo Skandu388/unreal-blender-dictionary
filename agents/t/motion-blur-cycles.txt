@@ -1,0 +1,5 @@
+Motion blur (Cycles) [Blender, pro]
+PLAIN: Cycles' real blur from moving objects over the shutter time.
+ASK: Enable motion blur in Cycles with a 0.5 shutter.
+SEE: Motion blur; Shutter speed; Cycles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motion%20blur%20%28Cycles%29

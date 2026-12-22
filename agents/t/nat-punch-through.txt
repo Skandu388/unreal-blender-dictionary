@@ -1,0 +1,5 @@
+NAT punch-through [General, expert]
+PLAIN: A technique that lets two machines behind home routers connect directly, using a third machine only to tell each of them the other's address and port.
+ASK: Use NAT punch-through for the direct player connection, with a relay only as a last resort.
+SEE: Peer-to-peer; Session; EOS
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=NAT%20punch-through

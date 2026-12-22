@@ -1,0 +1,5 @@
+Material stats [Unreal, pro]
+PLAIN: Numbers the Material editor shows about how costly a Material is.
+ASK: Open Platform Stats in the Material editor and compare the instruction counts for PC and mobile.
+SEE: Instruction count; Texture sampler limit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20stats

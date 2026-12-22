@@ -1,0 +1,5 @@
+PCG Point [Unreal, pro]
+PLAIN: The basic piece of PCG: a position with size, rotation and extra values, standing for a place where something may appear.
+ASK: Generate PCG points every 3 metres over the meadow.
+SEE: PCG; PCG Attribute; PCG Sampler
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Point

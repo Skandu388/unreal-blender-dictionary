@@ -1,0 +1,5 @@
+ProfileGPU [Unreal, pro]
+PLAIN: A console command that captures one frame and lists what each graphics pass cost.
+ASK: Run ProfileGPU in the busiest view and send me the top five passes.
+SEE: GPU Visualizer; GPU time; stat gpu
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ProfileGPU

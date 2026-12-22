@@ -1,0 +1,5 @@
+EQ [General, core]
+PLAIN: Equalisation: turning the volume of different pitch ranges (frequency bands) of a sound up or down.
+ASK: Cut the low mud with an EQ around 200 Hz on the voice.
+SEE: Mix; Compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=EQ

@@ -1,0 +1,5 @@
+Mesh cards [Unreal, pro]
+PLAIN: Flat sticker-like boxes Lumen builds around a mesh to record its colour and light for GI.
+ASK: Fix the mesh cards on the pillar so Lumen lights it correctly.
+SEE: Surface cache; Lumen scene; Static mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20cards

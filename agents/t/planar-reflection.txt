@@ -1,0 +1,5 @@
+Planar reflection [Unreal, pro]
+PLAIN: A true mirror: the scene is drawn a second time from the mirrored view for flat shiny surfaces.
+ASK: Add a planar reflection on the bathroom mirror.
+SEE: Reflection capture; Screen space reflections; Lumen reflections
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Planar%20reflection

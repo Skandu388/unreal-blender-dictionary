@@ -1,0 +1,5 @@
+r. console variables [Unreal, pro]
+PLAIN: Console variables starting with r.
+ASK: Set the r. console variables for a lighter test setup.
+SEE: Console variable; sg. console variables; Scalability settings
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=r.%20console%20variables

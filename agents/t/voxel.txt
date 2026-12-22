@@ -1,0 +1,5 @@
+Voxel [General, core]
+PLAIN: A cube-shaped volume pixel.
+ASK: Use a voxel size of 2 centimetres for the close-up smoke.
+SEE: Remesh; Modeling Mode; Grid3D collection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Voxel

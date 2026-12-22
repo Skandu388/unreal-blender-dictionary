@@ -1,0 +1,10 @@
+Attribute [Blender, core]
+PLAIN: A named piece of data stored on every element of a shape, such as position, colour or a custom number.
+DO: Create the named attribute on the right domain and type, then read its values back.
+NAMES: Blender API Mesh.attributes; Blender operator bpy.ops.geometry.attribute_add; Blender node Store Named Attribute; Blender node Named Attribute
+VERIFY: mesh.attributes['<name>'].domain and .data_type print the intended values.
+AVOID: Do not pick the domain by habit; a wrong domain averages values.
+NEEDS: Domain (attribute)
+names checked in: both
+SEE: Domain; Named Attribute; Spreadsheet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Attribute

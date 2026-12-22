@@ -1,0 +1,5 @@
+Attenuation [Unreal, core]
+PLAIN: How a sound changes with distance and angle from the listener: volume falloff, filtering, panning, reverb send.
+ASK: Add a soft falloff to the lamp so it fades smoothly with distance.
+SEE: Spatialisation; Occlusion; Concurrency
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Attenuation

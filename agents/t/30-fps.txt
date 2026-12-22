@@ -1,0 +1,5 @@
+30 fps [General, pro]
+PLAIN: Thirty pictures per second; in NTSC regions the real rate is 29.97.
+ASK: Export at 30 fps for web.
+SEE: Frame rate; 24 fps; 60 fps
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=30%20fps

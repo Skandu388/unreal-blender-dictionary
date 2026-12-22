@@ -1,0 +1,10 @@
+Secondary forms [General, core]
+PLAIN: The medium-sized shapes that sit on the big ones.
+DO: Add the medium forms (muscle groups, cheekbones, folds) after the primary forms are approved.
+NAMES: Blender brush asset Clay Strips; Blender brush asset Smooth
+VERIFY: Matcap screenshot shows medium form breaks while the silhouette from the primary pass is unchanged.
+AVOID: Never alter the silhouette during the secondary pass.
+NEEDS: Primary forms
+names checked in: the manual
+SEE: Primary forms; Tertiary forms
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Secondary%20forms

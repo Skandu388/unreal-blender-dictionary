@@ -1,0 +1,5 @@
+Sub-steps [General, pro]
+PLAIN: Extra small steps the solver runs inside each frame to be more accurate.
+ASK: Raise the physics sub-steps so the fast-moving crate stops passing through the wall.
+SEE: Time step; Sub-stepping; Solver
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sub-steps

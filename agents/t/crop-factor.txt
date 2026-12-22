@@ -1,0 +1,5 @@
+Crop factor [General, pro]
+PLAIN: A number saying how much smaller a sensor is than the 35 mm "full frame" size, used to compare views.
+ASK: Convert 35mm with a 1.5 crop factor to its full frame equivalent.
+SEE: Focal length; Filmback; Sensor size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Crop%20factor

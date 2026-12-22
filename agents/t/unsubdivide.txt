@@ -1,0 +1,5 @@
+Unsubdivide [Blender, expert]
+PLAIN: Multires commands that go down: Unsubdivide rebuilds a lower level of the current base mesh; Rebuild Subdivisions makes a multires version of an existing dense sculpt.
+ASK: Use Rebuild Subdivisions on the quad-remeshed sculpt to get a Multires with a lower base.
+SEE: Multiresolution; Apply Base
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unsubdivide

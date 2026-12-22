@@ -1,0 +1,10 @@
+Ownership (networking) [Unreal, pro]
+PLAIN: The link from an Actor to the connection that controls it, which decides whose RPCs it may send.
+DO: SetOwner to the controller so a client may call Server RPCs on the Actor.
+NAMES: UE function AActor::SetOwner; UE function AActor::GetNetOwner
+VERIFY: The Server RPC runs only when called from the owning client.
+AVOID: Do not call Server RPCs on unowned Actors.
+NEEDS: RPC
+names checked in: the installed engine
+SEE: RPC; Player Controller; Replication
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ownership%20%28networking%29

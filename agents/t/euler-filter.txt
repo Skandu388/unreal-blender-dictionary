@@ -1,0 +1,5 @@
+Euler filter [Blender, expert]
+PLAIN: A tool that fixes sudden 360-degree flips in rotation curves so they interpolate the short way.
+ASK: Run the Euler filter on the baked rotation curves to remove the flips.
+SEE: Gimbal lock; Quaternion; Graph editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Euler%20filter

@@ -1,0 +1,5 @@
+Slerp [General, pro]
+PLAIN: Blending between two rotations along the shortest curved path, at constant speed.
+ASK: Slerp the camera rotation toward the target for a smooth turn at constant speed.
+SEE: Quaternion; Lerp
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Slerp

@@ -1,0 +1,10 @@
+Smoke and fire (Blender) [Blender, core]
+PLAIN: Blender's gas simulation for smoke and flame, using a flow object that emits into a domain.
+DO: Set the Flow type to Smoke, Fire or Fire + Smoke on the Flow object and bake the Domain.
+NAMES: Blender prop FluidFlowSettings.flow_type; Blender prop FluidDomainSettings.domain_type
+VERIFY: flow_settings.flow_type reads SMOKE, FIRE or BOTH; the baked domain shows the volume.
+AVOID: Never use a Liquid domain for gas; the type must be Gas.
+NEEDS: Mantaflow flow
+names checked in: the manual
+SEE: Mantaflow domain; Mantaflow flow; VDB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smoke%20and%20fire%20%28Blender%29

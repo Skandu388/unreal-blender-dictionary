@@ -1,0 +1,5 @@
+Distortion [General, pro]
+PLAIN: Bending the picture behind an effect, like heat shimmer above a fire or a ripple through the air.
+ASK: Add a faint distortion above the fire to look like heat.
+SEE: Shockwave; Refraction; Post-process effect
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distortion

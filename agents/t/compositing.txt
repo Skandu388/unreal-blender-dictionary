@@ -1,0 +1,5 @@
+Compositing [General, core]
+PLAIN: Combining visual elements from separate sources into a single image so they seem to belong to one scene.
+ASK: Do the final compositing of the passes.
+SEE: Plate; Matte; Final comp
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Compositing

@@ -1,0 +1,5 @@
+Driver on material [Blender, pro]
+PLAIN: A Blender driver is a rule that controls one property from other properties or from an object's movement.
+ASK: Add a driver so the emission strength follows the object's Z location.
+SEE: Material Instance Dynamic; Parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Driver%20on%20material

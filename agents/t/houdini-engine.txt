@@ -1,0 +1,5 @@
+Houdini Engine [Unreal, expert]
+PLAIN: A plug-in from SideFX that lets Unreal run Houdini tools directly as assets.
+ASK: Use Houdini Engine to generate the debris inside Unreal.
+SEE: Houdini; Vertex Animation Texture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Houdini%20Engine

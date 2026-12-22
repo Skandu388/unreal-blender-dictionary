@@ -1,0 +1,5 @@
+Vertex group [Blender, core]
+PLAIN: A named set of points with weights, used as a mask for modifiers, particles and nodes.
+ASK: Make a vertex group called Grass and paint it where grass should grow.
+SEE: Weight paint mode; Armature modifier; Mask modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20group

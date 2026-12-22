@@ -1,0 +1,5 @@
+Transmission [General, pro]
+PLAIN: Light passing through a solid like glass, as opposed to translucency.
+ASK: Set transmission to 1 on the glass material.
+SEE: Translucency; Transparency; Refraction
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Transmission

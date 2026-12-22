@@ -1,0 +1,5 @@
+Auto-rig [General, pro]
+PLAIN: Software that builds a skeleton and skin weights on a character model automatically.
+ASK: Auto-rig the background crowd characters.
+SEE: Mixamo; Rigify; Automatic weights
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Auto-rig

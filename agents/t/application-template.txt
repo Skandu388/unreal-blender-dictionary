@@ -1,0 +1,5 @@
+Application template [Blender, pro]
+PLAIN: A packaged starting configuration for Blender such as General, 2D Animation, Sculpting, VFX or Video Editing.
+ASK: Start a new file from the Sculpting application template.
+SEE: Startup file; Workspace; Preferences
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Application%20template

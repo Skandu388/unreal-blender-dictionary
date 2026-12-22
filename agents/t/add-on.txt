@@ -1,0 +1,10 @@
+Add-on [Blender, core]
+PLAIN: A Python package that adds tools and features to Blender.
+DO: Enable an add-on by its module name and read back that it is enabled.
+NAMES: Blender operator bpy.ops.preferences.addon_enable; Blender API bpy.context.preferences.addons
+VERIFY: Check the module name is in bpy.context.preferences.addons.keys().
+AVOID: Do not install old-style add-ons for new work; use an extension.
+NEEDS: Extensions platform
+names checked in: both
+SEE: Extensions platform; Preferences; Python API
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Add-on

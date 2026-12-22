@@ -1,0 +1,5 @@
+Engine programmer [General, pro]
+PLAIN: A programmer who builds the base engine of a game, including the physics and graphics parts, or customises an existing engine for one game.
+ASK: Ask the engine programmer to look at the render thread cost.
+SEE: Gameplay programmer; Tools programmer; Technical director
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Engine%20programmer

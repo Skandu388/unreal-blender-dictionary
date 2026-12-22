@@ -1,0 +1,5 @@
+Real-time rendering [General, core]
+PLAIN: Making each picture so quickly that it is shown at once, fast enough to look like smooth movement, so you can play and move around in it.
+ASK: Keep this scene fully real-time rendering at 60 fps, with no baked images.
+SEE: Offline rendering; Rasterisation; Hybrid rendering
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Real-time%20rendering

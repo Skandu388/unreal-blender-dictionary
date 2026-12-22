@@ -1,0 +1,9 @@
+Triangulate modifier [Blender, core]
+PLAIN: Converting all faces to triangles before baking or export.
+DO: Triangulate the mesh before export, using a modifier to keep the base clean.
+NAMES: Blender operator mesh.quads_convert_to_tris; Blender modifier Triangulate
+VERIFY: Statistics shows faces equal to the triangle count.
+AVOID: Never triangulate the working mesh; do it as a modifier or on export.
+names checked in: the manual
+SEE: Decimate modifier; Weighted Normal modifier; Scene statistics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Triangulate%20modifier

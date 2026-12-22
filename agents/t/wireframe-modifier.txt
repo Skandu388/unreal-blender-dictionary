@@ -1,0 +1,5 @@
+Wireframe modifier [Blender, pro]
+PLAIN: Turns edges into thin bars to make a wire-like frame.
+ASK: Add a Wireframe modifier with thickness 0.02 to make the frame.
+SEE: Solidify modifier; Skin modifier; Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wireframe%20modifier

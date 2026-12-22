@@ -1,0 +1,5 @@
+Manual retopology [General, pro]
+PLAIN: Retopology done by hand: the artist draws polygons over a high-resolution model.
+ASK: Retopologise the face by hand for the best loops.
+SEE: Quad draw; Auto-retopology
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Manual%20retopology

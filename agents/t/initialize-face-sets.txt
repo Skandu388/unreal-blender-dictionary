@@ -1,0 +1,5 @@
+Initialize Face Sets [Blender, pro]
+PLAIN: A command that makes face sets for the whole mesh at once from a property: loose parts, materials, normals, UV seams, sharp edges, creases or bevel weights.
+ASK: Initialize Face Sets by Loose Parts so each armour piece can be hidden separately.
+SEE: Face Sets; Mask
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Initialize%20Face%20Sets

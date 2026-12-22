@@ -1,0 +1,10 @@
+Cutter object [Blender, pro]
+PLAIN: A helper shape used to cut into another with a boolean operation.
+DO: Use a separate object as the Boolean cutter and keep it hidden in render.
+NAMES: Blender modifier Boolean; Blender prop BooleanModifier.object
+VERIFY: modifier.object names the cutter; the cutter is not visible in render.
+AVOID: Never delete the cutter while the modifier is live.
+NEEDS: Boolean
+names checked in: the manual
+SEE: Boolean; Boolean difference
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cutter%20object

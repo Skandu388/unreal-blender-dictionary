@@ -1,0 +1,5 @@
+Reduction settings [Unreal, pro]
+PLAIN: Controls in the LOD settings for how much to cut, such as the percentage of triangles kept and how much error is allowed.
+ASK: Set reduction settings to 50 percent triangles for LOD1.
+SEE: Auto LOD; LOD screen size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reduction%20settings

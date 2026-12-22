@@ -1,0 +1,5 @@
+Sub-pixel [General, pro]
+PLAIN: Detail smaller than one pixel.
+ASK: Thin wires flicker because they are sub-pixel, so thicken them.
+SEE: Pixel; Aliasing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sub-pixel

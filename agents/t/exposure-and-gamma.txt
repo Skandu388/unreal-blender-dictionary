@@ -1,0 +1,5 @@
+Exposure and gamma [Blender, core]
+PLAIN: Two sliders in colour management: exposure brightens in stops, gamma adds an extra brightness curve.
+ASK: Raise exposure by 0.5 in colour management only for the preview.
+SEE: View transform; Gamma; Exposure
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Exposure%20and%20gamma

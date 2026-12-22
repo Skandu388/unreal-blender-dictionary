@@ -1,0 +1,5 @@
+sg. console variables [Unreal, pro]
+PLAIN: Console variables starting with sg.
+ASK: Set sg.ShadowQuality to 1 and report the frame time.
+SEE: Scalability groups; Console variable; Quality preset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=sg.%20console%20variables

@@ -1,0 +1,5 @@
+Data Layers [Unreal, pro]
+PLAIN: Labels you attach to actors so whole groups can be switched on or off, in the editor or while playing.
+ASK: Put all the ruined buildings on a Data Layer called Destroyed that I can turn on after the quest.
+SEE: World Partition; Level Instance; Actor folder
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Data%20Layers

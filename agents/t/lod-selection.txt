@@ -1,0 +1,5 @@
+LOD selection [Unreal, pro]
+PLAIN: How the engine chooses which version of a model (which LOD) to show for each object.
+ASK: Increase the LOD bias so lower versions are used earlier.
+SEE: LOD; Screen size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=LOD%20selection

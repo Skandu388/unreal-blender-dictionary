@@ -1,0 +1,5 @@
+Mesh Deform modifier [Blender, expert]
+PLAIN: Deforms a mesh using another cage mesh around it.
+ASK: Bind the hair mesh to a low-poly cage with a Mesh Deform modifier.
+SEE: Lattice modifier; Surface Deform modifier; Armature modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20Deform%20modifier

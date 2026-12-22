@@ -1,0 +1,5 @@
+Output properties [Blender, core]
+PLAIN: The tab where you set image size, frame rate, frame range, file format and where renders are saved.
+ASK: Set the output to 4K and save PNG files to the renders folder.
+SEE: Frame rate; Frame range; Image sequence
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Output%20properties

@@ -1,0 +1,5 @@
+Levels window [Unreal, pro]
+PLAIN: The panel that lists the persistent level and its sublevels and lets you add existing levels, show or hide one, or make one current.
+ASK: Open the Levels window and make the Props sublevel the current one.
+SEE: Sublevel; Persistent Level
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Levels%20window

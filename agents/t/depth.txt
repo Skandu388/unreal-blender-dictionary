@@ -1,0 +1,5 @@
+Depth [General, core]
+PLAIN: A hidden image storing how far from the camera the surface at each pixel is.
+ASK: Fade the fog using scene depth so it gets thicker with distance.
+SEE: Depth precision; Z-fighting; Buffer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Depth

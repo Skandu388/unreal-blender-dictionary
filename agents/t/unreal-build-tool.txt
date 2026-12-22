@@ -1,0 +1,10 @@
+Unreal Build Tool [Unreal, core]
+PLAIN: The program that works out what C++ must be compiled and how, using your .Build.cs and .Target.cs files.
+DO: Run Engine/Build/BatchFiles/Build.bat <Target> <Platform> <Config> -Project=...; read the log.
+NAMES: UE file Build.bat; UE class TargetRules
+VERIFY: Exit code 0 and the log ends with 'Result: Succeeded'.
+AVOID: Do not run while the editor holds locks on the binaries.
+NEEDS: Build.cs; Target.cs
+names checked in: the installed engine
+SEE: Unreal Header Tool; Build.cs; Target.cs
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unreal%20Build%20Tool

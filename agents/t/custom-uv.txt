@@ -1,0 +1,5 @@
+Custom UV [Unreal, expert]
+PLAIN: Extra texture-coordinate maths that you place in the Material's Customized UV inputs, so a texture can be scaled or moved by your own rule.
+ASK: Use Customized UV 0 for the tiling scale so the pixel part of the Material stays small.
+SEE: Vertex interpolator; Texture coordinate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Custom%20UV

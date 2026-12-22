@@ -1,0 +1,5 @@
+Simulation zone [Blender, pro]
+PLAIN: A section in Geometry Nodes that remembers its result from one frame and uses it on the next, so you can build custom simulations.
+ASK: Use a simulation zone in Geometry Nodes so the points fall and bounce on the floor.
+SEE: Bake node; Repeat zone; Geometry Nodes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Simulation%20zone

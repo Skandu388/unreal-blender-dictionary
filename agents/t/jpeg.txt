@@ -1,0 +1,5 @@
+JPEG [General, core]
+PLAIN: A small image format that throws away some detail to save space and cannot store transparency.
+ASK: Do not save normal maps as JPEG.
+SEE: PNG; EXR; Bit depth
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=JPEG

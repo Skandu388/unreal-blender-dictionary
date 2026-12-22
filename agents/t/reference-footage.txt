@@ -1,0 +1,10 @@
+Reference footage [General, core]
+PLAIN: Video of a person, animal or action filmed to use as a guide while animating.
+DO: Film or collect a clip of the action and compare its timing to the animation frame by frame.
+NAMES: none needed
+VERIFY: A reference clip is loaded in the viewport or sequencer and key poses match its frames.
+AVOID: Do not copy it exactly; take its timing and weight.
+NEEDS: Timing
+no names checked
+SEE: Timing; Weight (animation); Staging
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reference%20footage

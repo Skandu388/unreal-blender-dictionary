@@ -1,0 +1,5 @@
+Texture streaming pool [Unreal, pro]
+PLAIN: The amount of video memory reserved for textures that are streamed in as needed.
+ASK: Set r.Streaming.PoolSize to 1000 for the high texture level and tell me if the over-budget warning goes away.
+SEE: Over budget warning; Mip bias; VRAM
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20streaming%20pool

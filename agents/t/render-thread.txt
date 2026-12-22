@@ -1,0 +1,5 @@
+Render thread [Unreal, pro]
+PLAIN: A second worker that prepares the list of things to draw and hands it to the graphics card.
+ASK: The render thread is slow; reduce the number of shadow-casting lights.
+SEE: Game thread; Draw call; RHI thread
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Render%20thread

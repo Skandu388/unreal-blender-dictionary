@@ -1,0 +1,5 @@
+Occlusion [Unreal, pro]
+PLAIN: Muffling a sound when something solid is between the source and the listener.
+ASK: Enable occlusion so the music is muffled through walls.
+SEE: Attenuation; Reverb; Audio Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Occlusion

@@ -1,0 +1,5 @@
+Embed media [Blender, pro]
+PLAIN: An FBX export option that packs texture files inside the FBX file.
+ASK: Do not embed media in the FBX; keep the textures as loose files.
+SEE: FBX; Path mode; Packing files
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Embed%20media

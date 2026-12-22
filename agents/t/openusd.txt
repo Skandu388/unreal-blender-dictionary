@@ -1,0 +1,5 @@
+OpenUSD [General, pro]
+PLAIN: The open-source release of Pixar's Universal Scene Description, now developed with an industry alliance.
+ASK: Import the OpenUSD stage into Unreal with materials.
+SEE: USD; USDZ
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=OpenUSD

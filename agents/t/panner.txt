@@ -1,0 +1,10 @@
+Panner [Unreal, core]
+PLAIN: A node that slides a texture's coordinates over time, making things flow, like water or conveyor belts.
+DO: Add a Panner node with a Speed vector and feed its output into the UV input of a texture sample.
+NAMES: UE class UMaterialExpressionPanner
+VERIFY: Play in the viewport; the texture scrolls in the Speed direction.
+AVOID: Do not animate UVs with a Constant; Panner uses Time itself.
+NEEDS: Texture sample
+names checked in: the installed engine
+SEE: Rotator; Time; Flow map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Panner

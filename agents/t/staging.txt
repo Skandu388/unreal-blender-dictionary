@@ -1,0 +1,5 @@
+Staging [General, pro]
+PLAIN: Arranging the action and the actors so the audience reads it clearly.
+ASK: Check the staging of this pose in silhouette.
+SEE: Blocking; Composition; Pose to pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Staging

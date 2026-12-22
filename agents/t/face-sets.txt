@@ -1,0 +1,5 @@
+Face Sets [Blender, pro]
+PLAIN: Coloured groups of faces in Sculpt Mode that you can hide, show or use to limit brushes and masks to one part.
+ASK: Create a face set for each armour plate so I can hide them one at a time.
+SEE: Mask; Sculpt Mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Face%20Sets

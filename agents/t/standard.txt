@@ -1,0 +1,5 @@
+Standard [Blender, core]
+PLAIN: A plain view transform with no tone mapping, applying only the sRGB conversion.
+ASK: Use the Standard view transform for flat texture renders.
+SEE: View transform; AgX; sRGB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Standard

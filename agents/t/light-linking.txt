@@ -1,0 +1,5 @@
+Light linking [Blender, pro]
+PLAIN: A Cycles feature that lets you choose which objects a light does or does not light.
+ASK: Use light linking so the rim light only lights the character.
+SEE: Shadow linking; Lighting channels; Light group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20linking

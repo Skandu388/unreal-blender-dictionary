@@ -1,0 +1,9 @@
+Reference image [Blender, core]
+PLAIN: A picture placed in the 3D Viewport to model from, such as a front and side drawing.
+DO: Collect front, side and 3/4 reference images and place them in the viewport at matching scale.
+NAMES: Blender operator bpy.ops.object.empty_image_add
+VERIFY: Orthographic front and side views show the model and reference overlapping at the same scale.
+AVOID: Never mix references with different proportions without noting which one rules.
+no names checked
+SEE: Empty; Orthographic view; Collection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reference%20image

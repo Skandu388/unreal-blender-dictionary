@@ -1,0 +1,5 @@
+Normalise weights [Blender, pro]
+PLAIN: Making each vertex's weights across all groups add up to exactly 1.
+ASK: Normalise all weights, then limit the total to 4 bones per vertex.
+SEE: Skin weights; Max influences; Vertex group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Normalise%20weights

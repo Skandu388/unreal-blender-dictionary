@@ -1,0 +1,5 @@
+Extended bounds [Unreal, expert]
+PLAIN: A mesh setting that enlarges the bounding box so moving vertices, for example from wind or a shader, do not get hidden by culling.
+ASK: Extend the bounds so the waving grass is not culled.
+SEE: Bounds; Culling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Extended%20bounds

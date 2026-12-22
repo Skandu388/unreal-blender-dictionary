@@ -1,0 +1,5 @@
+Interpolation between frames [General, pro]
+PLAIN: Drawing positions in between the last two simulation updates, so motion looks smooth when the simulation runs at a different speed from the rendering.
+ASK: Interpolate the rendered position between the last two physics steps so motion looks smooth.
+SEE: Fixed time step; Interpolation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Interpolation%20between%20frames

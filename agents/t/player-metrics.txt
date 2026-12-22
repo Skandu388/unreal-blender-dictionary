@@ -1,0 +1,5 @@
+Player metrics [General, core]
+PLAIN: The measured numbers that describe what the player character can do in the engine, such as size, movement speed and maximum jump height.
+ASK: Make the gap 4 metres wide, based on the player metrics for the jump.
+SEE: Metrics sheet; Blockout; Grid snapping
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Player%20metrics

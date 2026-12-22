@@ -1,0 +1,5 @@
+Cloth brush [Blender, pro]
+PLAIN: A brush that runs a cloth simulation under the cursor, so the surface drags and folds like fabric.
+ASK: Use the Cloth brush to drag natural folds into the cape.
+SEE: Pose brush; Cloth simulation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cloth%20brush

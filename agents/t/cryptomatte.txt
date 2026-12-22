@@ -1,0 +1,5 @@
+Cryptomatte [Blender, pro]
+PLAIN: A standard that makes masks for objects or materials so you can pick them in compositing.
+ASK: Enable Cryptomatte object passes for the comp.
+SEE: Render pass; Matte; Compositor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cryptomatte

@@ -1,0 +1,5 @@
+Flag [General, pro]
+PLAIN: A dark panel placed in front of a light to stop its light reaching part of the scene.
+ASK: Add a flag to keep light off the background.
+SEE: Barn doors; Negative fill; Gobo
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Flag

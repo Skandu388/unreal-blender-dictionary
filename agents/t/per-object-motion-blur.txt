@@ -1,0 +1,5 @@
+Per-object motion blur [General, pro]
+PLAIN: Blur that follows each moving thing separately, so a fast car blurs while the still background stays sharp.
+ASK: Turn on per-object motion blur for the car passing the camera.
+SEE: Motion blur; Motion vectors; Camera motion blur
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Per-object%20motion%20blur

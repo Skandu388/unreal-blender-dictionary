@@ -1,0 +1,5 @@
+Level bounds [Unreal, pro]
+PLAIN: The box that surrounds all actors in a level.
+ASK: Find the stray actor that makes the level bounds huge.
+SEE: World Partition; Large World Coordinates; Lightmass Importance Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Level%20bounds

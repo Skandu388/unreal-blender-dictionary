@@ -1,0 +1,5 @@
+Sound Cue [Unreal, core]
+PLAIN: An asset that plays and mixes sounds, such as random footsteps, and is triggered from gameplay.
+ASK: Make a Sound Cue that picks one of four random footsteps.
+SEE: Sound Wave; MetaSounds; Attenuation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sound%20Cue

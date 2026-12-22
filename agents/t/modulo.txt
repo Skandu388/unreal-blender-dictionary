@@ -1,0 +1,5 @@
+Modulo [General, core]
+PLAIN: The remainder after dividing: 7 mod 3 is 1.
+ASK: Use modulo 4 so the frame index loops through the four sprites.
+SEE: Frac; Floor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Modulo

@@ -1,0 +1,5 @@
+System parameter [Unreal, pro]
+PLAIN: A value that lives on the whole system and is shared by all its emitters.
+ASK: Read the System age to drive the colour on every emitter.
+SEE: Parameter namespace; Emitter parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=System%20parameter

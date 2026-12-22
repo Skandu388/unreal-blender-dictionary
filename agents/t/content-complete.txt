@@ -1,0 +1,5 @@
+Content complete [General, pro]
+PLAIN: All planned levels, characters and assets exist in at least a first full version.
+ASK: Declare content complete after the last level is in.
+SEE: Feature complete; Beta; Polish
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Content%20complete

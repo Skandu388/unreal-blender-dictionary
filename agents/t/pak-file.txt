@@ -1,0 +1,5 @@
+Pak file [Unreal, pro]
+PLAIN: One large file that holds many game assets together, the older way Unreal packs content.
+ASK: Pack the content into pak files.
+SEE: IoStore; Chunk; Package
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pak%20file

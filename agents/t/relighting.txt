@@ -1,0 +1,5 @@
+Relighting [Blender, pro]
+PLAIN: Changing the lighting of an already rendered image by editing separate passes instead of rendering again.
+ASK: Use light groups so I can do relighting in compositing.
+SEE: Light group; Light pass; Compositing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Relighting

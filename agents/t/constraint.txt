@@ -1,0 +1,9 @@
+Constraint [Blender, core]
+PLAIN: A rule that controls an object or bone, such as follow another object or track a target.
+DO: Add a constraint to the object or pose bone and set its target and influence.
+NAMES: Blender operator bpy.ops.object.constraint_add; Blender prop Object.constraints; Blender prop Constraint.influence
+VERIFY: obj.constraints[0].type and .influence print the intended values.
+AVOID: Do not stack constraints in the wrong order; they run top to bottom.
+names checked in: both
+SEE: Bone; Empty; Parenting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Constraint

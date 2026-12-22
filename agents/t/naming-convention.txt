@@ -1,0 +1,5 @@
+Naming convention [General, core]
+PLAIN: A team's agreed rule for how files are named, usually with a prefix that tells the asset type.
+ASK: Use the naming convention rock_high and rock_low for the bake pair.
+SEE: SM_; SK_; T_
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Naming%20convention

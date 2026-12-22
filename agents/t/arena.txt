@@ -1,0 +1,10 @@
+Arena [General, core]
+PLAIN: The space where a fight or main combat event takes place.
+DO: Build the combat space as a closed, readable area: one entry, a vista before the fight, cover shapes inside.
+NAMES: none needed
+VERIFY: Walk the player route: the whole arena is visible from the entry point and every cover object blocks a line from at least one enemy spawn.
+AVOID: Do not hide the arena layout until the fight starts.
+NEEDS: Whitebox; Sightline
+no names checked
+SEE: Chokepoint; Flow; Pacing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Arena

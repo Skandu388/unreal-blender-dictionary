@@ -1,0 +1,11 @@
+Boolean difference [Blender, core]
+PLAIN: Cuts the shape of one object out of another, like a cookie cutter.
+DO: Set the Boolean modifier operation to Difference to cut the cutter out of the target.
+NAMES: Blender modifier Boolean; Blender prop BooleanModifier.operation
+SET: operation = DIFFERENCE
+VERIFY: modifier.operation reads 'DIFFERENCE'; the cutter's volume is missing from the target in a screenshot.
+AVOID: Never leave the cutter visible in render; hide it or set display to Wire.
+NEEDS: Boolean
+names checked in: the manual
+SEE: Boolean; Boolean union; Boolean intersect
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Boolean%20difference

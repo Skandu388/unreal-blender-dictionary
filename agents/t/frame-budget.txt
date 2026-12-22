@@ -1,0 +1,11 @@
+Frame budget [General, core]
+PLAIN: The most time one picture may take to hit the target speed: about 16.6 ms per frame at 60 frames per second.
+DO: Convert the target frame rate to milliseconds (1000 divided by fps) and compare each stat unit line against it.
+NAMES: UE console command stat unit
+SET: 30 fps = 33.3 ms; 60 fps = 16.6 ms
+VERIFY: stat unit: Frame, Game, Draw and GPU all stay under the budget in the benchmark scene.
+AVOID: Never judge by average fps; one slow frame breaks the budget.
+NEEDS: stat unit
+names checked in: the installed engine
+SEE: Frame time; Performance budget; Percentile
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame%20budget

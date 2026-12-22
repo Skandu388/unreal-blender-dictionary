@@ -1,0 +1,5 @@
+PBD [General, expert]
+PLAIN: A fast way to simulate cloth and soft things by moving points straight to where the rules say they should be.
+ASK: Use a PBD solver for the cloth so it stays stable.
+SEE: XPBD; Stiffness; Chaos Cloth
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PBD

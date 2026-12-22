@@ -1,0 +1,5 @@
+Info log as script source [Blender, pro]
+PLAIN: Using the lines the Info editor prints as a starting point for a script.
+ASK: Copy the lines from the Info editor and turn them into a reusable script.
+SEE: Info Editor; Python API; bpy.ops
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Info%20log%20as%20script%20source

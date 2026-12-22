@@ -1,0 +1,9 @@
+Set origin [Blender, core]
+PLAIN: A command to move an object's pivot point to the centre of its shape or to another spot.
+DO: Set the origin to geometry, 3D cursor or centre of mass.
+NAMES: Blender operator object.origin_set
+VERIFY: obj.location moves while the visible mesh stays in place.
+AVOID: Never set the origin on linked duplicates without checking shared data.
+names checked in: the manual
+SEE: 3D cursor; Pivot / origin; Pivot
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Set%20origin

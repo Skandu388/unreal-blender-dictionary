@@ -1,0 +1,5 @@
+Shadow casting cost [General, pro]
+PLAIN: The time spent drawing the scene's objects again for every light that casts a shadow.
+ASK: Reduce shadow casting cost by turning off shadows on small props.
+SEE: Shadow map; Virtual Shadow Maps; Movable light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadow%20casting%20cost

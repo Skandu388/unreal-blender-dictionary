@@ -1,0 +1,5 @@
+PSO [General, pro]
+PLAIN: A pipeline state object: a prepared bundle of nearly every graphics setting needed for a draw, such as the shaders, blending, depth testing and the formats of the targets.
+ASK: Make sure the PSOs for the explosion effect are built during loading, not on first use.
+SEE: PSO caching; PSO precaching; Hitching
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PSO

@@ -1,0 +1,10 @@
+GPU-bound [General, core]
+PLAIN: The game is slow because the graphics card cannot draw everything in time.
+DO: Confirm GPU-bound (GPU line is the longest), then cut GPU cost by lowering screen percentage or the most expensive pass.
+NAMES: UE console command stat unit; UE console variable r.ScreenPercentage; UE console command ProfileGPU
+VERIFY: Lower r.ScreenPercentage: the GPU ms falls by about the pixel ratio.
+AVOID: Never reduce CPU work first when GPU is the longest line.
+NEEDS: stat unit; ProfileGPU
+names checked in: the installed engine
+SEE: CPU-bound; Bottleneck; GPU time
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=GPU-bound

@@ -1,0 +1,5 @@
+Alignment (photogrammetry) [General, pro]
+PLAIN: The step where photogrammetry software works out where each photo was taken from, and which way the camera was pointing, by matching features that overlapping photos share.
+ASK: Re-run the alignment because three photos failed to align.
+SEE: Photogrammetry; Point cloud
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Alignment%20%28photogrammetry%29

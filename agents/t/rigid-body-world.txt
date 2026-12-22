@@ -1,0 +1,10 @@
+Rigid Body World [Blender, core]
+PLAIN: The scene setting in Blender that holds all rigid body objects and the physics rules for them.
+DO: Set the world's substeps and solver iterations and the cache range of the scene.
+NAMES: Blender prop RigidBodyWorld.substeps_per_frame; Blender prop RigidBodyWorld.solver_iterations; Blender prop RigidBodyWorld.point_cache; Blender prop RigidBodyWorld.enabled
+VERIFY: scene.rigidbody_world.enabled is True and the cache frame range covers the animation.
+AVOID: Never raise substeps first for stacking jitter; raise solver iterations too.
+NEEDS: Rigid body simulation
+names checked in: the manual
+SEE: Rigid body simulation; Active and Passive; Physics cache
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rigid%20Body%20World

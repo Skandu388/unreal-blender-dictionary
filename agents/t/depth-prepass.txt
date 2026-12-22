@@ -1,0 +1,10 @@
+Depth prepass [General, pro]
+PLAIN: A first, cheap pass that draws only depth, so the later colour pass can skip hidden pixels.
+DO: Keep the depth prepass setting stable and measure with the engine stats before changing it.
+NAMES: UE cvar r.EarlyZPass
+VERIFY: Run 'r.EarlyZPass' in the console; it prints the active mode, and the frame time before and after is compared.
+AVOID: Do not change it without measuring GPU and CPU time.
+NEEDS: Early Z
+names checked in: the installed engine
+SEE: Early Z; Overdraw
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Depth%20prepass

@@ -1,0 +1,5 @@
+Brush asset [Blender, core]
+PLAIN: A virtual tool that changes the surface where you drag on the model.
+ASK: Use a large soft brush at low strength to build the cheek volume.
+SEE: Sculpt mode; Texture paint mode; Essentials
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Brush%20asset

@@ -1,0 +1,5 @@
+Gaea [General, expert]
+PLAIN: A standalone terrain-design program by QuadSpinner with node workflows, erosion and simulation tools.
+ASK: Make the canyon in Gaea and export heightmap plus rock and sand masks.
+SEE: World Machine; Heightmap; Erosion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gaea

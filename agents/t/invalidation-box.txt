@@ -1,0 +1,5 @@
+Invalidation Box [Unreal, expert]
+PLAIN: A UI system that reuses a cached drawing of a menu and repaints only when something in it changes.
+ASK: Wrap the static inventory grid in an Invalidation Box.
+SEE: UMG; Slate; Property binding
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Invalidation%20Box

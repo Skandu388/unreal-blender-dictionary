@@ -1,0 +1,5 @@
+Displace modifier [Blender, pro]
+PLAIN: Moves vertices along their normals by an image or texture.
+ASK: Add a Displace modifier with the heightmap texture and strength 0.5.
+SEE: Subdivision Surface modifier; Remesh modifier; Texture node
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Displace%20modifier

@@ -1,0 +1,5 @@
+Nudge [Blender, pro]
+PLAIN: A brush like Thumb that also picks up vertices dynamically like the Snake Hook, to slide the surface along itself.
+ASK: Use Nudge to shift the eyelid skin down a little.
+SEE: Grab; Elastic Deform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nudge

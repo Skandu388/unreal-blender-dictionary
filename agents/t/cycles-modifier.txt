@@ -1,0 +1,5 @@
+Cycles modifier [Blender, pro]
+PLAIN: A modifier for an animation curve that repeats it forever, so a looping action need not be keyed repeatedly.
+ASK: Add a Cycles modifier to the propeller rotation curve.
+SEE: Loop; F-curve; Cycle
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cycles%20modifier

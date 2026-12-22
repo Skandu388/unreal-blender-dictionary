@@ -1,0 +1,10 @@
+Niagara [Unreal, core]
+PLAIN: Unreal's tool for making particle effects such as fire, smoke, sparks and magic.
+DO: Create the effect as a Niagara System asset with one or more emitters, and enable the Niagara plugin.
+NAMES: UE plugin Niagara; UE class UNiagaraSystem; UE class UNiagaraEmitter
+VERIFY: The System opens in the Niagara editor and its preview plays.
+AVOID: Never start new effects in Cascade.
+NEEDS: Niagara System
+names checked in: the installed engine
+SEE: Niagara System; Niagara Emitter; Module
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Niagara

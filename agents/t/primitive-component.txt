@@ -1,0 +1,10 @@
+Primitive Component [Unreal, core]
+PLAIN: A Scene Component that can be seen and/or bumped into, for example a Static Mesh or a collision box.
+DO: Use UPrimitiveComponent for anything with collision or rendering; set its collision there.
+NAMES: UE class UPrimitiveComponent; UE function UPrimitiveComponent::SetCollisionEnabled; UE function UPrimitiveComponent::SetSimulatePhysics
+VERIFY: The component Details show a Collision section and Rendering section.
+AVOID: Do not use a Scene Component when collision is needed.
+NEEDS: Scene Component
+names checked in: the installed engine
+SEE: Scene Component; Collision channel; Overlap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Primitive%20Component

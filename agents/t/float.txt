@@ -1,0 +1,5 @@
+Float [General, pro]
+PLAIN: A decimal-number format taking 32 bits, good for roughly 7 significant digits.
+ASK: Store positions as 32-bit floats and colours as half floats.
+SEE: Half; Double; Large World Coordinates
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Float

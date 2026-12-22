@@ -1,0 +1,10 @@
+Friction [Both, core]
+PLAIN: How much a surface resists sliding.
+DO: Set Friction and Friction Combine Mode on a Physical Material; in Blender set rigid body friction.
+NAMES: UE class UPhysicalMaterial; UE prop Friction; UE prop FrictionCombineMode; Blender prop RigidBodyObject.friction
+VERIFY: Read the value back; a body on a tilted surface slides at low friction and stays at high friction.
+AVOID: Never fix sliding with damping; change the friction.
+NEEDS: Collision response
+names checked in: both
+SEE: Restitution; Physical Material; Damping
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Friction

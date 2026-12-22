@@ -1,0 +1,5 @@
+Plate [General, core]
+PLAIN: The filmed background footage or picture that other elements are added to.
+ASK: Track the plate before adding the CG.
+SEE: Clean plate; Compositing; Matchmove
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Plate

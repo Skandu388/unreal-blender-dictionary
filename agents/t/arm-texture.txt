@@ -1,0 +1,11 @@
+ARM texture [General, pro]
+PLAIN: A packed texture that stores ambient occlusion (A), roughness (R) and metallic (M) in the red, green and blue channels, the letters giving the order.
+DO: Pack AO in red, roughness in green and metallic in blue and import as a Masks texture.
+NAMES: Blender node ShaderNodeCombineColor; UE value TC_Masks; UE property UTexture::SRGB
+SET: SRGB = false; CompressionSettings = TC_Masks
+VERIFY: Read channel contents back from the file: R=AO, G=roughness, B=metallic.
+AVOID: Do not mix the ARM order with ORM or RMA.
+NEEDS: ORM texture
+names checked in: the installed engine
+SEE: RMA texture; Channel packing; ORM texture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ARM%20texture

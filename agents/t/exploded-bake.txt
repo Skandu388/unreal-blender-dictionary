@@ -1,0 +1,5 @@
+Exploded bake [General, pro]
+PLAIN: Baking with the parts of a model moved apart (in Marmoset, by moving bake groups aside), so one part does not cast ambient-occlusion shadow onto its neighbour.
+ASK: Explode the mesh before the AO bake so the parts do not shadow each other.
+SEE: Bake; Cage; Floaters
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Exploded%20bake

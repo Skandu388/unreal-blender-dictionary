@@ -1,0 +1,5 @@
+Orthographic [Both, core]
+PLAIN: A view where size does not shrink with distance and parallel lines stay parallel, like a blueprint.
+ASK: Set the camera to orthographic for the isometric view.
+SEE: Perspective; Projection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Orthographic

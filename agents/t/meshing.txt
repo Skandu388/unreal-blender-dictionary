@@ -1,0 +1,5 @@
+Meshing [General, pro]
+PLAIN: Turning scan points into a surface of triangles by connecting neighbouring points.
+ASK: Mesh the point cloud, then decimate it.
+SEE: Point cloud; Decimate; Retopology
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Meshing

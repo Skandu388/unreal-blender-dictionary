@@ -1,0 +1,5 @@
+Vertex Weight Proximity modifier [Blender, expert]
+PLAIN: Sets a vertex group's weights from the distance to another object or its geometry.
+ASK: Use Vertex Weight Proximity so the displace fades out away from the empty.
+SEE: Vertex Weight Mix modifier; Vertex group; Displace modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20Weight%20Proximity%20modifier

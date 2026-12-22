@@ -1,0 +1,10 @@
+Delighting [General, pro]
+PLAIN: Removing the lighting and shadows that were captured in a scan's colour texture, so the surface can be shown under any lighting.
+DO: Remove baked light and shadow from a photo texture before using it as Base Color.
+NAMES: Blender node ShaderNodeTexImage
+VERIFY: Render under a different light: no old shadow shows on the surface.
+AVOID: Do not use photos with strong shade as albedo.
+NEEDS: Base Color
+names checked in: the manual
+SEE: Photogrammetry; Albedo; Base Color
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Delighting

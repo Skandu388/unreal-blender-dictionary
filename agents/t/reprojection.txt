@@ -1,0 +1,5 @@
+Reprojection [Both, pro]
+PLAIN: Moving detail from a dense sculpt onto a new mesh by projecting it along the surface.
+ASK: Reproject the sculpt detail onto the retopo mesh with a Shrinkwrap set to Project.
+SEE: Retopology; Multiresolution; Shrinkwrap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reprojection

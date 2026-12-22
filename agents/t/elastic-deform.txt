@@ -1,0 +1,5 @@
+Elastic Deform [Blender, pro]
+PLAIN: Brushes that deform the surface as if it were an elastic object, so nearby areas follow smoothly.
+ASK: Use Elastic Deform to gently move the jaw without creating a crease.
+SEE: Grab; Snake Hook
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Elastic%20Deform

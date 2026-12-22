@@ -1,0 +1,10 @@
+Material Parameter Collection [Unreal, pro]
+PLAIN: A shared list of values (numbers and colours) that many Materials read from at once, for example wind strength or global wetness.
+DO: Create a Material Parameter Collection asset and read it with a Collection Parameter node.
+NAMES: UE class UMaterialParameterCollection; UE class UMaterialExpressionCollectionParameter
+VERIFY: Changing the value in the collection updates every material that reads it at once.
+AVOID: Do not put per-object values there; it is global.
+NEEDS: Parameter
+names checked in: the installed engine
+SEE: Parameter; Material Instance Dynamic; Global shader parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20Parameter%20Collection

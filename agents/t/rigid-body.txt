@@ -1,0 +1,5 @@
+Rigid body [Blender, core]
+PLAIN: A physics simulation of solid objects that fall, collide and stack without bending.
+ASK: Add rigid bodies to the crates and bake the stack falling.
+SEE: Collision modifier; Bake; Force field
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rigid%20body

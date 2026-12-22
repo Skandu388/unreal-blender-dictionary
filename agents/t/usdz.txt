@@ -1,0 +1,5 @@
+USDZ [General, pro]
+PLAIN: A single-file package of a USD scene and its textures, stored as an uncompressed, read-only zip archive.
+ASK: Export a USDZ so it can open in AR on a phone.
+SEE: USD; glTF; GLB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=USDZ

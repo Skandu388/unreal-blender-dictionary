@@ -1,0 +1,5 @@
+Greeble [General, pro]
+PLAIN: Small surface details added to a model to make it look more complex.
+ASK: Add greeble pipes and vents to the factory wall.
+SEE: Kitbash; Trim sheet; Set dressing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Greeble

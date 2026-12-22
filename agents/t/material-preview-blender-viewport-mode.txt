@@ -1,0 +1,5 @@
+Material Preview (Blender viewport mode) [Blender, core]
+PLAIN: Viewport mode using EEVEE with a built-in HDRI to preview materials quickly.
+ASK: Use Material Preview to check the materials.
+SEE: Viewport shading; EEVEE; HDRI
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20Preview%20%28Blender%20viewport%20mode%29

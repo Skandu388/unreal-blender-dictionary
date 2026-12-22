@@ -1,0 +1,5 @@
+Animation compression [Unreal, pro]
+PLAIN: Shrinking animation data in memory by removing keys not needed or storing values with less precision.
+ASK: Lower the compression error on the hand bones, they jitter.
+SEE: Animation Sequence; Skeletal Mesh; LOD for skeletal meshes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20compression

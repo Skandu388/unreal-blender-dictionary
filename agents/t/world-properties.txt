@@ -1,0 +1,5 @@
+World Properties [Blender, core]
+PLAIN: The Blender panel that sets the background colour or sky and the ambient light of the scene.
+ASK: Open World Properties and plug in the sunset HDRI.
+SEE: HDRI world; Skybox
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20Properties

@@ -1,0 +1,5 @@
+One file per actor [Unreal, pro]
+PLAIN: Each object in the world is saved as its own small file instead of one big level file.
+ASK: Is One File Per Actor on for this level so two of us can edit it at once?
+SEE: Perforce; Level Instance; .umap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=One%20file%20per%20actor

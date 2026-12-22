@@ -1,0 +1,9 @@
+Hole [Blender, core]
+PLAIN: A missing area in a surface, so the surface has an open edge.
+DO: Find and close open boundaries.
+NAMES: Blender operator mesh.fill_holes; Blender operator mesh.select_non_manifold
+VERIFY: Select non-manifold selects nothing after the fill.
+AVOID: Never close a hole that was meant, such as a window or an opening.
+names checked in: the manual
+SEE: Fill; Boundary edge
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hole

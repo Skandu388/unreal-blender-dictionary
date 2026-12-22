@@ -1,0 +1,10 @@
+Walk cycle [General, core]
+PLAIN: A short loop of animation of a character walking, drawn or keyed so that the end joins the start and it can repeat forever.
+DO: Key the contact, down, passing and up poses of the walk and make the last frame loop to the first.
+NAMES: Blender type bpy.types.FModifierCycles
+VERIFY: The first and last poses are equal and the foot travel per cycle equals the stride length.
+AVOID: Do not use a different step length for the left and right.
+NEEDS: Contact pose; Passing pose; Cycle
+names checked in: the manual
+SEE: Contact pose; Foot sliding; Cycle
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Walk%20cycle

@@ -1,0 +1,5 @@
+Inertialization [Unreal, expert]
+PLAIN: A smooth way of blending between animations that continues the old motion's velocity instead of crossfading both.
+ASK: Use inertialization for the transitions to reduce the pops.
+SEE: Blend time; Motion Matching; Transition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Inertialization

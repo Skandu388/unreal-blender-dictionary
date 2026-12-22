@@ -1,0 +1,5 @@
+Camera solve [Blender, pro]
+PLAIN: Working out the real camera's path and lens from tracked points.
+ASK: Run a camera solve and check the error is under 0.5 pixels.
+SEE: Motion tracking; Lens distortion; Matchmove
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20solve

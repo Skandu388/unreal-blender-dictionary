@@ -1,0 +1,5 @@
+HIP [Blender, pro]
+PLAIN: AMD's GPU compute interface used by Cycles on Radeon cards.
+ASK: Pick HIP for the Radeon card.
+SEE: CUDA; OptiX; oneAPI
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HIP

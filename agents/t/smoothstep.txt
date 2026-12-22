@@ -1,0 +1,5 @@
+Smoothstep [General, pro]
+PLAIN: A blend between 0 and 1 that eases in and out, instead of a hard straight line.
+ASK: Use smoothstep to fade the mask in softly between 0.2 and 0.6.
+SEE: Lerp; Easing; Remap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smoothstep

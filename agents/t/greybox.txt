@@ -1,0 +1,10 @@
+Greybox [General, core]
+PLAIN: Another word for a blockout: building the level from plain geometric shapes with no detail to test scale and flow.
+DO: Build the space or object as plain grey volumes at real scale to test proportions.
+NAMES: Blender operator mesh.primitive_cube_add; Blender prop Object.dimensions
+VERIFY: dimensions equal the planned metres; a screenshot shows grey volumes only.
+AVOID: Never texture a greybox.
+NEEDS: Blockout
+names checked in: the manual
+SEE: Blockout; Real-world scale; Modular kit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Greybox

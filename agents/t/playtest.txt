@@ -1,0 +1,10 @@
+Playtest [General, core]
+PLAIN: Letting people from the intended audience play the game in development so the team can find bugs and design flaws.
+DO: Give a build to target players, record what they do without help, and list each stuck point with its time.
+NAMES: none needed
+VERIFY: The report lists each tester's stuck points with level and time.
+AVOID: Never explain the game to the tester during the test.
+NEEDS: Polish
+no names checked
+SEE: QA; Analytics; Beta
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Playtest

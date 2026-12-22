@@ -1,0 +1,5 @@
+Crane shot [General, pro]
+PLAIN: A shot taken by a camera mounted on a moving crane or jib arm.
+ASK: End with a crane shot rising over the town.
+SEE: Camera Rig Crane; Pedestal; Camera move
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Crane%20shot

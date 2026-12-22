@@ -1,0 +1,5 @@
+Live ops [General, pro]
+PLAIN: Running a game as a continuing service after release, with a steady stream of new content and updates.
+ASK: Plan the live ops calendar for the first three months.
+SEE: Telemetry; Patch; DLC
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Live%20ops

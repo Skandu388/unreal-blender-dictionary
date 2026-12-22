@@ -1,0 +1,5 @@
+Volume import (OpenVDB) [Blender, pro]
+PLAIN: Loading a VDB file into Blender as a Volume object to render or edit.
+ASK: Import the VDB sequence into Blender as a Volume object.
+SEE: VDB; Sparse volume; Volume object
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volume%20import%20%28OpenVDB%29

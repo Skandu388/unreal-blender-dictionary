@@ -1,0 +1,5 @@
+Sound design [General, core]
+PLAIN: The art of creating and choosing the sounds of a film or game, apart from the speech.
+ASK: Do the sound design for the spaceship engine, low and rumbling.
+SEE: Foley; Layers; Mix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sound%20design

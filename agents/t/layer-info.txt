@@ -1,0 +1,5 @@
+Layer Info [Unreal, pro]
+PLAIN: A small asset that belongs to one paint layer and stores its weightmap, with a blending type such as weight-blended.
+ASK: Create the missing Layer Info for the Mud layer so I can paint it.
+SEE: Paint layer; Weightmap; Landscape Material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Layer%20Info

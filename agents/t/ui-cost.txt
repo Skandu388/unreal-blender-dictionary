@@ -1,0 +1,5 @@
+UI cost [Unreal, pro]
+PLAIN: Menus and HUDs cost time every frame to update and draw.
+ASK: Reduce the UI cost of the HUD by hiding what is off-screen.
+SEE: Invalidation; Game thread; Draw call
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UI%20cost

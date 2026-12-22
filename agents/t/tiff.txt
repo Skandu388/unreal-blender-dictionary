@@ -1,0 +1,5 @@
+TIFF [General, pro]
+PLAIN: A flexible image format used by photographers, publishers and scanners, able to hold more than 8 bits per channel and several compression types.
+ASK: Save the master height map as 16-bit TIFF.
+SEE: PNG; EXR; PSD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=TIFF

@@ -1,0 +1,5 @@
+Interactive foliage [Unreal, pro]
+PLAIN: Plants that bend and spring back when something touches them.
+ASK: Make the tall grass interactive so it bends as the player walks.
+SEE: Foliage wind; Foliage mode; Runtime Virtual Texture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Interactive%20foliage

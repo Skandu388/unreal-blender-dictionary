@@ -1,0 +1,5 @@
+PCG GPU [Unreal, expert]
+PLAIN: Running PCG calculations on the graphics card so many points are processed quickly.
+ASK: Enable GPU processing for the dense grass PCG graph.
+SEE: PCG; Runtime generation; PCG Point
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20GPU

@@ -1,0 +1,5 @@
+Movable light cost [Unreal, pro]
+PLAIN: A light that can move costs more to draw than a fixed one, because everything about it is worked out live.
+ASK: Replace movable lights with fixed ones where nothing moves; mind the movable light cost.
+SEE: Light budget; Virtual Shadow Maps cost; Lumen cost
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Movable%20light%20cost

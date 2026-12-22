@@ -1,0 +1,5 @@
+glTF exporter [Blender, pro]
+PLAIN: Blender's built-in exporter for glTF 2.0, which writes .glb or .gltf with PBR materials.
+ASK: Use the glTF exporter and choose GLB.
+SEE: glTF; Principled BSDF; GLB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=glTF%20exporter

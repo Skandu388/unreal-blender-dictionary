@@ -1,0 +1,9 @@
+Vertex count [General, pro]
+PLAIN: How many vertices, the corner points, a mesh has.
+DO: Read the vertex count in the Statistics overlay.
+NAMES: Blender prop View3DOverlay.show_stats
+VERIFY: The overlay reports the vertex count; it equals the intended budget.
+AVOID: Never compare Blender vertices with the engine's split vertices.
+names checked in: the manual
+SEE: Polycount; Seam; Hard edge
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20count

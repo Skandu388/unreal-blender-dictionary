@@ -1,0 +1,5 @@
+Shoreline [General, pro]
+PLAIN: The line where water meets land.
+ASK: Add foam and darker wet sand along the shoreline.
+SEE: Water body; Distance field; Decal
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shoreline

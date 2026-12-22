@@ -1,0 +1,5 @@
+Value [General, core]
+PLAIN: How light or dark a colour is.
+ASK: Increase the value contrast of the hero so it reads in greyscale.
+SEE: Value contrast; Hue; Saturation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Value

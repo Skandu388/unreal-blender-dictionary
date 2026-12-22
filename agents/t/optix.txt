@@ -1,0 +1,5 @@
+OptiX [Blender, core]
+PLAIN: Nvidia's ray tracing technology; in Cycles it is a GPU backend and also a denoiser option.
+ASK: Select OptiX as the compute device.
+SEE: CUDA; OpenImageDenoise; Hardware ray tracing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=OptiX

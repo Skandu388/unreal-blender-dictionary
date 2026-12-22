@@ -1,0 +1,5 @@
+Origin rebasing [Unreal, expert]
+PLAIN: Shifting the whole world's zero point toward the player so numbers stay small and precise.
+ASK: Enable origin rebasing for the flight game so positions stay precise far from the start.
+SEE: Large World Coordinates; Origin
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Origin%20rebasing

@@ -1,0 +1,5 @@
+Mask from Cavity [Blender, pro]
+PLAIN: A mask built automatically from the pits and ridges of the surface.
+ASK: Use Mask by Cavity so the dirt shows only in the cracks.
+SEE: Mask; Curvature map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mask%20from%20Cavity

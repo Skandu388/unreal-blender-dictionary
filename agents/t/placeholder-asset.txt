@@ -1,0 +1,5 @@
+Placeholder asset [General, core]
+PLAIN: A temporary stand-in model or texture used until the real one exists.
+ASK: Replace the placeholder crate with the final one.
+SEE: Blockout; Review
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Placeholder%20asset

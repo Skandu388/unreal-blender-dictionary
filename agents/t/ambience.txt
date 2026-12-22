@@ -1,0 +1,10 @@
+Ambience [General, core]
+PLAIN: The background sound of a place: wind, distant traffic, rustling leaves and so on.
+DO: Add a quiet looping background sound under the scene on its own volume group.
+NAMES: UE class USoundWave; UE prop USoundWave.bLooping; UE class USoundClass; UE cvar au.Debug.Sounds
+VERIFY: bLooping reads true; after 60 seconds of play the sound still appears in au.Debug.Sounds output.
+AVOID: Never use a clip with an audible seam at the loop point.
+NEEDS: Loop
+names checked in: the installed engine
+SEE: Room tone; Soundscape; Loop
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ambience

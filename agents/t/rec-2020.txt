@@ -1,0 +1,5 @@
+Rec.2020 [General, pro]
+PLAIN: A very wide colour range defined for ultra-high-definition television.
+ASK: Master the HDR version in Rec.2020.
+SEE: Gamut; HDR output; DCI-P3
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rec.2020

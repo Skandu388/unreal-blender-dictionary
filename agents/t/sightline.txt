@@ -1,0 +1,5 @@
+Sightline [General, core]
+PLAIN: The imaginary line between a viewer's eye and what they are looking at; in a level, what a player or enemy can see from one point.
+ASK: Check the sightline from the start door to the tower so the goal is visible.
+SEE: Landmark; Focal point; Leading lines
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sightline

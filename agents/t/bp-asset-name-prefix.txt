@@ -1,0 +1,5 @@
+BP_ (asset name prefix) [Unreal, core]
+PLAIN: The prefix Epic's naming page gives to a Blueprint.
+ASK: Create BP_Door for the interactive door.
+SEE: WBP_; Naming convention; Blueprint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BP_%20%28asset%20name%20prefix%29

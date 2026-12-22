@@ -1,0 +1,5 @@
+stat memory [Unreal, pro]
+PLAIN: Shows how much memory the engine's systems use.
+ASK: Run stat memory before and after loading the level.
+SEE: RAM; memreport; Memory budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20memory

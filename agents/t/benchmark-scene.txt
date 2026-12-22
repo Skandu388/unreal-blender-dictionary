@@ -1,0 +1,5 @@
+Benchmark scene [General, pro]
+PLAIN: A fixed level and camera path used only to measure speed.
+ASK: Build a benchmark scene with the busiest view and a fixed camera path.
+SEE: A/B measurement; Test bench; Automated performance test
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Benchmark%20scene

@@ -1,0 +1,5 @@
+Shader compilation hitch [Unreal, pro]
+PLAIN: A freeze when the game meets a material for the first time and has to prepare it.
+ASK: Remove the shader compilation hitch at the first explosion.
+SEE: PSO precaching; Shader cache; Hitch
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shader%20compilation%20hitch

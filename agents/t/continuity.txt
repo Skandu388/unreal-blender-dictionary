@@ -1,0 +1,5 @@
+Continuity [General, core]
+PLAIN: Keeping details such as props, costumes and positions the same from one shot to the next.
+ASK: Check continuity: his cup is in the other hand.
+SEE: 180-degree line; Match cut; Visibility Track
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Continuity

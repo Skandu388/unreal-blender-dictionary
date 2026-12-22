@@ -1,0 +1,5 @@
+Point of view shot [General, pro]
+PLAIN: A shot that shows what a character sees, as if through their eyes.
+ASK: Do a point of view shot through the visor.
+SEE: Camera angle; Shot size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Point%20of%20view%20shot

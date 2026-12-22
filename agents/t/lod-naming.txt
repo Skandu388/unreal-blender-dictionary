@@ -1,0 +1,5 @@
+LOD naming [General, pro]
+PLAIN: A convention for naming levels of detail inside an export file, such as Name_LOD0 and Name_LOD1.
+ASK: Name them Rock_LOD0 and Rock_LOD1 so Unreal builds the chain.
+SEE: LOD; FBX; Naming convention
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=LOD%20naming

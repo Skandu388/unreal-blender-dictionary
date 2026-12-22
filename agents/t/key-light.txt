@@ -1,0 +1,10 @@
+Key light [General, core]
+PLAIN: The main and strongest light on a subject, setting the main shadows and look.
+DO: Place the strongest light first and set its direction and colour before any other light.
+NAMES: UE class ASpotLight; UE class ARectLight; Blender type AreaLight
+VERIFY: Disable all other lights; the subject must still read with clear form.
+AVOID: Do not add fill and rim before the key looks right alone.
+NEEDS: Three-point lighting
+names checked in: both
+SEE: Fill light; Rim light; Three-point lighting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Key%20light

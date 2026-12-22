@@ -1,0 +1,5 @@
+Telephoto lens [General, core]
+PLAIN: A lens with a long focal length that sees a narrow angle and magnifies distant things.
+ASK: Use a telephoto lens, 135mm, for the portrait.
+SEE: Wide angle lens; Focal length; Depth of field
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Telephoto%20lens

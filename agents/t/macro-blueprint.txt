@@ -1,0 +1,5 @@
+Macro (Blueprint) [Unreal, pro]
+PLAIN: A reusable piece of graph that is expanded into the graph where it is used when the Blueprint compiles.
+ASK: Make a Macro with two exits for success and failure.
+SEE: Function (Blueprint); Blueprint Macro Library; Execution pin
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Macro%20%28Blueprint%29

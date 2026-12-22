@@ -1,0 +1,5 @@
+RHI thread [Unreal, expert]
+PLAIN: A worker that turns Unreal's drawing commands into the commands of the graphics driver (DirectX, Vulkan, Metal).
+ASK: Check whether the RHI thread is the limit in stat unit.
+SEE: Render thread; Game thread; Draw call
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=RHI%20thread

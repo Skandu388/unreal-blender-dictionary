@@ -1,0 +1,5 @@
+Offline rendering [General, core]
+PLAIN: Making each picture slowly and carefully for later viewing, with no need to run live.
+ASK: Use offline rendering for the trailer shots and accept a few minutes per frame.
+SEE: Real-time rendering; Path tracing; Cycles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Offline%20rendering

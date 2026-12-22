@@ -1,0 +1,5 @@
+Movie Render Queue [Unreal, core]
+PLAIN: Unreal's tool for rendering sequences to high-quality image files or video, far better than the editor's quick render.
+ASK: Render shot 020 with Movie Render Queue at 24 fps with 8 temporal samples.
+SEE: Movie Render Graph; Burn-in; Sequencer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Movie%20Render%20Queue

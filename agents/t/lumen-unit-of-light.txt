@@ -1,0 +1,5 @@
+Lumen (unit of light) [General, pro]
+PLAIN: A unit for the total amount of light a lamp gives out, as a person sees it.
+ASK: Use a 800 lumen bulb for the lamp.
+SEE: Candela; Lux; Intensity
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lumen%20%28unit%20of%20light%29

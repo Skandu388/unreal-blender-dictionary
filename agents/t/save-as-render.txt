@@ -1,0 +1,5 @@
+Save as Render [Blender, pro]
+PLAIN: Options that apply the view transform, exposure and gamma when you view or save an image that is not a normal render.
+ASK: Use Save as Render when converting the EXR to PNG so the colours match.
+SEE: EXR; View transform; PNG
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Save%20as%20Render

@@ -1,0 +1,10 @@
+Expand a search icon into a field [General, core]
+PLAIN: A search icon unrolls into a field while neighbouring items slide aside and a shortcut hint appears.
+DO: Animate a round icon button's width to a full search field, slide neighbours aside with a layout animation, and show a shortcut hint at the field's right end.
+NAMES: none needed
+VERIFY: Width equals icon size before and full width after; neighbours moved without overlap; the hint sits at the right end.
+AVOID: Animate the neighbours too, or they get overlapped.
+NEEDS: Easing
+no names checked
+SEE: Widget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Expand%20a%20search%20icon%20into%20a%20field

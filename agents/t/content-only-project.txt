@@ -1,0 +1,5 @@
+Content-only project [Unreal, core]
+PLAIN: A project with no C++ code of its own, made from Blueprints and assets alone.
+ASK: Create a content-only project.
+SEE: .uproject; Blueprint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Content-only%20project

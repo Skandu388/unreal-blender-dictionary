@@ -1,0 +1,10 @@
+Low poly [General, core]
+PLAIN: The simple, light version of a model that the game draws and that receives the baked textures.
+DO: Make the game mesh from few faces and bake detail onto it.
+NAMES: Blender operator bpy.ops.object.bake; Blender prop BakeSettings.use_selected_to_active
+VERIFY: Compare face counts: low-poly is far below high-poly and it carries the unwrapped UVs.
+AVOID: Do not unwrap the high-poly instead of the low-poly.
+NEEDS: High-poly
+names checked in: the manual
+SEE: High poly; Triangle budget; LOD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Low%20poly

@@ -1,0 +1,5 @@
+Envelope weights [Blender, expert]
+PLAIN: Skin weights worked out from each bone's envelope, a capsule-shaped zone of influence.
+ASK: Skip envelope weights and use automatic weights instead.
+SEE: Automatic weights; Skin weights; Armature
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Envelope%20weights

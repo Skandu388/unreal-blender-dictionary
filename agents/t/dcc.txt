@@ -1,0 +1,5 @@
+DCC [General, core]
+PLAIN: Short for digital content creation: programs such as 3ds Max, Maya or Blender in which artists make 3D assets.
+ASK: Export the model from our DCC tool, Blender, and import it into Unreal.
+SEE: Asset pipeline; Source asset; Game asset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=DCC

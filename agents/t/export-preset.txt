@@ -1,0 +1,5 @@
+Export preset [Blender, pro]
+PLAIN: A saved set of export options that can be reused so every export is done the same way.
+ASK: Save an export preset with Z up, scale 1 and leaf bones off.
+SEE: FBX; Batch export
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Export%20preset

@@ -1,0 +1,5 @@
+Frame generation [General, pro]
+PLAIN: Making extra in-between pictures with software so the displayed frame rate is higher than the rate the game really renders at.
+ASK: Offer frame generation but warn it adds latency.
+SEE: Latency; DLSS; FSR
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame%20generation

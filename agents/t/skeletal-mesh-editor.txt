@@ -1,0 +1,5 @@
+Skeletal Mesh Editor [Unreal, pro]
+PLAIN: The Unreal editor window in which you inspect and edit a skeletal mesh's bones, sockets, morph targets, skin weights and LODs.
+ASK: Open the Skeletal Mesh Editor and paint weights on the shoulder.
+SEE: Skeletal Mesh; Skeleton; Socket
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skeletal%20Mesh%20Editor

@@ -1,0 +1,5 @@
+STL [General, core]
+PLAIN: A simple mesh format of triangles only, with no colour, UVs or units; mainly used for 3D printing.
+ASK: Export the model as an STL for the printer.
+SEE: OBJ; PLY; Watertight
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=STL

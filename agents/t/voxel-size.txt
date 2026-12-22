@@ -1,0 +1,5 @@
+Voxel size [Blender, core]
+PLAIN: The size of the grid cells used by Voxel Remesh; lower values keep finer detail but make a much denser mesh.
+ASK: Use a smaller voxel size around the face to keep the lip detail.
+SEE: Voxel remesh; Detail size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Voxel%20size

@@ -1,0 +1,5 @@
+Candela [General, core]
+PLAIN: A unit for how bright a light is in one direction.
+ASK: Set the spot light to candelas so the IES profile matches.
+SEE: Lumen (unit of light); Intensity; Lumen unit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Candela

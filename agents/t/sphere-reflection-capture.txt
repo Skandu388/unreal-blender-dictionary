@@ -1,0 +1,5 @@
+Sphere reflection capture [Unreal, pro]
+PLAIN: A reflection probe that influences a round area.
+ASK: Put a sphere reflection capture in the courtyard.
+SEE: Box reflection capture; Reflection capture; Planar reflection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sphere%20reflection%20capture

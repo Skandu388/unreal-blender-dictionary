@@ -1,0 +1,5 @@
+Scene Capture [Unreal, pro]
+PLAIN: A camera that renders the scene into a texture, for mirrors, minimaps and security screens.
+ASK: Use a Scene Capture for the minimap.
+SEE: Render target; Planar reflection; Draw call
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scene%20Capture

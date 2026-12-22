@@ -1,0 +1,5 @@
+Sorting [Unreal, pro]
+PLAIN: Ordering particles back to front so see-through sprites overlap correctly.
+ASK: Turn on view-distance sorting on the smoke sprites so they overlap correctly.
+SEE: Translucency; Order-independent transparency; Separate translucency
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sorting

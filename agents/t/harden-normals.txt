@@ -1,0 +1,10 @@
+Harden normals [Blender, pro]
+PLAIN: A Bevel modifier option that keeps the original face normals so bevel strips do not smear shading over flat areas.
+DO: Enable Harden Normals on the Bevel modifier.
+NAMES: Blender modifier Bevel; Blender prop BevelModifier.harden_normals
+VERIFY: A matcap shows flat panels without shading streaks.
+AVOID: Never use it without enabling custom normals.
+NEEDS: Bevel
+names checked in: the manual
+SEE: Weighted normals; Bevel modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Harden%20normals

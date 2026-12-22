@@ -1,0 +1,5 @@
+Tangent [General, core]
+PLAIN: A direction along the surface following the UV, used with normals and anisotropy.
+ASK: Export tangents with the mesh so the normal map shades correctly.
+SEE: Bitangent; Normal; Tangent space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tangent

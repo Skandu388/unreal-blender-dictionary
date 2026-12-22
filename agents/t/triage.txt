@@ -1,0 +1,5 @@
+Triage [General, pro]
+PLAIN: Going through the bugs and deciding, for each, whether and when to fix it.
+ASK: Triage the new bugs by severity and priority.
+SEE: Bug; Severity and priority; Known issue
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Triage

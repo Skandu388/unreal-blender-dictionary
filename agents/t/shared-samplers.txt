@@ -1,0 +1,5 @@
+Shared samplers [Unreal, pro]
+PLAIN: A setting that lets many textures use the same reading rules (wrap, filter), avoiding the sampler limit.
+ASK: Set Sampler Source to Shared Wrap to avoid the sampler limit.
+SEE: Texture sampler limit; Texture sample
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shared%20samplers

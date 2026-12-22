@@ -1,0 +1,10 @@
+Armature [Blender, core]
+PLAIN: An object that holds bones, forming a skeleton that can deform meshes.
+DO: Add an armature object and create its bones in Edit mode, with one root bone.
+NAMES: Blender operator bpy.ops.object.armature_add; Blender API bpy.types.Armature; Blender prop Armature.edit_bones
+VERIFY: len(arm.data.bones) equals the intended bone count and all names are unique.
+AVOID: Do not add bones in Object mode; edit_bones exist only in Edit mode.
+NEEDS: Bone
+names checked in: both
+SEE: Bone collection; Pose mode; Armature modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Armature

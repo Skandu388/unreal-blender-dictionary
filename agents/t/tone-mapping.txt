@@ -1,0 +1,5 @@
+Tone mapping [Both, core]
+PLAIN: Squeezing bright HDR values into the screen's smaller range so highlights roll off rather than burn out.
+ASK: Use a filmic tone mapper and keep highlights from clipping.
+SEE: HDR; Exposure; Colour space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tone%20mapping

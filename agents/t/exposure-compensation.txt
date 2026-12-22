@@ -1,0 +1,10 @@
+Exposure compensation [General, pro]
+PLAIN: A shift of brightness up or down by a number of stops on top of the automatic or set exposure.
+DO: Add a bias in stops to the exposure rather than moving lights.
+NAMES: UE struct FPostProcessSettings AutoExposureBias; Blender prop ColorManagedViewSettings.exposure
+VERIFY: Read the bias back; the image brightness must shift by that many stops.
+AVOID: Do not use it to cover a wrong light value.
+NEEDS: Stop
+names checked in: both
+SEE: Auto exposure; EV100; Exposure
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Exposure%20compensation

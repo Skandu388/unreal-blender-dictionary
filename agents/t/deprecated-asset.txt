@@ -1,0 +1,5 @@
+Deprecated asset [General, pro]
+PLAIN: An asset marked as discouraged: it is still in the project for now but should not be used in new work and may be removed later.
+ASK: Move deprecated assets to an Archive folder.
+SEE: Reference Viewer; Asset audit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Deprecated%20asset

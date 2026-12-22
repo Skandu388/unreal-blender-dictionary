@@ -1,0 +1,5 @@
+Lighting channels [Unreal, pro]
+PLAIN: Three tags (channel 0, 1, 2) that decide which lights affect which objects, so you can light a character separately from the world.
+ASK: Put the hero on lighting channel 1 and a rim light on channel 1 only.
+SEE: Light linking; Rim light; Key light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lighting%20channels

@@ -1,0 +1,10 @@
+Embers [General, core]
+PLAIN: Small glowing flecks that drift up from fire.
+DO: Emit small bright Additive sprites with CurlNoiseForce, upward drift and a shrinking, dimming fade.
+NAMES: UE module CurlNoiseForce; UE module GravityForce; UE module ScaleColor
+VERIFY: In the preview embers rise on wandering paths and each one dims and shrinks to nothing before it dies.
+AVOID: Never keep size and brightness constant; embers must fade before they die.
+NEEDS: Color over life
+names checked in: the installed engine
+SEE: Hit spark; Additive; Curl noise
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Embers

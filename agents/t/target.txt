@@ -1,0 +1,5 @@
+Target [Unreal, pro]
+PLAIN: What kind of program a build makes: Editor, Game, Client or Server.
+ASK: Build the Server target for Linux.
+SEE: Build configuration; Dedicated server; Unreal Automation Tool
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Target

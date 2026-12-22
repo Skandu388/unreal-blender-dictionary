@@ -1,0 +1,5 @@
+Ceil [General, core]
+PLAIN: Rounding a number up to the next whole number.
+ASK: Ceil the number of segments so nothing is cut short.
+SEE: Floor; Frac
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ceil

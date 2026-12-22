@@ -1,0 +1,11 @@
+BC7 [General, pro]
+PLAIN: A high-quality compression format for colour with or without alpha, 8 bits per pixel, better than BC1 and BC3 but slower to encode.
+DO: Use BC7 for high-quality colour with or without alpha.
+NAMES: UE value TC_BC7
+SET: CompressionSettings = TC_BC7
+VERIFY: Read compression_settings back: TC_BC7.
+AVOID: Do not use BC7 on every texture; it costs more memory than BC1.
+NEEDS: Compression Settings
+names checked in: the installed engine
+SEE: BC1; BC3; Texture compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BC7

@@ -1,0 +1,5 @@
+Async physics [Unreal, expert]
+PLAIN: Running physics on its own fixed time rate, apart from the game's frame rate.
+ASK: Enable async physics so the simulation is the same at any frame rate.
+SEE: Time step; Physics prediction; Tick groups
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Async%20physics

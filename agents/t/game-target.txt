@@ -1,0 +1,10 @@
+Game target [Unreal, pro]
+PLAIN: The kind of build that produces the standalone game program for players, with no editor tools, using cooked assets.
+DO: Define MyProject.Target.cs with Type = TargetType.Game.
+NAMES: UE class TargetRules; UE enum TargetType
+VERIFY: Build produces the game executable.
+AVOID: Do not reference editor modules from it.
+NEEDS: Target.cs
+names checked in: the installed engine
+SEE: Editor target; Packaging; Build configuration
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Game%20target

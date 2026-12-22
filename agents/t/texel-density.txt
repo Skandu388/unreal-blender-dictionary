@@ -1,0 +1,5 @@
+Texel density [General, core]
+PLAIN: How many texture pixels cover each metre of the model's surface.
+ASK: Keep the texel density the same across all props at 10 pixels per centimetre.
+SEE: Texture budget; UV channel; UV split
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texel%20density

@@ -1,0 +1,5 @@
+Facial edge loops [General, pro]
+PLAIN: Rings of edge loops around the eyes and mouth that follow the facial muscles.
+ASK: Make circular facial edge loops around the eyes and mouth for the blend shapes.
+SEE: Edge flow; Shape key; Blend shapes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Facial%20edge%20loops

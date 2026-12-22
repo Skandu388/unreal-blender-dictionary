@@ -1,0 +1,5 @@
+Vector displacement [Blender, expert]
+PLAIN: A displacement texture that moves points in any direction, not just along the surface normal.
+ASK: Use a vector displacement map for the ear on a smooth base mesh.
+SEE: Displacement map; Alpha
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vector%20displacement

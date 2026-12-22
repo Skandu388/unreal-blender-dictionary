@@ -1,0 +1,5 @@
+Sound strip [Blender, core]
+PLAIN: A Video Sequencer strip carrying an audio file.
+ASK: Add the music as a sound strip.
+SEE: Video Sequencer; Audio scrubbing; Sound to Samples
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sound%20strip

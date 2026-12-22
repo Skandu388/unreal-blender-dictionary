@@ -1,0 +1,9 @@
+Surface [Blender, expert]
+PLAIN: A smooth sheet defined by a grid of control points.
+DO: Add a NURBS surface for smooth parametric surfaces.
+NAMES: Blender operator surface.primitive_nurbs_surface_surface_add
+VERIFY: The surface is smooth in the viewport.
+AVOID: Never export NURBS directly to game engines; convert to mesh.
+names checked in: the manual
+SEE: Curve; Mesh; Metaball
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Surface

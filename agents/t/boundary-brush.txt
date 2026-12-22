@@ -1,0 +1,5 @@
+Boundary brush [Blender, pro]
+PLAIN: A brush that deforms the open edge of a mesh (a hole or rim, also the edge next to hidden geometry), bending or expanding it into the mesh.
+ASK: Use the Boundary brush to curl the sleeve edge outward.
+SEE: Face Sets; Pose brush
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Boundary%20brush

@@ -1,0 +1,5 @@
+CCD [General, pro]
+PLAIN: A way for physics to check the whole path of a fast object between frames, so it cannot jump through a thin wall.
+ASK: Enable CCD on the thrown grenade so it cannot pass through the thin fence.
+SEE: Sub-stepping; Rigid body; Sweep
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=CCD

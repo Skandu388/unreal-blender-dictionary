@@ -1,0 +1,5 @@
+Command-line arguments [Blender, pro]
+PLAIN: Options typed after the blender program name to control it without the interface, such as -b, --python, -o and -a.
+ASK: Give me the command line to render frames 1 to 50 to the output folder.
+SEE: Background mode; Batch scripts; Python API
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Command-line%20arguments

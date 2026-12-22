@@ -1,0 +1,5 @@
+3D space [General, core]
+PLAIN: The imaginary space that holds a scene, where every point is described by three numbers: how far across, how far along and how far up.
+ASK: Put the table at the origin of the 3D space so its legs touch the floor at Z = 0.
+SEE: Axis; Origin; Transform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=3D%20space

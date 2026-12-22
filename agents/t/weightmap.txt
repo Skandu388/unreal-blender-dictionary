@@ -1,0 +1,5 @@
+Weightmap [Unreal, core]
+PLAIN: A mask picture that says how much of each ground material (grass, rock, mud) appears at each spot.
+ASK: Export the weightmaps so I can adjust the rock mask in an image editor.
+SEE: Paint layer; Layer Info; Landscape Material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weightmap

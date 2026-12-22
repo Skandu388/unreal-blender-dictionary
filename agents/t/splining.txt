@@ -1,0 +1,5 @@
+Splining [General, pro]
+PLAIN: Letting the software draw smooth curves (splines) between your key poses so the in-between frames appear.
+ASK: Spline the blocking and fix the floaty hands in the graph editor.
+SEE: Blocking; Graph editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Splining

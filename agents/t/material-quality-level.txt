@@ -1,0 +1,5 @@
+Material quality level [Unreal, pro]
+PLAIN: A quality setting (Low, Medium, High, Epic) that lets one Material use cheaper or richer versions of itself depending on the player's settings.
+ASK: Add a Quality Switch so the Low material quality level skips the parallax effect.
+SEE: Quality switch; Feature level
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20quality%20level

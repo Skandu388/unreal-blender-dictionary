@@ -1,0 +1,5 @@
+Solid mode [Blender, core]
+PLAIN: Blender's fast viewport style showing flat-lit surfaces.
+ASK: Use solid mode while sculpting.
+SEE: Viewport shading; Workbench; Matcap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Solid%20mode

@@ -1,0 +1,5 @@
+Depth of field [General, core]
+PLAIN: The range of distance that looks sharp, with the rest blurred.
+ASK: Use shallow depth of field so the background blurs.
+SEE: Aperture; Bokeh; Hyperfocal distance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Depth%20of%20field

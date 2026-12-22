@@ -1,0 +1,10 @@
+Landmarks [General, core]
+PLAIN: A recognisable feature used for navigation; in a level, a tall or unusual object visible from far away that tells players where they are.
+DO: Place one tall or unique structure visible from many points of the level and note the sightlines that reach it.
+NAMES: none needed
+VERIFY: From each listed vantage point a screenshot shows the landmark unobstructed.
+AVOID: Do not make two landmarks look alike.
+NEEDS: Sightline; Vista
+no names checked
+SEE: Anatomy; Proportions; Weenie
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Landmarks

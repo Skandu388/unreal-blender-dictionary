@@ -1,0 +1,5 @@
+Destructibles [General, pro]
+PLAIN: Parts of a game world, such as terrain, walls or crates, that the player can break or destroy.
+ASK: Make the wooden fence destructible but keep the stone walls solid.
+SEE: Interactive foliage; Physics volume; Weather
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Destructibles

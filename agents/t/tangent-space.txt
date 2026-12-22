@@ -1,0 +1,5 @@
+Tangent space [General, pro]
+PLAIN: A small coordinate system on every point of a surface (tangent, bitangent, normal) used to interpret normal maps.
+ASK: Bake the normal map in tangent space so it still works when the character bends.
+SEE: Normal; Tangent; Bitangent
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tangent%20space

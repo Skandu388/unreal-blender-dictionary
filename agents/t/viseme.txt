@@ -1,0 +1,5 @@
+Viseme [General, pro]
+PLAIN: A mouth shape shared by several speech sounds that look alike on the face.
+ASK: Create 12 visemes as blend shapes for lip sync.
+SEE: Lip sync; Facial rig; Blend shape
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Viseme

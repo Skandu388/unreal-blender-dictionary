@@ -1,0 +1,5 @@
+Networking Insights [Unreal, expert]
+PLAIN: The part of Unreal Insights that shows network traffic per object and per type.
+ASK: Use Networking Insights to find which actors send the most data.
+SEE: Unreal Insights; Timing Insights; Telemetry
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Networking%20Insights

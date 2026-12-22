@@ -1,0 +1,9 @@
+Geometry Script [Unreal, pro]
+PLAIN: A library of Blueprint and Python functions that build and edit meshes by script in Unreal.
+DO: Use the Geometry Script plugin to edit meshes from Blueprint or Python.
+NAMES: UE plugin GeometryScripting; UE class UDynamicMesh
+VERIFY: The plugin is enabled and the node appears in the Blueprint search.
+AVOID: Never run it per tick on large meshes.
+names checked in: the installed engine
+SEE: Dynamic mesh; Procedural; Modeling Mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Geometry%20Script

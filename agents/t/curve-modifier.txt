@@ -1,0 +1,5 @@
+Curve modifier [Blender, pro]
+PLAIN: A modifier that bends an object along a curve.
+ASK: Add an array and a curve modifier so the fence follows the path.
+SEE: Curve; Array modifier; Lattice modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curve%20modifier

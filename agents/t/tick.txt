@@ -1,0 +1,5 @@
+Tick [Unreal, core]
+PLAIN: One update of the game, run every frame or at set steps.
+ASK: List all actors that tick every frame and mark the ones that do not need to.
+SEE: Delta time; Simulation step; Tick group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tick

@@ -1,0 +1,5 @@
+Volumetric shadows [General, pro]
+PLAIN: Shadows inside fog or smoke that make visible light beams and dark pockets in the haze.
+ASK: Show volumetric shadows from the trees in the fog.
+SEE: Volumetric fog; Light shafts; Volume scatter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volumetric%20shadows

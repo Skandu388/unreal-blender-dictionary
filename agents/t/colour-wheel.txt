@@ -1,0 +1,5 @@
+Colour wheel [General, core]
+PLAIN: Colours arranged in a circle by hue, so you can see how they relate.
+ASK: Pick the palette from the colour wheel using one complementary pair.
+SEE: Complementary colours; Analogous colours; Triadic harmony
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Colour%20wheel

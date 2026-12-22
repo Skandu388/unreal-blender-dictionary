@@ -1,0 +1,5 @@
+Dynamic Paint modifier [Blender, expert]
+PLAIN: Lets objects leave paint, waves or displacement on a surface when they touch it.
+ASK: Use Dynamic Paint so the ball leaves a wet trail on the floor.
+SEE: Force field; Bake; Modifier stack
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dynamic%20Paint%20modifier

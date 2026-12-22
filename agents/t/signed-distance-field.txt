@@ -1,0 +1,5 @@
+Signed distance field [General, pro]
+PLAIN: A map that stores, for each point in space, how far it is from the nearest surface, with a sign that tells inside from outside.
+ASK: Generate a signed distance field of the statue so the smoke can collide with it.
+SEE: Implicit surface; Raycast; Level set
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Signed%20distance%20field

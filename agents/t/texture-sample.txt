@@ -1,0 +1,9 @@
+Texture sample [Unreal, core]
+PLAIN: The Unreal material node that reads a texture and outputs its channels.
+DO: Add a Texture Sample node, assign the texture and link the RGB or a single channel to a pin.
+NAMES: UE class UMaterialExpressionTextureSample
+VERIFY: The node preview shows the texture and the pin carries the chosen channel.
+AVOID: Do not leave Sampler Type on Color for a data map; match it to the texture (Linear Color, Normal, Masks).
+names checked in: the installed engine
+SEE: Texture coordinate; Texture sampler limit; Shared samplers
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20sample

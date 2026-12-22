@@ -1,0 +1,5 @@
+Front Faces Only [Blender, pro]
+PLAIN: A brush setting that makes the brush affect only the vertices facing the viewer, so it does not reach through to the back of thin parts.
+ASK: Enable Front Faces Only on the Grab brush so the back of the ear does not move.
+SEE: Auto-Masking; Brush
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Front%20Faces%20Only

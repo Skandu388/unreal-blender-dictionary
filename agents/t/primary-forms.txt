@@ -1,0 +1,10 @@
+Primary forms [General, core]
+PLAIN: The largest shapes of a model.
+DO: Block the largest masses first (head, torso, limbs) with Clay and Grab at a large radius.
+NAMES: Blender brush asset Clay; Blender brush asset Grab
+VERIFY: Silhouette from front and side matches the reference outline.
+AVOID: Never add secondary forms before primary forms read.
+NEEDS: Gesture; Proportions
+names checked in: the manual
+SEE: Secondary forms; Tertiary forms; Blocking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Primary%20forms

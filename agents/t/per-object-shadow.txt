@@ -1,0 +1,5 @@
+Per-object shadow [Unreal, expert]
+PLAIN: A shadow map just for one object, often a character, giving it finer detail than the world shadows.
+ASK: Give the hero a per-object shadow for finer detail.
+SEE: Cascaded shadow maps; Shadow resolution; Shadow map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Per-object%20shadow

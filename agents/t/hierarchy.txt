@@ -1,0 +1,5 @@
+Hierarchy [Both, core]
+PLAIN: A family tree of objects where children are attached to parents.
+ASK: Check the bone hierarchy: the hand should be a child of the forearm.
+SEE: Parenting; Inheritance of transforms; Parent space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hierarchy

@@ -1,0 +1,10 @@
+Checkpoint [General, core]
+PLAIN: A place in a level where the player starts again if they die, instead of from the beginning.
+DO: Save a checkpoint record (level, position, state) at defined triggers and restore it on respawn.
+NAMES: UE class USaveGame; UE function AGameModeBase::RestartPlayerAtPlayerStart
+VERIFY: Die after the trigger; the player respawns at the checkpoint with saved state.
+AVOID: Do not place checkpoints inside a fight or hazard.
+NEEDS: Save game; Respawn
+names checked in: the installed engine
+SEE: Save state; Respawn; Trigger volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Checkpoint

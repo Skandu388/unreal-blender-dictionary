@@ -1,0 +1,5 @@
+Local space [General, core]
+PLAIN: Positions measured relative to an object's own origin and facing, as if the object were the whole world.
+ASK: Move the door 100 cm along its local forward axis, not along the world X.
+SEE: World space; Object space; Parent space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Local%20space

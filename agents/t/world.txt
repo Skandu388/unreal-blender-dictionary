@@ -1,0 +1,5 @@
+World [Blender, core]
+PLAIN: The environment the scene sits in: the background and the light that comes from all around.
+ASK: Load an HDRI in the World tab for the sky lighting.
+SEE: Light object; EEVEE; Cycles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World

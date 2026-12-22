@@ -1,0 +1,5 @@
+Power of two [General, core]
+PLAIN: Texture sizes that are 2, 4, 8 ...
+ASK: Resize the texture to 2048 by 1024 so it is a power of two.
+SEE: Mipmaps; Texture streaming; Texture compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Power%20of%20two

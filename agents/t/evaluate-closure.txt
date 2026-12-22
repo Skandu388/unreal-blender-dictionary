@@ -1,0 +1,5 @@
+Evaluate Closure [Blender, expert]
+PLAIN: A node that runs a closure given to it, supplying inputs and reading its outputs.
+ASK: Use Evaluate Closure to apply the falloff closure to each point.
+SEE: Closures; Bundles; Node group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Evaluate%20Closure

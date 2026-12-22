@@ -1,0 +1,5 @@
+Half [General, pro]
+PLAIN: Using 16-bit numbers in shaders for speed, with less accuracy.
+ASK: Use half precision for the colour math in the shader.
+SEE: Float; Banding; Pixel shader
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Half

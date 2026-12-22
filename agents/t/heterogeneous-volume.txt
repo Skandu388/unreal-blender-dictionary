@@ -1,0 +1,5 @@
+Heterogeneous volume [Unreal, expert]
+PLAIN: Unreal's way to draw volumes whose density and colour vary from place to place, such as clouds and fire, with proper lighting.
+ASK: Render the explosion with heterogeneous volumes so it is lit by the sun.
+SEE: OpenVDB; Volumetric Clouds; Volume scatter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Heterogeneous%20volume

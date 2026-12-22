@@ -1,0 +1,5 @@
+Show in viewport / show in render [Blender, core]
+PLAIN: Per-modifier switches in its header that decide whether the modifier works in the viewport, in the render, and in Edit Mode.
+ASK: Set the subdivision to level 1 in the viewport and level 3 in render.
+SEE: Modifier stack; Subdivision Surface modifier; Outliner
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Show%20in%20viewport%20%2F%20show%20in%20render

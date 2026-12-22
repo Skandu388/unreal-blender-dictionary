@@ -1,0 +1,10 @@
+Object position [Unreal, pro]
+PLAIN: A node giving where the object's pivot sits in the world.
+DO: Add an Object Position node to get the pivot in world space for per-object variation.
+NAMES: UE class UMaterialExpressionObjectPositionWS
+VERIFY: Two copies of the same mesh at different places show different values.
+AVOID: Do not read it on a merged mesh; the pivot is shared.
+NEEDS: World position
+names checked in: the installed engine
+SEE: World position; Per-instance custom data; Pivot painter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Object%20position

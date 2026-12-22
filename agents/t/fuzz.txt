@@ -1,0 +1,10 @@
+Fuzz [Both, pro]
+PLAIN: A soft glow at grazing angles seen on velvet and cloth, from tiny fibres catching light.
+DO: Raise Sheen Weight on the Principled node for cloth.
+NAMES: Blender node ShaderNodeBsdfPrincipled panel Sheen
+VERIFY: Screenshot at grazing angles: the edges show a soft light halo.
+AVOID: Do not use it as a replacement for roughness.
+NEEDS: Metallic/roughness workflow
+names checked in: the manual
+SEE: Cloth shading model; Principled BSDF; Roughness
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fuzz

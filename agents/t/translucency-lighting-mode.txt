@@ -1,0 +1,5 @@
+Translucency lighting mode [Unreal, pro]
+PLAIN: A material setting that decides how a translucent surface is lit: cheap and flat, or volumetric and detailed.
+ASK: Set the smoke's translucency lighting mode to a cheap non-directional volumetric one.
+SEE: Translucency; Blend mode; Volumetric fog
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Translucency%20lighting%20mode

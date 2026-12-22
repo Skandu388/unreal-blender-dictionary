@@ -1,0 +1,5 @@
+Groom binding [Unreal, pro]
+PLAIN: The asset that attaches a groom to a particular character mesh so it follows the skull and neck.
+ASK: Create a Groom Binding for this head mesh.
+SEE: Groom; Skinning
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Groom%20binding

@@ -1,0 +1,9 @@
+Scene statistics [Blender, core]
+PLAIN: Counts of vertices, edges, faces, triangles and objects shown in the viewport or the status bar.
+DO: Enable the Statistics overlay to read counts.
+NAMES: Blender prop View3DOverlay.show_stats
+VERIFY: Viewport text shows Objects, Vertices, Edges, Faces, Triangles.
+AVOID: Never read counts in Object Mode with modifiers hidden; they use the evaluated mesh.
+names checked in: the manual
+SEE: Status bar; Overlays; Triangulate modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scene%20statistics

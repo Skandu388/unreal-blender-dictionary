@@ -1,0 +1,5 @@
+Lightmass [Unreal, pro]
+PLAIN: Unreal's older baking tool that calculates indirect light and shadows into lightmaps.
+ASK: Build the level with Lightmass and a tight importance volume.
+SEE: GPU Lightmass; Lightmap; Lightmass Importance Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lightmass

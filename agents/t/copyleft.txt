@@ -1,0 +1,10 @@
+Copyleft [General, core]
+PLAIN: Licences such as the GPL and LGPL that require a work you distribute to carry the same kind of licence in some cases.
+DO: Before adding a component, check its licence; if it is GPL or LGPL, flag it for review instead of adding it.
+NAMES: none needed
+VERIFY: The component list names each licence; no copyleft entry is without a decision note.
+AVOID: Never link GPL code into a shipped game without review.
+NEEDS: Permissive licence
+no names checked
+SEE: Permissive licence; Open-source licence; Licence tracking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Copyleft

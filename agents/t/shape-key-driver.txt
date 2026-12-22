@@ -1,0 +1,5 @@
+Shape key driver [Blender, pro]
+PLAIN: A driver that sets a shape key's value from a bone's pose, so a corrective shape appears as a joint bends.
+ASK: Drive the elbow shape key from the forearm bone rotation.
+SEE: Driver; Corrective shape; Shape key
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shape%20key%20driver

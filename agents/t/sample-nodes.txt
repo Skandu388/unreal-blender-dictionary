@@ -1,0 +1,5 @@
+Sample nodes [Blender, pro]
+PLAIN: Nodes that read data from a chosen place on a shape: a value at an index, the nearest point, or a position along a curve.
+ASK: Use Sample Nearest Surface to copy the colour from the body to the clothes.
+SEE: Attribute; Fields; Raycast
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sample%20nodes

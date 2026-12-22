@@ -1,0 +1,5 @@
+Ray traced shadows [Unreal, pro]
+PLAIN: Shadows made by shooting rays toward the light; they are exact and soft like real ones.
+ASK: Use ray traced shadows for the key light.
+SEE: Hardware ray tracing; Soft shadows; MegaLights
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ray%20traced%20shadows

@@ -1,0 +1,5 @@
+Texture atlas [General, core]
+PLAIN: One large image that holds many smaller images packed together; each object reads only its own part.
+ASK: Put all the small props into one texture atlas to cut materials.
+SEE: Sprite sheet; Draw call; Merge actors
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20atlas

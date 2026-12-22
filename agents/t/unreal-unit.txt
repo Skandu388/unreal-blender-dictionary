@@ -1,0 +1,5 @@
+Unreal unit [Unreal, core]
+PLAIN: Unreal's basic length: one unit is one centimetre.
+ASK: Make the door 210 Unreal units tall, which is 2.1 metres.
+SEE: Units; Real-world scale
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unreal%20unit

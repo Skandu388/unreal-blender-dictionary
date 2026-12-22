@@ -1,0 +1,5 @@
+Preferences [Blender, core]
+PLAIN: The window where you set interface, input, add-ons and extensions, themes, performance, file paths and more for your whole Blender, not for one file.
+ASK: Open Preferences and add my asset library folder under File Paths.
+SEE: Keymap; Extensions platform; Add-on
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Preferences

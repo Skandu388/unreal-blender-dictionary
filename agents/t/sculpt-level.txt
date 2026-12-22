@@ -1,0 +1,5 @@
+Sculpt level [Blender, pro]
+PLAIN: The Multires level you are currently sculpting on, separate from the viewport and render levels.
+ASK: Switch the sculpt level down to level 1 to fix the proportions of the whole head.
+SEE: Multiresolution; Subdivision level
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sculpt%20level

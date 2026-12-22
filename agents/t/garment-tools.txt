@@ -1,0 +1,5 @@
+Garment tools [General, pro]
+PLAIN: Programs that make clothing from flat sewing patterns and simulate how it hangs on a body; Marvelous Designer, from CLO Virtual Fashion, is the best-known.
+ASK: Make the jacket in Marvelous Designer and bring it in as a mesh.
+SEE: Cloth simulation; Retopology
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Garment%20tools

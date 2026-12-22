@@ -1,0 +1,5 @@
+CPU [General, core]
+PLAIN: The central processing unit: the main processor of a computer, which carries out a program's instructions.
+ASK: The game is CPU-bound in the crowd scene; profile the game thread.
+SEE: GPU; Core; Bottleneck
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=CPU

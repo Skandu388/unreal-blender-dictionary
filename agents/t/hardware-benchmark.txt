@@ -1,0 +1,5 @@
+Hardware benchmark [Unreal, pro]
+PLAIN: A short test the game runs to rate the machine and pick starting quality settings.
+ASK: Run a hardware benchmark at first start to pick the quality preset.
+SEE: Quality preset; Scalability settings; Dynamic resolution
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hardware%20benchmark

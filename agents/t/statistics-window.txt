@@ -1,0 +1,5 @@
+Statistics window [Unreal, pro]
+PLAIN: An editor window that lists counts, such as triangles and texture memory, for the objects in a level.
+ASK: Open the Statistics window and check the triangle count of this level.
+SEE: Audit tools; Memory budget; Draw call
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Statistics%20window

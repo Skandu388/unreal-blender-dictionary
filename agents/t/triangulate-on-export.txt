@@ -1,0 +1,5 @@
+Triangulate on export [Blender, pro]
+PLAIN: Splitting four-sided faces into triangles while exporting, so the receiving program does not guess how to do it.
+ASK: Triangulate on export to match the baker.
+SEE: FBX; Bake; Tangent space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Triangulate%20on%20export

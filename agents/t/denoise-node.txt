@@ -1,0 +1,5 @@
+Denoise node [Blender, pro]
+PLAIN: A compositor node that denoises an image using albedo and normal passes as helpers.
+ASK: Add a denoise node with the albedo and normal.
+SEE: Denoiser; Compositor; OpenImageDenoise
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Denoise%20node

@@ -1,0 +1,5 @@
+Complementary colours [General, core]
+PLAIN: Two colours on opposite sides of the colour wheel, like orange and blue.
+ASK: Use complementary colours, orange light against blue shadows.
+SEE: Colour wheel; Analogous colours
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Complementary%20colours

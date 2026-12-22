@@ -1,0 +1,5 @@
+Toon shading [General, pro]
+PLAIN: Lighting rendered in a few flat bands like a cartoon.
+ASK: Use toon shading with three light bands.
+SEE: Post process material; Shader to RGB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Toon%20shading

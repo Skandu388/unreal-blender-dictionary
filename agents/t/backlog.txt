@@ -1,0 +1,10 @@
+Backlog [General, core]
+PLAIN: An ordered list of all the work still to be done: features, bug fixes and so on.
+DO: Keep one ordered list of work items; add each new task with a title, a priority and a size, and keep the top items detailed.
+NAMES: none needed
+VERIFY: Every item has an owner-less state (open) and a position; the top 10 have written acceptance steps.
+AVOID: Never leave unordered items; unsorted lists hide what matters.
+NEEDS: Ticket
+no names checked
+SEE: Ticket; Sprint; Milestone
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Backlog

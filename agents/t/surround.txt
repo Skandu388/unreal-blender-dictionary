@@ -1,0 +1,5 @@
+Surround [General, pro]
+PLAIN: Sound played from several speakers around the listener, such as in a cinema.
+ASK: Mix the cinematic for 5.1 surround.
+SEE: Stereo; Spatialisation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Surround

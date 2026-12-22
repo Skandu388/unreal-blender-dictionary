@@ -1,0 +1,5 @@
+Rec.709 [General, pro]
+PLAIN: The standard for HD television, including its red, green and blue colours; sRGB uses the same colours.
+ASK: Deliver the video in Rec.709.
+SEE: sRGB; Rec.2020; Colour space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rec.709

@@ -1,0 +1,5 @@
+.umap [Unreal, core]
+PLAIN: The Unreal file that holds a level: where the placed objects are and how they are set up.
+ASK: Check out the .umap before editing the level.
+SEE: .uasset; One file per actor; Level Instance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=.umap

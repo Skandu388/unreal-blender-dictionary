@@ -1,0 +1,5 @@
+USD [Both, pro]
+PLAIN: Universal Scene Description: a format and toolkit from Pixar for describing whole scenes with layers so many people can work on one scene without conflict.
+ASK: Export the scene as USD so the layout can be shared with lighting.
+SEE: Alembic; glTF; Mesh Sequence Cache modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=USD

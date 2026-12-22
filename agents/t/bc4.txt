@@ -1,0 +1,10 @@
+BC4 [General, pro]
+PLAIN: A compression format for a single greyscale channel, 4 bits per pixel.
+DO: Use BC4 for a single grey channel such as height or roughness.
+NAMES: UE value TC_Alpha; UE value TC_Grayscale
+VERIFY: The texture format reads as BC4 or R8 and the image is one channel.
+AVOID: Do not use BC4 for colour.
+NEEDS: Compression Settings
+names checked in: the installed engine
+SEE: BC5; Texture compression; Non-colour data
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BC4

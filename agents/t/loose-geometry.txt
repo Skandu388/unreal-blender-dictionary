@@ -1,0 +1,9 @@
+Loose geometry [Blender, pro]
+PLAIN: Vertices that are not part of any edge, or edges that are not part of any face: leftover bits floating in a model.
+DO: Select and delete loose vertices and edges.
+NAMES: Blender operator mesh.select_loose; Blender operator mesh.delete_loose
+VERIFY: Select loose geometry returns nothing.
+AVOID: Never run it on meshes with intentional single vertices.
+names checked in: the manual
+SEE: Doubles; Non-manifold; Mesh cleaning
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Loose%20geometry

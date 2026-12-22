@@ -1,0 +1,5 @@
+Draw Face Sets [Blender, pro]
+PLAIN: A brush that paints new face sets or extends existing ones; Ctrl continues the set under the cursor and Shift relaxes the borders.
+ASK: Use the Draw Face Sets brush to mark the sleeve as its own face set.
+SEE: Face Sets; Expand
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Draw%20Face%20Sets

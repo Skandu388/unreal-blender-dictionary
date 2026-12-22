@@ -1,0 +1,5 @@
+Anamorphic [General, pro]
+PLAIN: A way of filming widescreen where the lens squeezes the picture sideways onto the sensor and it is stretched back later.
+ASK: Give it an anamorphic look with oval bokeh and streak flares.
+SEE: Aspect ratio; Bokeh; Lens distortion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Anamorphic

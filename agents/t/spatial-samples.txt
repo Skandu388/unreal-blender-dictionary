@@ -1,0 +1,5 @@
+Spatial samples [Unreal, pro]
+PLAIN: In Movie Render Queue, how many slightly shifted renders are made at the same moment and averaged for cleaner edges.
+ASK: Set spatial samples to 2.
+SEE: Temporal samples; Movie Render Queue; Anti-aliasing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spatial%20samples

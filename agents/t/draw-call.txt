@@ -1,0 +1,9 @@
+Draw call [Unreal, core]
+PLAIN: One request from the CPU to the graphics card to draw something.
+DO: Reduce draw calls with fewer materials, merged or instanced meshes; read stat RHI.
+NAMES: none needed
+VERIFY: stat SceneRendering shows Mesh draw calls; the number drops after the change.
+AVOID: Do not optimise by guess; read the stat first.
+no names checked
+SEE: Render thread; Frame time; Overdraw
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Draw%20call

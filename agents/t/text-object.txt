@@ -1,0 +1,5 @@
+Text object [Blender, core]
+PLAIN: An object that makes letters from typed text.
+ASK: Make a text object of the word HELLO and extrude it.
+SEE: Curve; Mesh; Packing external files
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Text%20object

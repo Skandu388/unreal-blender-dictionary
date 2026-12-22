@@ -1,0 +1,5 @@
+Extend default luminance range [Unreal, expert]
+PLAIN: A project setting that lets auto exposure limits be written in EV100 numbers over a much wider range, so physically correct light values do not blow out.
+ASK: Enable Extend default luminance range so the sun at 100000 lux does not clip.
+SEE: EV100; Auto exposure; Light intensity
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Extend%20default%20luminance%20range

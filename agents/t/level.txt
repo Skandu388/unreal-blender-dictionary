@@ -1,0 +1,9 @@
+Level [Unreal, core]
+PLAIN: The main level of a project.
+DO: Create a Level (ULevel in a world) via File > New Level; set it as default in Project Settings > Maps & Modes.
+NAMES: UE class ULevel; UE class UWorld; UE property UGameMapsSettings::GameDefaultMap
+VERIFY: PIE starts in the chosen level; the Levels window lists it as Persistent Level.
+AVOID: Do not put everything in one persistent level.
+names checked in: the installed engine
+SEE: World; Level streaming; World Partition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Level

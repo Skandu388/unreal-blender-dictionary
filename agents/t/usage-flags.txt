@@ -1,0 +1,5 @@
+Usage flags [Unreal, pro]
+PLAIN: Tick boxes on a Material saying which kinds of object it can be used on, such as skeletal meshes, particles, Nanite meshes or clothing.
+ASK: Tick Used with Skeletal Mesh on the character Material so it works on the character.
+SEE: Shader permutation; Material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Usage%20flags

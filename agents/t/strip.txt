@@ -1,0 +1,5 @@
+Strip [Blender, core]
+PLAIN: A block on the video editor's timeline that stands for a video, image, sound, scene or effect.
+ASK: Add the render as a movie strip on channel 1 and trim the start.
+SEE: Video Sequencer; Scene strip; Frame rate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Strip

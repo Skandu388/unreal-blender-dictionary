@@ -1,0 +1,10 @@
+Block [Unreal, core]
+PLAIN: A collision response where objects stop each other, so one cannot pass through the other.
+DO: Set the collision response to Block on both bodies for each other's channel so they stop and report hits.
+NAMES: UE enum ECR_Block; UE class UPrimitiveComponent; UE func SetCollisionResponseToChannel; UE enum ECC_WorldStatic
+VERIFY: Call GetCollisionResponseToChannel on both components and read ECR_Block; a moving body stops at the other instead of passing through.
+AVOID: Block needs both sides to agree; the weaker response of the two (Overlap, Ignore) wins.
+NEEDS: Collision response
+names checked in: the installed engine
+SEE: Overlap; Ignore; Collision response
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Block

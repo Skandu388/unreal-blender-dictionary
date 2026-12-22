@@ -1,0 +1,5 @@
+Barycentric coordinates [General, pro]
+PLAIN: Three weights that say how a point inside a triangle is a mix of its three corners.
+ASK: Use barycentric coordinates to blend the three corner colours across the face.
+SEE: Attribute interpolation; Triangle
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Barycentric%20coordinates

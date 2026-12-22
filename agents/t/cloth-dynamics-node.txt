@@ -1,0 +1,5 @@
+Cloth Dynamics node [Blender, pro]
+PLAIN: A Geometry Nodes node that simulates fabric on a mesh, setting up the stretch and bend rules, gravity, damping and collisions for you.
+ASK: Add a Cloth Dynamics node to the curtain mesh and pin the top vertices with a pin group.
+SEE: XPBD Solver; Cloth modifier; Simulation zone
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cloth%20Dynamics%20node

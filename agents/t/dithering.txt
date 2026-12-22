@@ -1,0 +1,5 @@
+Dithering [General, pro]
+PLAIN: Adding tiny noise so steps in a gradient blend into smoothness.
+ASK: Turn on dithering when converting to 8-bit.
+SEE: Banding; Bit depth; Film grain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dithering

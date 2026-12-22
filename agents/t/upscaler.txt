@@ -1,0 +1,5 @@
+Upscaler [General, core]
+PLAIN: Nvidia's neural-network upscaler that rebuilds a sharp picture from a lower-resolution render.
+ASK: Offer DLSS, FSR and TSR as upscaler choices in the settings.
+SEE: TSR; Dynamic resolution; Screen percentage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Upscaler

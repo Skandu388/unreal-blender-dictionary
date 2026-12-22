@@ -1,0 +1,5 @@
+Ground fog [Unreal, pro]
+PLAIN: Low mist hugging the floor, usually made of soft particles.
+ASK: Add ground fog around the graveyard with soft depth-faded sprites.
+SEE: Soft particles; Dust
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ground%20fog

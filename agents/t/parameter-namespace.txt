@@ -1,0 +1,5 @@
+Parameter namespace [Unreal, pro]
+PLAIN: A label in front of a Niagara value that says where it lives and who may read or write it: User, System, Emitter, Particles, Engine, Module, Local, Output or Transient.
+ASK: Store the colour as a Particles namespace attribute, not an Emitter one, so each spark can differ.
+SEE: User parameter; System parameter; Emitter parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Parameter%20namespace

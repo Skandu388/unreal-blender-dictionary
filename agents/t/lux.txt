@@ -1,0 +1,5 @@
+Lux [General, core]
+PLAIN: The unit of light landing on a surface: one lumen per square metre.
+ASK: Set the sun directional light to about 100000 lux for midday.
+SEE: Lumen (unit of light); Illuminance; Lumen unit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lux

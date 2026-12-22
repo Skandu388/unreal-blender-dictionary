@@ -1,0 +1,5 @@
+Sound Wave [Unreal, core]
+PLAIN: An imported audio file asset in Unreal.
+ASK: Import the footstep as a Sound Wave and enable looping off.
+SEE: Sound Cue; MetaSounds; Compression format
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sound%20Wave

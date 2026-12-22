@@ -1,0 +1,5 @@
+WAV [General, core]
+PLAIN: An audio file format whose most common content is uncompressed audio.
+ASK: Deliver the sound effect as 48 kHz WAV.
+SEE: OGG; Sample rate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=WAV

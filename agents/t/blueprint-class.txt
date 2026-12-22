@@ -1,0 +1,9 @@
+Blueprint class [Unreal, core]
+PLAIN: An asset that adds functionality on top of an existing gameplay class, built visually by connecting nodes instead of typing code.
+DO: Create a Blueprint class from a C++ or Blueprint parent via Content Browser > Add > Blueprint Class.
+NAMES: UE class UBlueprint; UE class UBlueprintGeneratedClass
+VERIFY: Open it; the Class Settings panel shows the Parent Class and it compiles without errors.
+AVOID: Do not pick Actor as parent when a Pawn or Character is needed.
+names checked in: the installed engine
+SEE: Event Graph; Child Blueprint; Blueprint vs C++ split
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blueprint%20class

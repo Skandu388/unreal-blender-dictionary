@@ -1,0 +1,5 @@
+Technical artist [General, core]
+PLAIN: A person who acts as a bridge between the programming team and art direction, solving technical problems so the art reaches a chosen look.
+ASK: Ask the technical artist to build an audit for texture sizes.
+SEE: Environment artist; Tools programmer; Audit tools
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Technical%20artist

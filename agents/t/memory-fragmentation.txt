@@ -1,0 +1,5 @@
+Memory fragmentation [General, expert]
+PLAIN: Free memory broken into many small gaps, so a big request fails even though the total free amount is large.
+ASK: Reduce runtime allocations to limit memory fragmentation on consoles.
+SEE: Memory leak; Pooling; RAM
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Memory%20fragmentation

@@ -1,0 +1,10 @@
+Texture parameter [Unreal, core]
+PLAIN: A parameter that lets an instance swap which image the Material uses.
+DO: Add a Texture Sample Parameter 2D node, name it and set a default texture so instances can swap it.
+NAMES: UE class UMaterialExpressionTextureSampleParameter2D
+VERIFY: A Material Instance lists the parameter and a swapped texture shows in its preview.
+AVOID: Do not change the sampler type of a parameter on an existing parent; instances break.
+NEEDS: Parameter
+names checked in: the installed engine
+SEE: Parameter; Texture sample; Texture sampler limit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20parameter

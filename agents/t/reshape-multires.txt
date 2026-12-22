@@ -1,0 +1,5 @@
+Reshape (Multires) [Blender, expert]
+PLAIN: A Multires command that copies the shape of another object with matching topology onto the Multires levels.
+ASK: Reshape the new Multires from the old posed sculpt, which has the same topology.
+SEE: Multiresolution; Shrinkwrap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reshape%20%28Multires%29

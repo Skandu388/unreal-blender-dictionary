@@ -1,0 +1,5 @@
+Blend mask [General, pro]
+PLAIN: A grey map or vertex colour that tells a material where to show one layer instead of another.
+ASK: Use a blend mask to mix mud into the grass.
+SEE: Vertex colour; Channel packing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blend%20mask

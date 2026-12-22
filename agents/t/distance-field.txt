@@ -1,0 +1,10 @@
+Distance field [Unreal, pro]
+PLAIN: A coarse 3D grid stored with each static mesh that records how far every point is from its surface, used for soft shadows and other effects.
+DO: Enable mesh distance field generation in project settings.
+NAMES: UE prop bGenerateMeshDistanceFields; UE cvar r.GenerateMeshDistanceFields
+VERIFY: The Mesh Distance Fields view mode must show fields on meshes.
+AVOID: Do not enable it on a project that never needs it.
+NEEDS: Software ray tracing
+names checked in: the installed engine
+SEE: Software ray tracing; Distance field shadows; Distance field ambient occlusion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distance%20field

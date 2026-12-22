@@ -1,0 +1,9 @@
+Recompute Normals [Unreal, pro]
+PLAIN: The legacy FBX importer's option for whether normals come from the file or are recomputed.
+DO: Enable Recompute Normals in the Static Mesh Build Settings.
+NAMES: UE prop bRecomputeNormals; UE struct FMeshBuildSettings
+VERIFY: The Details panel shows the flag checked; shading is even.
+AVOID: Never recompute when custom normals are authored.
+names checked in: the installed engine
+SEE: Normal map; Custom normals; Import tangents
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Recompute%20Normals

@@ -1,0 +1,10 @@
+UV unwrap [Blender, core]
+PLAIN: Cutting a 3D model along chosen edges and flattening it into 2D so it can be painted, like pressing a peeled orange flat.
+DO: Mark seams on low-curvature edges and unwrap the low-poly mesh into non-overlapping UV islands.
+NAMES: Blender operator bpy.ops.mesh.mark_seam; Blender operator bpy.ops.uv.unwrap; Blender operator bpy.ops.uv.smart_project
+VERIFY: UV editor shows islands without overlap and a checker texture shows even squares.
+AVOID: Never unwrap before the topology is final.
+NEEDS: UV packing
+names checked in: the manual
+SEE: Seam; UV Editor; Texture paint mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UV%20unwrap

@@ -1,0 +1,5 @@
+Particles vs grids [General, expert]
+PLAIN: Two ways to simulate fluid: follow moving particles, or watch fixed cells while the fluid flows through them.
+ASK: Use a particle based liquid for the splash and a grid for the smoke.
+SEE: FLIP; Grid3D collection; SPH
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particles%20vs%20grids

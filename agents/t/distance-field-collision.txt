@@ -1,0 +1,5 @@
+Distance field collision [Unreal, pro]
+PLAIN: Particles collide with a coarse, level-wide volume of distances to the nearest surface, instead of the camera's picture.
+ASK: Use distance field collision so the rain still hits the roof when the camera looks away.
+SEE: Signed distance field; Depth buffer collision; Mesh distance fields
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distance%20field%20collision

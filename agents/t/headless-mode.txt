@@ -1,0 +1,5 @@
+Headless mode [General, pro]
+PLAIN: Running a program with no window, driven only by commands, so it can work on a server or in a build script.
+ASK: Run the export in headless mode on the build machine.
+SEE: Background mode; Command line rendering; Commandlet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Headless%20mode

@@ -1,0 +1,5 @@
+Track [Unreal, core]
+PLAIN: One row on the Sequencer timeline that controls one kind of thing, such as an object's movement or a sound.
+ASK: Add a Transform Track for the door and key its rotation.
+SEE: Sequencer; Keyframe; Section
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Track

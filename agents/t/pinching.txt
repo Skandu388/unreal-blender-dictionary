@@ -1,0 +1,10 @@
+Pinching [General, core]
+PLAIN: The pinched, squeezed look at a joint when a limb twists a lot, like a sweet in its paper.
+DO: Add a supporting loop or remove the pole where subdivision pinches.
+NAMES: Blender modifier Subdivision Surface; Blender operator mesh.dissolve_verts
+VERIFY: A smooth matcap render shows no point where lines converge.
+AVOID: Never place poles at the centre of a curved surface.
+NEEDS: Subdivision surface
+names checked in: the manual
+SEE: Pole; Subdivision surface; Twist bone
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pinching

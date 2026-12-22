@@ -1,0 +1,5 @@
+Foley [General, core]
+PLAIN: Everyday sounds, such as footsteps, clothing swishes and breaking glass, performed and recorded to be added to a film or game after filming.
+ASK: Record foley for the cloth rustle when he turns around.
+SEE: Ambience; One-shot; Sound design
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Foley

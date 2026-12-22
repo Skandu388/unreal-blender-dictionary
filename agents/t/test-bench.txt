@@ -1,0 +1,5 @@
+Test bench [General, pro]
+PLAIN: A controlled, fixed setup that tests are run in.
+ASK: Set up a test bench with one low, one mid, one high machine.
+SEE: Target hardware; Benchmark scene; Min spec
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Test%20bench

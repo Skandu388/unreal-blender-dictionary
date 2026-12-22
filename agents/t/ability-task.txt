@@ -1,0 +1,10 @@
+Ability Task [Unreal, pro]
+PLAIN: A small asynchronous step inside a Gameplay Ability, such as wait for a button release or play a montage.
+DO: Subclass UAbilityTask or use built-ins such as WaitDelay and call EndTask.
+NAMES: UE class UAbilityTask; UE class UAbilityTask_WaitDelay; UE function UAbilityTask::EndTask
+VERIFY: The task's output pin fires; the ability ends without leaking tasks.
+AVOID: Do not leave tasks running after EndAbility.
+NEEDS: Gameplay Ability
+names checked in: the installed engine
+SEE: Gameplay Ability; Ability System Component; Latent node
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ability%20Task

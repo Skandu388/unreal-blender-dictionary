@@ -1,0 +1,5 @@
+User interface material [Unreal, pro]
+PLAIN: A Material made for menus and on-screen displays, used inside UMG images.
+ASK: Build a User interface material for the health bar with a glowing edge.
+SEE: Material domain; Unlit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=User%20interface%20material

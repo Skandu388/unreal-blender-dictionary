@@ -1,0 +1,10 @@
+Pinning [Blender, pro]
+PLAIN: Locking chosen UV points in place so a later unwrap does not move them.
+DO: Pin chosen UV points before re-unwrapping.
+NAMES: Blender operator bpy.ops.uv.pin; Blender operator bpy.ops.uv.unwrap
+VERIFY: Pinned points stay put after the unwrap while the rest of the island moves.
+AVOID: Do not forget to unpin before the final unwrap.
+NEEDS: UV map
+names checked in: the manual
+SEE: Live Unwrap; Unwrap; Island
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pinning

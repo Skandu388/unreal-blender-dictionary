@@ -1,0 +1,5 @@
+Beam [General, pro]
+PLAIN: A straight or curved line of energy between two points, such as a laser or lightning.
+ASK: Make a beam from the staff tip to the target with a gentle flicker.
+SEE: Ribbon renderer; Trail
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Beam

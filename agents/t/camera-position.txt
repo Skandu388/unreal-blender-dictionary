@@ -1,0 +1,10 @@
+Camera position [Unreal, pro]
+PLAIN: A node giving where the camera is in the world.
+DO: Add a Camera Position node when distance to the camera drives the effect.
+NAMES: UE class UMaterialExpressionCameraPositionWS
+VERIFY: Moving the camera away changes the effect; a Distance node from the world position shows the gradient.
+AVOID: Do not read it in a preview that has no camera; use the level viewport.
+NEEDS: World position
+names checked in: the installed engine
+SEE: World position; Distance node
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20position

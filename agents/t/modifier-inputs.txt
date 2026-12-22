@@ -1,0 +1,10 @@
+Modifier inputs [Blender, core]
+PLAIN: The controls in the modifier panel that come from the group inputs of a geometry node tree.
+DO: Set the values of the modifier inputs by their identifiers on the Geometry Nodes modifier.
+NAMES: Blender prop NodesModifier.node_group; Blender prop NodeTreeInterfaceSocket.identifier
+VERIFY: mod['Socket_2'] reads back the value that was set.
+AVOID: Do not guess the socket identifier; read it from the tree interface.
+NEEDS: Geometry Nodes (modifier)
+names checked in: both
+SEE: Group input / Group output; Geometry Nodes; Node gizmos
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Modifier%20inputs

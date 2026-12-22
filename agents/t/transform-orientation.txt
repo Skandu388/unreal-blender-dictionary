@@ -1,0 +1,5 @@
+Transform orientation [Blender, core]
+PLAIN: Which set of axes move, rotate and scale follow: Global, Local, Normal, Gimbal, View, Cursor or Parent.
+ASK: Set the transform orientation to Normal and push the face straight out.
+SEE: Pivot point; Snapping; Gizmo
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Transform%20orientation

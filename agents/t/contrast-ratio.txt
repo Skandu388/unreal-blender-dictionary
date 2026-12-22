@@ -1,0 +1,10 @@
+Contrast ratio [General, pro]
+PLAIN: How many times stronger the main (key) light is than the fill light, which sets how deep the shadows look.
+DO: Set the key to fill ratio by intensity and check it in a screenshot.
+NAMES: UE prop Intensity; Blender prop AreaLight.energy
+VERIFY: Measured luminance of key side against fill side must match the ratio chosen.
+AVOID: Do not equalise key and fill when drama is wanted.
+NEEDS: Fill light
+names checked in: both
+SEE: Key light; Fill light; High key
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Contrast%20ratio

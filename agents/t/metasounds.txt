@@ -1,0 +1,5 @@
+MetaSounds [Unreal, core]
+PLAIN: Unreal's audio-graph system: you build a sound source from nodes that generate and process audio and respond to game events.
+ASK: Build an engine MetaSound driven by the RPM parameter.
+SEE: MetaSound Source; MetaSound Patch; Audio modulation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=MetaSounds

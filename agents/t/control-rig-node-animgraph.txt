@@ -1,0 +1,5 @@
+Control Rig node (AnimGraph) [Unreal, pro]
+PLAIN: Running a Control Rig inside an Animation Blueprint so the rig adjusts the pose during the game.
+ASK: Add a Control Rig node to the AnimGraph that places the feet on the ground.
+SEE: Control Rig; AnimGraph; Full Body IK
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Control%20Rig%20node%20%28AnimGraph%29

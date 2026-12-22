@@ -1,0 +1,5 @@
+Blueprint Macro Library [Unreal, expert]
+PLAIN: A Blueprint asset that holds macros so they can be used by Blueprint classes and Level Blueprints across the project.
+ASK: Store the flow macros in a Blueprint Macro Library.
+SEE: Macro (Blueprint); Blueprint Function Library
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blueprint%20Macro%20Library

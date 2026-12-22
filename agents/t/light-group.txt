@@ -1,0 +1,5 @@
+Light group [Blender, pro]
+PLAIN: A Cycles feature that renders chosen lights into their own image passes.
+ASK: Add the key and fill into separate light groups.
+SEE: Light pass; Relighting; Light linking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20group

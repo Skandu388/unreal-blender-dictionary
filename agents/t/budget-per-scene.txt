@@ -1,0 +1,5 @@
+Budget per scene [General, pro]
+PLAIN: A limit on how much one area may cost the machine, for example how many triangles it may draw in a frame.
+ASK: Set a triangle budget for the market scene and tell me when it is over.
+SEE: Asset list; Distance culling; Triangle count
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Budget%20per%20scene

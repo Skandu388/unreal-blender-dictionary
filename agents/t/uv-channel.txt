@@ -1,0 +1,10 @@
+UV channel [Both, core]
+PLAIN: A flat 2D copy of a 3D model's surface that says which spot of a picture lands on which spot of the model.
+DO: Create or select a UV map and unwrap into the 0-1 square.
+NAMES: Blender operator bpy.ops.uv.unwrap; Blender node ShaderNodeUVMap; Blender prop Mesh.uv_layers
+VERIFY: mesh.uv_layers lists the layer name; the UV Editor shows islands inside 0-1.
+AVOID: Do not leave UVs unchecked before baking.
+NEEDS: Island
+names checked in: the manual
+SEE: Lightmap UVs; UV seam; Unwrap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UV%20channel

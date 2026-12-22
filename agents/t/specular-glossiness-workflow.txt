@@ -1,0 +1,10 @@
+Specular/glossiness workflow [General, pro]
+PLAIN: A way to describe a material by diffuse colour, a specular (reflection) colour map and a gloss map.
+DO: Convert specular/glossiness maps to Base Color, Metallic and Roughness before use.
+NAMES: Blender node ShaderNodeBsdfPrincipled; UE material property Roughness
+VERIFY: The material has Base Color, Metallic and Roughness textures and no specular map left.
+AVOID: Do not mix both workflows in one material.
+NEEDS: Metallic/roughness workflow; Glossiness
+names checked in: the manual
+SEE: Metallic/roughness workflow; Glossiness; Specular
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Specular%2Fglossiness%20workflow

@@ -1,0 +1,5 @@
+Auto-retopology [General, pro]
+PLAIN: Software that builds a new, cleaner mesh from a dense one automatically.
+ASK: Use auto-retopology for the rock, but retopologise the face by hand.
+SEE: ZRemesher; Quad Remesher; Instant Meshes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Auto-retopology

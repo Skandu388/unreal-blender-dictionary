@@ -1,0 +1,5 @@
+Scalability groups [Unreal, pro]
+PLAIN: The categories inside scalability.
+ASK: Lower the shadow scalability group but keep textures at high.
+SEE: Scalability settings; sg. console variables; Quality preset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scalability%20groups

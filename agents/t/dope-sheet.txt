@@ -1,0 +1,10 @@
+Dope Sheet [Blender, core]
+PLAIN: A Blender editor mode that shows the keyframes of a single action, the container that holds one animation, and lets you change or clear an object's active action.
+DO: Edit keyframe timing in the Dope Sheet by selecting and moving keys on the frame grid.
+NAMES: Blender operator bpy.ops.action.select_all
+VERIFY: fcurve.keyframe_points[i].co[0] shows the new frame.
+AVOID: Do not scale keys in the Dope Sheet when easing is meant; use the Graph Editor.
+NEEDS: Keyframe
+names checked in: both
+SEE: Graph Editor; Keyframe; Action
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dope%20Sheet

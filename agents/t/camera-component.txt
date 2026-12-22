@@ -1,0 +1,10 @@
+Camera Component [Unreal, core]
+PLAIN: A Component that acts as the eye through which the player sees the world, with field of view and aspect ratio.
+DO: Attach a UCameraComponent under a SpringArm or the root and enable Use Pawn Control Rotation as needed.
+NAMES: UE class UCameraComponent; UE property UCameraComponent::FieldOfView; UE property UCameraComponent::bUsePawnControlRotation
+VERIFY: PIE view comes from the camera; Get Active Camera Component matches it.
+AVOID: Do not stack two active cameras without a view target blend.
+NEEDS: Spring Arm
+names checked in: the installed engine
+SEE: Spring Arm; Camera Manager; Camera shake
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20Component

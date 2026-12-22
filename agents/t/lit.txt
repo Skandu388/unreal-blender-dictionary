@@ -1,0 +1,5 @@
+Lit [Unreal, core]
+PLAIN: The normal view mode showing the full lighting and materials.
+ASK: Switch back to Lit.
+SEE: Unlit; View mode; Detail lighting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lit

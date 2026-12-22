@@ -1,0 +1,5 @@
+Frame [General, core]
+PLAIN: One single still picture in a moving sequence.
+ASK: Render only frame 120 of the sequence to check the lighting.
+SEE: Frame rate; Tick; Frame time
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame

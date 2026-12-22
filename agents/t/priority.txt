@@ -1,0 +1,5 @@
+Priority [Unreal, pro]
+PLAIN: A number deciding which Post Process Volume wins when several overlap.
+ASK: Give the cave volume a higher priority than the global one.
+SEE: Post Process Volume; Unbound; Blend weight
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Priority

@@ -1,0 +1,5 @@
+Thermal throttling [General, pro]
+PLAIN: A chip lowers its own speed to stay cool, so the game gets slower.
+ASK: Run a 30-minute test to see if thermal throttling drops the frame rate on the phone.
+SEE: Target hardware; Frame rate; Platform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Thermal%20throttling

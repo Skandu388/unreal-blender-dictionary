@@ -1,0 +1,10 @@
+Scale Color [Unreal, core]
+PLAIN: A module that changes a particle's colour and see-through amount over its life.
+DO: Add Scale Color to Particle Update; set RGB and alpha multipliers, with curves over normalized age.
+NAMES: UE module ScaleColor
+VERIFY: In the preview the particle colour changes through the life as the curve shows.
+AVOID: Never expect it to set an absolute colour; it multiplies the current one.
+NEEDS: Color over life
+names checked in: the installed engine
+SEE: Niagara; Ribbon renderer; Particle Update
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scale%20Color

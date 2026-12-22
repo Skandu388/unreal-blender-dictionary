@@ -1,0 +1,5 @@
+Moving hold [General, pro]
+PLAIN: Keeping a pose almost still with a small amount of motion around it, so the character does not look frozen.
+ASK: Use a moving hold on the pose so he is not frozen.
+SEE: Secondary action; Timing; Keyframe
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Moving%20hold

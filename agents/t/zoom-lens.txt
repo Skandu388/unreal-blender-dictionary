@@ -1,0 +1,5 @@
+Zoom lens [General, pro]
+PLAIN: A lens whose focal length, and so angle of view, can be changed.
+ASK: Do a slow zoom lens move in on her face.
+SEE: Prime lens; Zoom vs dolly; Focal length
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Zoom%20lens

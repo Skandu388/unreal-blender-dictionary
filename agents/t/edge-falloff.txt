@@ -1,0 +1,10 @@
+Edge falloff [General, core]
+PLAIN: A fade that is strongest or weakest at the outline of a shape, used for glow, rim light and soft ghostly edges.
+DO: Drive opacity or emission with a Fresnel so it is strongest or weakest at the silhouette.
+NAMES: UE class UMaterialExpressionFresnel; Blender node Layer Weight; Blender node Fresnel
+VERIFY: Capture the object: the value changes toward the outline and is flat at the face centre.
+AVOID: Compare surface and view direction; do not paint the outline by hand.
+NEEDS: Fresnel
+names checked in: both
+SEE: Fresnel; Rim light; Curvature mask
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edge%20falloff

@@ -1,0 +1,5 @@
+Multi-user editing [Unreal, pro]
+PLAIN: Several people editing the same Unreal level at the same time over a network.
+ASK: Start a multi-user editing session for the team.
+SEE: Virtual scouting; ICVFX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Multi-user%20editing

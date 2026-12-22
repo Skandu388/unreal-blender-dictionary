@@ -1,0 +1,10 @@
+Ambient occlusion map [General, core]
+PLAIN: A baked map showing which parts of the surface are sheltered from ambient light; sheltered areas are darker.
+DO: Bake an ambient occlusion map from the high-poly onto the low-poly UVs.
+NAMES: Blender operator bpy.ops.object.bake; Blender prop BakeSettings.use_selected_to_active; Blender prop BakeSettings.max_ray_distance
+VERIFY: Saved image is grayscale: white in open areas, darker in creases; no black seams at UV island borders.
+AVOID: Never bake with overlapping UV islands.
+NEEDS: High to low; Unwrap
+names checked in: the manual
+SEE: Bake; Curvature map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ambient%20occlusion%20map

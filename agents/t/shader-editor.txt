@@ -1,0 +1,5 @@
+Shader Editor [Blender, core]
+PLAIN: The node editor where you build materials by connecting nodes.
+ASK: Open the Shader Editor and connect a roughness texture to the Principled BSDF.
+SEE: Material; Principled BSDF; Node
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shader%20Editor

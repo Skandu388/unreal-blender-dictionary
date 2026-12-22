@@ -1,0 +1,5 @@
+Orthographic view [Blender, core]
+PLAIN: A view without perspective, in which parallel lines stay parallel and sizes can be compared exactly.
+ASK: Match the proportions to the reference in orthographic view.
+SEE: Quad view; Camera view; Reference image
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Orthographic%20view

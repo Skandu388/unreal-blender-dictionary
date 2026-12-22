@@ -1,0 +1,5 @@
+Corrective shape [General, pro]
+PLAIN: A small sculpted fix stored as a shape that is added in when a joint reaches a pose, to repair places where the skin looks bad, such as a bent elbow.
+ASK: Sculpt a corrective shape for the elbow at 120 degrees and drive it by the bend.
+SEE: Driver; Shape key; Pose Driver
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Corrective%20shape

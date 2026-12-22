@@ -1,0 +1,10 @@
+Lock [General, core]
+PLAIN: Marking a file as being edited so nobody else can change it at the same time.
+DO: Take the file lock before editing a binary asset and release it by submitting or reverting.
+NAMES: git lfs lock; p4 edit
+VERIFY: git lfs locks (or p4 opened) lists the file under your name.
+AVOID: Never edit a binary file that another person has locked.
+NEEDS: Git LFS
+names checked in: the manual
+SEE: Conflict; Git LFS; Perforce
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lock

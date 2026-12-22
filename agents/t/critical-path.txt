@@ -1,0 +1,10 @@
+Critical path [General, core]
+PLAIN: The main route a player is meant to take to finish the level.
+DO: Mark the shortest route from start to goal and keep every required step on it.
+NAMES: none needed
+VERIFY: A path-finding or walkthrough from spawn to goal succeeds without optional areas.
+AVOID: Do not gate the critical path behind optional content.
+NEEDS: Flow; Spawn point
+no names checked
+SEE: Gating; Backtracking; Landmark
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Critical%20path

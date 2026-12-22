@@ -1,0 +1,5 @@
+Cross product [General, core]
+PLAIN: A way to take two directions and get a third that stands at right angles to both.
+ASK: Use the cross product of normal and tangent to get a bitangent.
+SEE: Dot product; Normal; Handedness
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cross%20product

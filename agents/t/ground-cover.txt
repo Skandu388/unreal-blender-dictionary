@@ -1,0 +1,10 @@
+Ground cover [Unreal, core]
+PLAIN: Small plants, leaves and pebbles spread over the ground.
+DO: Add a Landscape Grass Type asset, list grass varieties in it, and connect a Landscape Grass node to the landscape material.
+NAMES: UE class ULandscapeGrassType; UE node Landscape Grass (UMaterialExpressionLandscapeGrassOutput); UE cvar grass.Enable; UE cvar grass.densityScale
+VERIFY: Grass appears on the painted layer in the viewport; console grass.Enable 0 removes it.
+AVOID: Do not paint grass by hand where a layer-driven grass type fits.
+NEEDS: Landscape; Paint layer
+names checked in: the installed engine
+SEE: Landscape Grass; Foliage mode; Set dressing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ground%20cover

@@ -1,0 +1,5 @@
+Virtual texture streaming [Unreal, pro]
+PLAIN: A way to stream very large textures in small tiles, so only the parts that are visible are loaded.
+ASK: Turn on Virtual Texture Streaming for the 16k hero texture.
+SEE: Runtime virtual texturing; UDIM; Texture streaming
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Virtual%20texture%20streaming

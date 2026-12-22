@@ -1,0 +1,5 @@
+Audio Insights [Unreal, pro]
+PLAIN: The Unreal Insights window for audio: which sounds play and what they cost.
+ASK: Enable the audio trace channels and open Audio Insights to see which voices play during the fight.
+SEE: Max Channels; Submix; Unreal Insights
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Audio%20Insights

@@ -1,0 +1,11 @@
+High to low bake [General, core]
+PLAIN: Capturing the fine detail of a very detailed model (high-poly) into textures, such as a normal map, used on a simple model (low-poly).
+DO: Bake the high-poly detail to the low-poly with Selected to Active.
+NAMES: Blender operator bpy.ops.object.bake; Blender prop BakeSettings.use_selected_to_active; Blender prop BakeSettings.use_cage; Blender prop BakeSettings.cage_extrusion; Blender prop BakeSettings.max_ray_distance
+SET: use_selected_to_active = True; low-poly = active object
+VERIFY: Read the active object name; the baked normal map shows the detail without waviness or holes.
+AVOID: Do not leave the high-poly as the active object.
+NEEDS: Bake cage; High-poly; Low-poly
+names checked in: the manual
+SEE: Ray distance; Normal map; Bake cage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=High%20to%20low%20bake

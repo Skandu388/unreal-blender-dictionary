@@ -1,0 +1,5 @@
+Strands [Unreal, pro]
+PLAIN: Individual curves that make up a groomed hair or fur.
+ASK: Use hair strands for the close-up and cards for the crowd.
+SEE: Grooming; Hair cards; Groom
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Strands

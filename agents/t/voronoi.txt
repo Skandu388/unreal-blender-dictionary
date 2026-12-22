@@ -1,0 +1,5 @@
+Voronoi [Blender, core]
+PLAIN: A pattern of cells like cracked mud, scales or bubbles, made by measuring distance to the nearest of many random points.
+ASK: Use a Voronoi texture to make the cracked mud.
+SEE: Noise; Signed distance field; Texture bake
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Voronoi

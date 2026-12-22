@@ -1,0 +1,5 @@
+Shot size [General, core]
+PLAIN: How much of the subject and the space around it is visible in the frame, from a far view to a close-up.
+ASK: List the shot size for each shot.
+SEE: Establishing shot; Close-up; Wide shot
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shot%20size

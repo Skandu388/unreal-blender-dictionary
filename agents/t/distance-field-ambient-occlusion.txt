@@ -1,0 +1,5 @@
+Distance field ambient occlusion [Unreal, expert]
+PLAIN: Soft darkening in crevices calculated from distance fields, covering large areas cheaply.
+ASK: Disable distance field ambient occlusion because Lumen does it already.
+SEE: Ambient occlusion; Distance field shadows; Distance field
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distance%20field%20ambient%20occlusion

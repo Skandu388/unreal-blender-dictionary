@@ -1,0 +1,5 @@
+HSV [General, core]
+PLAIN: Describing a colour by hue, saturation and value instead of red, green and blue amounts.
+ASK: Pick the colour in HSV so I can lower only the value.
+SEE: RGB; Hue; Saturation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HSV

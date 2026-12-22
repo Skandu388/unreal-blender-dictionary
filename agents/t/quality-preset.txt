@@ -1,0 +1,10 @@
+Quality preset [Unreal, core]
+PLAIN: A named bundle of graphics settings the player chooses from.
+DO: Define each preset (Low to Epic) as a set of scalability levels, expose it in a menu and store the choice.
+NAMES: UE class UGameUserSettings; UE function UGameUserSettings::SetOverallScalabilityLevel; UE console command sg.ResolutionQuality
+VERIFY: Switch presets: the sg. variables change and stat unit shows different times.
+AVOID: Never rebuild presets from scratch; edit scalability.
+NEEDS: Scalability settings
+names checked in: the installed engine
+SEE: Scalability settings; Recommended spec; Hardware benchmark
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quality%20preset

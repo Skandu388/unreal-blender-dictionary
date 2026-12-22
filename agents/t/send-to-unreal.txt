@@ -1,0 +1,5 @@
+Send to Unreal [Both, pro]
+PLAIN: An Epic add-on for Blender that sends assets from Blender to Unreal Engine in one click.
+ASK: Use Send to Unreal to push the mesh.
+SEE: Round trip; Export preset; Automation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Send%20to%20Unreal

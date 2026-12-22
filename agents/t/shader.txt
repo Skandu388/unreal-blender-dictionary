@@ -1,0 +1,5 @@
+Shader [General, core]
+PLAIN: A programmable step in drawing that runs on the GPU and works out things like where vertices go and what colour each pixel gets.
+ASK: Write a shader that shows a rim light on the edge of the character.
+SEE: GPU; Buffer; Vertex shader
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shader

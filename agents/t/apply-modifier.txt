@@ -1,0 +1,10 @@
+Apply modifier [Blender, core]
+PLAIN: An export option that bakes the effect of modifiers such as Mirror and Bevel into the exported mesh.
+DO: Apply the modifier by name on the active object when its result must become permanent.
+NAMES: Blender operator bpy.ops.object.modifier_apply; Blender API Object.modifiers
+VERIFY: obj.modifiers.get('<name>') returns None and len(obj.data.vertices) changed.
+AVOID: Do not apply a modifier that is not first in the stack without checking the ones above.
+NEEDS: Modifier stack
+names checked in: both
+SEE: Modifier stack; Non-destructive workflow; FBX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Apply%20modifier

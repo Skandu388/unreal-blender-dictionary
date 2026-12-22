@@ -1,0 +1,5 @@
+Stationary light [Unreal, pro]
+PLAIN: A light whose position is fixed but whose brightness and colour may change; part of its work is baked.
+ASK: Use a stationary light for the lamp so its colour can change without a full bake.
+SEE: Static light; Movable light; Overlapping light complexity
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stationary%20light

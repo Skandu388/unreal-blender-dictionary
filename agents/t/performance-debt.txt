@@ -1,0 +1,5 @@
+Performance debt [General, pro]
+PLAIN: Slow things knowingly left in to save time now, which will cost effort to fix later.
+ASK: List the performance debt before the beta.
+SEE: Optimisation pass; Regression; Performance budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Performance%20debt

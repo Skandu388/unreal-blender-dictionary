@@ -1,0 +1,5 @@
+DCI-P3 [Blender, pro]
+PLAIN: A display choice with a wider colour range than sRGB, used by Apple and other modern screens.
+ASK: Set the display to Display P3 and the working space to ACEScg.
+SEE: Gamut; sRGB; Rec.2020
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=DCI-P3

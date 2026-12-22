@@ -1,0 +1,5 @@
+Naming and budget sheet [General, pro]
+PLAIN: A shared document that sets the prefixes, folder rules and limits (such as texture size) for each kind of asset.
+ASK: Check this asset against the naming and budget sheet.
+SEE: Naming convention; Triangle budget; Texture budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Naming%20and%20budget%20sheet

@@ -1,0 +1,5 @@
+Picker [General, pro]
+PLAIN: A simple picture or layout of a character with buttons that select the matching rig controls.
+ASK: Make a picker with clickable buttons for each hand and foot control.
+SEE: Rig UI; Control bone; Facial rig
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Picker

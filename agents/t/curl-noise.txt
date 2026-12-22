@@ -1,0 +1,5 @@
+Curl noise [General, pro]
+PLAIN: A swirling random push that moves particles in smooth curling paths without piling up or thinning out.
+ASK: Add curl noise force with low frequency so the smoke swirls gently as it rises.
+SEE: Turbulence; Vector field; Vorticity
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curl%20noise

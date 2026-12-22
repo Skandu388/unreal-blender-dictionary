@@ -1,0 +1,5 @@
+Niagara Data Channel [Unreal, expert]
+PLAIN: A shared message board that Niagara systems write to and read from, so effects can react to each other and to gameplay.
+ASK: Use a Niagara Data Channel so all bullet impacts spawn through one system.
+SEE: Events; Pooling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Niagara%20Data%20Channel

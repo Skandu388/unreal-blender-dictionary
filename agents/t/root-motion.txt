@@ -1,0 +1,10 @@
+Root motion [Unreal, core]
+PLAIN: Movement of the character through the world stored in the animation itself on the root bone, instead of made by game code.
+DO: Enable Root Motion on the clip and set the Anim Instance Root Motion Mode so the character moves with the root bone.
+NAMES: UE prop bEnableRootMotion; UE prop bForceRootLock; UE enum ERootMotionMode; UE prop RootMotionRootLock; UE function SetRootMotionMode
+VERIFY: Play it; the actor's world location changes by the root bone's travel. IsPlayingRootMotion reads true.
+AVOID: Do not use root motion and movement-component speed to move the same actor.
+NEEDS: In-place animation
+names checked in: the installed engine
+SEE: In-place animation; Root bone; Motion Warping
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Root%20motion

@@ -1,0 +1,5 @@
+Blueprint cost [Unreal, pro]
+PLAIN: Blueprints run through a virtual machine and are generally slower than the same logic in C++.
+ASK: Profile the Blueprint cost of the inventory loop.
+SEE: Moving to C++; Tick; Game thread
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blueprint%20cost

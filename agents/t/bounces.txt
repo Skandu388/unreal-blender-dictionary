@@ -1,0 +1,5 @@
+Bounces [General, core]
+PLAIN: The number of times a ray of light may reflect off surfaces before it stops.
+ASK: Increase the max bounces to 8 for the interior.
+SEE: Light paths; Global illumination; Path tracing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bounces

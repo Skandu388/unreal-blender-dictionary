@@ -1,0 +1,10 @@
+Field Notify [Unreal, pro]
+PLAIN: A way for a property to announce when it changes, used by MVVM and UMG so the screen updates only then.
+DO: Declare UE_MVVM_SET_PROPERTY_VALUE on a viewmodel UPROPERTY with FieldNotify and bind in the widget.
+NAMES: UE macro UE_MVVM_SET_PROPERTY_VALUE; UE class UMVVMViewModelBase; UE specifier FieldNotify
+VERIFY: Changing the property updates the bound widget with no manual refresh.
+AVOID: Do not call refresh manually when the notify exists.
+NEEDS: MVVM
+names checked in: the installed engine
+SEE: MVVM; Property binding; Delegate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Field%20Notify

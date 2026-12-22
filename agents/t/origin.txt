@@ -1,0 +1,5 @@
+Origin [Blender, core]
+PLAIN: The reference point of an object, used to place, rotate and scale it and to define its local coordinates.
+ASK: Move the object's origin to the bottom centre so it sits on the floor when placed.
+SEE: Pivot point; 3D cursor; Apply transforms
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Origin

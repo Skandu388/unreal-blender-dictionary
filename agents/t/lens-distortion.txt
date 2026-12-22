@@ -1,0 +1,5 @@
+Lens distortion [General, pro]
+PLAIN: A lens bending straight lines in the picture, such as bulging outward or pinching inward.
+ASK: Add slight barrel lens distortion for a handheld look.
+SEE: Overscan; Lens breathing; Matchmove
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lens%20distortion

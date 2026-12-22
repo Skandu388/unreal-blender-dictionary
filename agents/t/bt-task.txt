@@ -1,0 +1,10 @@
+BT Task [Unreal, core]
+PLAIN: A leaf of a Behavior Tree that does something, such as move to a point or wait.
+DO: Subclass UBTTaskNode, implement ExecuteTask and return Succeeded, Failed or InProgress.
+NAMES: UE class UBTTaskNode; UE function UBTTaskNode::ExecuteTask; UE function UBTTaskNode::FinishLatentTask
+VERIFY: In the tree debugger the task runs and reports its result.
+AVOID: Do not return InProgress without later calling FinishLatentTask.
+NEEDS: Behavior Tree
+names checked in: the installed engine
+SEE: Behavior Tree; BT Decorator; BT Service
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BT%20Task

@@ -1,0 +1,5 @@
+Shadow acne [General, pro]
+PLAIN: Speckled or striped dark patterns on a lit surface caused by the surface wrongly shadowing itself.
+ASK: There is shadow acne on the wall; raise the bias a bit.
+SEE: Shadow bias; Peter-panning; Self-shadowing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadow%20acne

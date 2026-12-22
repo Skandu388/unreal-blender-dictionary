@@ -1,0 +1,5 @@
+Changelist [General, pro]
+PLAIN: In Perforce, a numbered group of files you are working on, submitted together.
+ASK: Put the mesh and its textures in one changelist with a clear description.
+SEE: Commit; Shelve; Perforce
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Changelist

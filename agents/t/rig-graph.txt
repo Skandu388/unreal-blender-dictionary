@@ -1,0 +1,5 @@
+Rig Graph [Unreal, pro]
+PLAIN: The node graph of a Control Rig, in which the rig's controls and logic are built; like a Blueprint, but for the skeleton.
+ASK: Open the Rig Graph and add a node that makes the hand follow the control.
+SEE: Control Rig; Forwards Solve; Blueprint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rig%20Graph

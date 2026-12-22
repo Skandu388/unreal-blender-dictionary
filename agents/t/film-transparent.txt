@@ -1,0 +1,5 @@
+Film transparent [Blender, core]
+PLAIN: A render option that leaves the background empty (transparent) so the scene can be placed on another image.
+ASK: Enable Film Transparent so I can place the render over another image.
+SEE: Holdout; Shadow catcher; Matte
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Film%20transparent

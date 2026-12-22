@@ -1,0 +1,9 @@
+Shrink/Fatten [Blender, pro]
+PLAIN: Moves selected vertices along their normals.
+DO: Shrink or Fatten moves vertices along normals.
+NAMES: Blender operator transform.shrink_fatten
+VERIFY: The mesh grows or shrinks evenly.
+AVOID: Never use at sharp corners.
+names checked in: the manual
+SEE: Solidify; Normal
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shrink%2FFatten

@@ -1,0 +1,10 @@
+Indirect lighting intensity [Unreal, pro]
+PLAIN: A per-light dial that scales how much of this light's bounce light shows up in the scene.
+DO: Set Indirect Lighting Intensity on a light to scale its bounce.
+NAMES: UE prop IndirectLightingIntensity
+VERIFY: Read the value back; bounce brightness must scale with it.
+AVOID: Do not use it to brighten the direct light.
+NEEDS: Indirect lighting
+names checked in: the installed engine
+SEE: Global illumination; Bounce light; Lumen
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Indirect%20lighting%20intensity

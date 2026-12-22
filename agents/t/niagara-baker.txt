@@ -1,0 +1,5 @@
+Niagara Baker [Unreal, expert]
+PLAIN: A tool that records a Niagara effect into a texture or flipbook.
+ASK: Use the Niagara Baker to turn this smoke into a flipbook.
+SEE: Baked simulation to flipbook; Flipbook
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Niagara%20Baker

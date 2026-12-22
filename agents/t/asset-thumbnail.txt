@@ -1,0 +1,5 @@
+Asset thumbnail [Unreal, core]
+PLAIN: The small preview picture shown for an asset in the Content Browser.
+ASK: Update the thumbnail for the asset.
+SEE: Content Browser
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20thumbnail

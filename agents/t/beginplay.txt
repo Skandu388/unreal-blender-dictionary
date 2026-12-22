@@ -1,0 +1,10 @@
+BeginPlay [Unreal, core]
+PLAIN: The moment an Actor starts to exist in the running game, after the level has loaded or it was spawned.
+DO: Put gameplay startup in the Event BeginPlay node or AActor::BeginPlay and call Super.
+NAMES: UE function AActor::BeginPlay; UE function AActor::ReceiveBeginPlay
+VERIFY: A Print String on Event BeginPlay prints once per Actor when PIE starts or when it spawns.
+AVOID: Do not call Super::BeginPlay last or skip it.
+NEEDS: Actor lifecycle
+names checked in: the installed engine
+SEE: EndPlay; Constructor; Construction Script
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BeginPlay

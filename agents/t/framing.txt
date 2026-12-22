@@ -1,0 +1,5 @@
+Framing [General, core]
+PLAIN: Placing the subject and other elements within the picture.
+ASK: Frame her through the doorway.
+SEE: Composition; Shot size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Framing

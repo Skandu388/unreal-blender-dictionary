@@ -1,0 +1,10 @@
+Domain (attribute) [Blender, core]
+PLAIN: The kind of element an attribute belongs to: point, edge, face, face corner, spline, instance or (for Grease Pencil) layer.
+DO: Name the domain explicitly when creating or capturing an attribute.
+NAMES: Blender enum POINT; Blender enum FACE; Blender enum CORNER; Blender prop Attribute.domain
+VERIFY: attr.domain prints the intended value, e.g. 'POINT'.
+AVOID: Do not mix up Face Corner with Point; corner data is per face and per vertex.
+NEEDS: Attribute
+names checked in: both
+SEE: Attribute; Fields; Spreadsheet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Domain%20%28attribute%29

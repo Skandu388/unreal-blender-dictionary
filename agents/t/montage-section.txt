@@ -1,0 +1,5 @@
+Montage section [Unreal, pro]
+PLAIN: A named part of a montage that can be jumped to or looped, such as start, loop and end of a reload.
+ASK: Add Start, Loop and End sections to the montage.
+SEE: Animation Montage; Slot; Animation Notify
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Montage%20section

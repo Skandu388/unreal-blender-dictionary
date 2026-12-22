@@ -1,0 +1,5 @@
+stat scenerendering [Unreal, pro]
+PLAIN: Shows general rendering statistics for the scene.
+ASK: Run stat scenerendering in the busiest view and send me what it shows.
+SEE: Draw call; Render thread; stat rhi
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20scenerendering

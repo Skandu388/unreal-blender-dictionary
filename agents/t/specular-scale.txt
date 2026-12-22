@@ -1,0 +1,5 @@
+Specular scale [Unreal, expert]
+PLAIN: A light setting that makes the shiny highlight from this light stronger or weaker.
+ASK: Lower the specular scale on the fill light to reduce the glint on the helmet.
+SEE: Specular; Light intensity; Lighting channels
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Specular%20scale

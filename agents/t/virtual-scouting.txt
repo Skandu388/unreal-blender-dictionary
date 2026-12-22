@@ -1,0 +1,5 @@
+Virtual scouting [Unreal, pro]
+PLAIN: Walking through a virtual set in VR to choose camera positions and plan shots.
+ASK: Do virtual scouting in VR and drop cameras where I like.
+SEE: Virtual Camera; Previs; Multi-user editing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Virtual%20scouting

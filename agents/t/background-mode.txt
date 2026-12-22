@@ -1,0 +1,5 @@
+Background mode [Blender, pro]
+PLAIN: Starting Blender with no window so it runs a script or renders and then exits.
+ASK: Run Blender in background mode with -b and a Python script to export the file.
+SEE: Command-line arguments; Batch scripts; Render farm
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Background%20mode

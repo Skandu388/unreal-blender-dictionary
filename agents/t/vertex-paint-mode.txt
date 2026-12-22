@@ -1,0 +1,5 @@
+Vertex paint mode [Blender, pro]
+PLAIN: The mode for painting colours onto the vertices of a mesh.
+ASK: Paint a vertex colour mask on the moss areas.
+SEE: Weight paint mode; Texture paint mode; Attribute
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20paint%20mode

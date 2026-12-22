@@ -1,0 +1,5 @@
+Normal Map node [Blender, core]
+PLAIN: A Blender node that converts a normal map image into the normal data the shader uses, with a Strength setting.
+ASK: Connect the normal map image through a Normal Map node to the BSDF.
+SEE: Principled BSDF; Image Texture node; Normals
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Normal%20Map%20node

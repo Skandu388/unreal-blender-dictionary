@@ -1,0 +1,9 @@
+Shading artefacts [General, core]
+PLAIN: Strange dark patches, streaks or banding on a surface that the shape itself does not explain.
+DO: Fix dark streaks by adding support geometry, correcting normals or adding a Weighted Normal modifier.
+NAMES: Blender modifier Weighted Normal; Blender operator object.shade_auto_smooth; Blender operator mesh.normals_make_consistent
+VERIFY: A matcap render shows even gradients on flat and curved faces.
+AVOID: Never hide artefacts by raising subdivision.
+names checked in: the manual
+SEE: Normal; Pinching; Weighted normals
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shading%20artefacts

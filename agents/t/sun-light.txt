@@ -1,0 +1,10 @@
+Sun light [Blender, core]
+PLAIN: Blender's light for the sun: parallel rays from infinitely far away.
+DO: Add a Blender sun light, aim it, and set strength and angle.
+NAMES: Blender type SunLight; Blender prop SunLight.energy; Blender prop SunLight.angle; Blender prop Light.color
+VERIFY: Read light.data.type == 'SUN'; shadows on a flat floor must be parallel.
+AVOID: Do not use position; only rotation matters.
+NEEDS: Directional light
+names checked in: the manual
+SEE: Directional light; Watts (Blender); Sky Texture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sun%20light

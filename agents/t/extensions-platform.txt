@@ -1,0 +1,10 @@
+Extensions platform [Blender, core]
+PLAIN: Blender's system for finding, installing and updating add-ons and themes from online repositories, including the official extensions.blender.org.
+DO: Install an extension from a repository and read back that it is enabled.
+NAMES: Blender operator bpy.ops.extensions.package_install; Blender operator bpy.ops.preferences.addon_enable
+VERIFY: The extension module name is in bpy.context.preferences.addons.keys().
+AVOID: Do not install from an unknown repository; the manifest may ask for network or file permissions.
+NEEDS: Add-on
+names checked in: both
+SEE: Add-on; Preferences; blender_manifest.toml
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Extensions%20platform

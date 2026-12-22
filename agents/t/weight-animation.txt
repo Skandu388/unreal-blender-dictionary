@@ -1,0 +1,5 @@
+Weight (animation) [General, pro]
+PLAIN: How heavy a character or object looks as it moves.
+ASK: The giant should feel heavy, so slow the weight shifts in the pelvis.
+SEE: Timing; Spacing; Pelvis
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weight%20%28animation%29

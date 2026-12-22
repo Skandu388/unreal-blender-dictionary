@@ -1,0 +1,9 @@
+Edge slide [Blender, core]
+PLAIN: Moves an edge along its neighbouring edges without changing the surface shape.
+DO: Slide the selected edge along its neighbouring edges to refine the flow.
+NAMES: Blender operator transform.edge_slide
+VERIFY: The edge moved along the surface; vertex count is unchanged.
+AVOID: Never move edges with plain grab on a curved surface; it pulls them off the form.
+names checked in: the manual
+SEE: Loop cut; Edge loop
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edge%20slide

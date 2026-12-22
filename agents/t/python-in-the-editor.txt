@@ -1,0 +1,5 @@
+Python in the editor [Unreal, pro]
+PLAIN: Unreal's built-in support for scripting the editor with Python to import, move, rename and set up assets.
+ASK: Use Python in the editor to set all textures to the right compression.
+SEE: Python scripting for pipelines; Automation; Commandlet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Python%20in%20the%20editor

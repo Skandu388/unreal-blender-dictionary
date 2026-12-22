@@ -1,0 +1,5 @@
+Frame stepping [Blender, core]
+PLAIN: Moving through the animation one frame at a time.
+ASK: Frame step to check the contact pose.
+SEE: Timeline; Playback sync
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame%20stepping

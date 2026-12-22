@@ -1,0 +1,5 @@
+Physics asset [Unreal, core]
+PLAIN: An asset that defines the physics and collision of one skeletal mesh: a set of simple collision bodies on the bones and constraints (joints) between them.
+ASK: Fix the physics asset so the knees cannot bend backwards in ragdoll.
+SEE: Skeletal Mesh; Collision; Socket
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physics%20asset

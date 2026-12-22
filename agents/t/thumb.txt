@@ -1,0 +1,5 @@
+Thumb [Blender, pro]
+PLAIN: A brush like Grab but it moves vertices along the surface direction, which keeps specific surface shapes.
+ASK: Use the Thumb brush to smear a soft fold into the cheek.
+SEE: Nudge; Elastic Deform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Thumb

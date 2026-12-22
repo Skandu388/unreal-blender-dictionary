@@ -1,0 +1,5 @@
+Geometry Collection [Unreal, pro]
+PLAIN: An asset that holds a mesh pre-split into many pieces, ready to be broken by physics.
+ASK: Convert the wall to a Geometry Collection and fracture it into 40 pieces.
+SEE: Chaos Destruction; Fracture; Clusters
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Geometry%20Collection

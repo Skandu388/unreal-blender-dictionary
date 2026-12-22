@@ -1,0 +1,5 @@
+Use simple as complex [Unreal, expert]
+PLAIN: The Collision Complexity value 'Use Simple Collision As Complex': only simple shapes exist and every query, even a complex one, uses them.
+ASK: Use simple as complex so traces hit the box.
+SEE: Complex as simple; Simple collision
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Use%20simple%20as%20complex

@@ -1,0 +1,5 @@
+World Partition [Unreal, core]
+PLAIN: Unreal's system for very large worlds.
+ASK: Convert this level to World Partition and set the loading range to 500 metres.
+SEE: Level streaming; HLOD; Memory budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20Partition

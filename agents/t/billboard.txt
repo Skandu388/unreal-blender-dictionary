@@ -1,0 +1,5 @@
+Billboard [General, core]
+PLAIN: A flat picture that is kept turned toward the camera, standing in for an object.
+ASK: Make the smoke sprites billboards so they never look thin from the side.
+SEE: Impostor; LOD; Imposter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Billboard

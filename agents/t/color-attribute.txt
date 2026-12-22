@@ -1,0 +1,5 @@
+Color attribute [Blender, pro]
+PLAIN: Colour data stored on a mesh's vertices or face corners rather than in a texture.
+ASK: Use polypaint to block in the skin colours on the dense mesh and bake them to textures later.
+SEE: Vertex colour; Bake
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Color%20attribute

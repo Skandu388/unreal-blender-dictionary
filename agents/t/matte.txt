@@ -1,0 +1,5 @@
+Matte [General, core]
+PLAIN: An image or mask that decides which parts of a picture are shown when two or more picture elements are combined into one.
+ASK: Pull a travelling matte of the actor so I can put the city behind him.
+SEE: Chroma key; Garbage matte; Roto
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Matte

@@ -1,0 +1,5 @@
+Asset memory budgets [General, pro]
+PLAIN: Memory limits for each kind of asset: textures, meshes, audio and so on.
+ASK: Write asset memory budgets for textures, meshes and audio.
+SEE: Memory budget; Audit tools; Performance budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20memory%20budgets

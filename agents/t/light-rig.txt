@@ -1,0 +1,5 @@
+Light rig [General, pro]
+PLAIN: A saved group of lights that can be dropped into a scene in one step to get the same lighting again.
+ASK: Save this as a light rig for all character shots.
+SEE: Lookdev; Turntable; Three-point lighting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20rig

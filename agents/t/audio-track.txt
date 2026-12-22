@@ -1,0 +1,5 @@
+Audio Track [Unreal, core]
+PLAIN: A Sequencer track that plays a sound at a set time.
+ASK: Add an Audio Track with the dialogue starting at frame 48.
+SEE: Sound Wave; Sequencer; Mix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Audio%20Track

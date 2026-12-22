@@ -1,0 +1,5 @@
+Size Map [Unreal, pro]
+PLAIN: A tool that shows an interactive map of the approximate size of an asset and everything it references.
+ASK: Run the Size Map on the level asset and tell me what is the heaviest reference.
+SEE: Hard reference; Reference Viewer; Soft reference
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Size%20Map

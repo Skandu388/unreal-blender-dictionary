@@ -1,0 +1,5 @@
+DDS [General, pro]
+PLAIN: DirectDraw Surface: a Microsoft texture container that can hold GPU block-compressed data and cube maps.
+ASK: Do not use DDS; import the PNG and let Unreal compress it.
+SEE: Texture compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=DDS

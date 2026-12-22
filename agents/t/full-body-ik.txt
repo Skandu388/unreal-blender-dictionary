@@ -1,0 +1,5 @@
+Full Body IK [Unreal, pro]
+PLAIN: A solver that moves the whole body at once to reach goals such as feet and hands, so the rest of the body follows naturally.
+ASK: Use Full Body IK so the hands reach the door handle with the body following.
+SEE: Inverse kinematics; IK Rig; Control Rig
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Full%20Body%20IK

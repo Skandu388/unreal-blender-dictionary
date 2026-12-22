@@ -1,0 +1,10 @@
+Timing [General, core]
+PLAIN: How many frames an action takes; it sets speed and carries weight and mood.
+DO: Choose how many frames each action takes and change it on the curve or by moving keys.
+NAMES: Blender prop RenderSettings.fps
+VERIFY: Count the frames between start and end key; divided by fps it equals the planned duration in seconds.
+AVOID: Do not change frame rate in the middle of a project.
+NEEDS: Spacing (animation)
+names checked in: the manual
+SEE: Spacing; Frame rate; Anticipation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Timing

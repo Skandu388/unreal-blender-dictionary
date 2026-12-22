@@ -1,0 +1,5 @@
+Supersampling [General, pro]
+PLAIN: Rendering at a much higher resolution than the one displayed and then shrinking the result, for smoother edges.
+ASK: Render the screenshot with supersampling at 200 percent.
+SEE: Screen percentage; Anti-aliasing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Supersampling

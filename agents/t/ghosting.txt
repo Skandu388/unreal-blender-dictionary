@@ -1,0 +1,10 @@
+Ghosting [General, core]
+PLAIN: A streak left behind a moving thing, such as a sword swing or a bullet.
+DO: Use a Niagara Ribbon Renderer and set the width with the RibbonWidth modules.
+NAMES: UE class UNiagaraRibbonRendererProperties; UE module RibbonWidth; UE module ScaleRibbonWidth
+VERIFY: The preview shows a continuous strip following the moving emitter.
+AVOID: Never use many sprites for a continuous trail; the ribbon is the correct tool.
+NEEDS: Ribbon renderer
+names checked in: the installed engine
+SEE: TAA; TSR; Motion vectors
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ghosting

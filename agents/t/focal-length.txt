@@ -1,0 +1,5 @@
+Focal length [General, core]
+PLAIN: The lens number in millimetres: small is wide, large is zoomed in.
+ASK: Use a 35mm focal length for the hallway shots.
+SEE: Field of view; Prime lens; Zoom lens
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Focal%20length

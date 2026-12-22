@@ -1,0 +1,5 @@
+DAE [General, pro]
+PLAIN: The file extension of COLLADA, an XML-based interchange format for 3D scenes, materials and animation.
+ASK: Convert this DAE from the asset store to FBX.
+SEE: FBX; glTF
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=DAE

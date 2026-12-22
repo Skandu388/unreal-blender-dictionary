@@ -1,0 +1,10 @@
+Blueprint actor [Unreal, core]
+PLAIN: A Blueprint whose parent is Actor: an object you build in the Blueprint editor and place into levels as many instances.
+DO: Create a Blueprint Class with parent class Actor and add the needed components in its Components panel.
+NAMES: UE class AActor; UE menu Content Browser > Add > Blueprint Class
+VERIFY: The asset opens in the Blueprint editor; compile shows no errors; a placed instance appears in the World Outliner.
+AVOID: Do not edit placed instances when the change belongs in the Blueprint.
+NEEDS: World Outliner
+names checked in: the installed engine
+SEE: Prefab; Construction Script; Actor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blueprint%20actor

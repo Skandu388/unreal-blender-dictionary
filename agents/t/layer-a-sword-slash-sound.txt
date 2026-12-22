@@ -1,0 +1,10 @@
+Layer a sword slash sound [General, core]
+PLAIN: One sound file rarely carries a strike.
+DO: Build the slash as six layers (swing, fire, hit, boom, growl, embers) in one Sound Cue through a Mixer node, with a Modulator giving a small pitch range on a layer.
+NAMES: UE class USoundCue; UE class USoundNodeMixer; UE property InputVolume; UE class USoundNodeModulator; UE property PitchMin; UE property PitchMax
+VERIFY: Open the Sound Cue: six Mixer inputs with their own InputVolume, a Modulator with PitchMin below PitchMax; play layer by layer, then all six.
+AVOID: Line the peaks of all six layers up on the same slash moment.
+NEEDS: Sound cue; Layered sound
+names checked in: the installed engine
+SEE: Hit stop; Anticipation, climax and dissipation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Layer%20a%20sword%20slash%20sound

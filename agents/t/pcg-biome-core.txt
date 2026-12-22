@@ -1,0 +1,5 @@
+PCG Biome Core [Unreal, expert]
+PLAIN: A plugin that provides ready-made PCG building blocks for biomes (ecosystem zones) such as forest or desert.
+ASK: Start from the PCG Biome Core plugin and set up a forest and a desert biome.
+SEE: PCG; Scatter rules; Procedural Foliage Spawner
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Biome%20Core

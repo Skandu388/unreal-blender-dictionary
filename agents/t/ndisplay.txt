@@ -1,0 +1,5 @@
+nDisplay [Unreal, pro]
+PLAIN: Unreal's system for rendering one scene across several screens, projectors or LED panels from several computers in sync.
+ASK: Set up nDisplay with 3 screens on the wall.
+SEE: ICVFX; LED volume; Genlock
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=nDisplay

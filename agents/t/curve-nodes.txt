@@ -1,0 +1,5 @@
+Curve nodes [Blender, pro]
+PLAIN: Nodes for making and changing curves: lines, circles, resampling, filleting, converting to meshes and more.
+ASK: Use Resample Curve to 32 points before bending the curve.
+SEE: Curve; Curve to Mesh; Hair curves
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curve%20nodes

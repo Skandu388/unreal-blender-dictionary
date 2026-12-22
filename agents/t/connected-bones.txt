@@ -1,0 +1,5 @@
+Connected bones [Blender, pro]
+PLAIN: A bone whose head sits exactly at its parent's tail, so the two are joined.
+ASK: Connect the bones of the leg chain so IK works properly.
+SEE: Bone; Hierarchy; Inverse kinematics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Connected%20bones

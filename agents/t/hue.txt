@@ -1,0 +1,5 @@
+Hue [General, core]
+PLAIN: What is usually called the colour itself: red, orange, yellow, green, blue and on around the colour wheel.
+ASK: Shift the hue of the walls toward teal.
+SEE: Saturation; Value; Colour wheel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hue

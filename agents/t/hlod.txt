@@ -1,0 +1,5 @@
+HLOD [Unreal, pro]
+PLAIN: Hierarchical Level of Detail: groups of objects replaced by one simplified object when far away.
+ASK: Set up an HLOD layer that merges the village houses into one proxy beyond 300 metres.
+SEE: LOD; World Partition; Draw call
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HLOD

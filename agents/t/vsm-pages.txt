@@ -1,0 +1,5 @@
+VSM pages [Unreal, expert]
+PLAIN: The 128 by 128 pixel tiles that make up a Virtual Shadow Map; only tiles needed on screen are drawn.
+ASK: Show the VSM page stats to see how many tiles are used.
+SEE: Virtual Shadow Maps; Clipmap; VSM invalidation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=VSM%20pages

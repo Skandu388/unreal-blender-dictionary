@@ -1,0 +1,5 @@
+Cull distance volume [Unreal, pro]
+PLAIN: A box that hides objects of certain sizes beyond a set distance inside the volume.
+ASK: Add a cull distance volume that hides props smaller than 50 cm beyond 30 metres.
+SEE: Distance culling; LOD; Draw call
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cull%20distance%20volume

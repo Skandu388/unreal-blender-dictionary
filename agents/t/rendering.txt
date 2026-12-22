@@ -1,0 +1,5 @@
+Rendering [General, core]
+PLAIN: The work of turning a description of a 3D scene (shapes, materials, lights, camera) into a finished picture made of pixels.
+ASK: Render this scene as a still at 4K with the final lighting.
+SEE: Real-time rendering; Offline rendering
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rendering

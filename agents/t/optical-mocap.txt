@@ -1,0 +1,5 @@
+Optical mocap [General, expert]
+PLAIN: Motion capture in which cameras track markers on the performer; passive systems use markers coated with retroreflective material.
+ASK: Capture this with optical mocap for accurate fingers.
+SEE: Motion capture; Solving; Inertial mocap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Optical%20mocap

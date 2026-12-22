@@ -1,0 +1,5 @@
+Display-referred [General, pro]
+PLAIN: Values already squeezed into what one particular screen can show, 0 to 1.
+ASK: Do not grade a display-referred JPEG.
+SEE: Scene-referred; sRGB; View transform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Display-referred

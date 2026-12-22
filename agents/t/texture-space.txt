@@ -1,0 +1,5 @@
+Texture space [Blender, expert]
+PLAIN: The box that generated textures use to know how to wrap an object.
+ASK: Set auto texture space so the noise fits the object.
+SEE: Material; UV unwrap; Image Texture node
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20space

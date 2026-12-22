@@ -1,0 +1,5 @@
+Delta transform [Blender, expert]
+PLAIN: An extra offset added on top of an object's position, rotation or scale.
+ASK: Offset the whole animation using the delta transform instead of the keys.
+SEE: Origin; Apply transforms; Custom property
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Delta%20transform

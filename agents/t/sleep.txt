@@ -1,0 +1,5 @@
+Sleep [General, pro]
+PLAIN: When a still physics object is switched off until something touches it, to save work.
+ASK: Raise the sleep threshold so resting rubble stops costing time.
+SEE: Rigid body; Damping; Chaos Physics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sleep

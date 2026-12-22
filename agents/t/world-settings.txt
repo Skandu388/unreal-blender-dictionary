@@ -1,0 +1,5 @@
+World Settings [Unreal, core]
+PLAIN: A panel with settings that apply to the whole level, such as the default game mode, kill height and World Partition setup.
+ASK: Open World Settings and set the game mode override to my GameMode.
+SEE: Level; Kill Z; World Partition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20Settings

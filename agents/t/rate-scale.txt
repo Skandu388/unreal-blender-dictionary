@@ -1,0 +1,5 @@
+Rate scale [Unreal, pro]
+PLAIN: A multiplier on the playback speed of an animation.
+ASK: Set the rate scale of the run to 1.2.
+SEE: Retiming; Animation Sequence; Foot sliding
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rate%20scale

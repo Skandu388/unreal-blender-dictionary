@@ -1,0 +1,5 @@
+PCG Sampler [Unreal, pro]
+PLAIN: A node that makes points over a surface, such as the landscape, at a chosen spacing.
+ASK: Use a PCG surface sampler on the landscape with a point spacing of 400.
+SEE: PCG; PCG Point; Density
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Sampler

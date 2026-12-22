@@ -1,0 +1,5 @@
+Ambient light [General, core]
+PLAIN: A small, even light that reaches every surface from no particular direction, so nothing is ever completely black.
+ASK: Add a little ambient light with a sky light so shadows are not black.
+SEE: Global illumination; Shadow; Sky Light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ambient%20light

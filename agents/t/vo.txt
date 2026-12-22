@@ -1,0 +1,5 @@
+VO [General, core]
+PLAIN: Voice over: a voice that tells or explains something, not shown speaking on screen.
+ASK: Record VO for the narrator and put it over the opening shot.
+SEE: Dialogue; Lip sync; Subtitles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=VO

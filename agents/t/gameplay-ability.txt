@@ -1,0 +1,10 @@
+Gameplay Ability [Unreal, pro]
+PLAIN: One action a character can perform, such as a fireball, with its cost, cooldown and flow.
+DO: Subclass UGameplayAbility, override ActivateAbility and call CommitAbility and EndAbility.
+NAMES: UE class UGameplayAbility; UE function UGameplayAbility::ActivateAbility; UE function UGameplayAbility::CommitAbility; UE function UGameplayAbility::EndAbility
+VERIFY: Granting and activating logs the activation; EndAbility returns it to idle.
+AVOID: Do not forget EndAbility.
+NEEDS: Ability System Component
+names checked in: the installed engine
+SEE: Gameplay Ability System; Gameplay Effect; Gameplay Tag
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gameplay%20Ability

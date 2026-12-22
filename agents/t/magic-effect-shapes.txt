@@ -1,0 +1,5 @@
+Magic effect shapes [General, pro]
+PLAIN: The outlines chosen for spell effects, picked so the player instantly understands what is happening.
+ASK: Make the heal spell read as healing at a glance: a clear green effect with one simple shape, not many muddled layers.
+SEE: Shape language for effects; Readability; Beam
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Magic%20effect%20shapes

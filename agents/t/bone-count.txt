@@ -1,0 +1,5 @@
+Bone count [Unreal, pro]
+PLAIN: How many bones a skeleton has.
+ASK: Keep the crowd character under 60 bones.
+SEE: Skeleton; LOD for skeletal meshes; Deform bone
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bone%20count

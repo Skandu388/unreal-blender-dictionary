@@ -1,0 +1,5 @@
+stat streaming [Unreal, pro]
+PLAIN: Displays basic statistics on streaming assets, such as how much memory streaming textures use.
+ASK: Use stat streaming to see if the texture pool is over budget.
+SEE: Texture streaming pool; Streaming; Mip bias
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20streaming

@@ -1,0 +1,9 @@
+bpy.context [Blender, core]
+PLAIN: The part of Blender's Python scripting interface that tells a script what the interface is currently showing, such as preferences, the window manager and what is active.
+DO: Read the active object and mode from bpy.context, and override it for operators that need another area.
+NAMES: Blender API bpy.context.active_object; Blender API bpy.context.temp_override
+VERIFY: print(bpy.context.active_object.name) prints the intended object.
+AVOID: Do not assume the context in a script equals the one in the interface.
+names checked in: both
+SEE: bpy.data; bpy.ops; Python API
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=bpy.context

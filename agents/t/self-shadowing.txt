@@ -1,0 +1,5 @@
+Self-shadowing [General, pro]
+PLAIN: When an object casts shadow onto itself, such as a nose shadowing the cheek.
+ASK: Check the self-shadowing under the nose.
+SEE: Shadow acne; Shadow bias; Contact shadows
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Self-shadowing

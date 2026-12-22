@@ -1,0 +1,5 @@
+Object mode [Blender, core]
+PLAIN: The mode where you select and move whole objects.
+ASK: Go back to object mode and move the whole chair.
+SEE: Edit mode; Pose mode; Origin
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Object%20mode

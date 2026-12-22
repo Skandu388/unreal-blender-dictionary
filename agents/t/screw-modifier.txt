@@ -1,0 +1,5 @@
+Screw modifier [Blender, pro]
+PLAIN: Takes a profile (a mesh or curve) and turns it around an axis, with optional height, to make a helix, spiral or lathe shape.
+ASK: Use a Screw modifier to turn this profile into a bolt thread.
+SEE: Curve; Mesh; Array modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Screw%20modifier

@@ -1,0 +1,5 @@
+Motion blur [Both, core]
+PLAIN: Smearing of moving things, as when a real camera shutter stays open.
+ASK: Lower the motion blur so the fast particles stay readable.
+SEE: Shutter angle; Shutter speed; Frame rate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motion%20blur

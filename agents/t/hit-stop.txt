@@ -1,0 +1,5 @@
+Hit stop [General, pro]
+PLAIN: A very short freeze of the characters when an attack connects, so the hit feels heavy.
+ASK: Add hit stop to the sword hit by briefly setting the attacker's Custom Time Dilation near zero.
+SEE: Game feel; Camera shake; I-frames
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hit%20stop

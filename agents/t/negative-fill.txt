@@ -1,0 +1,5 @@
+Negative fill [General, pro]
+PLAIN: Using a black surface to take light away from the shadow side, so shadows get darker and contrast rises.
+ASK: Add negative fill on the right to deepen the shadows.
+SEE: Bounce card; Flag; Contrast ratio
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Negative%20fill

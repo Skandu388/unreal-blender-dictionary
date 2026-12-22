@@ -1,0 +1,5 @@
+Layer (Grease Pencil) [Blender, pro]
+PLAIN: A drawing level inside a Grease Pencil object, like a layer in 2D art software.
+ASK: Add a Grease Pencil layer called Lines above the Colour layer.
+SEE: Grease Pencil object; Onion skinning; Grease Pencil modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Layer%20%28Grease%20Pencil%29

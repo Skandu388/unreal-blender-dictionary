@@ -1,0 +1,5 @@
+Warm vs cool [General, core]
+PLAIN: Reds, oranges and yellows feel warm; blues feel cool.
+ASK: Make the key light warm and the shadows cool.
+SEE: Colour temperature; Complementary colours
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Warm%20vs%20cool

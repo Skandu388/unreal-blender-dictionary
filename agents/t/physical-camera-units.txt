@@ -1,0 +1,5 @@
+Physical camera units [General, pro]
+PLAIN: Using real camera settings, such as aperture, shutter speed and ISO, to decide how bright the image is.
+ASK: Use physical camera units with f/2.8 and ISO 100.
+SEE: Exposure; EV100; Lux
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physical%20camera%20units

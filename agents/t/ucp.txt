@@ -1,0 +1,5 @@
+UCP_ [Unreal, pro]
+PLAIN: The prefix for a CAPSULE collision shape in the FBX, as in UCP_Pole_01_00 (a cylinder capped with half-spheres).
+ASK: Add a UCP_Pole_01_00 capsule to the FBX so the pole gets capsule collision.
+SEE: UCX_; UBX_; USP_
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UCP_

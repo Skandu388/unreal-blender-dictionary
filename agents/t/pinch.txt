@@ -1,0 +1,10 @@
+Pinch [General, core]
+PLAIN: A brush that pulls vertices toward the centre of the brush to sharpen angles and creases; reversed it pushes them away.
+DO: Sharpen creases and edges by pulling surface toward the stroke line with the Pinch/Magnify brush asset.
+NAMES: Blender brush asset Pinch/Magnify
+VERIFY: Test stroke draws edges closer together to a crisp line.
+AVOID: Never over-pinch; edges turn into spikes.
+NEEDS: Brush
+names checked in: the manual
+SEE: Crease; Smooth brush
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pinch

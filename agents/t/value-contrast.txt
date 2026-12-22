@@ -1,0 +1,5 @@
+Value contrast [General, core]
+PLAIN: The difference between dark and bright areas of a picture.
+ASK: Increase the value contrast so the hero stands out from the background.
+SEE: Value; Dynamic range; Colour grading
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Value%20contrast

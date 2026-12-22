@@ -1,0 +1,10 @@
+Single source of truth [General, core]
+PLAIN: The rule that every piece of information is stored in exactly one place, and everything else reads it from there.
+DO: Store each value once in a Data Asset or a game state, read it elsewhere.
+NAMES: UE class UDataAsset; UE class AGameStateBase
+VERIFY: Change it once; every reader shows the new value.
+AVOID: Do not copy a value into several Blueprints.
+NEEDS: Data Asset
+names checked in: the installed engine
+SEE: Data-driven design; Game State; Tech debt
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Single%20source%20of%20truth

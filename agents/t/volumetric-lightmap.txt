@@ -1,0 +1,5 @@
+Volumetric Lightmap [Unreal, pro]
+PLAIN: A 3D grid of baked light samples that lights moving objects with baked lighting.
+ASK: Build the volumetric lightmap so characters match the baked room.
+SEE: Light probe; Lightmass Importance Volume; Static light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volumetric%20Lightmap

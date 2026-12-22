@@ -1,0 +1,5 @@
+Particle Instance modifier [Blender, expert]
+PLAIN: Copies this object's mesh onto the particles of another object's particle system.
+ASK: Add a Particle Instance modifier so each petal sits on a particle.
+SEE: Force field; Bake; Modifier stack
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle%20Instance%20modifier

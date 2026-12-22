@@ -1,0 +1,10 @@
+In-place animation [Unreal, core]
+PLAIN: An animation, such as a run, whose root stays on one spot while the legs move, so the character does not travel by itself.
+DO: Remove root travel from the clip so the root bone stays at one point while the legs move.
+NAMES: UE prop bEnableRootMotion; UE prop bForceRootLock; UE enum ERootMotionRootLock
+VERIFY: Read the root bone location over all frames; it is constant (no travel).
+AVOID: Do not combine an in-place clip with Root Motion enabled; the character will not move.
+NEEDS: Root motion; Locomotion
+names checked in: the installed engine
+SEE: Root motion; Foot sliding; Blend Space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=In-place%20animation

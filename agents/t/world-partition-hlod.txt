@@ -1,0 +1,5 @@
+World Partition HLOD [Unreal, pro]
+PLAIN: Simplified stand-in models for faraway cells, so the distance looks full without loading everything.
+ASK: Build World Partition HLODs so the distant city shows as simple shapes.
+SEE: HLOD; World Partition; Proxy mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20Partition%20HLOD

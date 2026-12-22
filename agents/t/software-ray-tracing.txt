@@ -1,0 +1,5 @@
+Software ray tracing [Unreal, pro]
+PLAIN: Lumen's mode that traces rays against distance fields (stored distance maps of each mesh), so it works on graphics cards without ray tracing hardware.
+ASK: Use software ray tracing for Lumen so it runs on the lowest-spec PC.
+SEE: Hardware ray tracing; Distance field; Lumen
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Software%20ray%20tracing

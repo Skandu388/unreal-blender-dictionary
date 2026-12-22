@@ -1,0 +1,5 @@
+Typed bundle [Blender, expert]
+PLAIN: A bundle that has a Type name so nodes know what contents to expect.
+ASK: Pass the cloth settings to the solver as a typed bundle.
+SEE: Bundles; XPBD Solver; Node group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Typed%20bundle

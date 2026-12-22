@@ -1,0 +1,10 @@
+Cloth (Blender) [Blender, core]
+PLAIN: Blender's physics type for fabric.
+DO: Add Cloth physics to the mesh, pin vertices with a vertex group, and bake the cache.
+NAMES: Blender modifier Cloth; Blender prop ClothSettings.vertex_group_mass; Blender prop ClothSettings.quality; Blender prop ClothSettings.use_self_collision; Blender op bpy.ops.ptcache.bake
+VERIFY: After the bake, vertices in the pin group have the same position at the last frame as at the first; the others have moved.
+AVOID: Never scale the cloth object after baking; apply scale first.
+NEEDS: Collision (Blender); Physics cache
+names checked in: the manual
+SEE: Cloth simulation; Collision (Blender); Pin group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cloth%20%28Blender%29

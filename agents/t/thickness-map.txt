@@ -1,0 +1,10 @@
+Thickness map [General, pro]
+PLAIN: A baked map recording how thick an object is at each point, used to fake light passing through it.
+DO: Bake a thickness pass for fake light passing through thin parts.
+NAMES: Blender operator bpy.ops.object.bake; Blender node ShaderNodeAmbientOcclusion
+VERIFY: The baked map shows thin parts bright and thick parts dark.
+AVOID: Do not bake it on open surfaces.
+NEEDS: Mesh maps
+names checked in: the manual
+SEE: Subsurface scattering; Ambient occlusion; Baking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Thickness%20map

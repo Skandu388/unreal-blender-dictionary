@@ -1,0 +1,5 @@
+Padding [General, core]
+PLAIN: The empty gap left between islands in the UV map.
+ASK: Pack the UV islands with 8 pixels of padding for a 2048 texture.
+SEE: Texture bleeding; UV seam; Bleed
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Padding

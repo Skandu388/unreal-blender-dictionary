@@ -1,0 +1,5 @@
+Ray tracing BVH [General, pro]
+PLAIN: A tree of boxes around objects, which lets a ray skip everything whose box it misses instead of testing every triangle.
+ASK: Rebuilding the BVH every frame is slow, so make that mesh static.
+SEE: Hardware ray tracing; Ray tracing; Cycles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ray%20tracing%20BVH

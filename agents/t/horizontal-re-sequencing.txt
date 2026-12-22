@@ -1,0 +1,5 @@
+Horizontal re-sequencing [General, pro]
+PLAIN: Moving from one piece of music to another when something happens in the game.
+ASK: Use horizontal re-sequencing with a bridge so the battle music starts on the next bar.
+SEE: Dynamic music; Vertical layering; Quartz
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Horizontal%20re-sequencing

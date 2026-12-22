@@ -1,0 +1,5 @@
+Shot [General, core]
+PLAIN: One uninterrupted run of picture: in filming, from the moment the camera starts rolling until it stops; in editing, the footage between two cuts.
+ASK: Split the scene into three shots, each with its own camera.
+SEE: Shot Track; Shot list; Coverage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shot

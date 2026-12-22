@@ -1,0 +1,5 @@
+Spreadsheet [Blender, core]
+PLAIN: An editor that shows the actual numbers of geometry, row by row, such as vertex positions and attributes.
+ASK: Check the Spreadsheet for the position attribute on the point domain.
+SEE: Attribute; Domain; Geometry Nodes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spreadsheet

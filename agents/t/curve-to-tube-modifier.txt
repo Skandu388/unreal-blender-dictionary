@@ -1,0 +1,5 @@
+Curve to Tube modifier [Blender, pro]
+PLAIN: A modifier that builds a tube mesh along a curve, with control over radius, resampling, caps and UVs.
+ASK: Add a Curve to Tube modifier to this curve so it becomes a 2 cm cable.
+SEE: Curve; Modifier; Geometry Nodes (modifier)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curve%20to%20Tube%20modifier

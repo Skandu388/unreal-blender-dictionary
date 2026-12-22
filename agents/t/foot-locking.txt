@@ -1,0 +1,5 @@
+Foot locking [Unreal, pro]
+PLAIN: Keeping a foot fixed on the ground while it should be planted, and bending the leg to follow, so feet do not slide.
+ASK: Add foot locking IK so the feet stay planted on stairs.
+SEE: Foot sliding; Inverse kinematics; Full Body IK
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Foot%20locking

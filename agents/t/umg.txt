@@ -1,0 +1,10 @@
+UMG [Unreal, core]
+PLAIN: Unreal's visual user-interface builder, where you design menus and on-screen displays from widgets.
+DO: Create a Widget Blueprint, add widgets in the Designer and show it with Create Widget and Add to Viewport.
+NAMES: UE class UUserWidget; UE function UWidgetBlueprintLibrary::Create; UE function UUserWidget::AddToViewport; UE node Create Widget
+VERIFY: The widget appears on screen in PIE.
+AVOID: Do not create it every frame.
+NEEDS: Widget Blueprint
+names checked in: the installed engine
+SEE: Widget Blueprint; Slate; Common UI
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UMG

@@ -1,0 +1,5 @@
+Video Sequencer [Blender, core]
+PLAIN: A video editing editor built into Blender, with strips for video, images, sound, scenes and effects.
+ASK: Use the Video Sequencer to cut my three rendered shots into one clip.
+SEE: Strip; Scene strip; Frame rate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Video%20Sequencer

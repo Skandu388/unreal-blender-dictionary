@@ -1,0 +1,5 @@
+Over budget warning [Unreal, pro]
+PLAIN: A warning saying the textures that want to be loaded do not fit in the streaming pool.
+ASK: Fix the streaming pool over budget warning in this level.
+SEE: Texture streaming pool; VRAM; stat streaming
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Over%20budget%20warning

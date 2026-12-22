@@ -1,0 +1,5 @@
+Audio voices [General, pro]
+PLAIN: The number of sounds playing at the same moment.
+ASK: Limit audio voices to 32 and give footsteps low priority.
+SEE: Memory budget; Game thread; Performance budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Audio%20voices

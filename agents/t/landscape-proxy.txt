@@ -1,0 +1,5 @@
+Landscape Proxy [Unreal, expert]
+PLAIN: The actor type that represents part of a landscape, used when a big landscape is split into streaming pieces.
+ASK: Check that the landscape proxies stream with the World Partition grid.
+SEE: Landscape; World Partition; Landscape Component
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Landscape%20Proxy

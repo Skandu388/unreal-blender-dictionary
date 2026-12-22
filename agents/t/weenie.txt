@@ -1,0 +1,5 @@
+Weenie [General, pro]
+PLAIN: A visible object that draws people toward it, like a castle at the end of a park street.
+ASK: Put a glowing weenie on the far hill to pull players toward the next area.
+SEE: Landmark; Leading lines; Critical path
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weenie

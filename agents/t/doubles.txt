@@ -1,0 +1,9 @@
+Doubles [Blender, core]
+PLAIN: Two or more vertices sitting at the same place, so the model has points stacked on top of each other.
+DO: Merge duplicate vertices at the same position with Merge by Distance.
+NAMES: Blender operator mesh.remove_doubles
+VERIFY: The operator report states the number of vertices removed; a second run removes 0.
+AVOID: Never use a distance larger than the smallest real feature.
+names checked in: the manual
+SEE: Merge by distance; Weld; Non-manifold
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Doubles

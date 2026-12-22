@@ -1,0 +1,5 @@
+Editor loading [Unreal, pro]
+PLAIN: Choosing which World Partition regions are loaded in the editor so it stays fast.
+ASK: Load only the region around the castle in the editor.
+SEE: World Partition Editor; World Partition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Editor%20loading

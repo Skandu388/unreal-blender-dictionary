@@ -1,0 +1,5 @@
+Core [General, core]
+PLAIN: One complete processor unit on a multi-core chip.
+ASK: Spread the work across more cores.
+SEE: Thread; CPU
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Core

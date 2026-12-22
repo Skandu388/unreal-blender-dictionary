@@ -1,0 +1,5 @@
+Beat [General, core]
+PLAIN: A small moment of story or action within a scene, such as a short pause filled with a gesture.
+ASK: Add a beat of silence.
+SEE: Pacing; Animatic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Beat

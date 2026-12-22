@@ -1,0 +1,5 @@
+Circle of confusion [General, expert]
+PLAIN: The blurred disc a single point of light turns into when it is out of focus.
+ASK: Reduce the circle of confusion on the far background.
+SEE: Depth of field; Bokeh; Depth buffer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Circle%20of%20confusion

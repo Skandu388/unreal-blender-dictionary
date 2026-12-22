@@ -1,0 +1,5 @@
+Object space [General, core]
+PLAIN: Local space of a single mesh, where its vertices are stored before any move, turn or resize.
+ASK: Keep the mesh vertices in object space so the same model can be placed many times.
+SEE: Local space; World space; Transform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Object%20space

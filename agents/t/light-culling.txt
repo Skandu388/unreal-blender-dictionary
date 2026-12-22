@@ -1,0 +1,5 @@
+Light culling [General, pro]
+PLAIN: The renderer skipping lights that cannot affect a spot, by sorting lights into a grid of small cells of the view.
+ASK: Rely on light culling by giving each lamp a small radius.
+SEE: Attenuation radius; Overlapping light complexity; Shadowed light count
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20culling

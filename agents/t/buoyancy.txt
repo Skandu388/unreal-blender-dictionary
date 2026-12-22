@@ -1,0 +1,5 @@
+Buoyancy [Unreal, pro]
+PLAIN: The floating force from water that holds up objects like boats and crates.
+ASK: Give the rowing boat buoyancy so it bobs on the lake.
+SEE: Water plugin; Water body; Physics volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Buoyancy

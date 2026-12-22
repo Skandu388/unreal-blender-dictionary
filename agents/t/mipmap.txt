@@ -1,0 +1,10 @@
+Mipmap [General, core]
+PLAIN: A set of smaller pre-shrunk copies of a texture, each half the size of the last, used for objects far from the camera.
+DO: Keep mip generation on for every world texture so distant surfaces filter instead of shimmering.
+NAMES: UE prop UTexture::MipGenSettings; UE enum TextureMipGenSettings TMGS_FromTextureGroup
+VERIFY: Open the texture; the Mip Gen Settings are not NoMipmaps, and the viewmode 'Texture Streaming' shows no missing mips.
+AVOID: Do not disable mipmaps on world textures; only UI textures need that.
+NEEDS: Texture group
+names checked in: the installed engine
+SEE: Texel; Filtering; Texture memory
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mipmap

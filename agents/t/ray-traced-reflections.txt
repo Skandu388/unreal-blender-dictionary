@@ -1,0 +1,5 @@
+Ray traced reflections [General, pro]
+PLAIN: Reflections found by sending rays from a surface to see what it mirrors.
+ASK: Use ray traced reflections for the chrome car.
+SEE: Hardware ray tracing; Screen space reflections
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ray%20traced%20reflections

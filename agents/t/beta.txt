@@ -1,0 +1,10 @@
+Beta [General, core]
+PLAIN: A test stage that generally begins when the software is feature complete but still contains known or unknown bugs.
+DO: Declare beta only when every planned feature exists; from then on accept bug fixes only, and open known issues for what remains.
+NAMES: none needed
+VERIFY: The feature list has no open feature ticket; new tickets are all of type bug.
+AVOID: Never add features after beta starts.
+NEEDS: Feature complete; Bug
+no names checked
+SEE: Alpha; Content complete; Code freeze
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Beta

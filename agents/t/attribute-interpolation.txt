@@ -1,0 +1,5 @@
+Attribute interpolation [General, pro]
+PLAIN: The GPU smoothly blending vertex data across the inside of a triangle for every pixel.
+ASK: Interpolate the vertex colours across each triangle so the gradient is smooth.
+SEE: Barycentric coordinates; Vertex attributes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Attribute%20interpolation

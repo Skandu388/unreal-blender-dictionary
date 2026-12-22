@@ -1,0 +1,9 @@
+Sequence [Unreal, core]
+PLAIN: A node that takes one execution signal and fires its outputs one after another, in order.
+DO: Use a Sequence node to run several outputs in order, not in parallel.
+NAMES: UE node Sequence; UE class UK2Node_ExecutionSequence
+VERIFY: Print Strings on the pins print in order Then 0, Then 1.
+AVOID: Do not use it expecting parallel execution.
+names checked in: the installed engine
+SEE: Branch; Delay; Execution pin
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sequence

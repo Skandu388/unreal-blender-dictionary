@@ -1,0 +1,5 @@
+Overlays [Blender, core]
+PLAIN: Extra information drawn on top of the 3D viewport: grid, outlines, wireframe, normals, statistics, bones and more.
+ASK: Switch on the Face Orientation overlay to find flipped faces.
+SEE: Gizmo; Viewport shading; Scene statistics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Overlays

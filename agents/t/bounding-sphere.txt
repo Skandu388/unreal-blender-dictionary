@@ -1,0 +1,5 @@
+Bounding sphere [General, pro]
+PLAIN: The smallest ball that contains an object.
+ASK: Use a bounding sphere for the quick distance check.
+SEE: Bounding box; Frustum
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bounding%20sphere

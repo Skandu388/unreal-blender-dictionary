@@ -1,0 +1,5 @@
+View space [General, pro]
+PLAIN: Positions measured from the camera, with the camera at the centre looking down one axis.
+ASK: Compute the depth fade in view space so it depends on the distance from the camera.
+SEE: Screen space; Projection; World space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=View%20space

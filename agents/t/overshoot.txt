@@ -1,0 +1,5 @@
+Overshoot [General, pro]
+PLAIN: When a motion goes past its target and then comes back.
+ASK: Add a small overshoot on the head turn.
+SEE: Follow-through; Tangent; Graph editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Overshoot

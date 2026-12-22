@@ -1,0 +1,5 @@
+CI/CD [General, pro]
+PLAIN: Continuous integration: developers merge their changes often and an automated system builds and tests the combined code.
+ASK: Set up CI/CD that builds and tests every push.
+SEE: Build machine; Nightly build; Smoke test
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=CI%2FCD

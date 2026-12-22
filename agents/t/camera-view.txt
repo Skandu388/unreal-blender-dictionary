@@ -1,0 +1,10 @@
+Camera view [Blender, core]
+PLAIN: The viewport seen through the active camera, showing exactly what will render.
+DO: Switch the viewport to camera view and lock the camera to the view when framing.
+NAMES: Blender operator bpy.ops.view3d.view_camera; Blender prop SpaceView3D.lock_camera
+VERIFY: space.region_3d.view_perspective prints 'CAMERA'.
+AVOID: Do not navigate in camera view with Lock Camera to View off; it changes the view, not the camera.
+NEEDS: Camera object
+names checked in: both
+SEE: Camera object; Render region; Frame range
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20view

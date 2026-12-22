@@ -1,0 +1,5 @@
+Take [Unreal, core]
+PLAIN: An Unreal tool that records actors, cameras, Live Link or motion capture into a new Level Sequence called a take.
+ASK: Use Take Recorder to capture my handheld camera move into a new sequence.
+SEE: Slate; Dailies; Take
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Take

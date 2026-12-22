@@ -1,0 +1,5 @@
+CSV Profiler [Unreal, expert]
+PLAIN: A light-weight capture that writes frame times and chosen statistics to a text table (a CSV file), one row per frame.
+ASK: Capture a CSV Profiler file during the benchmark run.
+SEE: PerfReportTool; Automated performance test; Benchmark scene
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=CSV%20Profiler

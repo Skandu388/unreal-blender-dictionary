@@ -1,0 +1,5 @@
+Missing texture pink [Blender, core]
+PLAIN: A bright placeholder colour (magenta in Blender's sequencer preview) shown where a picture file cannot be found.
+ASK: The model is pink, relink the missing textures.
+SEE: Relative paths; Packing files
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Missing%20texture%20pink

@@ -1,0 +1,10 @@
+Emission [Unreal, core]
+PLAIN: A map for parts of a surface that glow by themselves, such as screens and neon.
+DO: Connect a colour times a strength to the Emissive Color input of the material.
+NAMES: UE prop UMaterial::EmissiveColor
+VERIFY: Read the Emissive Color pin link; the surface stays visible with all lights off.
+AVOID: Do not rely on emissive to light the scene; it needs Lumen emissive lighting or a real light.
+NEEDS: Emissive lighting
+names checked in: the installed engine
+SEE: Intensity; Global illumination; Emissive lighting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Emission

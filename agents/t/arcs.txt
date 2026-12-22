@@ -1,0 +1,10 @@
+Arcs [General, core]
+PLAIN: The curved paths living things and thrown objects tend to move along, rather than straight lines.
+DO: Make the path of a hand, foot or thrown object a smooth curve, not a straight line.
+NAMES: Blender operator bpy.ops.pose.paths_calculate; Blender operator bpy.ops.object.paths_calculate
+VERIFY: Calculate motion paths; the path shown for the end bone is a smooth curve with no kinks.
+AVOID: Do not judge arcs from single poses; check the whole path.
+NEEDS: Animation
+names checked in: the manual
+SEE: Motion path; Breakdown; Pose to pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Arcs

@@ -1,0 +1,5 @@
+Lip sync [General, core]
+PLAIN: Matching a character's mouth movements to spoken or sung sound.
+ASK: Add lip sync to the dialogue so the mouth follows the audio.
+SEE: Facial capture; VO; Dialogue
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lip%20sync

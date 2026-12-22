@@ -1,0 +1,10 @@
+Cap [Blender, core]
+PLAIN: A flat face that closes the open end of a tube or a hole.
+DO: Close an open end by selecting its boundary loop and filling it.
+NAMES: Blender operator mesh.fill; Blender operator mesh.edge_face_add
+VERIFY: Select non-manifold finds no boundary edges at that end.
+AVOID: Never leave a large n-gon cap on a mesh that will deform; use Grid Fill.
+NEEDS: Fill
+names checked in: the manual
+SEE: Fill; Manifold
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cap

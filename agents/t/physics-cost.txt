@@ -1,0 +1,5 @@
+Physics cost [General, pro]
+PLAIN: Simulating physical objects and checking collisions costs processing time, more so for exact shapes.
+ASK: Check the physics cost of the 300 crates and use simple collision.
+SEE: Game thread; Tick; Draw call
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physics%20cost

@@ -1,0 +1,5 @@
+Physics volume [Unreal, pro]
+PLAIN: A box that changes physics inside it, such as gravity or water-like movement.
+ASK: Add a physics volume with low gravity in the moon room.
+SEE: Pain-causing volume; Buoyancy; Kill Z
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physics%20volume

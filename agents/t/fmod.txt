@@ -1,0 +1,5 @@
+FMOD [General, pro]
+PLAIN: A proprietary sound effects engine and authoring tool for games and applications, made by Firelight Technologies.
+ASK: Use FMOD for the adaptive music.
+SEE: Wwise; Middleware
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FMOD

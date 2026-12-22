@@ -1,0 +1,5 @@
+Sublevel [Unreal, core]
+PLAIN: A smaller level added to the main one so it can be loaded permanently or streamed in, and shown or hidden in the editor separately.
+ASK: Add a sublevel for the castle interior so I can hide it while I work on the outside.
+SEE: Level Streaming; Levels window; Persistent Level
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sublevel

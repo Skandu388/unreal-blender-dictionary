@@ -1,0 +1,5 @@
+Certification [General, pro]
+PLAIN: The check a console maker puts a game through before it may be released on that console.
+ASK: List the certification requirements for the console release.
+SEE: Platform SDK; Release candidate; Age rating
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Certification

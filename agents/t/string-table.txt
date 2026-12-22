@@ -1,0 +1,5 @@
+String table [Unreal, pro]
+PLAIN: An asset listing text strings by key, so text is stored in one place and referenced by key.
+ASK: Move the menu text into a String table.
+SEE: FText; Localisation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=String%20table

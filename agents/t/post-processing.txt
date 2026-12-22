@@ -1,0 +1,5 @@
+Post-processing [General, core]
+PLAIN: Effects applied to the picture after the 3D scene is drawn, such as bloom, colour grading and blur.
+ASK: Apply a cinematic post-processing look.
+SEE: Post Process Volume; Bloom; Tone mapper
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Post-processing

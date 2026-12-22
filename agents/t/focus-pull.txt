@@ -1,0 +1,5 @@
+Focus pull [General, core]
+PLAIN: Changing the lens focus during a shot, for example to follow an actor moving nearer.
+ASK: Do a focus pull from the cup to her face at frame 60.
+SEE: Rack focus; Depth of field; Tracking focus
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Focus%20pull

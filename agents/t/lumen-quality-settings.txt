@@ -1,0 +1,5 @@
+Lumen quality settings [Unreal, pro]
+PLAIN: Sliders that trade Lumen quality against cost: Lumen Scene Lighting Quality, Lumen Scene Detail, Lumen Scene View Distance, Final Gather Quality and the update speeds.
+ASK: Lower the Lumen quality settings for the console profile.
+SEE: Lumen; Final gather; Lumen scene
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lumen%20quality%20settings

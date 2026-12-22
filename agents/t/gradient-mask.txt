@@ -1,0 +1,10 @@
+Gradient mask [General, core]
+PLAIN: A smooth fade from 0 to 1 across a space.
+DO: Build a 0 to 1 gradient from a coordinate (UV or world position), then sharpen it with Power or Smoothstep.
+NAMES: UE class UMaterialExpressionTextureCoordinate; UE class UMaterialExpressionPower
+VERIFY: The preview shows black to white along the chosen axis with no banding.
+AVOID: Do not use an 8-bit gradient texture over large areas; compute it.
+NEEDS: Power
+names checked in: the installed engine
+SEE: Lerp; World position
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gradient%20mask

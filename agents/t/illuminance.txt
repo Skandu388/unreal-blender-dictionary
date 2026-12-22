@@ -1,0 +1,5 @@
+Illuminance [General, pro]
+PLAIN: How much light falls on a surface, weighted for human vision.
+ASK: Light the scene like an overcast day, about 1,000 lux.
+SEE: Lux; Irradiance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Illuminance

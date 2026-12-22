@@ -1,0 +1,5 @@
+Weight paint mode [Blender, core]
+PLAIN: The mode where you paint how strongly each bone or group influences each vertex.
+ASK: Enter weight paint mode and smooth the elbow weights.
+SEE: Vertex group; Armature modifier; Pose mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weight%20paint%20mode

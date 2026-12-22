@@ -1,0 +1,5 @@
+Session Browser [Unreal, pro]
+PLAIN: The Unreal Insights window that lists running games and saved traces so you can connect to one or open it.
+ASK: Open the Session Browser in Unreal Insights and connect to the game on the phone.
+SEE: Unreal Insights; utrace file; Trace channel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Session%20Browser

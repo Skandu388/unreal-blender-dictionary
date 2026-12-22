@@ -1,0 +1,5 @@
+RTXGI [General, expert]
+PLAIN: NVIDIA's software kit for ray-traced global illumination, meaning bounced light.
+ASK: Check whether the plugin uses RTXGI probes for the bounce light.
+SEE: Light probe; Global illumination; Lumen
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=RTXGI

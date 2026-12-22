@@ -1,0 +1,5 @@
+Two sided foliage [Unreal, pro]
+PLAIN: A shading model for leaves where light passes through the blade and glows on the far side.
+ASK: Use Two sided foliage with a yellow-green subsurface colour on the tree leaves.
+SEE: Shading model; Masked; Subsurface
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Two%20sided%20foliage

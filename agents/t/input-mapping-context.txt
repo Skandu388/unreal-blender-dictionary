@@ -1,0 +1,10 @@
+Input Mapping Context [Unreal, core]
+PLAIN: An asset that links keys and buttons to Input Actions, and can be switched on or off by priority.
+DO: Create an Input Mapping Context asset, map keys to Input Actions and add it with AddMappingContext at priority.
+NAMES: UE class UInputMappingContext; UE function UInputMappingContext::MapKey; UE function UEnhancedInputLocalPlayerSubsystem::AddMappingContext
+VERIFY: PIE: key presses mapped by it fire the Input Actions; RemoveMappingContext stops them.
+AVOID: Do not forget to add it on BeginPlay of the Player Controller.
+NEEDS: Input Action
+names checked in: the installed engine
+SEE: Input Action; Enhanced Input; Local Player Subsystem
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Input%20Mapping%20Context

@@ -1,0 +1,5 @@
+PCG Partitioned generation [Unreal, expert]
+PLAIN: Splitting PCG generation into a grid of cells so each part is created separately, which suits large worlds.
+ASK: Enable partitioned generation on the PCG component so the huge forest generates cell by cell.
+SEE: PCG; World Partition; Hierarchical generation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Partitioned%20generation

@@ -1,0 +1,5 @@
+Water plugin [Unreal, pro]
+PLAIN: Unreal's Water plugin: rivers, lakes, oceans and custom water bodies, with waves, floating objects and carving into the landscape.
+ASK: Add a river with the Water plugin and let the player swim in it.
+SEE: Niagara Fluids; Water body; Shoreline
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Water%20plugin

@@ -1,0 +1,5 @@
+Cutscene [General, core]
+PLAIN: A sequence in a game that is not interactive and interrupts play, used for story, mood or showing what the player did.
+ASK: Add a 20 second cutscene when the boss appears, skippable.
+SEE: In-game cinematic; Sequencer in gameplay; Pre-rendered cutscene
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cutscene

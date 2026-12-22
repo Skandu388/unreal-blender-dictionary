@@ -1,0 +1,5 @@
+Camera motion blur [General, pro]
+PLAIN: Blur from the camera's own movement, applied to the whole picture.
+ASK: Use only camera motion blur to keep the character sharp.
+SEE: Motion blur; Per-object motion blur
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20motion%20blur

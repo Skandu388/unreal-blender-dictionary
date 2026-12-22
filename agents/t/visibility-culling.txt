@@ -1,0 +1,5 @@
+Visibility culling [Unreal, pro]
+PLAIN: Not simulating or drawing an effect when the camera cannot see it.
+ASK: Enable visibility culling so the fire pauses when it is behind the wall.
+SEE: Distance culling; Fixed bounds; Warm-up
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Visibility%20culling

@@ -1,0 +1,10 @@
+Smart material [General, pro]
+PLAIN: In Substance 3D Painter, a saved layer preset that can be used anywhere in the layer stack.
+DO: Reuse a saved layer preset on new assets in the painting program.
+NAMES: none needed
+VERIFY: Applied to a new asset, the layers adapt without hand edits.
+AVOID: Do not bake wear that needs different mesh masks into the preset.
+NEEDS: Texture generator
+no names checked
+SEE: Texture generator; Mesh maps; Layers
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smart%20material

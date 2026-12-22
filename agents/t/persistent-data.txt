@@ -1,0 +1,5 @@
+Persistent data [Blender, pro]
+PLAIN: A Cycles option that keeps the scene loaded between frames of an animation.
+ASK: Enable persistent data for the animation.
+SEE: Cycles; Render farm
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Persistent%20data

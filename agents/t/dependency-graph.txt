@@ -1,0 +1,5 @@
+Dependency graph [Blender, expert]
+PLAIN: Blender's internal record of what depends on what, used to work out the final, evaluated state of the scene.
+ASK: Get the evaluated object from the depsgraph to read the final mesh.
+SEE: Python API; Modifier stack; Driver
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dependency%20graph

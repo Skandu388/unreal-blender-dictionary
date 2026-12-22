@@ -1,0 +1,10 @@
+Game loop [General, core]
+PLAIN: The cycle that runs for as long as the game is open: handle player input, update the game, draw the result, over and over.
+DO: Update in order: input, game logic, physics, render; keep logic in Tick or timers on the game thread.
+NAMES: UE function UEngine::Tick; UE enum ETickingGroup
+VERIFY: stat unit shows frame time split into Game, Draw and GPU.
+AVOID: Do not block the game thread with long loops.
+NEEDS: Game thread
+names checked in: the installed engine
+SEE: Tick; Tick group; Frame time
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Game%20loop

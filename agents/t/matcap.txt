@@ -1,0 +1,5 @@
+Matcap [Blender, core]
+PLAIN: A viewport display that shades a model with a painted sphere picture, helping to read form while sculpting.
+ASK: Use a clay matcap so I can judge form without distraction.
+SEE: Solid mode; Workbench; Sculpting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Matcap

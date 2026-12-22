@@ -1,0 +1,5 @@
+Lumen cost [Unreal, pro]
+PLAIN: Lumen's global illumination and reflections cost GPU time, which grows with quality.
+ASK: Measure the Lumen cost and drop to a lower Lumen quality level for 60 FPS.
+SEE: Light budget; Scalability settings
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lumen%20cost

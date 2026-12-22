@@ -1,0 +1,5 @@
+Set Position [Blender, core]
+PLAIN: A node that moves the points of a shape to new places.
+ASK: Add a Set Position node with a noise offset to roughen the surface.
+SEE: Fields; Attribute; Random Value
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Set%20Position

@@ -1,0 +1,5 @@
+Background asset [General, core]
+PLAIN: A model seen from far away or in passing, so it can have much less detail than the main objects.
+ASK: Use cheap background assets for the skyline.
+SEE: Hero asset; Level of detail
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Background%20asset

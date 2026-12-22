@@ -1,0 +1,9 @@
+3D Viewport [Blender, core]
+PLAIN: The main window where you look at and edit your scene in three dimensions.
+DO: Run viewport-dependent operators with a VIEW_3D area in the override context.
+NAMES: Blender API bpy.types.SpaceView3D
+VERIFY: Loop bpy.context.screen.areas; one has .type == 'VIEW_3D'.
+AVOID: Never call view operators in background mode without a VIEW_3D context override.
+names checked in: both
+SEE: Viewport shading; Overlays; Gizmo
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=3D%20Viewport

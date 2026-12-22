@@ -1,0 +1,5 @@
+Lattice modifier [Blender, pro]
+PLAIN: Deforms the mesh using a lattice cage.
+ASK: Add a Lattice modifier and pick the cage object to squash the ball.
+SEE: Lattice; Hook modifier; Mesh Deform modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lattice%20modifier

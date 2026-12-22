@@ -1,0 +1,5 @@
+Shader cache [Unreal, pro]
+PLAIN: Saved compiled shaders and graphics pipeline states, so the game does not compile them again.
+ASK: Ship a prepared shader cache with the build.
+SEE: Shader compilation hitch; PSO precaching; Derived Data Cache
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shader%20cache

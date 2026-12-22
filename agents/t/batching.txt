@@ -1,0 +1,5 @@
+Batching [General, pro]
+PLAIN: Combining many objects so the computer can draw them in fewer, bigger steps.
+ASK: Batch the small props that share one material so they cost fewer draw calls.
+SEE: Draw call; Instancing; Material instance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Batching

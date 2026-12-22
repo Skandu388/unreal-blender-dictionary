@@ -1,0 +1,9 @@
+Tileable [General, core]
+PLAIN: Repeating a texture across a surface by making the UV coordinates run past the 0 to 1 range.
+DO: Make opposite texture edges match so repeats show no seam.
+NAMES: none needed
+VERIFY: Two copies of the texture side by side show no visible seam in a screenshot.
+AVOID: Never paint across the edge without wrapping.
+no names checked
+SEE: Modular kit; Grid snapping; Tileable texture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tileable

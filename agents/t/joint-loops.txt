@@ -1,0 +1,5 @@
+Joint loops [General, pro]
+PLAIN: Extra edge loops around elbows, knees and shoulders so the skin folds properly when they bend.
+ASK: Add extra edge loops around the knee so it folds without collapsing.
+SEE: Topology for animation; Edge loop
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Joint%20loops

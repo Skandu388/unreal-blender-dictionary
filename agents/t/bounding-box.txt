@@ -1,0 +1,10 @@
+Bounding box [Unreal, core]
+PLAIN: The invisible box and sphere that wrap around a mesh and are used to decide if it is on screen or hit.
+DO: Read the object bounds and compare with the target size.
+NAMES: Blender prop Object.dimensions; Blender prop Object.bound_box
+VERIFY: obj.dimensions prints the metre size per axis.
+AVOID: Never read dimensions with unapplied scale and assume mesh size.
+NEEDS: Apply scale
+names checked in: the manual
+SEE: AABB; OBB; Bounding sphere
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bounding%20box

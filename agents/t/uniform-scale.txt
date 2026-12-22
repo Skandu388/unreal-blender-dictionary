@@ -1,0 +1,5 @@
+Uniform scale [General, core]
+PLAIN: Resizing the same amount in all three directions, so the shape stays in proportion.
+ASK: Use a uniform scale of 1.5 so the barrel keeps its shape.
+SEE: Non-uniform scale; Scale
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Uniform%20scale

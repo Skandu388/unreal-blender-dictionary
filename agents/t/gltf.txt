@@ -1,0 +1,10 @@
+glTF [Both, core]
+PLAIN: An open format from Khronos for transferring 3D models with PBR materials, often called the JPEG of 3D.
+DO: Export a glTF binary with the glTF exporter and the right format option.
+NAMES: Blender operator bpy.ops.export_scene.gltf; Blender prop export_format
+VERIFY: The exported .glb exists and its size is above 0.
+AVOID: Do not export before applying scale and checking the material is Principled.
+NEEDS: Principled BSDF
+names checked in: the installed engine
+SEE: FBX; USD; Custom property
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=glTF

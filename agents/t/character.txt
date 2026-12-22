@@ -1,0 +1,10 @@
+Character [Unreal, core]
+PLAIN: A Pawn made for walking humanoids, with a capsule, a mesh and built-in walking, jumping and swimming.
+DO: Subclass ACharacter for a walking Pawn with a capsule, skeletal mesh and movement component.
+NAMES: UE class ACharacter; UE function ACharacter::Jump; UE property ACharacter::CharacterMovement
+VERIFY: PIE: the character walks and falls and stands on the floor.
+AVOID: Do not use Character for non-walking vehicles; use Pawn.
+NEEDS: Pawn; Character Movement Component
+names checked in: the installed engine
+SEE: Pawn; Character Movement Component; Capsule component
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Character

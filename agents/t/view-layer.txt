@@ -1,0 +1,5 @@
+View layer [Blender, core]
+PLAIN: A named combination of collections and render settings that is rendered as its own set of images.
+ASK: Make a second view layer that renders only the characters.
+SEE: Collection; Compositor; Render pass
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=View%20layer

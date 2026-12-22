@@ -1,0 +1,10 @@
+Watch value [Unreal, core]
+PLAIN: A value you pin to the watch list to see it live while the Blueprint runs or is paused.
+DO: Right-click a pin and choose Watch This Value to see values during PIE.
+NAMES: UE menu Watch This Value
+VERIFY: The pin shows a value overlay while the game runs.
+AVOID: Do not leave watches on pins in tight loops.
+NEEDS: Blueprint Debugger
+names checked in: the installed engine
+SEE: Blueprint breakpoint; Print String
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Watch%20value

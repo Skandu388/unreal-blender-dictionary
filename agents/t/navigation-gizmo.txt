@@ -1,0 +1,5 @@
+Navigation gizmo [Blender, core]
+PLAIN: The coloured axis widget in the top right corner of the 3D Viewport used to rotate the view and to snap it to front, side and top views.
+ASK: Click the navigation gizmo Z axis to see the model from the top.
+SEE: Gizmo; Quad view; Camera view
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Navigation%20gizmo

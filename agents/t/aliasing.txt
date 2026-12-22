@@ -1,0 +1,5 @@
+Aliasing [General, core]
+PLAIN: Stair-step edges and shimmering, caused by sampling a picture too coarsely.
+ASK: Reduce the aliasing on the fence wires with temporal anti-aliasing.
+SEE: Nyquist; Sampling; Sub-pixel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Aliasing

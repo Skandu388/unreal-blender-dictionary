@@ -1,0 +1,5 @@
+Level Instance [Unreal, pro]
+PLAIN: A group of actors saved as its own level file that you place into another level like a stamp.
+ASK: Turn this farmhouse into a Level Instance and place it five times along the road.
+SEE: Packed Level Actor; One file per actor; Prefab
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Level%20Instance

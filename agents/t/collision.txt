@@ -1,0 +1,5 @@
+Collision [Unreal, core]
+PLAIN: Particles bouncing, sliding or dying when they hit surfaces.
+ASK: Turn on collision so the sparks bounce once and then die.
+SEE: Depth buffer collision; Distance field collision; Restitution
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collision

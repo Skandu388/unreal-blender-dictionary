@@ -1,0 +1,5 @@
+Back buffer [General, pro]
+PLAIN: The hidden image a program draws the next frame into while the monitor shows the finished one (the front buffer).
+ASK: Explain what the back buffer does and why it prevents half-drawn frames.
+SEE: Swap chain; Screen tearing; Vsync
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Back%20buffer

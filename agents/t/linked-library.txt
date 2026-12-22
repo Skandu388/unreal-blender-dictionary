@@ -1,0 +1,5 @@
+Linked library [Blender, pro]
+PLAIN: A .blend file whose objects or collections are linked into another file, so changes in the original show up everywhere.
+ASK: Link the character from the library file.
+SEE: Append; Link; Library override
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Linked%20library

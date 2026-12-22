@@ -1,0 +1,10 @@
+Rotation rate [General, core]
+PLAIN: How fast a sprite spins around its centre.
+DO: Add Sprite Rotation Rate (or Mesh Rotation Rate) to Particle Update with a rate and a random range.
+NAMES: UE module SpriteRotationRate; UE module MeshRotationRate
+VERIFY: Particles spin at the set speed in the preview and not all in sync.
+AVOID: Never give all particles the same rotation; the pattern shows.
+NEEDS: Particle Update
+names checked in: the installed engine
+SEE: Sprite
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rotation%20rate

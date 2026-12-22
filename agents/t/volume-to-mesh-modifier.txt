@@ -1,0 +1,5 @@
+Volume to Mesh modifier [Blender, pro]
+PLAIN: Turns a volume object into a surface mesh, from one of its scalar grids such as density.
+ASK: Use a Volume to Mesh modifier to turn the cloud VDB into a mesh.
+SEE: Volume object; Mesh to Volume modifier; Remesh modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volume%20to%20Mesh%20modifier

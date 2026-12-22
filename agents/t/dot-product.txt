@@ -1,0 +1,5 @@
+Dot product [General, core]
+PLAIN: A single number that tells how much two directions point the same way: 1 same, 0 sideways, -1 opposite (for unit vectors).
+ASK: Take the dot product of the vertex normal and up to make a top-facing mask.
+SEE: Cross product; Normal; Normalise
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dot%20product

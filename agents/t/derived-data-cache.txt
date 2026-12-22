@@ -1,0 +1,10 @@
+Derived data cache [Unreal, core]
+PLAIN: A store of processed versions of assets (such as compiled shaders) so they are not rebuilt every time.
+DO: Share one derived data cache between machines, and re-cook after a shader or texture change instead of copying built data.
+NAMES: UE class FDerivedDataCacheInterface
+VERIFY: The second open of the same asset shows no 'Compiling Shaders' or texture build progress.
+AVOID: Do not delete the cache folder to fix a visual bug before checking the asset.
+NEEDS: Shader compilation
+names checked in: the installed engine
+SEE: Shader compilation; Hitching; Shader cache
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Derived%20data%20cache

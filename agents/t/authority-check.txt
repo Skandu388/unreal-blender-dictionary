@@ -1,0 +1,10 @@
+Authority check [Unreal, core]
+PLAIN: A Blueprint node or C++ test that runs different code on the server and on clients.
+DO: Guard server-only logic with HasAuthority in C++ or the Switch Has Authority node.
+NAMES: UE function AActor::HasAuthority; UE function AActor::GetLocalRole
+VERIFY: Run PIE with two players; the Authority pin runs once on the server, the Remote pin runs on clients.
+AVOID: Do not apply damage or spawn replicated Actors on clients.
+NEEDS: Server authority
+names checked in: the installed engine
+SEE: Server authority; RPC; Replication
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Authority%20check

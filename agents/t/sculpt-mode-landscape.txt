@@ -1,0 +1,5 @@
+Sculpt mode (Landscape) [Unreal, core]
+PLAIN: The Landscape editing mode's Sculpt tools, which raise and lower the ground with a brush.
+ASK: Sculpt a ridge on the north edge on its own edit layer.
+SEE: Landscape; Edit Layers; Erosion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sculpt%20mode%20%28Landscape%29

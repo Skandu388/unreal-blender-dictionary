@@ -1,0 +1,5 @@
+Pillarbox [General, pro]
+PLAIN: Black bars at the left and right of a picture that is narrower than the screen it is shown on.
+ASK: Pillarbox the 4:3 clip.
+SEE: Letterbox; 4:3
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pillarbox

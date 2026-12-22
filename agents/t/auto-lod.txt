@@ -1,0 +1,5 @@
+Auto LOD [Unreal, pro]
+PLAIN: Having the engine create the lower detail versions of a mesh automatically by reducing triangles, instead of making each by hand.
+ASK: Generate auto LODs with half the triangles each step.
+SEE: LOD; Reduction settings; LOD group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Auto%20LOD

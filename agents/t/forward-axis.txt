@@ -1,0 +1,5 @@
+Forward axis [General, core]
+PLAIN: The direction an object counts as facing when you say it looks ahead.
+ASK: Set Forward to -Y and Up to Z on export so the car faces down the road in Unreal.
+SEE: Up axis; Handedness; Axis conversion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Forward%20axis

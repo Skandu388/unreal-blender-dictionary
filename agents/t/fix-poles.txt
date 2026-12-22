@@ -1,0 +1,5 @@
+Fix Poles [Blender, expert]
+PLAIN: A Voxel Remesh option that tries to reduce the number of poles, at the cost of speed, for better edge flow.
+ASK: Turn on Fix Poles for the voxel remesh and leave Adaptivity at zero.
+SEE: Poles; Voxel remesh; Adaptivity
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fix%20Poles

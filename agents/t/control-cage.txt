@@ -1,0 +1,10 @@
+Control cage [Blender, pro]
+PLAIN: A slightly inflated copy of the low-poly that tells the baker where to cast rays from towards the high-poly.
+DO: Edit the low-poly cage and let the subdivision result follow.
+NAMES: Blender modifier Subdivision Surface
+VERIFY: The cage in Edit Mode is low-poly with quads; the result is smooth.
+AVOID: Never add detail to the cage that only the result needs.
+NEEDS: Subdivision surface
+names checked in: the manual
+SEE: Subdivision surface; Support loops; Bake
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Control%20cage

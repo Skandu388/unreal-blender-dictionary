@@ -1,0 +1,5 @@
+Ray distance [General, pro]
+PLAIN: How far from the low-poly surface the baker searches for the high poly, when no cage is used.
+ASK: Lower the max ray distance, because the bake is catching the neighbouring part.
+SEE: Cage; Bake; Extrusion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ray%20distance

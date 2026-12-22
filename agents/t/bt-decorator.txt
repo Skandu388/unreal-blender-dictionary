@@ -1,0 +1,10 @@
+BT Decorator [Unreal, core]
+PLAIN: A condition attached to a Behavior Tree node that decides whether it may run.
+DO: Add a Decorator to a Behavior Tree node to gate it on a condition such as a Blackboard value.
+NAMES: UE class UBTDecorator; UE class UBTDecorator_Blackboard; UE function UBTDecorator::CalculateRawConditionValue
+VERIFY: In the tree debugger the node is skipped when the decorator condition fails.
+AVOID: Do not set heavy checks on every tick; use observer aborts.
+NEEDS: Behavior Tree
+names checked in: the installed engine
+SEE: Behavior Tree; BT Task; Blackboard
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BT%20Decorator

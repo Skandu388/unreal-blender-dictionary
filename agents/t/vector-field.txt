@@ -1,0 +1,5 @@
+Vector field [General, pro]
+PLAIN: A 3D block of arrows that tells particles which way to move at each point in space.
+ASK: Use an imported vector field to make the leaves spiral around the tree.
+SEE: Curl noise; Force; VDB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vector%20field

@@ -1,0 +1,10 @@
+Displacement mapping [Unreal, core]
+PLAIN: Using a height picture to really move the surface in and out, so the outline changes.
+DO: Plug the height texture into the Displacement output of the material, with Displacement method set to true displacement, and read back the scale.
+NAMES: Blender prop Material.displacement_method; Blender node Displacement; UE struct FMeshDisplacementMap; UE struct FDisplacementScaling
+VERIFY: Render or screenshot: silhouette edges move, not only shading.
+AVOID: Never use a displacement map on a mesh with too few faces to carry it.
+NEEDS: Normal map
+names checked in: both
+SEE: Bump map; Vector displacement; Nanite and Materials
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Displacement%20mapping

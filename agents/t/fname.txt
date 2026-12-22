@@ -1,0 +1,9 @@
+FName [Unreal, core]
+PLAIN: A cheap label for names and identifiers: case-insensitive and immutable.
+DO: Use FName for identifiers compared often; convert with FName(TEXT("Name")).
+NAMES: UE class FName; UE function FName::ToString
+VERIFY: Print string shows the name; comparison is a numeric compare.
+AVOID: Do not use FName for text shown to players; use FText.
+names checked in: the installed engine
+SEE: FString; FText; Gameplay Tag
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FName

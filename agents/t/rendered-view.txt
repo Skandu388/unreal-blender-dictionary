@@ -1,0 +1,5 @@
+Rendered view [Blender, core]
+PLAIN: Viewport mode showing the scene with the chosen render engine and the scene's own lights.
+ASK: Switch the viewport to rendered view with Cycles.
+SEE: Viewport shading; Cycles; EEVEE
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rendered%20view

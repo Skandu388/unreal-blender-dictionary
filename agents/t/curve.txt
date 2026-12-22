@@ -1,0 +1,9 @@
+Curve [Blender, core]
+PLAIN: An object defined by smooth lines shaped by control points or handles, such as Bezier or NURBS, used for paths, cables and shapes.
+DO: Create a curve object and set its bevel depth or bevel object for thickness.
+NAMES: Blender operator bpy.ops.curve.primitive_bezier_curve_add; Blender prop Curve.bevel_depth; Blender prop Curve.extrude
+VERIFY: obj.type prints 'CURVE' and curve.bevel_depth is above 0 if thickness is intended.
+AVOID: Do not convert to mesh until the shape is final.
+names checked in: both
+SEE: Surface; Text object; Curve modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curve

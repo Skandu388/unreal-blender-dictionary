@@ -1,0 +1,5 @@
+Render region [Blender, pro]
+PLAIN: A rectangle that limits rendering to part of the image, to save time while tweaking.
+ASK: Set a render region around the face to test the skin material.
+SEE: Camera view; Frame range; Scene statistics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Render%20region

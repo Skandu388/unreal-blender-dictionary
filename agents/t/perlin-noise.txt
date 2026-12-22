@@ -1,0 +1,5 @@
+Perlin noise [General, pro]
+PLAIN: A smooth cloudy random pattern invented for film in the 1980s.
+ASK: Use Perlin noise for the soft cloud mask.
+SEE: Simplex noise; fBm; Noise
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Perlin%20noise

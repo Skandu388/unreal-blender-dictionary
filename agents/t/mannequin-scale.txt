@@ -1,0 +1,9 @@
+Mannequin scale [General, core]
+PLAIN: Placing a human-sized figure in the scene to check that sizes feel right.
+DO: Place a mannequin next to the asset to check scale.
+NAMES: none needed
+VERIFY: In a side screenshot the asset height relates plausibly to the mannequin.
+AVOID: Never judge scale by the viewport zoom.
+no names checked
+SEE: Real-world scale; Greybox
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mannequin%20scale

@@ -1,0 +1,10 @@
+T-pose [General, core]
+PLAIN: A standing pose with straight arms out to the sides (T), or angled down (A), used as the neutral starting pose for a character.
+DO: Model and bind the character in T-pose or A-pose and use the same pose as the retarget pose.
+NAMES: UE struct FIKRetargetPose; UE struct FReferenceSkeleton
+VERIFY: In the viewport the arms are straight out to the sides, and the retarget pose matches the source's.
+AVOID: Do not mix a T-pose character with an A-pose source without a retarget pose.
+NEEDS: Bind pose; Animation retargeting
+names checked in: the installed engine
+SEE: Bind pose; Animation retargeting; Rest pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=T-pose

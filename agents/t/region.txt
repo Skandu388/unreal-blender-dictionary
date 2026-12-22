@@ -1,0 +1,5 @@
+Region [Blender, pro]
+PLAIN: A named part inside an area, such as its header, toolbar, sidebar or main part.
+ASK: Register my add-on panel in the sidebar region of the 3D viewport.
+SEE: Area; Header; Sidebar
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Region

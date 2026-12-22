@@ -1,0 +1,5 @@
+IK constraint [Blender, pro]
+PLAIN: Blender's bone constraint that makes a chain of bones reach a target using inverse kinematics.
+ASK: Add an IK constraint to the shin bone targeting the foot control.
+SEE: Inverse kinematics; Constraint; Pole target
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=IK%20constraint

@@ -1,0 +1,5 @@
+Asset Loading Insights [Unreal, expert]
+PLAIN: The part of Unreal Insights that shows how long assets take to load and why.
+ASK: Use Asset Loading Insights to see why the level takes so long to load.
+SEE: Unreal Insights; Loading time; Async loading
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20Loading%20Insights

@@ -1,0 +1,5 @@
+Effect strip [Blender, pro]
+PLAIN: A strip that creates an effect, such as a transition, colour or text, from other strips.
+ASK: Add a cross effect strip between the clips.
+SEE: Strip; Transition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Effect%20strip

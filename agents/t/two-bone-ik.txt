@@ -1,0 +1,5 @@
+Two Bone IK [Unreal, pro]
+PLAIN: A light Unreal node for arms and legs that reaches a goal by bending only two bones.
+ASK: Add a Two Bone IK node for the left hand on the rifle grip.
+SEE: Inverse kinematics; Full Body IK; Pole target
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Two%20Bone%20IK

@@ -1,0 +1,5 @@
+Light pass [Blender, pro]
+PLAIN: A render of the scene lit by only some of its lights, saved as its own image so it can be changed afterwards.
+ASK: Put the key light in its own light group so I can adjust it in compositing.
+SEE: Light group; Relighting; AOV
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20pass

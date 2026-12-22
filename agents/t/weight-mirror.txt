@@ -1,0 +1,5 @@
+Weight mirror [Blender, pro]
+PLAIN: Copying skin weights from one side of a model to the other.
+ASK: Mirror the left side's weights to the right side.
+SEE: Weight painting; Vertex group; Mirror pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weight%20mirror

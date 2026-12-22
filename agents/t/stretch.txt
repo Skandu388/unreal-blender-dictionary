@@ -1,0 +1,5 @@
+Stretch [General, pro]
+PLAIN: Letting a bone or chain get longer when pulled, for cartoon limbs, tails and tentacles.
+ASK: Make the arm stretchy up to 150 percent with thickness compensation.
+SEE: Squash and stretch; Spline IK; Volume preservation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stretch

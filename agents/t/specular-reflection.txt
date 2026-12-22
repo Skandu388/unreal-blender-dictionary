@@ -1,0 +1,9 @@
+Specular reflection [General, core]
+PLAIN: How strongly a non-metal reflects light head-on.
+DO: Check highlights on a glossy test sphere and control them through roughness.
+NAMES: UE prop SpecularScale; Blender prop Light.specular_factor
+VERIFY: The highlight on a sphere must shrink when roughness falls.
+AVOID: Do not fix dull highlights with light intensity.
+names checked in: both
+SEE: Diffuse reflection; Fresnel effect; Roughness
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Specular%20reflection

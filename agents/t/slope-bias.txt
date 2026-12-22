@@ -1,0 +1,5 @@
+Slope bias [Unreal, expert]
+PLAIN: A bias that grows on surfaces that are tilted away from the light.
+ASK: Raise the slope bias to remove acne on the ramp.
+SEE: Shadow bias; Shadow acne; Peter-panning
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Slope%20bias

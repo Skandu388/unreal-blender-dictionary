@@ -1,0 +1,5 @@
+Terrain scale [Unreal, pro]
+PLAIN: The 3D scale of a landscape, which sets how wide each small square of terrain is and how tall the heights are stretched.
+ASK: Change the landscape scale so each quad is 2 metres wide.
+SEE: Landscape; Heightmap; Landscape resolution rules
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Terrain%20scale

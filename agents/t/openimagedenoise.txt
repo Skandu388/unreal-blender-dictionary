@@ -1,0 +1,5 @@
+OpenImageDenoise [Blender, core]
+PLAIN: Intel's free AI denoiser, run on CPU or GPU, used in Cycles.
+ASK: Use OpenImageDenoise for the final.
+SEE: Denoiser; OptiX; Cycles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=OpenImageDenoise

@@ -1,0 +1,5 @@
+Material Instance Constant [Unreal, pro]
+PLAIN: A saved Material Instance whose values are worked out once, before the game runs, so they cannot change during play.
+ASK: Create a Material Instance Constant for each brick colour variant of the wall.
+SEE: Material Instance; Material Instance Dynamic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20Instance%20Constant

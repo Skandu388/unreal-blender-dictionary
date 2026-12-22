@@ -1,0 +1,5 @@
+Fill rate [General, pro]
+PLAIN: How many pixels the graphics card can draw into video memory per second.
+ASK: The explosion is fill-rate bound, so crop the sprites to the visible shape.
+SEE: Bandwidth; Bottleneck; Overdraw
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fill%20rate

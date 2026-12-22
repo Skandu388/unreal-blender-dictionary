@@ -1,0 +1,5 @@
+Collection exporter [Blender, pro]
+PLAIN: An export setting stored on a collection, so you can re-export that group of objects again and again with the same options.
+ASK: Set up a collection exporter for FBX on this collection.
+SEE: FBX; glTF; Collection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collection%20exporter

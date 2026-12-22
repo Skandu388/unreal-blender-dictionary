@@ -1,0 +1,5 @@
+State Tree [Unreal, pro]
+PLAIN: A visual tool mixing a state machine and a Behavior Tree idea: states with tasks, and conditions that move between them.
+ASK: Build the guard as a State Tree with patrol, chase and attack states.
+SEE: Behavior Tree; State machine; AI Controller
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=State%20Tree

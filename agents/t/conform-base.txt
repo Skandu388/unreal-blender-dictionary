@@ -1,0 +1,5 @@
+Conform Base [Blender, expert]
+PLAIN: A Multires command that changes the base mesh so its vertices match their subdivided, sculpted positions exactly.
+ASK: Use Conform Base so the low-level mesh matches the sculpted shape.
+SEE: Apply Base; Multiresolution
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Conform%20Base

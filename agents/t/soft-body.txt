@@ -1,0 +1,10 @@
+Soft body [General, core]
+PLAIN: An object that can squash, stretch and wobble, like jelly, instead of staying rigid.
+DO: Add Soft Body physics to the mesh, set a goal vertex group, and bake.
+NAMES: Blender modifier Soft Body; Blender prop SoftBodySettings.use_goal; Blender prop SoftBodySettings.vertex_group_goal; Blender op bpy.ops.ptcache.bake
+VERIFY: After the bake the vertices with goal weight 1 stay put and the others move.
+AVOID: Never use soft body for cloth; the cloth simulation fits sheets.
+NEEDS: Cloth (Blender)
+names checked in: the manual
+SEE: Stiffness; Cloth simulation; Rigid body
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Soft%20body

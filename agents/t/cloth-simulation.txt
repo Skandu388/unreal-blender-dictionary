@@ -1,0 +1,5 @@
+Cloth simulation [Unreal, core]
+PLAIN: Unreal's system that makes fabric on characters, such as capes and skirts, move with physics.
+ASK: Set up cloth simulation on the cape and paint the max distance at the neck.
+SEE: Skeletal Mesh; Physics Asset; Vertex group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cloth%20simulation

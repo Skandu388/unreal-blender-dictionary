@@ -1,0 +1,5 @@
+UCX_ [Unreal, core]
+PLAIN: The name prefix that tells Unreal's importer a mesh in the FBX is a CONVEX collision shape for another mesh.
+ASK: Name the collision mesh UCX_Crate_01.
+SEE: UBX_; USP_; UCP_
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UCX_

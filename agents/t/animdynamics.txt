@@ -1,0 +1,5 @@
+AnimDynamics [Unreal, pro]
+PLAIN: A light AnimGraph node that adds simple spring-like motion to bone chains, for hair, cloth tips or antennas.
+ASK: Use AnimDynamics on the ponytail bones.
+SEE: Rigid body; Spring bone; Secondary action
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=AnimDynamics

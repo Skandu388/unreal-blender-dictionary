@@ -1,0 +1,9 @@
+Ambient occlusion [General, core]
+PLAIN: A greyscale map darkening places that get little ambient light, such as creases, corners and gaps.
+DO: Enable ambient occlusion in the renderer and set its radius and intensity to fit the scene scale.
+NAMES: UE struct FPostProcessSettings AmbientOcclusionIntensity; UE struct FPostProcessSettings AmbientOcclusionRadius; UE cvar r.DefaultFeature.AmbientOcclusion; Blender node Ambient Occlusion; Blender prop ViewLayer.use_pass_ambient_occlusion
+VERIFY: Switch to the Lit view and back with the setting off and on; creases and contact points must be visibly darker only when on.
+AVOID: Do not crank intensity until open surfaces go dirty; occlusion belongs in creases only.
+names checked in: both
+SEE: GTAO; Baked ambient occlusion; Screen space reflections
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ambient%20occlusion

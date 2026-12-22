@@ -1,0 +1,5 @@
+MegaLights [Unreal, pro]
+PLAIN: An Unreal feature for using many dynamic shadowed lights at once, by tracing a few rays per pixel to the most important lights and then cleaning up the noise.
+ASK: Enable MegaLights so the street can have hundreds of shadowed lamps.
+SEE: Hardware ray tracing; Shadowed light count; Denoising
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=MegaLights

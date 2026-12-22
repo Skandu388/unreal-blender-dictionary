@@ -1,0 +1,5 @@
+Delta time [General, core]
+PLAIN: The time that passed since the last frame, in seconds.
+ASK: Multiply the movement by delta time so it plays the same at 30 and 120 frames per second.
+SEE: Frame-rate independence; Tick; Frame rate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Delta%20time

@@ -1,0 +1,11 @@
+Compression Settings [Unreal, core]
+PLAIN: Unreal's per-texture dropdown that decides the compression format and what the data means.
+DO: Set the compression of a Texture asset to match the kind of data it holds.
+NAMES: UE property UTexture::CompressionSettings; UE enum TextureCompressionSettings; UE value TC_Default; UE value TC_Normalmap; UE value TC_Masks; UE value TC_Grayscale; UE value TC_HDR
+SET: Normal map = TC_Normalmap; Roughness/ORM mask = TC_Masks (no sRGB)
+VERIFY: Read back the property: texture.get_editor_property('compression_settings') returns the chosen TC_ value.
+AVOID: Never leave a normal map on TC_Default.
+NEEDS: Non-colour data
+names checked in: the installed engine
+SEE: Texture compression; sRGB; BC5
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Compression%20Settings

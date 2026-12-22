@@ -1,0 +1,5 @@
+Folder structure [Unreal, core]
+PLAIN: How a project's files are organised into folders.
+ASK: Set up a folder structure grouped by feature.
+SEE: Naming convention; Content Browser
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Folder%20structure

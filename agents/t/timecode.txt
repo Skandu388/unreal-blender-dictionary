@@ -1,0 +1,5 @@
+Timecode [General, pro]
+PLAIN: A running clock written as hours:minutes:seconds:frames that labels every frame.
+ASK: Burn the timecode in and sync the camera and audio to it.
+SEE: Genlock; Frame rate; Slate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Timecode

@@ -1,0 +1,10 @@
+Light baking [General, core]
+PLAIN: The act of calculating and saving lighting into textures or probes.
+DO: Run the bake once all static light and lightmap UVs are final.
+NAMES: UE menu Build > Build Lighting Only; UE class UStaticMeshComponent; Blender operator bpy.ops.object.bake
+VERIFY: The log must end with a successful build and the lightmap in Lightmap Density view must be coloured evenly.
+AVOID: Do not rebuild after small edits; check in the Lit view first.
+NEEDS: Lightmap
+names checked in: both
+SEE: Baked lighting; Lightmass; Lightmap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20baking

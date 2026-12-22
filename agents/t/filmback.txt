@@ -1,0 +1,5 @@
+Filmback [Both, core]
+PLAIN: The sensor size of a Cine Camera, in millimetres, such as Super 35 or full frame.
+ASK: Set the Filmback to Super 35 so the lens behaves like a cinema camera.
+SEE: Focal length; Crop factor; Field of view
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Filmback

@@ -1,0 +1,5 @@
+Blend modes [General, core]
+PLAIN: Rules for combining a layer with what is beneath, like multiply, screen, overlay and add.
+ASK: Set the dirt layer blend mode to Multiply.
+SEE: Multiply; Screen; Overlay
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blend%20modes

@@ -1,0 +1,5 @@
+HZB [Unreal, expert]
+PLAIN: Short for Hierarchical Z-buffer: a depth image stored with a chain of smaller versions, used to answer quickly whether something is hidden behind other things.
+ASK: Explain how the HZB makes occlusion culling cheap.
+SEE: Depth buffer; Occlusion culling; Mipmap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HZB

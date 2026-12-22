@@ -1,0 +1,5 @@
+Shadow [General, core]
+PLAIN: The dark area on a surface where an object blocks light from a source.
+ASK: Add soft shadows under the trees.
+SEE: Umbra; Penumbra; Ambient light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadow

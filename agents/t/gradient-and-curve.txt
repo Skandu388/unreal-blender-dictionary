@@ -1,0 +1,10 @@
+Gradient and curve [Unreal, core]
+PLAIN: A line or colour ramp that describes how a value changes over time.
+DO: Drive a value over normalized age with a Curve or Color Curve data interface.
+NAMES: UE class UNiagaraDataInterfaceCurve; UE class UNiagaraDataInterfaceColorCurve; UE attr NormalizedAge
+VERIFY: Sample the curve in the preview at ages 0, 0.5 and 1; the output matches the keys.
+AVOID: Never sample a curve with unnormalized age; the time axis runs 0 to 1.
+NEEDS: Color over life
+names checked in: the installed engine
+SEE: Color over life; Data Interface; Curve
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gradient%20and%20curve

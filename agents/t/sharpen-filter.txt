@@ -1,0 +1,5 @@
+Sharpen filter [Unreal, core]
+PLAIN: A post effect adding edge contrast.
+ASK: Add a mild sharpen filter.
+SEE: Sharpening; TSR; Post-processing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sharpen%20filter

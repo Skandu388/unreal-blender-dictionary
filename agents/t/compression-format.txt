@@ -1,0 +1,5 @@
+Compression format [Unreal, pro]
+PLAIN: The method used to make audio files small.
+ASK: Use Opus compression for voice.
+SEE: Sound Wave; Sample rate; Stream caching
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Compression%20format

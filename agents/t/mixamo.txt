@@ -1,0 +1,5 @@
+Mixamo [General, pro]
+PLAIN: A web service, owned by Adobe since 2015, that uses machine learning to auto-rig a character and offers a store of ready animations.
+ASK: Auto-rig the model on Mixamo and download the walk.
+SEE: Automatic weights; Animation retargeting; FBX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mixamo

@@ -1,0 +1,5 @@
+Facial capture [General, pro]
+PLAIN: Recording the movements of a performer's face so they can drive a digital face.
+ASK: Use face tracking from the phone to animate the character's face.
+SEE: MetaHuman Animator; Live Link Face; Lip sync
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Facial%20capture

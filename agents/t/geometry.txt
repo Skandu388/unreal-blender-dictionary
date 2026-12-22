@@ -1,0 +1,5 @@
+Geometry [General, core]
+PLAIN: The actual shape: where the points of a mesh sit in space.
+ASK: Keep the geometry but rebuild the topology with clean quads.
+SEE: Topology; Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Geometry

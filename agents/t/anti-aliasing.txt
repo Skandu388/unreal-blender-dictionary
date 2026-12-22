@@ -1,0 +1,5 @@
+Anti-aliasing [General, core]
+PLAIN: Any technique that smooths jagged edges.
+ASK: Switch the project to TSR anti-aliasing.
+SEE: MSAA; FXAA; TAA
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Anti-aliasing

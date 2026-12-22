@@ -1,0 +1,9 @@
+Build settings [Unreal, pro]
+PLAIN: A group of static mesh options that control how the engine builds the mesh from the source file, such as recompute normals, lightmap generation and removing degenerate triangles.
+DO: Set Build Settings on the Static Mesh: recompute normals and tangents, lightmap UVs, build scale.
+NAMES: UE struct FMeshBuildSettings; UE prop bRecomputeNormals; UE prop bRecomputeTangents; UE prop bGenerateLightmapUVs; UE prop BuildScale3D
+VERIFY: Reimport the mesh and read the flags in the Details panel.
+AVOID: Never recompute normals on a mesh with authored custom normals.
+names checked in: the installed engine
+SEE: Recompute Normals; Static Mesh Editor; Lightmap UVs
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Build%20settings

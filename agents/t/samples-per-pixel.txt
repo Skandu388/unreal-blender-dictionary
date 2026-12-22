@@ -1,0 +1,5 @@
+Samples per pixel [General, core]
+PLAIN: How many light measurements are taken and averaged for each pixel.
+ASK: Render with 512 samples per pixel.
+SEE: Noise; Convergence; Path tracing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Samples%20per%20pixel

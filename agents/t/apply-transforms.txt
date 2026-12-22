@@ -1,0 +1,10 @@
+Apply transforms [Blender, core]
+PLAIN: Making an object's position, rotation and scale part of its geometry so the object's own transform values read zero, one.
+DO: Apply scale (and rotation) on the object before modifiers, bevels, physics or export.
+NAMES: Blender operator bpy.ops.object.transform_apply; Blender prop Object.scale
+VERIFY: tuple(obj.scale) prints (1.0, 1.0, 1.0) after applying scale.
+AVOID: Do not apply on a mesh shared by several objects; make it single user first.
+NEEDS: Object (vs object data)
+names checked in: both
+SEE: Origin; Unit scale; FBX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Apply%20transforms

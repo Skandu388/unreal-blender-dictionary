@@ -1,0 +1,5 @@
+Safe area [Unreal, pro]
+PLAIN: The part of the screen guaranteed to be visible, away from the edges that some TVs and projectors hide.
+ASK: Put the HUD inside a Safe Zone widget and test it with r.DebugSafeZone.TitleRatio 0.96.
+SEE: Aspect ratio; Letterbox; Overscan
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Safe%20area

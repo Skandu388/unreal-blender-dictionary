@@ -1,0 +1,5 @@
+Adaptivity [Blender, pro]
+PLAIN: A Voxel Remesh setting that cuts the face count by simplifying flat areas where detail is not needed; this adds triangles and turns off Fix Poles.
+ASK: Raise Adaptivity a little so the flat back of the model gets fewer faces.
+SEE: Voxel remesh; Fix Poles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Adaptivity

@@ -1,0 +1,5 @@
+Rasterisation [General, core]
+PLAIN: The classic fast method that takes a list of shapes (triangles) and works out which screen pixels each one covers.
+ASK: Stay with rasterisation for the background and use ray tracing only for reflections.
+SEE: Ray tracing; Path tracing; Hybrid rendering
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rasterisation

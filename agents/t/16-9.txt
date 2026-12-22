@@ -1,0 +1,10 @@
+16:9 [General, core]
+PLAIN: The standard widescreen shape of TVs, monitors and HD video.
+DO: Set the render resolution to a 16:9 pair such as 1920x1080 and make the camera frame match it.
+NAMES: Blender prop RenderSettings.resolution_x; Blender prop RenderSettings.resolution_y; UE prop UCameraComponent.AspectRatio; UE prop UCameraComponent.bConstrainAspectRatio
+VERIFY: Read resolution_x / resolution_y back: the quotient is 1.7778; the camera view shows no bars.
+AVOID: Never set only one side of the resolution.
+NEEDS: Aspect ratio
+names checked in: both
+SEE: Aspect ratio; 2.39:1; 4:3
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=16%3A9

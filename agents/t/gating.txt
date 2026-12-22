@@ -1,0 +1,5 @@
+Gating [General, pro]
+PLAIN: Closing off part of the map until the player has done something, such as finding an item or ability.
+ASK: Gate the tunnel with a locked door that opens after the key is found.
+SEE: Critical path; Backtracking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gating

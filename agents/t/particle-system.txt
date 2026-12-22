@@ -1,0 +1,10 @@
+Particle system [General, core]
+PLAIN: A tool that makes thousands of tiny things (sparks, smoke puffs, rain, dust) from an emitter and moves each one by simple rules.
+DO: Unreal: author a Niagara System. Blender: add a particle system on the object's Particles tab.
+NAMES: UE class UNiagaraSystem; Blender op bpy.ops.object.particle_system_add; Blender prop ParticleSettings.count
+VERIFY: Blender: len(obj.particle_systems) is at least 1; Unreal: the system preview shows particles.
+AVOID: Never use Cascade for new Unreal work.
+NEEDS: Niagara
+names checked in: both
+SEE: Niagara; Particle system (Blender); Particle Spawn
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle%20system

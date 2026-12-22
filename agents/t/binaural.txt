@@ -1,0 +1,5 @@
+Binaural [General, pro]
+PLAIN: Sound recorded or made for headphones that gives the feeling of being in the room.
+ASK: Give me a binaural mix for headphones.
+SEE: HRTF; Spatialisation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Binaural

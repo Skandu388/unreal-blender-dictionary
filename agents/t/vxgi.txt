@@ -1,0 +1,9 @@
+VXGI [General, expert]
+PLAIN: Lighting worked out by turning the scene into small blocks (voxels) and tracing wide cones through them to gather bounced light.
+DO: Name the technique when asked: voxel cone tracing for bounce light; not an Unreal feature.
+NAMES: none needed
+VERIFY: State which method the project uses, read from its lighting settings.
+AVOID: Voxel methods can leak light through thin walls.
+no names checked
+SEE: Global illumination; Surfel GI; DDGI
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=VXGI

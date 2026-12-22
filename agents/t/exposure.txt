@@ -1,0 +1,5 @@
+Exposure [Both, core]
+PLAIN: How bright the final picture is: how much light the camera takes in.
+ASK: Lock the exposure so the scene does not pump.
+SEE: Stops; Aperture; Shutter speed
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Exposure

@@ -1,0 +1,5 @@
+Batch export [Blender, pro]
+PLAIN: Exporting many objects or groups in one go, each to its own file, instead of selecting and exporting by hand.
+ASK: Batch export every collection to its own FBX file.
+SEE: Collection exporter; Automation; Export preset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Batch%20export

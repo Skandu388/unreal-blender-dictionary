@@ -1,0 +1,5 @@
+Smooth Laplacian modifier [Blender, expert]
+PLAIN: A smoothing that removes noise from a surface while changing the shape as little as possible.
+ASK: Use a Smooth Laplacian modifier on the scan to remove noise.
+SEE: Smooth modifier; Smooth Corrective modifier; Decimate modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smooth%20Laplacian%20modifier

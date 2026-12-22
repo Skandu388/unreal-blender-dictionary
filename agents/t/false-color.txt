@@ -1,0 +1,5 @@
+False Color [Blender, pro]
+PLAIN: A view that paints the image in heat-map colours by brightness.
+ASK: Switch the view to False Color to check that the face is not over-exposed.
+SEE: View transform; Exposure; Dynamic range
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=False%20Color

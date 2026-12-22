@@ -1,0 +1,10 @@
+Master material [Unreal, core]
+PLAIN: One big, flexible Material that other Materials are made from.
+DO: Build one parent Material with parameters for colour, roughness and textures, and name it with the M_ prefix.
+NAMES: UE class UMaterial; UE class UMaterialInstanceConstant
+VERIFY: Create a Material Instance from it; the instance lists the exposed parameters in its Details panel.
+AVOID: Do not copy a material for each variation; make instances.
+NEEDS: Material Instance; Parameter
+names checked in: the installed engine
+SEE: Material Instance; Static switch parameter; Shader permutation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Master%20material

@@ -1,0 +1,5 @@
+Pose Asset (Unreal) [Unreal, pro]
+PLAIN: An Unreal asset that stores poses which can be blended by the weight of named curves, often used for facial expressions.
+ASK: Create a Pose Asset with smile, frown and surprise.
+SEE: Facial rig; Animation Curve; Live Link
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pose%20Asset%20%28Unreal%29

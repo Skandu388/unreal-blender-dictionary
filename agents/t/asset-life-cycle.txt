@@ -1,0 +1,5 @@
+Asset life cycle [General, core]
+PLAIN: The order a game object goes through: concept, 3D modelling, texturing, rigging and animation if it moves, then export and import into the engine.
+ASK: List the asset life cycle for this crate from concept to placed in the level.
+SEE: Blockout; High poly; Low poly
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20life%20cycle

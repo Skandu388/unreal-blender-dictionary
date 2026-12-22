@@ -1,0 +1,5 @@
+Auto-Masking [Blender, pro]
+PLAIN: Settings that mask parts of the model automatically for each stroke: only the connected part, only the same face set, away from boundaries, only cavities, only faces looking at you, and similar.
+ASK: Turn on Face Sets auto-masking so my strokes stay inside the armour plate I start on.
+SEE: Mask; Face Sets; Front Faces Only
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Auto-Masking

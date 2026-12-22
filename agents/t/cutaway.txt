@@ -1,0 +1,5 @@
+Cutaway [General, core]
+PLAIN: A shot that interrupts the main action to show something else, then goes back to it.
+ASK: Use a cutaway to the clock.
+SEE: Insert; Coverage; Cross-cut
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cutaway

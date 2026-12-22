@@ -1,0 +1,5 @@
+Telemetry [General, pro]
+PLAIN: Data gathered about how software is used and how it performs.
+ASK: Add telemetry for frame rate and crashes, with player consent.
+SEE: Analytics; Live ops; Crash reporter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Telemetry

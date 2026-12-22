@@ -1,0 +1,5 @@
+Animation retarget (legacy) [Unreal, pro]
+PLAIN: The older Unreal method for sharing animation between skeletons using retarget options per bone; superseded by IK Retargeter.
+ASK: Do not use legacy retargeting, set it up with the IK Retargeter.
+SEE: IK Retargeter; Skeleton; Animation retargeting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20retarget%20%28legacy%29

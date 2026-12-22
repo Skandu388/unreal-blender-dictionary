@@ -1,0 +1,5 @@
+Remap [General, core]
+PLAIN: Converting a value from one range to another, like turning 0 to 100 into 0 to 1.
+ASK: Remap the noise output from 0 to 1 into 0.3 to 0.8 with a Map Range node.
+SEE: Clamp; Lerp; Saturate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Remap

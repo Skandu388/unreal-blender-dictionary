@@ -1,0 +1,5 @@
+Automation [General, pro]
+PLAIN: Letting a script do repetitive asset work, such as exporting, importing, renaming and checking, instead of doing it by hand.
+ASK: Automate the rename and export steps with a Python script.
+SEE: Python scripting for pipelines; Headless mode; Commandlet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Automation

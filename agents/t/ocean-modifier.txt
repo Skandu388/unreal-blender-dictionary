@@ -1,0 +1,5 @@
+Ocean modifier [Blender, expert]
+PLAIN: Generates an animated deep-ocean surface made of waves, with foam data.
+ASK: Add an Ocean modifier with a wave scale of 2 and spray on.
+SEE: Force field; Bake; Modifier stack
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ocean%20modifier

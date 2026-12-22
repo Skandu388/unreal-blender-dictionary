@@ -1,0 +1,5 @@
+Outliner [Blender, core]
+PLAIN: A list or tree of everything in the file: scenes, collections, objects and their data.
+ASK: Use the Outliner to move the lamps into a Lights collection.
+SEE: Collection; Data-block; Orphan data
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Outliner

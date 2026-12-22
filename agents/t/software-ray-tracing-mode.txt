@@ -1,0 +1,5 @@
+Software Ray Tracing Mode [Unreal, expert]
+PLAIN: The choice inside software Lumen between Detail Tracing (uses each mesh's own distance field, best quality) and Global Tracing (one merged distance field, fastest).
+ASK: Use Detail Tracing for the Lumen software ray tracing mode.
+SEE: Software ray tracing; Distance field; Lumen
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Software%20Ray%20Tracing%20Mode

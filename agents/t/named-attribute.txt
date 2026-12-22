@@ -1,0 +1,5 @@
+Named Attribute [Blender, pro]
+PLAIN: A node that reads an attribute by its name.
+ASK: Read the attribute named wetness with a Named Attribute node.
+SEE: Attribute; Store Named Attribute; Shader Editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Named%20Attribute

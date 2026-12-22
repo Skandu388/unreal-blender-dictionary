@@ -1,0 +1,5 @@
+Unit vector [General, core]
+PLAIN: A vector of length exactly 1, used as a pure direction.
+ASK: Pass the light direction as a unit vector, because the shader expects length 1.
+SEE: Normalise; Normal
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unit%20vector

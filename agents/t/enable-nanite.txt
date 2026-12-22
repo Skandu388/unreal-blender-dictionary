@@ -1,0 +1,5 @@
+Enable Nanite [Unreal, core]
+PLAIN: The switch that makes a static mesh use Nanite: Build Nanite on import, Enable Nanite Support in the Static Mesh Editor, or Nanite, Enable in the Content Browser menu for many assets...
+ASK: Enable Nanite for all static meshes in the Rocks folder.
+SEE: Nanite; Fallback mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Enable%20Nanite

@@ -1,0 +1,5 @@
+Noise (render) [General, core]
+PLAIN: Speckles in a rendered image from too few samples.
+ASK: Denoise the render: the noise is still high at 64 samples.
+SEE: Sampling; Noise
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Noise%20%28render%29

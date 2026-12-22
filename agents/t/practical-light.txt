@@ -1,0 +1,5 @@
+Practical light [General, pro]
+PLAIN: A light that is visible in the shot, such as a lamp or a screen, and also lights things.
+ASK: Add a practical desk lamp that also lights the face.
+SEE: Motivated lighting; Emissive light; Key light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Practical%20light

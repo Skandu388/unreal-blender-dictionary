@@ -1,0 +1,5 @@
+Landscape Spline [Unreal, pro]
+PLAIN: A curve tool on the landscape.
+ASK: Draw a landscape spline for the dirt road and make the terrain flatten under it.
+SEE: Spline; Landscape; Edit Layers
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Landscape%20Spline

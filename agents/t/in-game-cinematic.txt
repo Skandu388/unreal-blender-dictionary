@@ -1,0 +1,5 @@
+In-game cinematic [General, pro]
+PLAIN: A cutscene drawn live by the game engine with the game's own characters and graphics.
+ASK: Make it an in-game cinematic so the player's armour shows.
+SEE: Cutscene; Pre-rendered cutscene; Sequencer in gameplay
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=In-game%20cinematic

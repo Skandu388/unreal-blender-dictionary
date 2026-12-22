@@ -1,0 +1,10 @@
+Shader compilation [Unreal, core]
+PLAIN: The step where Materials are turned into code the graphics card can run, taking time after a change or on first load.
+DO: Wait for shader compilation to finish before judging a material; read the count in the editor status.
+NAMES: UE class FShaderCompilingManager
+VERIFY: The editor shows no 'Compiling Shaders' count and no checker-pattern placeholder on meshes.
+AVOID: Do not screenshot while shaders compile; surfaces show the default material.
+NEEDS: Derived data cache
+names checked in: the installed engine
+SEE: Derived data cache; PSO; Hitching
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shader%20compilation

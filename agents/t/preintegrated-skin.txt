@@ -1,0 +1,5 @@
+Preintegrated skin [Unreal, expert]
+PLAIN: A cheaper skin shading model that fakes scattering from surface curvature instead of a blur.
+ASK: Use Preintegrated skin on the mobile build to save cost.
+SEE: Subsurface profile; Shading model
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Preintegrated%20skin

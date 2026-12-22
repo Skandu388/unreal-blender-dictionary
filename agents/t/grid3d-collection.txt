@@ -1,0 +1,5 @@
+Grid3D collection [Unreal, expert]
+PLAIN: A 3D block of cells holding values such as smoke density and speed.
+ASK: Use a 64 by 64 by 64 Grid3D collection to store the smoke density.
+SEE: Grid2D collection; Voxel; Niagara Fluids
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Grid3D%20collection

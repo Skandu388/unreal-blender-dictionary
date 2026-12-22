@@ -1,0 +1,5 @@
+Hit frame [General, pro]
+PLAIN: The moment in an attack when the blow can actually hit; fighting games call that stretch the active frames.
+ASK: Put a notify on the hit frame of the sword swing to apply damage.
+SEE: Animation Notify; Anticipation; Animation Montage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hit%20frame

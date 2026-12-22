@@ -1,0 +1,5 @@
+Projection [General, core]
+PLAIN: Turning a 3D scene into a flat 2D picture.
+ASK: Switch the camera projection to orthographic for the map view.
+SEE: Perspective; Orthographic; Frustum
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Projection

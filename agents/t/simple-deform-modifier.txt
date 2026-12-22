@@ -1,0 +1,5 @@
+Simple Deform modifier [Blender, expert]
+PLAIN: Twists, bends, tapers or stretches an object along an axis.
+ASK: Add a Simple Deform modifier in Twist mode with 90 degrees.
+SEE: Cast modifier; Lattice modifier; Curve modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Simple%20Deform%20modifier

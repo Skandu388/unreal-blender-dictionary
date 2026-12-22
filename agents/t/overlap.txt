@@ -1,0 +1,10 @@
+Overlap [Unreal, core]
+PLAIN: A collision response where objects pass through each other but still report that they touched.
+DO: Enable Generate Overlap Events and bind OnComponentBeginOverlap and EndOverlap.
+NAMES: UE property UPrimitiveComponent::OnComponentBeginOverlap; UE property UPrimitiveComponent::OnComponentEndOverlap; UE function UPrimitiveComponent::SetGenerateOverlapEvents
+VERIFY: Print String on Begin Overlap prints when the other Actor enters.
+AVOID: Do not rely on overlaps while a component is set to No Collision.
+NEEDS: Collision preset
+names checked in: the installed engine
+SEE: Hit event; Collision channel; Trigger volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Overlap

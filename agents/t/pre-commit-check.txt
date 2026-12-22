@@ -1,0 +1,5 @@
+Pre-commit check [General, expert]
+PLAIN: An automatic test that runs before work is saved into version control, and can stop the save if it fails.
+ASK: Add a pre-commit check for missing collision.
+SEE: Data Validation; Changelist; Asset audit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pre-commit%20check

@@ -1,0 +1,5 @@
+Timeline (Blender editor) [Blender, core]
+PLAIN: A strip with a time ruler and playback buttons for scrubbing and playing the animation.
+ASK: Set the timeline end frame to 240 and play it back.
+SEE: Dope Sheet; Graph Editor; Frame range
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Timeline%20%28Blender%20editor%29

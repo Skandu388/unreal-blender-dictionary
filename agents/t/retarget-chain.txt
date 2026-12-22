@@ -1,0 +1,5 @@
+Retarget chain [Unreal, pro]
+PLAIN: A named group of bones, such as left arm, that the retargeter maps between two characters.
+ASK: Map the LeftArm retarget chain from clavicle to hand.
+SEE: IK Retargeter; IK Rig; Skeleton
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Retarget%20chain

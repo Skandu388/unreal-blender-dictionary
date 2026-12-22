@@ -1,0 +1,5 @@
+Space switching [General, pro]
+PLAIN: A control that lets a part, such as a hand, follow different things at different times: the body, the world or a prop.
+ASK: Add space switching on the hand: world, chest or head.
+SEE: Child Of constraint; Constraint; Custom property
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Space%20switching

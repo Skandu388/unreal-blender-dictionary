@@ -1,0 +1,5 @@
+Replication Graph [Unreal, pro]
+PLAIN: An older, plugin-based way to decide which Actors each player is told about, built for large player counts.
+ASK: Evaluate the Replication Graph for the 64-player map and compare with Iris.
+SEE: Replication; Relevancy; Iris
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Replication%20Graph

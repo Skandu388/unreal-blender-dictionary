@@ -1,0 +1,10 @@
+Flow map distortion [General, core]
+PLAIN: Parts of the texture that look stretched, squashed or sheared because the flat UV shape differs from the real 3D shape.
+DO: Reduce stretch with Minimize Stretch and check with a checker map.
+NAMES: Blender operator bpy.ops.uv.minimize_stretch; Blender prop SpaceUVEditor.show_stretch
+VERIFY: Turn on UV Stretch: islands show blue, not red or yellow.
+AVOID: Do not judge from the mesh; use the stretch overlay.
+NEEDS: Checker map
+names checked in: the manual
+SEE: Panner; Procedural texture; Texture coordinate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Flow%20map%20distortion

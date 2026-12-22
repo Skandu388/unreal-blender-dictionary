@@ -1,0 +1,5 @@
+Overdraw [General, core]
+PLAIN: The same pixel being drawn many times by layers stacked in front of each other.
+ASK: This forest has heavy overdraw; show me where with the shader complexity view.
+SEE: Quad overdraw; Translucent; Shader complexity view
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Overdraw

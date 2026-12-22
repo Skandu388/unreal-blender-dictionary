@@ -1,0 +1,5 @@
+Triplanar [Both, pro]
+PLAIN: Projecting a texture onto a surface from three directions in the shader and blending the results, so the model needs no UVs.
+ASK: Use triplanar mapping on the cliff so the sides do not stretch.
+SEE: World aligned texture; Texture sample; Texture coordinate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Triplanar

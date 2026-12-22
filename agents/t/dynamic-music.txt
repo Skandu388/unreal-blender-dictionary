@@ -1,0 +1,5 @@
+Dynamic music [General, pro]
+PLAIN: Music that changes as things happen in the game.
+ASK: Use dynamic music that gets more intense when combat starts.
+SEE: Vertical layering; Horizontal re-sequencing; Stinger
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dynamic%20music

@@ -1,0 +1,10 @@
+GPU time [General, core]
+PLAIN: How long the graphics card needs for one picture.
+DO: Read the GPU line of stat unit, then capture one frame with ProfileGPU to see which pass costs most.
+NAMES: UE console command stat unit; UE console command ProfileGPU; UE console command stat gpu
+VERIFY: stat unit prints a GPU value in ms; ProfileGPU opens the GPU Visualizer with a pass tree.
+AVOID: Never read the GPU number from an editor viewport with other windows open.
+NEEDS: stat unit
+names checked in: the installed engine
+SEE: GPU-bound; ProfileGPU; Frame time
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=GPU%20time

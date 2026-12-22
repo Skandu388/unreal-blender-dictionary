@@ -1,0 +1,5 @@
+Library override pipeline [Blender, expert]
+PLAIN: A studio habit: a character or prop is made in one file, linked into shot files and customised with overrides, never copied.
+ASK: Link the master rig into each shot and use overrides to pose it.
+SEE: Library override; Link; Asset library
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Library%20override%20pipeline

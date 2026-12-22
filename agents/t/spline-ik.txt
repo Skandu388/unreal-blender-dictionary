@@ -1,0 +1,5 @@
+Spline IK [Blender, expert]
+PLAIN: An IK type where a chain of bones follows a curve, used for tails, tentacles, spines and ropes.
+ASK: Use Spline IK on the tentacle so I can animate it by moving a curve.
+SEE: Inverse kinematics; Stretch; Curve
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spline%20IK

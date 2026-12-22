@@ -1,0 +1,5 @@
+Post process material [Unreal, pro]
+PLAIN: A Material that runs over the whole finished picture, used for outlines, colour effects or a custom look.
+ASK: Add a post-process material that desaturates the screen when the player is hurt.
+SEE: Scene colour; Scene depth; Material domain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Post%20process%20material

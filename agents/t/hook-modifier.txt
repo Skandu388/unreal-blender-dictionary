@@ -1,0 +1,5 @@
+Hook modifier [Blender, expert]
+PLAIN: Ties vertices to another object so they follow it.
+ASK: Hook the top vertices to an empty so I can move them together.
+SEE: Lattice modifier; Empty; Armature modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hook%20modifier

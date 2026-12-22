@@ -1,0 +1,10 @@
+AnimGraph [Unreal, core]
+PLAIN: The part of an Animation Blueprint where animations are blended, selected and modified to give the final pose.
+DO: Open the Animation Blueprint's AnimGraph tab and wire poses to the Output Pose node.
+NAMES: UE class UAnimBlueprint; UE class UAnimGraphNode_Root; UE struct FAnimNode_Root; UE node Output Pose
+VERIFY: Compile the Animation Blueprint; no errors, and the preview shows the wired pose.
+AVOID: Do not leave Output Pose unconnected; the mesh shows its reference pose.
+NEEDS: Anim Instance
+names checked in: the installed engine
+SEE: Animation Blueprint; State machine; Output Pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=AnimGraph

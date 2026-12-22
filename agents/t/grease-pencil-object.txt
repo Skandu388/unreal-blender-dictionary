@@ -1,0 +1,5 @@
+Grease Pencil object [Blender, core]
+PLAIN: An object type for drawing lines and shapes directly in 3D space, used for 2D animation and sketches.
+ASK: Add a Grease Pencil object and sketch the character pose on the front view.
+SEE: Grease Pencil modifier; Grease Pencil Draw mode; Layer (Grease Pencil)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Grease%20Pencil%20object

@@ -1,0 +1,5 @@
+Runtime generation [Unreal, expert]
+PLAIN: Creating PCG content while the game is running, near the player, rather than saving it in the level.
+ASK: Switch the grass PCG graph to runtime generation within 50 metres of the player.
+SEE: PCG; PCG Partitioned generation; Streaming hitch
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Runtime%20generation

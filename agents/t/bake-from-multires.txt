@@ -1,0 +1,5 @@
+Bake from Multires [Blender, pro]
+PLAIN: A baking mode that bakes Normals, Displacement or Vector Displacement directly from a mesh with a Multires modifier, comparing the Viewport level (low) with the Render level (high).
+ASK: Use Bake from Multires with Normals to make the normal map for the base mesh.
+SEE: Multiresolution; Normal map; Vector displacement
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bake%20from%20Multires

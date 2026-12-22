@@ -1,0 +1,5 @@
+Update rate optimisation [Unreal, expert]
+PLAIN: Updating a character's animation less often than every frame.
+ASK: Turn on update rate optimisation for distant characters.
+SEE: Animation budget; Animation LOD; Tick
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Update%20rate%20optimisation

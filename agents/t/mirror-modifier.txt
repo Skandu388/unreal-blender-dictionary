@@ -1,0 +1,10 @@
+Mirror modifier [Blender, core]
+PLAIN: Reflects one half of a model across an axis so you only model half.
+DO: Add a Mirror modifier on the X axis with Clipping and Merge on.
+NAMES: Blender modifier Mirror
+VERIFY: mod.use_axis[0] prints True and the evaluated mesh is symmetric around the origin.
+AVOID: Do not place the origin off the mirror plane; the halves will not meet.
+NEEDS: Object origin
+names checked in: both
+SEE: Array modifier; Subdivision Surface modifier; Weld modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mirror%20modifier

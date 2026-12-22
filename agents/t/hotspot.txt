@@ -1,0 +1,10 @@
+Hotspot [Unreal, pro]
+PLAIN: The very bright spot in the centre of a light's beam.
+DO: Reduce the inner cone or lower intensity so the beam centre is not harsh.
+NAMES: UE prop InnerConeAngle; UE prop OuterConeAngle
+VERIFY: The beam centre must not clip to white.
+AVOID: Do not use a narrow inner cone.
+NEEDS: Spot light
+names checked in: the installed engine
+SEE: Spot light; Cone angle; Light intensity
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hotspot

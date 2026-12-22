@@ -1,0 +1,5 @@
+Cinematic animation [General, pro]
+PLAIN: Animation for scenes where the player does not control the character, such as cutscenes.
+ASK: Do cinematic animation for the intro scene with facial polish.
+SEE: Sequencer animation; Polish; Playblast
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cinematic%20animation

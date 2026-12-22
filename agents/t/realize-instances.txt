@@ -1,0 +1,5 @@
+Realize Instances [Blender, core]
+PLAIN: A command that turns instanced copies into ordinary separate objects you can edit one by one.
+ASK: Make the scattered instances real so I can nudge the three rocks that clip into the wall.
+SEE: Instance on Points; Instances vs realised geometry; Join Geometry
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Realize%20Instances

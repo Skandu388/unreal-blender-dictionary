@@ -1,0 +1,10 @@
+Installer [General, core]
+PLAIN: A program that puts another program's files on a computer.
+DO: Produce one installer file, sign it, and test it on a clean machine: install, start, uninstall.
+NAMES: none needed
+VERIFY: On a clean machine the game starts after install and no files remain after uninstall.
+AVOID: Never test the installer only on the development machine.
+NEEDS: Code signing; Package
+no names checked
+SEE: Launcher; Code signing; Store
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Installer

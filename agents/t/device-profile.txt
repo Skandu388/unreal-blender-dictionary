@@ -1,0 +1,5 @@
+Device profile [Unreal, pro]
+PLAIN: A set of settings tied to a specific device or class of devices, applied automatically.
+ASK: Create a device profile for the handheld with lower texture memory.
+SEE: Scalability settings; Target hardware; Platform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Device%20profile

@@ -1,0 +1,5 @@
+Real-time compositor [Blender, pro]
+PLAIN: Compositing done live on the GPU in the 3D viewport.
+ASK: Use the real-time compositor for the viewport glare.
+SEE: Compositor; Glare; Viewport shading
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Real-time%20compositor

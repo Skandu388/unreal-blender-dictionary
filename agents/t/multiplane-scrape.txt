@@ -1,0 +1,5 @@
+Multiplane Scrape [Blender, expert]
+PLAIN: A brush that scrapes with two angled planes at once, giving a sharp edge between them.
+ASK: Use Multiplane Scrape to cut crisp facets into the crystal.
+SEE: Scrape; Hard-surface sculpting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Multiplane%20Scrape

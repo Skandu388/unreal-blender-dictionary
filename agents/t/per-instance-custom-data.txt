@@ -1,0 +1,5 @@
+Per-instance custom data [Unreal, expert]
+PLAIN: Extra numbers stored for each copy in an instanced mesh, giving each copy a different value.
+ASK: Use per-instance custom data to set a random tint per tree instance.
+SEE: Instanced static mesh; Custom primitive data; Object position
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Per-instance%20custom%20data

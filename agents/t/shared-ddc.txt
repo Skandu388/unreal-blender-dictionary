@@ -1,0 +1,5 @@
+Shared DDC [Unreal, pro]
+PLAIN: A Derived Data Cache that a whole team uses, kept on a network drive or a Zen server on the local network.
+ASK: Point everyone's editor at the shared DDC so the first open does not rebuild shaders.
+SEE: Derived Data Cache; Zen Storage Server; Version control
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shared%20DDC

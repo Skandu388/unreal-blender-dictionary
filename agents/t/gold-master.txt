@@ -1,0 +1,10 @@
+Gold master [General, core]
+PLAIN: The final version of a product that is approved to be released.
+DO: Freeze the release candidate, run the final smoke test, and keep the exact build and its symbols as the master.
+NAMES: none needed
+VERIFY: The master's build number, checksum and symbol files are recorded together.
+AVOID: Never change any file after the master is signed off.
+NEEDS: Release candidate; Smoke test
+no names checked
+SEE: Release candidate; Day-one patch; Code freeze
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gold%20master

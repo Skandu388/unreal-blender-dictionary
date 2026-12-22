@@ -1,0 +1,5 @@
+Render pass [Blender, core]
+PLAIN: One separate part of a render such as diffuse, shadow or depth, saved for later mixing.
+ASK: Output the shadow and depth render passes so I can adjust them in compositing.
+SEE: Compositor; View layer; OpenEXR
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Render%20pass

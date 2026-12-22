@@ -1,0 +1,5 @@
+Reverb [General, core]
+PLAIN: The way sound lingers after it is made, as it bounces off surfaces, which makes a sound feel as if it is in a room.
+ASK: Add a large hall reverb to the singer's voice.
+SEE: Convolution reverb; Audio Volume; Submix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reverb

@@ -1,0 +1,10 @@
+Widget Blueprint [Unreal, core]
+PLAIN: The prefix Epic's naming page gives to a Widget Blueprint, the asset used to build interface screens.
+DO: Create via Add > User Interface > Widget Blueprint.
+NAMES: UE class UUserWidget; UE class UWidgetBlueprint
+VERIFY: The Designer and Graph tabs open.
+AVOID: Do not put game logic in widgets.
+NEEDS: UMG
+names checked in: the installed engine
+SEE: UMG; Widget animation; Anchor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Widget%20Blueprint

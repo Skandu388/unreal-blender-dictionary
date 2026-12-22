@@ -1,0 +1,5 @@
+Selection modes [Blender, core]
+PLAIN: The three ways to select in Edit Mode: vertices, edges or faces.
+ASK: Switch to face select mode and select the top face.
+SEE: Edit mode; Mesh; Proportional editing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Selection%20modes

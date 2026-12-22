@@ -1,0 +1,5 @@
+Scrape [Blender, pro]
+PLAIN: A brush that pushes surfaces inward toward a plane to flatten them; with Ctrl it fills instead.
+ASK: Use Scrape to shave the high spots off the rock face.
+SEE: Flatten; Planes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scrape

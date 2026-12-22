@@ -1,0 +1,5 @@
+Matte painting [General, pro]
+PLAIN: Far-away scenery that is only there to be looked at, such as mountains painted on a picture or made from a few simple models, placed outside the area the player can reach.
+ASK: Paint a matte painting of the far city for the end of the street.
+SEE: Set extension; Plate; Skybox
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Matte%20painting

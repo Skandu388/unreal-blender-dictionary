@@ -1,0 +1,5 @@
+F-curve modifier [Blender, pro]
+PLAIN: A modifier on an animation curve, such as Noise or Cycles, that changes its values without adding keys.
+ASK: Add a Noise modifier to the camera rotation for handheld shake.
+SEE: F-curve; Cycles modifier; Graph editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=F-curve%20modifier

@@ -1,0 +1,5 @@
+Metering mode [Unreal, pro]
+PLAIN: The way auto exposure measures the picture's brightness: Histogram looks at the spread of dark and bright pixels, Basic uses one average, Manual ignores the picture and uses camera settings.
+ASK: Set Metering Mode to Auto Exposure Basic on the mobile volume to save cost.
+SEE: Auto exposure; EV100; Exposure compensation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Metering%20mode

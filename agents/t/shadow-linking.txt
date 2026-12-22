@@ -1,0 +1,5 @@
+Shadow linking [Blender, pro]
+PLAIN: A Cycles feature that chooses which objects block the light from a given lamp.
+ASK: Use shadow linking so the pillar does not block the key light.
+SEE: Light linking; Cast shadows; Flag
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadow%20linking

@@ -1,0 +1,5 @@
+Orbit [General, pro]
+PLAIN: Moving the camera along a circular path around a subject.
+ASK: Orbit the camera around the statue.
+SEE: Camera move; Dolly; Parallax
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Orbit

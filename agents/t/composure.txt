@@ -1,0 +1,5 @@
+Composure [Unreal, pro]
+PLAIN: Unreal's real-time compositing system for layering live video or footage with Unreal renders inside the engine.
+ASK: Use Composure to put the camera feed behind the CG robot.
+SEE: Compositing; Plate; Chroma key
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Composure

@@ -1,0 +1,5 @@
+Nanite landscape [Unreal, pro]
+PLAIN: Rendering landscape with Nanite so very detailed terrain can be drawn efficiently.
+ASK: Enable Nanite on the landscape and check the terrain build time.
+SEE: Nanite; Landscape; Terrain LOD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nanite%20landscape

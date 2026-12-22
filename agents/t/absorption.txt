@@ -1,0 +1,5 @@
+Absorption [General, core]
+PLAIN: A material taking in certain colours of light, so the rest is reflected or passed through and the material gets its colour.
+ASK: Add absorption so deeper water goes a darker green.
+SEE: Scattering; Transmission
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Absorption

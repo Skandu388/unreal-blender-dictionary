@@ -1,0 +1,5 @@
+Smart pointer [Unreal, pro]
+PLAIN: Unreal's pointer types that own a plain C++ object and delete it when nobody needs it: TSharedPtr (shared owner, may be empty), TSharedRef (shared owner, never null), TUniquePtr (one sole owner).
+ASK: Use a TSharedPtr for this non-UObject class.
+SEE: TObjectPtr; Weak pointer; Slate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smart%20pointer

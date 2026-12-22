@@ -1,0 +1,5 @@
+Vertex normal [Unreal, core]
+PLAIN: A node giving the smooth surface direction of the mesh at each point, before normal maps.
+ASK: Use the vertex normal for the moss mask so normal-map detail does not affect it.
+SEE: Pixel normal; Dot product; Normal map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20normal

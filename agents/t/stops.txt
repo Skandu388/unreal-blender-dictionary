@@ -1,0 +1,9 @@
+Stops [General, core]
+PLAIN: One doubling or halving of light; opening up one stop makes the image twice as bright.
+DO: Change light or exposure by whole stops: double or halve the value.
+NAMES: UE prop AutoExposureBias; Blender prop ColorManagedViewSettings.exposure
+VERIFY: A change of +1 must make the image twice as bright in mean value.
+AVOID: Do not count stops from percent brightness.
+names checked in: both
+SEE: Exposure; Dynamic range; EV100
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stops

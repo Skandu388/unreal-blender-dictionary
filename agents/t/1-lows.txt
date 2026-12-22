@@ -1,0 +1,5 @@
+1% lows [General, pro]
+PLAIN: A way of reporting the slowest pictures: the frame rate at the 99th percentile of frame times, so it describes how bad the worst moments are.
+ASK: Report the average FPS and the 1% lows over this benchmark run.
+SEE: Percentile; Hitch; Frame time
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=1%25%20lows

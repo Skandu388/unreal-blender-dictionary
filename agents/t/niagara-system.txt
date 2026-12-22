@@ -1,0 +1,10 @@
+Niagara System [Unreal, core]
+PLAIN: The finished effect asset you place in a level.
+DO: Spawn the system from gameplay with the Niagara function library and keep the returned component.
+NAMES: UE class UNiagaraSystem; UE class UNiagaraComponent; UE func SpawnSystemAtLocation; UE class UNiagaraFunctionLibrary
+VERIFY: The returned UNiagaraComponent is valid and the effect is visible at the given location.
+AVOID: Never spawn the system every tick; spawn once and deactivate.
+NEEDS: Niagara Emitter
+names checked in: the installed engine
+SEE: Niagara Emitter; Niagara; Effect Type
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Niagara%20System

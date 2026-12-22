@@ -1,0 +1,9 @@
+Post Process Volume [Unreal, core]
+PLAIN: A box or global zone that carries the look settings: exposure, bloom, colour grading and Lumen settings.
+DO: Add a Post Process Volume, enable Infinite Extent for global looks, and override only needed settings.
+NAMES: UE class APostProcessVolume; UE prop bUnbound; UE struct FPostProcessSettings; UE prop BloomIntensity
+VERIFY: Read bUnbound back; a setting must apply only when its Override box is ticked.
+AVOID: Do not place several unbound volumes with equal Priority.
+names checked in: the installed engine
+SEE: Exposure; Lumen; Bloom
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Post%20Process%20Volume

@@ -1,0 +1,5 @@
+Cast modifier [Blender, expert]
+PLAIN: Pushes the shape toward a sphere, cylinder or cuboid.
+ASK: Add a Cast modifier to make the cube a bit like a sphere.
+SEE: Simple Deform modifier; Smooth modifier; Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cast%20modifier

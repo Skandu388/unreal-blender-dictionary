@@ -1,0 +1,5 @@
+Submix [Unreal, core]
+PLAIN: A channel inside Unreal's audio engine that sounds are sent to, like a mixer bus, where effects such as reverb and EQ can be added.
+ASK: Send all the weapon sounds to one SFX bus so I can turn them down together.
+SEE: Mix; Reverb
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Submix

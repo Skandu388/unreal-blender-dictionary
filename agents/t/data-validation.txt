@@ -1,0 +1,5 @@
+Data Validation [Unreal, pro]
+PLAIN: An Unreal system that runs checks on assets and reports problems, such as bad names or missing settings, before they are saved or submitted.
+ASK: Add a Data Validation rule that fails assets without collision.
+SEE: Asset audit; Commandlet; Naming convention
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Data%20Validation

@@ -1,0 +1,10 @@
+Pixel normal [Unreal, pro]
+PLAIN: A node giving the surface direction at each pixel after the normal map is applied.
+DO: Add a Pixel Normal node for the final per-pixel normal in world space.
+NAMES: UE class UMaterialExpressionPixelNormalWS
+VERIFY: The preview shows normal colours following the surface and normal map.
+AVOID: Do not use for vertex normals.
+NEEDS: Normal map
+names checked in: the installed engine
+SEE: Vertex normal; Normal map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pixel%20normal

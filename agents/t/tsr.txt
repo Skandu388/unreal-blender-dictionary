@@ -1,0 +1,5 @@
+TSR [Unreal, core]
+PLAIN: Unreal's built-in upscaler that renders at lower resolution and builds a sharper high-resolution picture over several frames.
+ASK: Use TSR with a screen percentage of 67 to save GPU time.
+SEE: Upscaler; Dynamic resolution; Screen percentage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=TSR

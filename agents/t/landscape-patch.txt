@@ -1,0 +1,5 @@
+Landscape Patch [Unreal, expert]
+PLAIN: A component that reshapes the landscape under it, such as a flat pad for a house, and follows the mesh when it moves.
+ASK: Add a landscape patch to flatten the ground under the cabin.
+SEE: Landscape; Edit Layers; Landscape Spline
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Landscape%20Patch

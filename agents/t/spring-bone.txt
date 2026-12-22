@@ -1,0 +1,5 @@
+Spring bone [General, pro]
+PLAIN: A bone that follows its parent with a springy delay, used for hair, tails and loose clothing.
+ASK: Add spring bones to the earrings and scarf.
+SEE: AnimDynamics; Secondary action; Follow-through
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spring%20bone

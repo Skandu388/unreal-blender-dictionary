@@ -1,0 +1,5 @@
+Game asset [General, core]
+PLAIN: The converted, final version of an object that the game actually loads, made from the source file.
+ASK: Turn this sculpt into a game asset with a low poly mesh and baked textures.
+SEE: Source asset; Low poly; LOD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Game%20asset

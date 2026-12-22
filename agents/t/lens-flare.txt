@@ -1,0 +1,5 @@
+Lens flare [General, core]
+PLAIN: Streaks and circles of light caused by bright sources scattering inside a lens.
+ASK: Add subtle lens flare to the headlights.
+SEE: Bloom; Exposure; Anamorphic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lens%20flare

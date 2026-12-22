@@ -1,0 +1,5 @@
+Mesh light [Blender, pro]
+PLAIN: An ordinary object with an emission material that is used as a light, so it can have any shape.
+ASK: Use the ceiling panel as a mesh light with an emission shader in Cycles.
+SEE: Emissive light; Area light; Cycles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20light

@@ -1,0 +1,5 @@
+Sun and sky ratio [General, pro]
+PLAIN: How strong the direct sunlight is compared with the soft light from the sky.
+ASK: Keep the sun clearly stronger than the sky light, but keep the shadows blue and not pure black.
+SEE: Directional light; Sky Light; Key light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sun%20and%20sky%20ratio

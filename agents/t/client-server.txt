@@ -1,0 +1,10 @@
+Client-server [General, core]
+PLAIN: One central machine, the server, holds the true game and the other machines, the clients, send it requests and show what it says.
+DO: Make one machine the authority; clients send input and receive replicated state.
+NAMES: UE enum ENetMode; UE property AActor::bReplicates
+VERIFY: PIE with Number of Players 2 in Play As Client; state changed on the server appears on the client.
+AVOID: Do not simulate the same gameplay independently on every machine.
+NEEDS: Server authority
+names checked in: the installed engine
+SEE: Peer-to-peer; Server authority; Dedicated server
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Client-server

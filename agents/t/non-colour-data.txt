@@ -1,0 +1,11 @@
+Non-colour data [General, core]
+PLAIN: Texture images that are numbers, not colours (roughness, normals, masks), so they must not be gamma-corrected or colour-managed.
+DO: Mark data textures as non-colour so they are not gamma-corrected.
+NAMES: Blender prop Image.colorspace_settings; Blender value Non-Color; UE property UTexture::SRGB; UE value TC_Masks
+SET: colorspace_settings.name = Non-Color; SRGB = false
+VERIFY: Read back colorspace_settings.name == 'Non-Color' or texture SRGB == False.
+AVOID: Do not tag a roughness or normal map as sRGB colour.
+NEEDS: Texture channel
+names checked in: the manual
+SEE: sRGB; Linear colour; Roughness
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Non-colour%20data

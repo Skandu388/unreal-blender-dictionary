@@ -1,0 +1,5 @@
+L-cut [General, pro]
+PLAIN: An edit where the sound of the current shot carries on over the picture of the next shot.
+ASK: Use an L-cut so his line continues over her reaction.
+SEE: J-cut; Cut
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=L-cut

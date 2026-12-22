@@ -1,0 +1,10 @@
+World space normal [Both, expert]
+PLAIN: Normal directions stored in the scene's own coordinates, so a colour tells which way a surface faces in the world.
+DO: Bake normals in world space for static lighting effects.
+NAMES: Blender prop BakeSettings.normal_space; Blender prop CyclesRenderSettings.bake_type
+VERIFY: The image colours change as the object rotates in a rebake.
+AVOID: Do not use it for moving objects.
+NEEDS: Object space normal map
+names checked in: the manual
+SEE: Position map; Mask; Normal map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20space%20normal

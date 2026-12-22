@@ -1,0 +1,10 @@
+Scene depth [Unreal, pro]
+PLAIN: A node giving how far away the drawn scene is at that pixel.
+DO: Add a Scene Depth node to read the depth behind a Translucent pixel.
+NAMES: UE class UMaterialExpressionSceneDepth
+VERIFY: The value minus Pixel Depth is positive when something is behind.
+AVOID: Do not use it on Opaque materials.
+NEEDS: Pixel depth
+names checked in: the installed engine
+SEE: Pixel depth; Depth fade; Distance to nearest surface
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scene%20depth

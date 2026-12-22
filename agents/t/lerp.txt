@@ -1,0 +1,5 @@
+Lerp [General, core]
+PLAIN: Blending smoothly from value A to value B by an amount between 0 and 1, a straight-line mix.
+ASK: Lerp the colour from red to blue using the health value as the alpha.
+SEE: Slerp; Smoothstep; Interpolation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lerp

@@ -1,0 +1,5 @@
+Additive Mesh Space [Unreal, expert]
+PLAIN: One of two additive animation types in Unreal: Local Space or Mesh Space.
+ASK: Set the aim animations as Mesh Space additive.
+SEE: Additive animation; Aim Offset; Local space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Additive%20Mesh%20Space

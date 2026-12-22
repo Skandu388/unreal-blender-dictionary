@@ -1,0 +1,5 @@
+Screen space ray tracing [General, pro]
+PLAIN: Ray tracing that only looks at what is already in the picture, using its depth information.
+ASK: Use screen space ray tracing for the rough floor reflections.
+SEE: Screen space reflections; EEVEE ray tracing; Depth buffer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Screen%20space%20ray%20tracing

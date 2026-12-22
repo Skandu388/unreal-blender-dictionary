@@ -1,0 +1,5 @@
+Stream [General, pro]
+PLAIN: In Perforce, a managed kind of branch with its own type (mainline, development, release) and a place in a hierarchy.
+ASK: Create a development stream under main.
+SEE: Branch; Perforce; Merge
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stream

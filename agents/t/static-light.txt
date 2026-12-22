@@ -1,0 +1,10 @@
+Static light [Unreal, core]
+PLAIN: A light that is baked into lightmaps ahead of time and cannot change while the game runs.
+DO: Set Mobility to Static for lights that never change and build lighting.
+NAMES: UE prop Mobility; UE enum EComponentMobility; UE cvar r.AllowStaticLighting
+VERIFY: After the build the light must appear in lightmaps and not move.
+AVOID: Do not combine with Lumen and expect live changes.
+NEEDS: Light baking
+names checked in: the installed engine
+SEE: Lightmass; Lightmap; Stationary light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Static%20light

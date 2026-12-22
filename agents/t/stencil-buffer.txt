@@ -1,0 +1,5 @@
+Stencil buffer [General, pro]
+PLAIN: A flat picture floating over the view that a brush paints through: the effect only lands inside the picture.
+ASK: Use a stencil of the scar so it lands exactly on the left eyebrow.
+SEE: Custom depth and stencil; Outline; Depth buffer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stencil%20buffer

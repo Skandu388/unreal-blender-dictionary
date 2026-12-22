@@ -1,0 +1,5 @@
+Input buffering [General, pro]
+PLAIN: Remembering a button press for a moment, so it fires when the action becomes possible instead of being lost.
+ASK: Add input buffering to the attack: if the player presses attack just before the previous one ends, run it right after.
+SEE: Coyote time; Game feel; Input Trigger
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Input%20buffering

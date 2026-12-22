@@ -1,0 +1,5 @@
+PLY [General, pro]
+PLAIN: A simple mesh format that can store vertex colours and point data, popular for scans and point clouds.
+ASK: Clean up the PLY scan before retopology.
+SEE: OBJ; Vertex colour; Photogrammetry
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PLY

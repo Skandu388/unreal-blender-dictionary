@@ -1,0 +1,5 @@
+Facial rig [General, pro]
+PLAIN: The controls and shapes that move a character's face: eyes, brows, mouth and cheeks.
+ASK: Build a facial rig with brow, eyelid and mouth corner controls.
+SEE: FACS; Eye rig; Blend shape
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Facial%20rig

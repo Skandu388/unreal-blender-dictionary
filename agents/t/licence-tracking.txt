@@ -1,0 +1,5 @@
+Licence tracking [General, pro]
+PLAIN: Keeping a list of the third-party components you use and the licence of each.
+ASK: Add this plugin to the licence tracking sheet.
+SEE: Open-source licence; Copyleft; EULA
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Licence%20tracking

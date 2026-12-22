@@ -1,0 +1,10 @@
+Mass entity framework [Unreal, core]
+PLAIN: A data-oriented system for simulating huge numbers of simple agents, such as crowds and traffic, far beyond what Actors allow.
+DO: Set mass in kilograms: override on the component in Unreal, rigid body mass in Blender.
+NAMES: UE prop MassInKgOverride; UE func SetMassOverrideInKg; Blender prop RigidBodyObject.mass
+VERIFY: Read the mass back (GetMass in Unreal); a heavier body is pushed less by the same impulse.
+AVOID: Never fake weight with gravity; set the mass.
+NEEDS: Simulate Physics
+names checked in: both
+SEE: Mass AI; Smart Object; Actor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mass%20entity%20framework

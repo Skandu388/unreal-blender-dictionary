@@ -1,0 +1,10 @@
+Warm and cool contrast [General, core]
+PLAIN: Putting warm (orange-yellow) light and cool (blue) light in the same picture so the two colours set each other off.
+DO: Light the key warm and the fill or sky cool, or the reverse, and verify in a colour-split screenshot.
+NAMES: UE prop bUseTemperature; UE prop Temperature; Blender prop Light.use_temperature; Blender prop Light.temperature
+VERIFY: The sampled colours of lit and shadow sides must differ in hue.
+AVOID: Do not tint both lights the same hue.
+NEEDS: Fill light
+names checked in: both
+SEE: Colour temperature; Golden hour; Blue hour
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Warm%20and%20cool%20contrast

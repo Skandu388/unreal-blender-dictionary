@@ -1,0 +1,10 @@
+GTAO [General, pro]
+PLAIN: Ground-truth ambient occlusion, a screen-space way of darkening corners more accurately than basic SSAO.
+DO: Use GTAO as the screen-space ambient occlusion.
+NAMES: UE cvar r.AmbientOcclusionLevels; Blender node Ambient Occlusion
+VERIFY: Creases must be darker with no halo.
+AVOID: Do not combine with another occlusion.
+NEEDS: Ambient occlusion
+names checked in: the installed engine
+SEE: SSAO; Ambient occlusion; EEVEE
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=GTAO

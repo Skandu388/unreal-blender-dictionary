@@ -1,0 +1,10 @@
+Blueprint Interface [Unreal, core]
+PLAIN: A collection of function names with no implementation that other Blueprints can add and then implement in their own way, so callers do not need to know the class.
+DO: Create a Blueprint Interface asset with function signatures, implement it on each class, and call the interface message node.
+NAMES: UE class UInterface; UE macro UINTERFACE
+VERIFY: Calling the interface message on an Actor that lacks the interface does nothing; on one that has it runs its implementation.
+AVOID: Do not Cast just to reach one function; use the interface.
+NEEDS: Casting
+names checked in: the installed engine
+SEE: Interface; Casting; Hard reference
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blueprint%20Interface

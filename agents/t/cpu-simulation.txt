@@ -1,0 +1,5 @@
+CPU simulation [Unreal, pro]
+PLAIN: Particles calculated by the main processor.
+ASK: Keep this impact effect on CPU simulation, because it needs events and only has 30 particles.
+SEE: GPU simulation; Fixed bounds; Particle count budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=CPU%20simulation

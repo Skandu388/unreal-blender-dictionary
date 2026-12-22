@@ -1,0 +1,5 @@
+Scale [Blender, core]
+PLAIN: Making something bigger or smaller by multiplying its size.
+ASK: Apply the scale in Blender before export so it is 1,1,1.
+SEE: Uniform scale; Non-uniform scale; Transform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scale

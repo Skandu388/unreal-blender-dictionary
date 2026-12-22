@@ -1,0 +1,10 @@
+Quick Liquid and Quick Smoke [Blender, core]
+PLAIN: Blender shortcuts that set up a whole fluid simulation, domain and source, in one click.
+DO: Select the object and run the quick operator, which builds the domain and the flow setup in one step.
+NAMES: Blender op bpy.ops.object.quick_smoke; Blender op bpy.ops.object.quick_liquid
+VERIFY: A Domain object appears and the selected object has a Flow modifier; the timeline shows the simulation.
+AVOID: Never use the quick setup for the final effect; tune the Domain settings afterwards.
+NEEDS: Domain (fluid simulation)
+names checked in: the manual
+SEE: Fluid physics (Blender); Mantaflow domain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quick%20Liquid%20and%20Quick%20Smoke

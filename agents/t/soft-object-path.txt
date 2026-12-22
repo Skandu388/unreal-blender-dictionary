@@ -1,0 +1,5 @@
+Soft Object Path [Unreal, pro]
+PLAIN: The text address of an asset, used to point at it without loading it.
+ASK: Store the icon as a Soft Object Path and load it async when the inventory opens.
+SEE: Soft reference; Async loading; Streamable Manager
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Soft%20Object%20Path

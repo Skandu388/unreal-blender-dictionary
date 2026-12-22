@@ -1,0 +1,5 @@
+Light tree [Blender, pro]
+PLAIN: A Cycles speed-up that picks the most useful lights for each point, so scenes with lots of lights stay clean.
+ASK: Keep the light tree on because there are many lights.
+SEE: Sampling; Mesh light; Cycles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20tree

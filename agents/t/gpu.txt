@@ -1,0 +1,5 @@
+GPU [General, core]
+PLAIN: The graphics processing unit: a chip designed to accelerate computer graphics, with hundreds or thousands of small calculation units working in parallel.
+ASK: Profile the GPU time of the lighting pass.
+SEE: CPU; VRAM; Parallelism
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=GPU

@@ -1,0 +1,5 @@
+Apply Base [Blender, expert]
+PLAIN: A Multires command that changes the unsubdivided base mesh to follow the sculpted shape, using a heuristic that assumes a Subdivision Surface modifier will be added.
+ASK: Use Apply Base so the low level matches the changes I made.
+SEE: Multiresolution; Base mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Apply%20Base

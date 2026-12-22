@@ -1,0 +1,5 @@
+Moving to C++ [Unreal, pro]
+PLAIN: Rewriting slow Blueprint logic in C++ after profiling shows it is a bottleneck.
+ASK: Move this hot Blueprint loop into C++ after profiling confirms it.
+SEE: Blueprint cost; Profile first; Tick
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Moving%20to%20C%2B%2B

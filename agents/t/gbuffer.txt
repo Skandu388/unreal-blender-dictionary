@@ -1,0 +1,5 @@
+GBuffer [General, pro]
+PLAIN: A set of hidden images that store, for every pixel, surface data such as colour and direction of the surface (normal), which lighting is calculated from later.
+ASK: Show me the GBuffer normals to check if the normal map is right.
+SEE: Deferred shading; Buffer visualization; Render target
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=GBuffer

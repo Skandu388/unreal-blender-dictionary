@@ -1,0 +1,5 @@
+IK Retargeter [Unreal, core]
+PLAIN: The Unreal asset that copies animation from one character to another by matching their IK Rigs.
+ASK: Use the IK Retargeter to put the walk on the new character.
+SEE: Skeleton; Skeletal Mesh; IK Rig
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=IK%20Retargeter

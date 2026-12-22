@@ -1,0 +1,5 @@
+Retiming [Blender, pro]
+PLAIN: Changing the speed or length of footage or animation after it was made.
+ASK: Retime the clip to be 20 percent faster.
+SEE: Frame rate; Dope sheet; Animation Sequence
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Retiming

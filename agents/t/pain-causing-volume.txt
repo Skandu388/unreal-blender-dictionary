@@ -1,0 +1,5 @@
+Pain-causing volume [Unreal, pro]
+PLAIN: A physics volume that damages anything inside it over time, like lava or poison.
+ASK: Add a pain-causing volume in the lava pit that deals 10 damage per second.
+SEE: Physics volume; Kill Z; Trigger Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pain-causing%20volume

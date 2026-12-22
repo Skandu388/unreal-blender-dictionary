@@ -1,0 +1,5 @@
+Pixel [General, core]
+PLAIN: The smallest addressable dot of a picture; each one stores a colour value.
+ASK: Make the outline exactly one pixel wide on screen.
+SEE: Texel; Resolution; Sub-pixel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pixel

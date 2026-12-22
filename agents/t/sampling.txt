@@ -1,0 +1,5 @@
+Sampling [Blender, core]
+PLAIN: The number of random tries per pixel that Cycles uses; more samples give a cleaner image.
+ASK: Raise the render sampling to 256 samples per pixel to reduce the grain.
+SEE: Aliasing; Filtering; Noise (render)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sampling

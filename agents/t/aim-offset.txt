@@ -1,0 +1,5 @@
+Aim Offset [Unreal, pro]
+PLAIN: A special additive blend space that turns the body toward where the player is aiming, using pitch and yaw.
+ASK: Create an Aim Offset with pitch and yaw so the rifle follows the camera.
+SEE: Blend Space; Additive animation; Reference pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Aim%20Offset

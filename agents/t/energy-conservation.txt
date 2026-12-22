@@ -1,0 +1,5 @@
+Energy conservation [General, core]
+PLAIN: A surface cannot give back more light than it received.
+ASK: Make the material energy-conserving so it never reflects more light than it receives.
+SEE: BRDF; Albedo; PBR
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Energy%20conservation

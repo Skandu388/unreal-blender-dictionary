@@ -1,0 +1,10 @@
+Draw brush [Blender, core]
+PLAIN: The basic brush that pushes the surface out, or in when Ctrl is held, along the surface direction.
+DO: Draw raised or cut strokes with the Draw brush asset.
+NAMES: Blender brush asset Draw; Blender brush asset Draw Sharp
+VERIFY: Test stroke raises the surface; Ctrl-held stroke cuts in.
+AVOID: Never use Draw for large volume changes.
+NEEDS: Brush
+names checked in: the manual
+SEE: Clay Strips; Inflate; Brush
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Draw%20brush

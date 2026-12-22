@@ -1,0 +1,5 @@
+Buffer visualization [Unreal, pro]
+PLAIN: A view mode submenu showing the GBuffer and other internal images one at a time: base colour, normal, roughness, depth and more.
+ASK: Open Buffer Visualization and show roughness.
+SEE: GBuffer; Roughness; View mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Buffer%20visualization

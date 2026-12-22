@@ -1,0 +1,5 @@
+Leaf bones [Blender, pro]
+PLAIN: Extra end bones at the tip of each bone chain, which only mark the length of the bone before them.
+ASK: Turn off Add Leaf Bones when exporting the armature.
+SEE: FBX; Skeleton; Armature
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Leaf%20bones

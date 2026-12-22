@@ -1,0 +1,5 @@
+Command line rendering [Blender, pro]
+PLAIN: Rendering a Blender file from a terminal command without opening the interface.
+ASK: Use command line rendering to render frames 1 to 250 of the .blend file.
+SEE: Background mode; Headless mode; Render farm
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Command%20line%20rendering

@@ -1,0 +1,5 @@
+Workspace [Blender, core]
+PLAIN: A saved screen layout for one kind of job, shown as a tab along the top of the window, such as Layout, Modeling, Sculpting or Shading.
+ASK: Create a custom workspace tab with the 3D viewport, outliner and spreadsheet for my procedural work.
+SEE: Editor; Area; Startup file
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Workspace

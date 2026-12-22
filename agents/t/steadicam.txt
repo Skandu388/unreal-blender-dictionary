@@ -1,0 +1,5 @@
+Steadicam [General, pro]
+PLAIN: A rig worn by the operator that keeps the camera steady while they walk.
+ASK: Follow her with a steadicam look.
+SEE: Handheld; Camera move
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Steadicam

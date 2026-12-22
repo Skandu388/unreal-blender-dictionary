@@ -1,0 +1,5 @@
+Dual quaternion skinning [General, expert]
+PLAIN: A skinning method that blends bone rotations as quaternion pairs, so twisting limbs keep their thickness better than with the usual linear blend.
+ASK: Turn on dual quaternion skinning to stop the forearm from collapsing when twisted.
+SEE: Smooth skinning; Candy-wrapper artefact; Preserve Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dual%20quaternion%20skinning

@@ -1,0 +1,5 @@
+RAM [General, core]
+PLAIN: Random-access memory: the computer's main memory, where running programs and their data live.
+ASK: Keep total RAM use under 6 GB for the minimum spec.
+SEE: VRAM; SSD streaming; Memory budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=RAM

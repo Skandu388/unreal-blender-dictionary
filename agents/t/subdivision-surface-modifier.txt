@@ -1,0 +1,5 @@
+Subdivision Surface modifier [Blender, core]
+PLAIN: Splits each face into more faces and smooths the shape, producing a rounded surface.
+ASK: Add a Subdivision Surface modifier with viewport level 1 and render level 3.
+SEE: Multiresolution modifier; Bevel modifier; Topology
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subdivision%20Surface%20modifier

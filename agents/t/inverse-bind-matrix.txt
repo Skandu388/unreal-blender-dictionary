@@ -1,0 +1,5 @@
+Inverse bind matrix [General, expert]
+PLAIN: A stored 4-by-4 matrix for each bone, kept with the skin, that is used together with the bone's current transform to place the mesh's vertices.
+ASK: The mesh explodes on import, so check the inverse bind matrices.
+SEE: Bind pose; Skinning; Skeleton
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Inverse%20bind%20matrix

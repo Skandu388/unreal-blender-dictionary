@@ -1,0 +1,5 @@
+Material complexity budget [Unreal, pro]
+PLAIN: A team's agreed limit for how costly each Material may be.
+ASK: Set a material complexity budget for props and check each Material against its stats.
+SEE: Instruction count; Texture sampler limit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20complexity%20budget

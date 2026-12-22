@@ -1,0 +1,5 @@
+Insert [General, core]
+PLAIN: A shot of one detail of the scene, such as a clock, a letter or a hand on a lever, from another angle or lens than the master shot.
+ASK: Add an insert of his hand on the lever.
+SEE: Cutaway; Close-up
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Insert

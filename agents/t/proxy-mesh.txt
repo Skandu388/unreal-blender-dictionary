@@ -1,0 +1,5 @@
+Proxy mesh [General, pro]
+PLAIN: A simplified stand-in model used for collisions, distant views or fast editing.
+ASK: Make a proxy mesh for collision at 200 triangles.
+SEE: LOD chain; Low poly
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Proxy%20mesh

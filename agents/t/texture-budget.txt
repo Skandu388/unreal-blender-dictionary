@@ -1,0 +1,5 @@
+Texture budget [Unreal, core]
+PLAIN: The limit on how much texture memory an asset or a scene may use.
+ASK: Keep the texture budget for this room under 200 megabytes.
+SEE: Triangle budget; Texture streaming; Size Map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20budget

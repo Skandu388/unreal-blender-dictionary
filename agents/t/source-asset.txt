@@ -1,0 +1,5 @@
+Source asset [General, core]
+PLAIN: The original file an artist works in, which is later converted into the final asset for the game.
+ASK: Keep the .blend as the source asset and never edit the exported FBX.
+SEE: Game asset; Round trip; Version control
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Source%20asset

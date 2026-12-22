@@ -1,0 +1,10 @@
+Polish [General, core]
+PLAIN: The final improvements that make everything feel smooth, consistent and finished.
+DO: Run a polish pass as a checklist: fix visible roughness, inconsistent sounds and timing, with no new features.
+NAMES: none needed
+VERIFY: Each checklist line is closed and the diff contains no new feature.
+AVOID: Never add features during polish.
+NEEDS: Beta
+no names checked
+SEE: Beta; Optimisation pass; Content complete
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Polish

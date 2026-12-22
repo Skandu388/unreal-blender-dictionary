@@ -1,0 +1,9 @@
+Named reroute [Unreal, pro]
+PLAIN: A pair of nodes that send a wire to a named place elsewhere in the graph without drawing a long line.
+DO: Add a Named Reroute Declaration and Usage pair to reduce long wires.
+NAMES: UE class UMaterialExpressionNamedRerouteDeclaration
+VERIFY: Usage nodes show the same value as the declaration.
+AVOID: Do not use duplicate names.
+names checked in: the installed engine
+SEE: Material Function; Reroute node
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Named%20reroute

@@ -1,0 +1,5 @@
+Curve Editor [Unreal, core]
+PLAIN: A graph view of keyframes where you shape how values change over time.
+ASK: Open the Curve Editor and smooth the camera height curve.
+SEE: Keyframe; Interpolation; Sequencer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curve%20Editor

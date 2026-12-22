@@ -1,0 +1,5 @@
+Debug symbols [General, pro]
+PLAIN: Information that maps parts of a compiled program back to names in the source code.
+ASK: Archive the debug symbols for every release.
+SEE: Crash dump; Crash reporter; Shipping build
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Debug%20symbols

@@ -1,0 +1,10 @@
+Metallic/roughness workflow [General, core]
+PLAIN: A way to describe a material by base colour, a metal map and a roughness map.
+DO: Describe each material with Base Color, Metallic and Roughness inputs.
+NAMES: Blender node ShaderNodeBsdfPrincipled; UE material property Base Color; UE material property Metallic; UE material property Roughness
+VERIFY: Read the three inputs back: Metallic is 0 or 1 for pure surfaces, Roughness a grey value.
+AVOID: Do not mix specular/glossiness textures into it.
+NEEDS: Dielectric
+names checked in: both
+SEE: Specular/glossiness workflow; Roughness; Metallic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Metallic%2Froughness%20workflow

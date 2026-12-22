@@ -1,0 +1,5 @@
+Noise threshold [Blender, core]
+PLAIN: Cycles stops adding samples to pixels that are already clean and focuses on noisy ones.
+ASK: Turn on adaptive sampling with a noise threshold of 0.01.
+SEE: Sampling; Denoising; Cycles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Noise%20threshold

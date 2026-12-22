@@ -1,0 +1,10 @@
+Constant [Unreal, core]
+PLAIN: A fixed number or colour node.
+DO: Use a Constant node for a fixed number; use a parameter when it must change per instance.
+NAMES: UE class UMaterialExpressionConstant; UE class UMaterialExpressionScalarParameter
+VERIFY: The node's value shows in its preview; no Material Instance exposes it.
+AVOID: Do not hard-code a value in a Constant that artists will want to tweak.
+NEEDS: Scalar parameter
+names checked in: the installed engine
+SEE: Parameter; Scalar parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Constant

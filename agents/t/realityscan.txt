@@ -1,0 +1,5 @@
+RealityScan [General, pro]
+PLAIN: Epic Games' photogrammetry software: it builds 3D models from unordered photos, laser scans or lidar data.
+ASK: Process the photos in RealityScan and export the mesh.
+SEE: Photogrammetry; Point cloud
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=RealityScan

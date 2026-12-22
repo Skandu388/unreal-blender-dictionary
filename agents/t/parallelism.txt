@@ -1,0 +1,5 @@
+Parallelism [General, core]
+PLAIN: Many calculations running at the same time instead of one after another.
+ASK: Use parallelism: split the crowd update into independent chunks that run on all cores.
+SEE: Core; Thread; GPU
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Parallelism

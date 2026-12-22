@@ -1,0 +1,10 @@
+Procedural texture [Blender, core]
+PLAIN: A texture made by a formula instead of a photo or painted image.
+DO: Generate the pattern with nodes (noise, Voronoi, gradient) instead of an image; bake it when it must leave Blender.
+NAMES: Blender node ShaderNodeTexNoise; Blender node ShaderNodeTexVoronoi
+VERIFY: The material renders with no image texture node, and the viewport pattern follows the node Scale.
+AVOID: Do not export a node-only material to Unreal; bake it to textures first.
+NEEDS: Texture bake
+names checked in: the manual
+SEE: Noise; Voronoi texture; Voronoi
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Procedural%20texture

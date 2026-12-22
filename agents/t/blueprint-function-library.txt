@@ -1,0 +1,9 @@
+Blueprint Function Library [Unreal, pro]
+PLAIN: A Blueprint of helper functions that need no object to run, such as a maths helper, callable from any Blueprint.
+DO: Subclass UBlueprintFunctionLibrary with static UFUNCTION(BlueprintCallable) functions.
+NAMES: UE class UBlueprintFunctionLibrary; UE specifier BlueprintCallable; UE specifier BlueprintPure
+VERIFY: The functions appear in any Blueprint's node palette.
+AVOID: Do not store state in the library.
+names checked in: the installed engine
+SEE: Function (Blueprint); UFUNCTION; Blueprint class
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blueprint%20Function%20Library

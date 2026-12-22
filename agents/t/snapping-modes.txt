@@ -1,0 +1,5 @@
+Snapping modes [Blender, core]
+PLAIN: Choices for what Blender snaps to: increments, vertices, edges, faces and more.
+ASK: Set snapping to vertex so the wall pieces meet exactly.
+SEE: Snapping; Grid snapping; Pivot
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Snapping%20modes

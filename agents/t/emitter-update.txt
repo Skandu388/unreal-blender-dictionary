@@ -1,0 +1,5 @@
+Emitter Update [Unreal, pro]
+PLAIN: The stack group that runs every frame for the emitter as a whole, not for each particle.
+ASK: Use Emitter Update to spawn 40 particles per second, rising to 100 in the middle.
+SEE: Spawn rate; Burst; Emitter Spawn
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Emitter%20Update

@@ -1,0 +1,10 @@
+Join and Separate [Blender, core]
+PLAIN: Join merges several objects into one; Separate splits part of a mesh into a new object.
+DO: Join objects of one type into the active object, or separate by selection, material or loose parts.
+NAMES: Blender operator bpy.ops.object.join; Blender operator bpy.ops.mesh.separate
+VERIFY: len(bpy.data.objects) changes by the joined or separated count.
+AVOID: Do not join with the wrong active object; the result keeps its transform and name.
+NEEDS: Mesh
+names checked in: both
+SEE: Mesh; Origin; Material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Join%20and%20Separate

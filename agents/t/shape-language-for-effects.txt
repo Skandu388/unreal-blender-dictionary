@@ -1,0 +1,5 @@
+Shape language for effects [General, pro]
+PLAIN: Using the outline of an effect to tell the player at a glance what it is.
+ASK: Make the attack's main shape big and clear, and keep the secondary sparks quieter so the shape reads.
+SEE: Readability; Magic effect shapes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shape%20language%20for%20effects

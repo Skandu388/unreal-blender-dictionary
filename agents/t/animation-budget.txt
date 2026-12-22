@@ -1,0 +1,5 @@
+Animation budget [Unreal, pro]
+PLAIN: An Unreal plugin that gives all skeletal meshes a shared time budget per frame and lowers the update rate, or stops the update, of the ones that matter least.
+ASK: Enable the Animation Budget Allocator at 2 ms for the crowd.
+SEE: Update rate optimisation; Animation LOD; Game thread
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20budget

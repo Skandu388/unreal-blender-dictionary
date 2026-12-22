@@ -1,0 +1,5 @@
+Poisson disk sampling [General, pro]
+PLAIN: A way to scatter points at random but never closer than a set distance, so they look natural and evenly spread, not clumped or in a grid.
+ASK: Scatter the rocks with Poisson Disk distribution and a minimum distance of 1.5 m so none overlap.
+SEE: Distribute Points on Faces; Procedural Foliage Spawner; Scatter on Surface modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Poisson%20disk%20sampling

@@ -1,0 +1,5 @@
+Frame number [General, core]
+PLAIN: The count label of one picture in a sequence of frames.
+ASK: Tell me which frame number looks wrong.
+SEE: Frame; Burn-in; Frame range
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame%20number

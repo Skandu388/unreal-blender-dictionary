@@ -1,0 +1,5 @@
+Spawnable [Unreal, pro]
+PLAIN: An object that Sequencer itself creates when the sequence plays and removes when it ends (it shows a lightning-bolt marker).
+ASK: Make the cinematic camera a Spawnable so it does not stay in the level.
+SEE: Possessable; Binding; Sequencer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spawnable

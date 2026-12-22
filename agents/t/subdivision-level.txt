@@ -1,0 +1,10 @@
+Subdivision level [Blender, core]
+PLAIN: How many times each face is split into smaller ones to make the surface smoother and denser (Catmull-Clark or Simple).
+DO: Set Levels Viewport and Render on the Subdivision Surface modifier.
+NAMES: Blender modifier Subdivision Surface; Blender prop SubsurfModifier.levels; Blender prop SubsurfModifier.render_levels
+VERIFY: Read levels and render_levels back; Statistics shows the multiplied count.
+AVOID: Never set a high viewport level on a dense mesh.
+NEEDS: Subdivision surface
+names checked in: the manual
+SEE: Subdivision surface; Polycount; Multiresolution
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subdivision%20level

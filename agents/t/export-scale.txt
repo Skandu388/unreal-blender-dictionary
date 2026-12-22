@@ -1,0 +1,5 @@
+Export scale [Blender, pro]
+PLAIN: A number that multiplies the size of a model when it is exported, so it arrives in the other program at the right size.
+ASK: Export a 1 metre test cube to check the export scale in Unreal.
+SEE: Scene scale; Scene units
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Export%20scale

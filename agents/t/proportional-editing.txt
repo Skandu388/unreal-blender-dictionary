@@ -1,0 +1,5 @@
+Proportional editing [Blender, core]
+PLAIN: A mode where moving a selected part also moves the nearby parts by a falloff, so the change blends smoothly.
+ASK: Turn on proportional editing and move the vertex gently with a smooth falloff.
+SEE: Snapping; Edit mode; Operator
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Proportional%20editing

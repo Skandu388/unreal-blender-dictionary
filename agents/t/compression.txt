@@ -1,0 +1,5 @@
+Compression [General, core]
+PLAIN: Reducing the volume of loud sounds or raising quiet ones so the difference between them is smaller.
+ASK: Add light compression to the voice so quiet words are not lost.
+SEE: Limiter; Sidechain; EQ
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Compression

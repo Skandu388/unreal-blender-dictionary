@@ -1,0 +1,5 @@
+Set dressing [General, core]
+PLAIN: Adding props and details such as furniture, crates and clutter to make a space feel lived in.
+ASK: Set dress the tavern with tables, mugs and candles.
+SEE: Storytelling props; Kitbash; Composition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Set%20dressing

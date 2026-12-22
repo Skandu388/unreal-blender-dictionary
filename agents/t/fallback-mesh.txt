@@ -1,0 +1,5 @@
+Fallback mesh [Unreal, pro]
+PLAIN: A simplified normal mesh that Unreal keeps for a Nanite mesh, used where Nanite itself is not used, such as ray tracing or unsupported platforms.
+ASK: Check the Nanite fallback mesh is close to the real shape so ray-traced shadows look right.
+SEE: Nanite; Auto LOD; Ray tracing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fallback%20mesh

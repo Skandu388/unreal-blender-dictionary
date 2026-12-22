@@ -1,0 +1,5 @@
+RHI [Unreal, expert]
+PLAIN: Unreal's own layer that hides the differences between graphics systems such as DirectX and Vulkan.
+ASK: Which RHI is the project using, DirectX 12 or Vulkan?
+SEE: DirectX 12; Shader model; Vulkan
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=RHI

@@ -1,0 +1,10 @@
+Art bible [General, core]
+PLAIN: A short document that collects the visual rules of a game, so every artist makes matching work.
+DO: Write one document with palette hex values, shape rules, material rules and reference images, then check all new assets against it.
+NAMES: none needed
+VERIFY: A checklist file lists each rule; every new asset has a pass/fail line against it.
+AVOID: Do not describe style in adjectives only; give measurable rules.
+NEEDS: Reference board
+no names checked
+SEE: Reference board; Mood board; Metrics sheet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Art%20bible

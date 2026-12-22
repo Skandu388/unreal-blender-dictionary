@@ -1,0 +1,5 @@
+Medium shot [General, core]
+PLAIN: A shot of a person framed from about the waist up.
+ASK: Use a medium shot for the dialogue.
+SEE: Close-up; Wide shot; Over the shoulder
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Medium%20shot

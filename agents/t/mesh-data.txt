@@ -1,0 +1,5 @@
+Mesh data [Blender, pro]
+PLAIN: The shape of a Blender object (its points, edges and faces), stored separately from where the object sits in the scene.
+ASK: Make this object single user so its mesh data is not shared.
+SEE: Linked duplicate; Collection instance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20data

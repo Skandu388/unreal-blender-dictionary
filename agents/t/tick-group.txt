@@ -1,0 +1,10 @@
+Tick group [Unreal, expert]
+PLAIN: A named stage of the frame (pre-physics, during physics, post-physics, post-update) in which Tick functions run.
+DO: Choose ETickingGroup such as TG_PrePhysics or TG_PostPhysics for the tick function.
+NAMES: UE enum ETickingGroup; UE enum value TG_PrePhysics; UE enum value TG_PostPhysics
+VERIFY: The Actor ticks after physics when set to TG_PostPhysics.
+AVOID: Do not move groups without a dependency reason.
+NEEDS: Tick prerequisite
+names checked in: the installed engine
+SEE: Tick; Game loop; Game thread
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tick%20group

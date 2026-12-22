@@ -1,0 +1,5 @@
+Pose brush [Blender, pro]
+PLAIN: A brush that deforms the model like an armature would: it finds a pose origin under the cursor and bends the part around it, without a skeleton.
+ASK: Use the Pose brush to bend the arm up without rigging it.
+SEE: Grab; Boundary brush; Mask
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pose%20brush

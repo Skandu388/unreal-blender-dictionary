@@ -1,0 +1,5 @@
+Debug build [Unreal, pro]
+PLAIN: A build with no optimisations for the engine and game code, so a programmer can step through it easily.
+ASK: Make a Debug build so I can step through the engine code.
+SEE: DebugGame build; Development build; Build configuration
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Debug%20build

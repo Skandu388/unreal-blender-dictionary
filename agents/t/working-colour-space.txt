@@ -1,0 +1,5 @@
+Working colour space [General, pro]
+PLAIN: The colour space all rendering and compositing maths happens in for a Blender file.
+ASK: Use ACEScg as the working colour space.
+SEE: ACEScg; Linear colour; OpenColorIO
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Working%20colour%20space

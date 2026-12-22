@@ -1,0 +1,5 @@
+Emissive lighting [Unreal, pro]
+PLAIN: Using a glowing Material to light up the surroundings, like a screen or neon sign.
+ASK: Use emissive lighting so the TV screen casts blue light with Lumen.
+SEE: Emissive; Lumen; Light function material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Emissive%20lighting

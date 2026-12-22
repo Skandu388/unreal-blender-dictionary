@@ -1,0 +1,5 @@
+Depth of field object [Blender, pro]
+PLAIN: In a Blender camera, the object whose distance is used as the focus point.
+ASK: Use an empty as the depth of field object.
+SEE: Focus pull; Camera object; Depth of field
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Depth%20of%20field%20object

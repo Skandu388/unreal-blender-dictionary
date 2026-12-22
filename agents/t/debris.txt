@@ -1,0 +1,10 @@
+Debris [General, core]
+PLAIN: Chunks of broken material flying off a hit or blast.
+DO: Render fragments with a Niagara Mesh Renderer, add gravity, and collide them with the floor.
+NAMES: UE class UNiagaraMeshRendererProperties; UE module GravityForce; UE module SolveForcesAndVelocity; UE module CollisionQuery
+VERIFY: In the preview the fragments tumble, fall and rest on the floor; none sink through it.
+AVOID: Never use camera-facing sprites for chunks seen from the side; they look flat.
+NEEDS: Mesh renderer; Renderer
+names checked in: the installed engine
+SEE: Mesh renderer; Chaos Destruction; Impact
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Debris

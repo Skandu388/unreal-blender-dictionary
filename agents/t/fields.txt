@@ -1,0 +1,5 @@
+Fields [Blender, pro]
+PLAIN: A field is a recipe that is worked out separately for every element (each vertex, face, and so on) when a node needs it, instead of one single number.
+ASK: Use a field based on the normal so rocks only appear on steep faces.
+SEE: Attribute; Domain; Capture Attribute
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fields

@@ -1,0 +1,10 @@
+Sculpt mode [Blender, core]
+PLAIN: The working mode in Blender where the mouse acts as a brush on the model instead of moving single points.
+DO: Enter Sculpt Mode and shape with brushes on a multires or dyntopo mesh.
+NAMES: Blender operator object.mode_set; Blender modifier Multiresolution
+VERIFY: obj.mode reads 'SCULPT'; the matcap shows smooth forms.
+AVOID: Never sculpt with unapplied scale.
+NEEDS: Apply scale
+names checked in: the manual
+SEE: Brush asset; Multiresolution modifier; Remesh modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sculpt%20mode

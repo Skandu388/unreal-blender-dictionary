@@ -1,0 +1,5 @@
+Banding [General, core]
+PLAIN: Visible steps in what should be a smooth gradient, such as a sky.
+ASK: Fix the banding in the sky with dithering and 16-bit output.
+SEE: Dithering; Bit depth; Film grain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Banding

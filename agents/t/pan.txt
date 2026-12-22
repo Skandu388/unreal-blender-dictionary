@@ -1,0 +1,5 @@
+Pan [General, core]
+PLAIN: Turning the camera left or right while it stays in one place.
+ASK: Pan right to follow the car.
+SEE: Tilt; Truck; Camera move
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pan

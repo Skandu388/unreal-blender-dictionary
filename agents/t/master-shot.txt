@@ -1,0 +1,5 @@
+Master shot [General, pro]
+PLAIN: A shot that covers a whole scene as one single take, with no editing.
+ASK: Start with a master shot of the dining table.
+SEE: Coverage; Wide shot
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Master%20shot

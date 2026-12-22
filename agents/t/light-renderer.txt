@@ -1,0 +1,5 @@
+Light renderer [Unreal, pro]
+PLAIN: Makes each particle give off real light that brightens nearby surfaces, for example flying embers lighting a wall.
+ASK: Add a light renderer to the fireball, one light only, radius 300.
+SEE: Emissive; Renderer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20renderer

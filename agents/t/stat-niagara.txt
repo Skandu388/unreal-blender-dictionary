@@ -1,0 +1,5 @@
+stat niagara [Unreal, pro]
+PLAIN: Shows the cost of Niagara particle systems.
+ASK: Run stat niagara to find the most expensive effect.
+SEE: Niagara cost; stat gpu; Overdraw
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20niagara

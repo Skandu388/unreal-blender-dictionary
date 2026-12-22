@@ -1,0 +1,5 @@
+SDR [General, core]
+PLAIN: Standard dynamic range: the older, ordinary brightness range of screens and video, with white at around 100 nits in the standard.
+ASK: Check the SDR version looks right as well as the HDR one.
+SEE: HDR; Tone mapping
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=SDR

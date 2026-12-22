@@ -1,0 +1,5 @@
+Blob [Blender, pro]
+PLAIN: A brush that magnifies the mesh as you draw, adding an inflating effect to the stroke.
+ASK: Use Blob to add rounded warts on the toad's back.
+SEE: Inflate; Draw brush
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blob

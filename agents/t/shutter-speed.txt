@@ -1,0 +1,5 @@
+Shutter speed [General, core]
+PLAIN: How long the sensor or film is exposed to light for each picture.
+ASK: Use a 1/48 s shutter speed for the film motion-blur look.
+SEE: Shutter angle; Motion blur; Exposure triangle
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shutter%20speed

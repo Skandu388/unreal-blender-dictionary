@@ -1,0 +1,5 @@
+Passing pose [General, pro]
+PLAIN: The pose in a walk where the swinging leg passes the supporting leg; one of the main poses of a walk cycle.
+ASK: Raise the passing pose a little so the walk looks lighter.
+SEE: Walk cycle; Contact pose; Breakdown
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Passing%20pose

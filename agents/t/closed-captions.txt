@@ -1,0 +1,5 @@
+Closed captions [General, pro]
+PLAIN: Text of the speech and other important sounds that the viewer can switch on or off.
+ASK: Add closed captions that include [door slams] and [music swells].
+SEE: Subtitles; Dialogue
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Closed%20captions

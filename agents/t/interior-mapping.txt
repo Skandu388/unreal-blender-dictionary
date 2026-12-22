@@ -1,0 +1,5 @@
+Interior mapping [General, expert]
+PLAIN: A trick showing a fake room behind a building's windows using a Material, without modelling any room.
+ASK: Use interior mapping for the building windows with four room variations.
+SEE: Parallax occlusion mapping; Camera vector
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Interior%20mapping

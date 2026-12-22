@@ -1,0 +1,10 @@
+Substance Designer [General, pro]
+PLAIN: A node-based program: you build an image by connecting steps in a graph.
+DO: Build procedural textures as a node graph and export maps.
+NAMES: none needed
+VERIFY: The exported maps exist on disk at the expected resolution.
+AVOID: Do not export without the target engine's channel packing.
+NEEDS: Texture generator
+no names checked
+SEE: Substance Painter; Procedural texture; Tileable texture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Substance%20Designer

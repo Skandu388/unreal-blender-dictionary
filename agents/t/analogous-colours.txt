@@ -1,0 +1,5 @@
+Analogous colours [General, core]
+PLAIN: Colours that sit next to each other on the colour wheel.
+ASK: Use an analogous palette of greens and teals for the forest.
+SEE: Colour wheel; Complementary colours
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Analogous%20colours

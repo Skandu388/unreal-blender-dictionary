@@ -1,0 +1,5 @@
+Render target [Unreal, pro]
+PLAIN: A texture the game draws into while running, used for mirrors, minimaps and dynamic effects.
+ASK: Draw the security camera into a render target and show it on the monitor.
+SEE: Back buffer; Scene Capture; GBuffer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Render%20target

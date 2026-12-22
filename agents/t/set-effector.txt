@@ -1,0 +1,5 @@
+Set Effector [Blender, expert]
+PLAIN: A Geometry Nodes node that attaches an effector to a geometry so a simulation can pick it up.
+ASK: Attach the effector to the mesh with a Set Effector node named Wind.
+SEE: Custom Effector; Collider (Geometry Nodes)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Set%20Effector

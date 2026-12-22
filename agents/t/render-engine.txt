@@ -1,0 +1,5 @@
+Render engine [Blender, core]
+PLAIN: The program part that turns your scene into a picture.
+ASK: Switch the render engine to Cycles for the final render.
+SEE: EEVEE; Cycles; Workbench
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Render%20engine

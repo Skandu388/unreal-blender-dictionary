@@ -1,0 +1,5 @@
+4:3 [General, pro]
+PLAIN: The squarer shape of older television.
+ASK: Use 4:3 for the retro flashback.
+SEE: Aspect ratio; 16:9
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=4%3A3

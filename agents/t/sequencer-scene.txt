@@ -1,0 +1,5 @@
+Sequencer Scene [Blender, pro]
+PLAIN: A separate scene in a Blender file that holds only the edit: the strips, their order and timing.
+ASK: Create a Sequencer Scene called Edit and add scene strips for shots 010 to 030.
+SEE: Video Sequencer; Scene strip; Strip
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sequencer%20Scene

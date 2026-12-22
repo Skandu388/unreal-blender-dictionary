@@ -1,0 +1,5 @@
+Mid poly [General, pro]
+PLAIN: A way of building where one moderately detailed model, with bevels and smooth shading, is used directly in the game, instead of making a separate high-poly and low-poly pair.
+ASK: Keep a mid poly version with clean quads for subdivision.
+SEE: High poly; Low poly
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mid%20poly

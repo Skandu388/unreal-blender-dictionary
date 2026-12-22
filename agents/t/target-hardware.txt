@@ -1,0 +1,10 @@
+Target hardware [General, core]
+PLAIN: The machines the game is meant to run well on.
+DO: List the machines the game must run on and test every build on at least the lowest one.
+NAMES: none needed
+VERIFY: The list has CPU, GPU and memory per machine and a recorded frame time on each.
+AVOID: Never test only on the development machine.
+NEEDS: Min spec
+no names checked
+SEE: Min spec; Platform; Test bench
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Target%20hardware

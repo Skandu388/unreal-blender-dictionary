@@ -1,0 +1,10 @@
+Baked lighting [General, core]
+PLAIN: Light that is calculated once in advance and stored in textures, so it costs little while playing.
+DO: Bake the lighting for static objects and lights, then check the result in the Lit view.
+NAMES: UE cvar r.AllowStaticLighting; UE menu Build > Build Lighting Only; UE prop Mobility; UE class ULevel
+VERIFY: After the build the Output Log must list no lighting errors and static lights must show lightmaps in the Lightmap Density view.
+AVOID: Do not bake while objects lack a lightmap UV or lightmap resolution.
+NEEDS: Lightmap; Static light
+names checked in: the installed engine
+SEE: Lightmass; Lightmap; Static light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Baked%20lighting

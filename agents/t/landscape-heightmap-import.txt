@@ -1,0 +1,5 @@
+Landscape Heightmap Import [Unreal, pro]
+PLAIN: Making a new landscape from a heightmap picture.
+ASK: Import mountain.png as a landscape and set the z scale so peaks reach 3000 metres.
+SEE: Heightmap; Landscape resolution rules
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Landscape%20Heightmap%20Import

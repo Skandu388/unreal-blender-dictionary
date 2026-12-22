@@ -1,0 +1,5 @@
+Fixed exposure [Unreal, pro]
+PLAIN: Turning off automatic brightness adaptation and setting one exposure value.
+ASK: Use fixed exposure at EV100 of 12.
+SEE: Auto exposure; EV100; Exposure
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fixed%20exposure

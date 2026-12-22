@@ -1,0 +1,5 @@
+Migrate [Unreal, pro]
+PLAIN: Copying an asset and all assets it depends on from one Unreal project into another.
+ASK: Migrate the character and all its dependencies into the new project.
+SEE: Reference Viewer; Hard reference; Content Browser
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Migrate

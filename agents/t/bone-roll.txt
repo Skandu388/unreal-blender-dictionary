@@ -1,0 +1,5 @@
+Bone roll [Blender, pro]
+PLAIN: The twist of a bone around its own length, which decides where its local axes point.
+ASK: Recalculate the bone roll so all arm bones rotate the same way.
+SEE: Armature; Local space; Rest pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bone%20roll

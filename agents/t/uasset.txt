@@ -1,0 +1,5 @@
+.uasset [Unreal, core]
+PLAIN: The file Unreal uses to store one asset such as a mesh, material or Blueprint.
+ASK: Never move a .uasset in the file explorer; do it in the Content Browser.
+SEE: .umap; Redirector; Binary asset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=.uasset

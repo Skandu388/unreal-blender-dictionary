@@ -1,0 +1,10 @@
+Fire [Both, core]
+PLAIN: A flame effect, usually with smoke and sparks around it.
+DO: Blender: set the Flow type to Fire or Fire + Smoke and bake. Unreal: use a Sub-UV flame sprite with Additive blending.
+NAMES: Blender prop FluidFlowSettings.flow_type; UE module SubUVAnimation; UE enum BLEND_Additive
+VERIFY: flow_settings.flow_type reads FIRE or BOTH; the baked domain shows flames at the flow object.
+AVOID: Never light a fire scene with fire alone; add a real light source.
+NEEDS: Mantaflow flow; Sub-UV
+names checked in: both
+SEE: Embers; Flipbook
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fire

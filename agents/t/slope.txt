@@ -1,0 +1,5 @@
+Slope [General, core]
+PLAIN: How steep a surface is: height gained divided by distance travelled.
+ASK: Show rock on slopes steeper than 40 degrees and grass elsewhere.
+SEE: Scatter rules; Landscape Material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Slope

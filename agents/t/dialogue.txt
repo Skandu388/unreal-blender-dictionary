@@ -1,0 +1,5 @@
+Dialogue [General, core]
+PLAIN: The lines spoken by the characters.
+ASK: Keep the dialogue clear in the mix, above music and effects.
+SEE: VO; Subtitles; Mix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dialogue

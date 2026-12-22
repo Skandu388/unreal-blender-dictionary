@@ -1,0 +1,5 @@
+Subsequence Track [Unreal, pro]
+PLAIN: A track that plays other sequences at chosen times.
+ASK: Use a Subsequence Track to play the lightning effect at second 4.
+SEE: Subsequence; Shot Track
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subsequence%20Track

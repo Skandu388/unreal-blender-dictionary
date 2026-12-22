@@ -1,0 +1,10 @@
+Focus and navigation [Unreal, core]
+PLAIN: How the UI knows which button is selected and where the stick moves it next.
+DO: Set initial focus with SetUserFocus and enable keyboard or gamepad navigation on widgets.
+NAMES: UE function UWidget::SetUserFocus; UE function UWidget::SetFocus; UE property UWidget::bIsFocusable
+VERIFY: In PIE the arrow keys or d-pad move focus between buttons; the focused widget shows its hover style.
+AVOID: Do not leave focus on a hidden widget.
+NEEDS: UMG
+names checked in: the installed engine
+SEE: Common UI; UMG; Enhanced Input
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Focus%20and%20navigation

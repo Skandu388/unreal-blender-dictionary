@@ -1,0 +1,5 @@
+Console variables in renders [Unreal, pro]
+PLAIN: Commands set in a render job to raise quality only for that render, such as higher motion blur or bloom quality.
+ASK: Add r.BloomQuality 5 as a console variable in the render.
+SEE: Movie Render Queue; Console variable; Bloom
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Console%20variables%20in%20renders

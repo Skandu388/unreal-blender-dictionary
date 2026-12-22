@@ -1,0 +1,5 @@
+Prop [General, core]
+PLAIN: A movable object in a scene that is not the actors, scenery or costumes, such as a crate, chair or lamp.
+ASK: Make 10 props for the kitchen.
+SEE: Hero asset; Static Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Prop

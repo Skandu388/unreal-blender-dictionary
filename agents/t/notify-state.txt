@@ -1,0 +1,5 @@
+Notify state [Unreal, pro]
+PLAIN: A notify with a start and an end, used for things that last a stretch of time, such as a weapon trail or an active hitbox.
+ASK: Add a notify state for the sword trail during the swing.
+SEE: Animation Notify; Hit frame; Animation Montage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Notify%20state

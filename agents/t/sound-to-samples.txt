@@ -1,0 +1,5 @@
+Sound to Samples [Blender, pro]
+PLAIN: Creates a curve from a sound file's loudness that can drive properties, so things pulse to music.
+ASK: Bake sound to F-curves to pulse the light with the bass.
+SEE: Sound strip; Keyframe
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sound%20to%20Samples

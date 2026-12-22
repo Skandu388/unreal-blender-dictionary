@@ -1,0 +1,5 @@
+Hand IK [General, pro]
+PLAIN: Placing a character's hand on a target, such as a gun's front grip, using inverse kinematics, which works out the arm joint angles needed to reach it.
+ASK: Use hand IK so the left hand stays on the rifle's foregrip.
+SEE: Two Bone IK; Socket; Inverse kinematics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hand%20IK

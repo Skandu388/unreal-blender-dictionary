@@ -1,0 +1,10 @@
+Collection instance [Blender, core]
+PLAIN: An empty object that displays a whole collection, so the collection can be placed many times as a light copy.
+DO: Add a collection instance of the collection and edit only the source collection.
+NAMES: Blender operator bpy.ops.object.collection_instance_add; Blender prop Object.instance_collection; Blender prop Object.instance_type
+VERIFY: inst.instance_type prints 'COLLECTION' and inst.instance_collection.name is the source.
+AVOID: Do not edit the instance empty to change the shape; edit the collection.
+NEEDS: Collection
+names checked in: the installed engine
+SEE: Instance; Collection; Link
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collection%20instance

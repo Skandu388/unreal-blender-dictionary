@@ -1,0 +1,5 @@
+Nanite Static Displacement Mapping [Unreal, pro]
+PLAIN: A Static Mesh Editor feature that uses an offline adaptive tessellator to bake displacement maps into a Nanite mesh.
+ASK: Use Nanite static displacement mapping in the Static Mesh Editor to add detail to the rock mesh.
+SEE: Nanite tessellation; Displacement map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nanite%20Static%20Displacement%20Mapping

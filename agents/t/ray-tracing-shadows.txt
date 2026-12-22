@@ -1,0 +1,5 @@
+Ray tracing shadows [Unreal, pro]
+PLAIN: Shadows found by shooting rays toward the light.
+ASK: Use ray tracing shadows for the sharp sunlight edges.
+SEE: Virtual Shadow Maps; Hardware ray tracing; Penumbra
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ray%20tracing%20shadows

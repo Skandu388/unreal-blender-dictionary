@@ -1,0 +1,10 @@
+Noise texture [Blender, core]
+PLAIN: A Blender node making cloudy random patterns.
+DO: Add a Noise Texture node, set Scale and Detail and use its Fac output as a mask or a height.
+NAMES: Blender node ShaderNodeTexNoise
+VERIFY: The viewport shows a cloudy pattern whose size follows the Scale value.
+AVOID: Do not bake a procedural texture for Unreal export without a Texture bake pass.
+NEEDS: Procedural texture; Texture bake
+names checked in: the manual
+SEE: Noise; Voronoi texture; Erosion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Noise%20texture

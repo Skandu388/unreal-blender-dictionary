@@ -1,0 +1,5 @@
+Lightmap resolution [Unreal, pro]
+PLAIN: The size of the texture area given to one object for baked lighting.
+ASK: Raise the Light Map Resolution of the hero statue to 256 for the baked lighting.
+SEE: Lightmap; Lightmass; Texel density
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lightmap%20resolution

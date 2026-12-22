@@ -1,0 +1,5 @@
+Neighbor Grid [Unreal, expert]
+PLAIN: A helper grid that lets each particle quickly find the particles near it.
+ASK: Use a Neighbor Grid so the birds avoid each other.
+SEE: Simulation Stage; SPH; GPU simulation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Neighbor%20Grid

@@ -1,0 +1,5 @@
+Over the shoulder [General, core]
+PLAIN: A shot of one person taken from behind another person's shoulder.
+ASK: Use over the shoulder shots for the conversation.
+SEE: Medium shot; 180-degree line; Coverage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Over%20the%20shoulder

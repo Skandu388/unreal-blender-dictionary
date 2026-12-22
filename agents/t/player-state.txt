@@ -1,0 +1,10 @@
+Player State [Unreal, core]
+PLAIN: The public information about one player, such as name and score, visible to every machine.
+DO: Subclass APlayerState for replicated per-player data like name and score.
+NAMES: UE class APlayerState; UE function APlayerState::GetPlayerName; UE function APlayerState::SetScore
+VERIFY: Get Player State on a Controller or Pawn returns it; the score replicates to clients.
+AVOID: Do not put data only the owning client needs there.
+NEEDS: Game State
+names checked in: the installed engine
+SEE: Game State; Player Controller; Replication
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Player%20State

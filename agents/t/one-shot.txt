@@ -1,0 +1,5 @@
+One-shot [General, core]
+PLAIN: A sound that plays once from start to finish and does not repeat.
+ASK: Make the pickup chime a one-shot, not a loop.
+SEE: Loop; Stinger
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=One-shot

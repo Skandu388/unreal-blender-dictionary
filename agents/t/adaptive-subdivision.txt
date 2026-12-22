@@ -1,0 +1,5 @@
+Adaptive subdivision [Blender, expert]
+PLAIN: A Cycles-only setting of the Subdivision Surface modifier that subdivides objects based on their distance to the camera, so fine displacement gets detail where it is seen.
+ASK: Use adaptive subdivision in Cycles with a displacement shader for the ground.
+SEE: Displacement map; Subdivision level; Tessellation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Adaptive%20subdivision

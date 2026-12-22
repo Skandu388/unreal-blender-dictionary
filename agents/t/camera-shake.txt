@@ -1,0 +1,5 @@
+Camera Shake [Unreal, core]
+PLAIN: A wobble added to a camera to give weight, impact or a handheld feel.
+ASK: Add a short camera shake to the explosion that gets weaker with distance.
+SEE: Handheld; Camera Cut Track; Cine Camera Actor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20Shake

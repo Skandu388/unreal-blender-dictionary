@@ -1,0 +1,9 @@
+Mesh cleaning [Blender, core]
+PLAIN: Tidying a mesh: merging points that sit on top of each other, deleting loose pieces and removing tiny faces.
+DO: Run the Clean up operators in order: loose, doubles, degenerate, holes.
+NAMES: Blender operator mesh.delete_loose; Blender operator mesh.remove_doubles; Blender operator mesh.dissolve_degenerate; Blender operator mesh.fill_holes
+VERIFY: Each operator report states 0 further changes on a second run.
+AVOID: Never run Dissolve Degenerate with a large distance.
+names checked in: the manual
+SEE: Doubles; Loose geometry; Non-manifold
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20cleaning

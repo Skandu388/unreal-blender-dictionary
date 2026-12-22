@@ -1,0 +1,5 @@
+Expand [Blender, pro]
+PLAIN: An interactive operator that grows a mask or face set outward from the point under the cursor, as far as you drag the mouse, then you confirm.
+ASK: Use Expand from the elbow with Geodesic falloff to mask the whole forearm.
+SEE: Mask; Face Sets; Auto-Masking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Expand

@@ -1,0 +1,5 @@
+Pose asset [Blender, pro]
+PLAIN: A saved pose of bones stored in Blender's Asset Browser, which you can apply, blend or mirror onto the rig.
+ASK: Save this hand pose as a pose asset called fist.
+SEE: Asset Browser; Action; Pose Mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pose%20asset

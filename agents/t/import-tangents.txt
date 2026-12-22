@@ -1,0 +1,5 @@
+Import tangents [Unreal, pro]
+PLAIN: How tangents are treated on import: read from the file or recomputed.
+ASK: Set import tangents to compute with MikkTSpace.
+SEE: MikkTSpace; Tangent space; Smoothing groups
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Import%20tangents

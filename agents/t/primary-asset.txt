@@ -1,0 +1,5 @@
+Primary asset [Unreal, expert]
+PLAIN: An asset that the Asset Manager knows by a type and name and can load or unload on its own, such as a level, a character or an item.
+ASK: Make each level a primary asset.
+SEE: Asset Manager; Asset bundle; Data asset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Primary%20asset

@@ -1,0 +1,9 @@
+Bake type [Blender, core]
+PLAIN: The kind of result Blender's Cycles baker writes, for example Combined, Diffuse, Normal, Ambient Occlusion, Roughness or Emit.
+DO: Pick the pass to bake before calling the bake operator.
+NAMES: Blender prop CyclesRenderSettings.bake_type; Blender operator bpy.ops.object.bake
+VERIFY: Print scene.cycles.bake_type; the baked image matches that pass (Normal, Roughness, Emit, Diffuse, Glossy ...).
+AVOID: Do not bake Combined when a single pass such as Normal or Roughness is wanted.
+names checked in: the manual
+SEE: Baking; Normal map; AO bake
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bake%20type

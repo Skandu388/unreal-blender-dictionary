@@ -1,0 +1,5 @@
+Light spill [General, pro]
+PLAIN: Light falling where you do not want it, such as a key light hitting the background.
+ASK: Cut the light spill on the wall with a flag.
+SEE: Flag; Barn doors; Light linking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20spill

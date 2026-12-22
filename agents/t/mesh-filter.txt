@@ -1,0 +1,5 @@
+Mesh Filter [Blender, pro]
+PLAIN: A tool that deforms all visible, unmasked vertices at once by dragging left or right: Smooth, Scale, Inflate, Sphere, Random, Relax, Surface Smooth, Sharpen, Enhance Details and more.
+ASK: Use the Mesh Filter with Surface Smooth on the unmasked part to clean up the voxel remesh.
+SEE: Mask; Voxel remesh; Smooth brush
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20Filter

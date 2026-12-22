@@ -1,0 +1,5 @@
+Sky sphere [Unreal, pro]
+PLAIN: The older way of making a sky: a huge sphere with a sky picture or material around the scene.
+ASK: Use a sky sphere with a hand-painted sky for the cartoon style.
+SEE: Sky Atmosphere; HDRI; Sky Light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sky%20sphere

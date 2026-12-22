@@ -1,0 +1,5 @@
+Bottleneck [General, core]
+PLAIN: The one part of a system that limits the speed of all the others.
+ASK: Find the bottleneck, CPU or GPU, before optimising anything.
+SEE: CPU; GPU; Parallelism
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bottleneck

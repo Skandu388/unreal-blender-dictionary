@@ -1,0 +1,5 @@
+Section [Unreal, pro]
+PLAIN: A subdivision inside a landscape component; a component has either 1 section or 4 (2x2).
+ASK: Extend the animation Section so the walk lasts two more seconds.
+SEE: Track; Animation Track; Draw call
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Section

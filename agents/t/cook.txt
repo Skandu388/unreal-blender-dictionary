@@ -1,0 +1,10 @@
+Cook [Unreal, core]
+PLAIN: The step where Unreal converts the project's assets into the form a chosen platform needs, and where chunks and their pak files are produced.
+DO: Cook the project for the target platform and check that every map and asset is listed in the cooked output.
+NAMES: UE UAT argument -cook; UE UAT argument -targetplatform; UE class UCookCommandlet
+VERIFY: The cook log ends with zero errors and the Cooked folder contains the .uasset and .umap files for the target platform.
+AVOID: Never ship without cooking; uncooked assets are missing in a packaged game.
+NEEDS: Package
+names checked in: the installed engine
+SEE: Stage; Package; Pak file
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cook

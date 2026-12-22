@@ -1,0 +1,5 @@
+Screenshot comparison [Unreal, expert]
+PLAIN: A test that takes pictures of the game and compares them to approved pictures, and flags differences.
+ASK: Add a screenshot comparison test for the main menu.
+SEE: Automated test; Regression; QA
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Screenshot%20comparison

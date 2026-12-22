@@ -1,0 +1,5 @@
+Pose mode [Blender, core]
+PLAIN: The mode where you move and rotate bones of an armature to pose a character.
+ASK: Switch to Pose Mode and rotate the upper arm 30 degrees.
+SEE: Armature; Bone collection; Weight paint mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pose%20mode

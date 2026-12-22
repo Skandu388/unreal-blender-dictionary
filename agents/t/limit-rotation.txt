@@ -1,0 +1,5 @@
+Limit Rotation [Blender, pro]
+PLAIN: A constraint that keeps a bone's or object's rotation within a chosen angle range on each axis.
+ASK: Add Limit Rotation to the knee so it cannot bend backwards.
+SEE: Constraint; Bone; Pose Mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Limit%20Rotation

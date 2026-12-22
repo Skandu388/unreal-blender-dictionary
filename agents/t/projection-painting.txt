@@ -1,0 +1,10 @@
+Projection painting [Both, pro]
+PLAIN: Painting from a chosen viewpoint, such as the camera, so the picture is projected onto the model.
+DO: Paint from the camera view onto the model with an image as paint source.
+NAMES: Blender node ShaderNodeTexImage; Blender operator bpy.ops.image.save
+VERIFY: The target image shows the projected paint and is saved.
+AVOID: Do not paint onto faces seen at a steep angle.
+NEEDS: Texture painting
+names checked in: the manual
+SEE: Texture painting; Project from View; Stencil
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Projection%20painting

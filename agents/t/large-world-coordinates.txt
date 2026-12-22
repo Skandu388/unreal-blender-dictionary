@@ -1,0 +1,5 @@
+Large World Coordinates [Unreal, pro]
+PLAIN: An Unreal Engine 5 feature that stores positions with double precision (64-bit decimals) so huge worlds do not jitter far from the centre.
+ASK: Check that our C++ code uses the Large World Coordinates double-precision types so the 40 km map does not jitter.
+SEE: Float; Double; World space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Large%20World%20Coordinates

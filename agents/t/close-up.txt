@@ -1,0 +1,5 @@
+Close-up [General, core]
+PLAIN: A shot that fills the frame with a face or an object.
+ASK: Cut to a close-up of her eyes.
+SEE: Extreme close-up; Medium shot; Insert
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Close-up

@@ -1,0 +1,10 @@
+Capsule component [Unreal, core]
+PLAIN: The invisible pill-shaped collision shape around a Character used for walking and bumping.
+DO: Size UCapsuleComponent half height and radius to the character's body and make it the root.
+NAMES: UE class UCapsuleComponent; UE function UCapsuleComponent::SetCapsuleSize; UE property UCapsuleComponent::CapsuleHalfHeight
+VERIFY: Console command show Collision in the viewport shows a capsule that encloses the mesh.
+AVOID: Do not scale the capsule; change radius and half height.
+NEEDS: Character
+names checked in: the installed engine
+SEE: Character; Character Movement Component; Primitive Component
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Capsule%20component

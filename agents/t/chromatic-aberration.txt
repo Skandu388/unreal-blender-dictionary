@@ -1,0 +1,5 @@
+Chromatic aberration [General, core]
+PLAIN: Colour edges (red and blue fringes) on high-contrast boundaries, a lens flaw.
+ASK: Add a little chromatic aberration at the edges.
+SEE: Lens distortion; Vignette; Post-processing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Chromatic%20aberration

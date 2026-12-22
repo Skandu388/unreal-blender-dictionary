@@ -1,0 +1,10 @@
+Chaos Physics [Unreal, core]
+PLAIN: Unreal's built-in physics engine.
+DO: Enable Simulate Physics on the component and tune global values in Project Settings > Physics.
+NAMES: UE class UPhysicsSettings; UE prop bSimulatePhysics; UE func SetSimulatePhysics
+VERIFY: Read back bSimulatePhysics == true; in Play In Editor the body falls under gravity and stops on a blocking floor.
+AVOID: Never simulate a body whose collision is NoCollision; it falls through everything.
+NEEDS: Simulate Physics
+names checked in: the installed engine
+SEE: Rigid body; Collision channel; Chaos Destruction
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Chaos%20Physics

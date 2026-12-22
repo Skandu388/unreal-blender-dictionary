@@ -1,0 +1,5 @@
+Tick rate [General, pro]
+PLAIN: How many times per second the server updates and sends the game state.
+ASK: Run the server at a 60 Hz tick rate.
+SEE: Net update frequency; Lag compensation; Game loop
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tick%20rate

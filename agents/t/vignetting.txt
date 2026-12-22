@@ -1,0 +1,10 @@
+Vignetting [General, core]
+PLAIN: Darkening at the edges of the picture to draw eyes toward the centre.
+DO: Set a small vignette in post process and check it does not darken the subject.
+NAMES: UE struct FPostProcessSettings VignetteIntensity
+VERIFY: Read VignetteIntensity back; the corners must be darker than the centre.
+AVOID: Do not use a strong vignette on UI shots.
+NEEDS: Post Process Volume
+names checked in: the installed engine
+SEE: Lens distortion; Leading the eye; Lens flare
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vignetting

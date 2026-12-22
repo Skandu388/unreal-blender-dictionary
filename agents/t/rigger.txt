@@ -1,0 +1,5 @@
+Rigger [General, pro]
+PLAIN: A specialist who builds the skeleton and controls that let a character be animated.
+ASK: Ask the rigger to set up the skeleton for animation.
+SEE: Character artist; Animator; Technical artist
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rigger

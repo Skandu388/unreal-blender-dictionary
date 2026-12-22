@@ -1,0 +1,5 @@
+Crash dump [General, pro]
+PLAIN: A recorded snapshot of a program's state, taken when it crashed.
+ASK: Open this crash dump with symbols and find the failing function.
+SEE: Crash reporter; Debug symbols; Log
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Crash%20dump

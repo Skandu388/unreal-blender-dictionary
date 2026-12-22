@@ -1,0 +1,5 @@
+Unreal Insights [Unreal, pro]
+PLAIN: Unreal's own profiling tool.
+ASK: Record an Unreal Insights capture of the hitch and find the function responsible.
+SEE: Trace channel; utrace file; Session Frontend
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unreal%20Insights

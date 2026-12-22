@@ -1,0 +1,11 @@
+Nearest filtering [General, core]
+PLAIN: Sampling a texture without blending so each texel stays a sharp square.
+DO: Set the texture filter to Nearest and turn mips off.
+NAMES: UE property UTexture::Filter; UE value TF_Nearest; UE value TMGS_NoMipmaps; Blender node ShaderNodeTexImage interpolation Closest
+SET: Filter = TF_Nearest; MipGenSettings = TMGS_NoMipmaps
+VERIFY: Zoom in: each texel stays a hard square.
+AVOID: Do not leave bilinear filtering.
+NEEDS: Texture filtering
+names checked in: both
+SEE: Bilinear filtering; Filtering; Texture filtering
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nearest%20filtering

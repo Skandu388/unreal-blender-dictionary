@@ -1,0 +1,5 @@
+Forwards Solve [Unreal, expert]
+PLAIN: The events of a Control Rig: Forwards Solve moves the bones from the controls (the normal direction); Backwards Solve works the control values out from an existing pose; Construction runs once to...
+ASK: Add a Backwards Solve to this Control Rig so I can bake the existing animation onto the controls.
+SEE: Control Rig; Rig Graph; Baking animation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Forwards%20Solve

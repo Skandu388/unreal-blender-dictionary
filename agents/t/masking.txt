@@ -1,0 +1,5 @@
+Masking [Blender, pro]
+PLAIN: Drawing shapes that select part of an image to affect or cut out.
+ASK: Mask the actor's head.
+SEE: Roto; Matte; Compositor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Masking

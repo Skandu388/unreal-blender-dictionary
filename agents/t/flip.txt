@@ -1,0 +1,5 @@
+FLIP [General, expert]
+PLAIN: A liquid method that mixes moving particles with a grid.
+ASK: Use FLIP for the water so it splashes lively.
+SEE: APIC; Particles vs grids; Liquid
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FLIP

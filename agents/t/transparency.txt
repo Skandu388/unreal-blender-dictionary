@@ -1,0 +1,5 @@
+Transparency [General, core]
+PLAIN: Seeing clearly through something.
+ASK: Make the window glass transparent so the room behind is visible.
+SEE: Translucency; Alpha channel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Transparency

@@ -1,0 +1,5 @@
+Asset bundle [Unreal, expert]
+PLAIN: A named group of soft-referenced assets inside a primary asset, loaded together by the Asset Manager when asked.
+ASK: Put the full mesh in a game asset bundle and the portrait in a menu bundle.
+SEE: Primary asset; Asset Manager; Soft reference
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20bundle

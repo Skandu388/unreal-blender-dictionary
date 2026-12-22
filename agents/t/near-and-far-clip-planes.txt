@@ -1,0 +1,5 @@
+Near and far clip planes [General, core]
+PLAIN: The closest and furthest distances at which the camera draws things.
+ASK: Move the near clip to 10 cm to stop the walls cutting away.
+SEE: Depth precision; Z-fighting; Frustum
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Near%20and%20far%20clip%20planes

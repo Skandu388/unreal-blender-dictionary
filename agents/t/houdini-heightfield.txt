@@ -1,0 +1,5 @@
+Houdini heightfield [General, expert]
+PLAIN: Terrain stored as a flat 2D grid of height values inside the program Houdini, not as ordinary polygons.
+ASK: Build the terrain as a Houdini heightfield and bring it into Unreal as a landscape.
+SEE: Heightmap; Gaea; World Machine
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Houdini%20heightfield

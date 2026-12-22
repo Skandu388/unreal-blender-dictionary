@@ -1,0 +1,5 @@
+Transfer function [General, expert]
+PLAIN: The rule that converts between light and stored values.
+ASK: Which transfer function does this HDR file use?
+SEE: Gamma; HDR output; PQ
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Transfer%20function

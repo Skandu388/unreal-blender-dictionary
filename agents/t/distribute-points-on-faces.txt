@@ -1,0 +1,10 @@
+Distribute Points on Faces [Blender, core]
+PLAIN: A node that scatters points over the surface of a mesh, randomly or with a Poisson (even spacing) method.
+DO: Add a Distribute Points on Faces node on the mesh and set method and density.
+NAMES: Blender node Distribute Points on Faces; Blender enum RANDOM
+VERIFY: The Spreadsheet shows a Point domain with the expected row count.
+AVOID: Do not rely on instances; this node outputs points only, add Instance on Points.
+NEEDS: Instance on Points; Geometry Nodes
+names checked in: both
+SEE: Instance on Points; Realize Instances; Random Value
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distribute%20Points%20on%20Faces

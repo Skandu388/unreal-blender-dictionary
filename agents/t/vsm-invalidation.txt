@@ -1,0 +1,5 @@
+VSM invalidation [Unreal, expert]
+PLAIN: When saved shadow tiles are thrown away because a light or a shadow-casting object moved or a material moves its vertices.
+ASK: Find objects with world position offset causing VSM invalidation.
+SEE: Cached shadows; Virtual Shadow Maps; World position offset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=VSM%20invalidation

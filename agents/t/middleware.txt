@@ -1,0 +1,5 @@
+Middleware [General, pro]
+PLAIN: Audio software from a third party that sits between the game engine and the audio hardware.
+ASK: Choose an audio middleware for the project.
+SEE: Wwise; FMOD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Middleware

@@ -1,0 +1,5 @@
+stat lightrendering [Unreal, pro]
+PLAIN: A console command that shows the numbers for light rendering.
+ASK: Run stat lightrendering and report the shadowed light counts.
+SEE: Shadowed light count; Overlapping light complexity; Light Complexity view
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20lightrendering

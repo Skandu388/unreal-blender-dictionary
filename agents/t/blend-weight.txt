@@ -1,0 +1,5 @@
+Blend weight [Unreal, pro]
+PLAIN: How strongly a Post Process Volume's settings apply, from 0 to 1.
+ASK: Animate blend weight from 0 to 1 when entering the cave.
+SEE: Post Process Volume; Priority; Blend radius
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blend%20weight

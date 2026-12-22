@@ -1,0 +1,9 @@
+Dyntopo [Blender, core]
+PLAIN: A sculpting method that adds and removes mesh detail under the brush as you work, so you can pull out new shapes without stretching.
+DO: Enable Dynamic Topology in Sculpt Mode to add detail where brushed.
+NAMES: Blender operator sculpt.dynamic_topology_toggle
+VERIFY: The sculpt shows the triangle count rising in the Statistics overlay.
+AVOID: Never use Dyntopo on a mesh with clean UVs; they are lost.
+names checked in: the manual
+SEE: Sculpt; Remesh; Voxel remesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dyntopo

@@ -1,0 +1,10 @@
+Asset [Blender, core]
+PLAIN: A data-block set up for reuse, kept in an asset library, such as a material, pose or node group.
+DO: Mark the data-block as an asset and give it a catalog and a name.
+NAMES: Blender operator bpy.ops.asset.mark; Blender prop ID.asset_data; Blender prop AssetMetaData.catalog_id
+VERIFY: id.asset_data is not None.
+AVOID: Do not mark data that depends on unsaved or missing files.
+NEEDS: Asset library
+names checked in: both
+SEE: Asset library; Asset catalog; Remote asset library
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset

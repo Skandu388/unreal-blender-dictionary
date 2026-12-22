@@ -1,0 +1,5 @@
+Kinematic to simulated blend [Unreal, pro]
+PLAIN: Smoothly passing a body from animation control to physics control, as in a death fall.
+ASK: Blend from animation to ragdoll over 0.2 seconds on death.
+SEE: Ragdoll; Kinematic; Simulate Physics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Kinematic%20to%20simulated%20blend

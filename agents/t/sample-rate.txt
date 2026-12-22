@@ -1,0 +1,5 @@
+Sample rate [General, core]
+PLAIN: How many sound samples are taken every second when sound is turned into numbers.
+ASK: Use a sample rate of 48000 for all audio.
+SEE: Bit depth; WAV; OGG
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sample%20rate

@@ -1,0 +1,5 @@
+BRDF [General, pro]
+PLAIN: A rule for how a surface sends incoming light toward the viewer.
+ASK: Use a Cook-Torrance microfacet BRDF for the specular.
+SEE: BSDF; Albedo; Roughness
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BRDF

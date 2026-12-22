@@ -1,0 +1,5 @@
+Redirector [Unreal, core]
+PLAIN: A small stand-in file left behind when an asset is moved or renamed, pointing to the new place so old references still work.
+ASK: Why are there redirectors in this folder?
+SEE: Fix up redirectors; Content Browser; .uasset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Redirector

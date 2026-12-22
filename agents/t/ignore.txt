@@ -1,0 +1,10 @@
+Ignore [Unreal, core]
+PLAIN: A collision response where the object does not react at all, as if the other one were not there.
+DO: Set the response to Ignore on channels that must never interact with this body.
+NAMES: UE enum ECR_Ignore; UE func SetCollisionResponseToChannel
+VERIFY: GetCollisionResponseToChannel reads ECR_Ignore; a trace on that channel passes through the component.
+AVOID: Never use Ignore for triggers that must still report; use Overlap.
+NEEDS: Collision response; Block
+names checked in: the installed engine
+SEE: Block; Overlap; Collision response
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ignore

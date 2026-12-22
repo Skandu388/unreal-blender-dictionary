@@ -1,0 +1,5 @@
+Backface [Both, core]
+PLAIN: The side of a face turned away from the camera.
+ASK: Turn off backface culling on the leaf material, or make it two sided.
+SEE: Winding order; Face normal
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Backface

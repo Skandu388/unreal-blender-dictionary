@@ -1,0 +1,5 @@
+Build machine [General, pro]
+PLAIN: A computer (a build server) whose job is to compile the project and run tests on the combined code.
+ASK: Provision a build machine for nightly builds.
+SEE: CI/CD; Nightly build; Horde
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Build%20machine

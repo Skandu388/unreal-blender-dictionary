@@ -1,0 +1,5 @@
+Stride length [Unreal, pro]
+PLAIN: The distance one step covers in a walk or run.
+ASK: Match the stride length to the 300 cm per second move speed.
+SEE: Foot sliding; Walk cycle; Root motion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stride%20length

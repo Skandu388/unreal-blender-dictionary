@@ -1,0 +1,5 @@
+Import settings [General, core]
+PLAIN: The options shown when you bring a file into the engine: scale, collision, LODs, Nanite, normals, materials, textures.
+ASK: Save the import settings as a preset.
+SEE: Interchange; Import pipeline; Reimport
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Import%20settings

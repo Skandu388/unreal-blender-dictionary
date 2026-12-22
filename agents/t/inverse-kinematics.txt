@@ -1,0 +1,10 @@
+Inverse kinematics [Blender, core]
+PLAIN: A way to pose a chain of bones by placing the tip (hand or foot) and letting the rest follow.
+DO: Add an IK constraint to the end bone and set chain length and target.
+NAMES: Blender enum IK; Blender prop KinematicConstraint.chain_count; Blender prop KinematicConstraint.target
+VERIFY: con.chain_count equals the number of bones to be moved by the target.
+AVOID: Do not leave chain length at 0; it then runs to the root.
+NEEDS: Constraint; Pose mode
+names checked in: both
+SEE: Bone; Constraint; Pose mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Inverse%20kinematics

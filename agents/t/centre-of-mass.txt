@@ -1,0 +1,5 @@
+Centre of mass [General, pro]
+PLAIN: The balance point of an object, around which it spins when pushed.
+ASK: Lower the car's centre of mass so it stops rolling over in turns.
+SEE: Mass; Chaos Vehicles; Rigid body
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Centre%20of%20mass

@@ -1,0 +1,5 @@
+Light baking in Cycles [Blender, pro]
+PLAIN: Baking Cycles lighting into textures so EEVEE or another engine shows it cheaply.
+ASK: Bake the Cycles lighting into a texture for the game version.
+SEE: Light baking; Cycles; Lightmap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20baking%20in%20Cycles

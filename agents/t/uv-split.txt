@@ -1,0 +1,5 @@
+UV split [General, pro]
+PLAIN: Cutting the UV map along an edge so the two sides become separate islands in the flat texture layout.
+ASK: Add a UV split at every hard edge, as the bake needs.
+SEE: Hard edges; Unwrap; Bake
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UV%20split

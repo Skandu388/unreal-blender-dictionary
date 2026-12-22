@@ -1,0 +1,10 @@
+Sampler type [Unreal, pro]
+PLAIN: The setting on Unreal's Texture Sample node that says how to read the texture: Color, Grayscale, Alpha, Normal, Masks, Linear Color, Data, and the Virtual versions.
+DO: Set SamplerType on the Texture Sample node to match the data.
+NAMES: UE class UMaterialExpressionTextureSample; UE property UMaterialExpressionTextureBase::SamplerType; UE value SAMPLERTYPE_Normal; UE value SAMPLERTYPE_Masks; UE value SAMPLERTYPE_Color
+VERIFY: The material compiles with no sampler type warning.
+AVOID: Do not leave a normal map on Color.
+NEEDS: Compression Settings
+names checked in: the installed engine
+SEE: Texture Sample; Compression Settings; sRGB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sampler%20type

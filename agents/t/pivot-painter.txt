@@ -1,0 +1,5 @@
+Pivot painter [Unreal, expert]
+PLAIN: A tool that records each part's pivot point in textures so a Material can bend each part around its own joint.
+ASK: Use Pivot Painter data so each branch of the oak sways separately.
+SEE: World position offset; SpeedTree; Vertex animation texture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pivot%20painter

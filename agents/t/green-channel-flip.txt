@@ -1,0 +1,10 @@
+Green channel flip [Unreal, core]
+PLAIN: Two ways to store a normal map differ in the direction of the green channel.
+DO: Tick the Flip Green Channel box on a normal map imported with the wrong convention.
+NAMES: UE property UTexture::bFlipGreenChannel; Blender node ShaderNodeNormalMap
+VERIFY: Light the model from the side: bumps rise, not sink, in the Unreal viewport.
+AVOID: Do not flip the green channel twice.
+NEEDS: OpenGL vs DirectX normal
+names checked in: the installed engine
+SEE: Normal map; Tangent space; Texture channel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Green%20channel%20flip

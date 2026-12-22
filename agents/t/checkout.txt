@@ -1,0 +1,5 @@
+Checkout [General, pro]
+PLAIN: Telling version control you are about to edit a file.
+ASK: Check out the level file before you change it.
+SEE: Perforce; Lock; Changelist
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Checkout

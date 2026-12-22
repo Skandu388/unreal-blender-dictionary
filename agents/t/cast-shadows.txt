@@ -1,0 +1,9 @@
+Cast shadows [Unreal, core]
+PLAIN: A tick box on lights and objects that decides whether they make shadows.
+DO: Set shadow casting on the light and on each object that must or must not throw shadows.
+NAMES: UE prop CastShadows; UE prop bCastDynamicShadow; UE prop bCastStaticShadow; Blender prop Light.use_shadow
+VERIFY: Read the flag back on both light and mesh and check the shadow in a Lit screenshot.
+AVOID: Do not disable it on the light when only one object should stop casting; use the object's flag.
+names checked in: both
+SEE: Shadow map; Shadowed light count; Shadow casting cost
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cast%20shadows

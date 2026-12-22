@@ -1,0 +1,5 @@
+Child Of constraint [Blender, pro]
+PLAIN: A constraint that parents an object or bone to another only while switched on, so things can be picked up and put down.
+ASK: Use a Child Of constraint so the cup attaches to the hand only while it is held.
+SEE: Space switching; Parenting; Constraint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Child%20Of%20constraint

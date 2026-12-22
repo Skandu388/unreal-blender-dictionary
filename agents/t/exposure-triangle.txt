@@ -1,0 +1,5 @@
+Exposure triangle [General, core]
+PLAIN: The three settings, aperture, shutter speed and ISO, that together decide how bright the picture is.
+ASK: Balance the exposure triangle: f/2.8, 1/48, ISO 400.
+SEE: Aperture; Shutter speed; ISO
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Exposure%20triangle

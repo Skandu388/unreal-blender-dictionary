@@ -1,0 +1,10 @@
+Inverse-square law [General, core]
+PLAIN: The rule that light gets four times weaker when you go twice as far from it.
+DO: Use inverse-squared falloff on point lights for realistic brightness decline.
+NAMES: UE prop bUseInverseSquaredFalloff; UE prop LightFalloffExponent; Blender node Light Falloff
+VERIFY: Read bUseInverseSquaredFalloff back as true; at double distance the sampled brightness should be about a quarter.
+AVOID: Do not set the falloff exponent while inverse-squared is on; it is ignored.
+NEEDS: Point light
+names checked in: both
+SEE: Falloff; Intensity; Attenuation radius
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Inverse-square%20law

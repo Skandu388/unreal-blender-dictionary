@@ -1,0 +1,5 @@
+Hair particles [Blender, pro]
+PLAIN: Blender's older hair method made with a particle system of type Hair.
+ASK: Convert the hair particles to the newer hair curves.
+SEE: Hair curves; Particle system (Blender)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hair%20particles

@@ -1,0 +1,10 @@
+Path following [Unreal, core]
+PLAIN: An AI character moving along a computed route, step by step, until it reaches its goal.
+DO: Call MoveToActor or MoveToLocation on the AI Controller; read the result in OnMoveCompleted.
+NAMES: UE function AAIController::MoveToActor; UE function AAIController::MoveToLocation; UE class UPathFollowingComponent; UE function AAIController::OnMoveCompleted
+VERIFY: PIE: the pawn moves along the NavMesh; showdebug navigation draws the path.
+AVOID: Do not call MoveTo each tick.
+NEEDS: NavMesh; AI Controller
+names checked in: the installed engine
+SEE: NavMesh; AI Controller; Crowd avoidance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Path%20following

@@ -1,0 +1,5 @@
+Up axis [General, core]
+PLAIN: A convention where the vertical direction is the Z axis.
+ASK: Export the model with Z as the up axis so it does not arrive lying on its back in Unreal.
+SEE: X, Y and Z; Handedness; Forward axis
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Up%20axis

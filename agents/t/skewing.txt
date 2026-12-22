@@ -1,0 +1,10 @@
+Skewing [General, pro]
+PLAIN: A bake error where details come out slanted or stretched because the rays did not hit the surface in the right direction.
+DO: Fix baking skew by adjusting cage and ray distance and matching normals.
+NAMES: Blender prop BakeSettings.use_cage; Blender prop BakeSettings.max_ray_distance; Blender prop BakeSettings.cage_extrusion
+VERIFY: Bake again: lines on the baked detail are straight, not slanted.
+AVOID: Do not fix skew with a hard-edged low-poly normal.
+NEEDS: Bake cage
+names checked in: the manual
+SEE: Ray distance; High to low bake; Bake cage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skewing

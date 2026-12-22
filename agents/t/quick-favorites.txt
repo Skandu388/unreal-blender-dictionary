@@ -1,0 +1,5 @@
+Quick Favorites [Blender, pro]
+PLAIN: A personal pop-up menu you fill with the commands and settings you use most.
+ASK: Add Apply Scale to my Quick Favorites menu.
+SEE: Pie menu; Operator search; Keymap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quick%20Favorites

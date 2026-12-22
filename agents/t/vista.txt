@@ -1,0 +1,5 @@
+Vista [General, core]
+PLAIN: An exceptionally deep view that shows the player the next area.
+ASK: Frame a vista of the valley at the end of the cliff path.
+SEE: Skybox; Backdrop; Playable area
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vista

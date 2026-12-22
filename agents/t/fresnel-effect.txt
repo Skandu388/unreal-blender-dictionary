@@ -1,0 +1,9 @@
+Fresnel effect [General, core]
+PLAIN: Surfaces become more mirror-like at grazing angles, like a lake that reflects near the horizon but is clear underfoot.
+DO: Add a Fresnel or Layer Weight node to mix a reflective layer by angle.
+NAMES: Blender node Fresnel; Blender node Layer Weight; UE node Fresnel
+VERIFY: A sphere must show stronger reflection at its rim.
+AVOID: Do not set the IOR of 1.0; no effect.
+names checked in: both
+SEE: Specular reflection; Index of refraction; Specular
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fresnel%20effect

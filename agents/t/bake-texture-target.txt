@@ -1,0 +1,11 @@
+Bake texture target [Blender, pro]
+PLAIN: In Blender, the image texture node in the material that is selected, which tells the baker where to write.
+DO: Add an Image Texture node to the material, select it and make it the active node before baking.
+NAMES: Blender node ShaderNodeTexImage; Blender prop BakeSettings.target; Blender prop BakeSettings.use_clear
+SET: target = Image Textures
+VERIFY: The node is active and selected; after bake the image holds non-empty pixels.
+AVOID: Never bake with no image node selected; nothing is written.
+NEEDS: Bake type
+names checked in: the manual
+SEE: Selected to Active; Baking; Non-colour data
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bake%20texture%20target

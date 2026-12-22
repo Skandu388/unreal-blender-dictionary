@@ -1,0 +1,5 @@
+PCG Attribute [Unreal, pro]
+PLAIN: A named value attached to a point or data, such as density, height or biome name.
+ASK: Store a biome attribute on each PCG point and use it to pick the tree type.
+SEE: PCG Point; PCG Graph; Attribute
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Attribute

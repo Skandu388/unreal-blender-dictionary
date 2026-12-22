@@ -1,0 +1,5 @@
+Scattering [General, core]
+PLAIN: Light bouncing in random directions inside or between particles, like in fog or milk.
+ASK: Increase scattering in the fog so the light beams become visible.
+SEE: Subsurface scattering; Volume; Volume scatter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scattering

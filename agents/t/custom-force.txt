@@ -1,0 +1,5 @@
+Custom Force [Blender, expert]
+PLAIN: A Geometry Nodes node that pushes simulated points with a force you define, as a field or a closure.
+ASK: Add a Custom Force node that pushes the points toward the origin.
+SEE: Custom Effector; Force; Simulation zone
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Custom%20Force

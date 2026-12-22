@@ -1,0 +1,5 @@
+Upscaling [General, core]
+PLAIN: Rendering at lower resolution and enlarging to the screen's size.
+ASK: Use upscaling from 1440p to 4K to hit 60 fps.
+SEE: Screen percentage; TSR; Dynamic resolution
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Upscaling

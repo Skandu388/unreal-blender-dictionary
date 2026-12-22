@@ -1,0 +1,5 @@
+Review [General, core]
+PLAIN: Checking another person's work before it is accepted.
+ASK: Request a review of the new prop against the naming and budget sheet.
+SEE: Asset audit; Naming convention; Naming and budget sheet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Review

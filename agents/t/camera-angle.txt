@@ -1,0 +1,5 @@
+Camera angle [General, core]
+PLAIN: The place the camera is put to take a shot relative to the subject: high, low, level with it, or tilted.
+ASK: Use a low camera angle to make the boss look huge.
+SEE: Dutch angle; Over the shoulder; Shot size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20angle

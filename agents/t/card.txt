@@ -1,0 +1,9 @@
+Card [General, pro]
+PLAIN: A flat polygon that carries a picture with see-through areas, used to fake things like leaves, grass or hair.
+DO: Use a flat plane (card) with an alpha texture for foliage or distant detail.
+NAMES: Blender operator mesh.primitive_plane_add
+VERIFY: A side screenshot shows a single plane; the render shows the alpha shape.
+AVOID: Never use cards where the silhouette is seen from the side.
+names checked in: the manual
+SEE: Plane; Polycount
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Card

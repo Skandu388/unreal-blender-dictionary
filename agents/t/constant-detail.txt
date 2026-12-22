@@ -1,0 +1,5 @@
+Constant Detail [Blender, pro]
+PLAIN: A Dyntopo detailing mode that keeps the detail uniform across the object; the value is a divisor of a Blender unit, so higher means finer.
+ASK: Use Constant Detail mode in Dyntopo so triangles stay even everywhere.
+SEE: Dyntopo; Detail size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Constant%20Detail

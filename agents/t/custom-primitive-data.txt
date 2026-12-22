@@ -1,0 +1,11 @@
+Custom primitive data [Unreal, pro]
+PLAIN: Numbers stored on a single object, set from Blueprints or code, that Materials read without needing a Material Instance Dynamic.
+DO: Call SetCustomPrimitiveDataFloat on the component and read it in the material with a Custom Primitive Data node.
+NAMES: UE func SetCustomPrimitiveDataFloat; UE class UMaterialExpressionPerInstanceCustomData
+SET: at most 36 floats per primitive
+VERIFY: Change the float at runtime; the material value updates without making a Material Instance Dynamic.
+AVOID: Do not exceed the 36 float limit.
+NEEDS: Parameter
+names checked in: the installed engine
+SEE: Material Instance Dynamic; Per-instance custom data; Parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Custom%20primitive%20data

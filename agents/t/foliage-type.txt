@@ -1,0 +1,5 @@
+Foliage type [Unreal, pro]
+PLAIN: An asset describing one kind of plant: the mesh, density, size and where it can grow.
+ASK: Edit the pine foliage type so scale varies between 0.8 and 1.3.
+SEE: Foliage mode; Density; Instanced foliage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Foliage%20type

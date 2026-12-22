@@ -1,0 +1,5 @@
+Toolbar [Blender, core]
+PLAIN: The column of tool icons on the left of the 3D viewport, toggled with T.
+ASK: Switch the toolbar tool to Select Box so I can drag-select vertices.
+SEE: Sidebar; Operator; Gizmo
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Toolbar

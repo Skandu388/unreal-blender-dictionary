@@ -1,0 +1,5 @@
+MetaSound Patch [Unreal, pro]
+PLAIN: A reusable MetaSound graph piece that cannot make sound on its own: other MetaSounds place it inside, like a function.
+ASK: Put the filter in a MetaSound Patch.
+SEE: MetaSounds; MetaSound Source
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=MetaSound%20Patch

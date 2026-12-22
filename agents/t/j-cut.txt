@@ -1,0 +1,5 @@
+J-cut [General, pro]
+PLAIN: A transition where the sound of the next scene starts before its picture appears.
+ASK: Use a J-cut so her voice starts before the picture.
+SEE: L-cut; Cut; Audio Track
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=J-cut

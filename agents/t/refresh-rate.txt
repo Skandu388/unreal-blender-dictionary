@@ -1,0 +1,5 @@
+Refresh rate [General, core]
+PLAIN: How many times per second a screen shows a new image, measured in hertz (Hz).
+ASK: Support a 144 Hz refresh rate in the display options.
+SEE: Vsync; Frame rate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Refresh%20rate

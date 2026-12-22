@@ -1,0 +1,9 @@
+Non-destructive workflow [Blender, core]
+PLAIN: Working in a way that keeps the original data and can be changed later, using modifiers, nodes and layers.
+DO: Keep edits as modifiers and apply them only at the end.
+NAMES: Blender operator object.modifier_apply; Blender operator object.modifier_add
+VERIFY: obj.modifiers lists the stack; the base mesh vertex count stays unchanged.
+AVOID: Never apply a modifier while later modifiers depend on its order.
+names checked in: the manual
+SEE: Modifier; Geometry Nodes; Apply modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Non-destructive%20workflow

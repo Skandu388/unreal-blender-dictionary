@@ -1,0 +1,5 @@
+Interchange [Unreal, core]
+PLAIN: Unreal's import framework.
+ASK: Import this FBX through Interchange and show me the import dialog's pipeline options before it creates assets.
+SEE: Import pipeline; Reimport; Datasmith
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Interchange

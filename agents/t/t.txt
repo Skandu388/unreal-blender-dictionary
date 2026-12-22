@@ -1,0 +1,5 @@
+T_ [Unreal, core]
+PLAIN: The prefix Epic's naming page gives to a Texture.
+ASK: Name the file T_Crate_D.
+SEE: M_; Naming convention; MI_
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=T_

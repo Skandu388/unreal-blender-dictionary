@@ -1,0 +1,10 @@
+Trajectory [General, core]
+PLAIN: The curved or straight path a thrown or shot object follows through the air.
+DO: Set the projectile's initial speed and gravity scale to shape its arc; a gravity scale of 0 gives a straight line.
+NAMES: UE class UProjectileMovementComponent; UE property InitialSpeed; UE property ProjectileGravityScale
+VERIFY: Draw the path at a fixed frame rate: the arc flattens when gravity scale drops, and is straight at 0.
+AVOID: Do not judge an arc by eye at low frame rate.
+NEEDS: Projectile
+names checked in: the installed engine
+SEE: Gravity; Velocity
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Trajectory

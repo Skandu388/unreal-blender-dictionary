@@ -1,0 +1,5 @@
+Graphics API [General, pro]
+PLAIN: A library of commands a program uses to draw graphics and talk to the GPU, such as DirectX, Vulkan, Metal and OpenGL.
+ASK: Use Metal as the GPU device for Cycles on the Apple Silicon laptop.
+SEE: GPU; Driver; Shader
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Graphics%20API

@@ -1,0 +1,5 @@
+XPBD [General, expert]
+PLAIN: An improved PBD whose stiffness no longer changes with the number of solver steps or the time step.
+ASK: Use XPBD so the cloth stiffness stays the same at any step count.
+SEE: PBD; Stiffness; Chaos Cloth
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=XPBD

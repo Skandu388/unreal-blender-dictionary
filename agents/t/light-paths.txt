@@ -1,0 +1,5 @@
+Light paths [Blender, pro]
+PLAIN: Cycles settings that limit how many times light may bounce for diffuse, glossy, transmission and volume.
+ASK: Open the light paths and cap the transmission bounces at 8.
+SEE: Path tracing; Clamping; Caustics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20paths

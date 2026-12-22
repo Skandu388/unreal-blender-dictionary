@@ -1,0 +1,5 @@
+GPU Visualizer [Unreal, pro]
+PLAIN: A window listing how long the graphics card spends on each part of a frame.
+ASK: Open the GPU Visualizer capture and show me the shadow pass cost.
+SEE: ProfileGPU; GPU time; Virtual Shadow Maps cost
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=GPU%20Visualizer

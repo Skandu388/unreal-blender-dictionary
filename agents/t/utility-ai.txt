@@ -1,0 +1,5 @@
+Utility AI [General, expert]
+PLAIN: An AI method where each possible action gets a score from the situation, and the best score wins.
+ASK: Use utility AI so the NPC weighs hunger, danger and tiredness.
+SEE: Behavior Tree; State Tree; Environment Query System
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Utility%20AI

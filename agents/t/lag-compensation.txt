@@ -1,0 +1,5 @@
+Lag compensation [General, expert]
+PLAIN: The server resolves a shot against the world as the shooter saw it when they fired, by going back to that moment, so a shot that looked good counts.
+ASK: Add server-side lag compensation to the rifle so a shot that looked like a hit on the shooter's screen counts.
+SEE: Prediction and reconciliation; Server authority; Tick rate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lag%20compensation

@@ -1,0 +1,5 @@
+Swap chain [General, expert]
+PLAIN: The row of images that the graphics system takes turns showing on screen while the next ones are being drawn.
+ASK: Set the swap chain to triple buffering to smooth the output.
+SEE: Back buffer; Vsync
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Swap%20chain

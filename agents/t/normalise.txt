@@ -1,0 +1,9 @@
+Normalise [General, core]
+PLAIN: Shrinking or stretching a vector so its length becomes exactly 1 and only the direction is kept.
+DO: Add a Normalize node after any vector maths to bring its length back to 1.
+NAMES: UE class UMaterialExpressionNormalize
+VERIFY: The node's output vector length is 1 in the preview.
+AVOID: Do not normalize a colour; use it on directions only.
+names checked in: the installed engine
+SEE: Unit vector; Dot product; Vertex normal
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Normalise

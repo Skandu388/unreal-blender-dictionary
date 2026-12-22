@@ -1,0 +1,5 @@
+Impostor [Unreal, pro]
+PLAIN: A flat picture of a 3D object, rendered from several angles ahead of time, shown instead of the model when it is far away.
+ASK: Use impostors for the far forest instead of real tree meshes.
+SEE: Billboard; LOD; HLOD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Impostor

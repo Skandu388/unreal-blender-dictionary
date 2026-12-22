@@ -1,0 +1,9 @@
+Edge ring [General, pro]
+PLAIN: A set of parallel edges that sit side by side across a row of quads, like the rungs of a ladder.
+DO: Select an edge ring to pick parallel edges across faces.
+NAMES: Blender operator mesh.loop_multi_select
+VERIFY: Parallel edges across consecutive faces are selected.
+AVOID: Never use a ring where a loop is meant.
+names checked in: the manual
+SEE: Loop cut; Edge loop
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edge%20ring

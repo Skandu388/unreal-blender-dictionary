@@ -1,0 +1,5 @@
+Irradiance [General, pro]
+PLAIN: How much light power arrives on a surface, per unit area.
+ASK: Bake the sky's irradiance into a probe for the diffuse lighting.
+SEE: Radiance; Illuminance; Light probe
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Irradiance

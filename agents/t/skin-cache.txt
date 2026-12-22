@@ -1,0 +1,5 @@
+Skin cache [Unreal, expert]
+PLAIN: Unreal's GPU Skin Cache: the skinned (bent) result of a character is computed once per frame on the graphics card and kept, so other systems can reuse it, such as ray tracing...
+ASK: Enable the skin cache so characters appear correctly in ray tracing.
+SEE: Skeletal Mesh; Max influences; LOD for skeletal meshes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skin%20cache

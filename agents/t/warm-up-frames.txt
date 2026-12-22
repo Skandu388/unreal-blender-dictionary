@@ -1,0 +1,5 @@
+Warm-up frames [Unreal, pro]
+PLAIN: Extra frames rendered and thrown away before the first real one so effects have time to settle.
+ASK: Use 120 warm-up frames so the exposure settles.
+SEE: Auto exposure; TAA; Movie Render Queue
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Warm-up%20frames

@@ -1,0 +1,5 @@
+Particle hair scatter [Blender, expert]
+PLAIN: The older method of scattering objects using Blender's hair particle system with a collection as the instance.
+ASK: Replace the old hair particle scatter with a Geometry Nodes setup.
+SEE: Geometry Nodes; Instance on Points; Collection instance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle%20hair%20scatter

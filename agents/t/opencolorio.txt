@@ -1,0 +1,5 @@
+OpenColorIO [General, pro]
+PLAIN: A colour-management library, used by many apps, so that every program converts colours the same way.
+ASK: Load the studio OpenColorIO config in Blender.
+SEE: Colour space; View transform; LUT
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=OpenColorIO

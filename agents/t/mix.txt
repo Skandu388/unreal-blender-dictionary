@@ -1,0 +1,5 @@
+Mix [General, core]
+PLAIN: The final balance of all the sounds together.
+ASK: Check the mix so the dialogue stays clear above the music.
+SEE: EQ; Limiter; Bus
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mix

@@ -1,0 +1,10 @@
+Hold to confirm a delete [General, core]
+PLAIN: A destructive button that fills while held and drains back if let go early.
+DO: Start a timed fill on pointer down, run it backwards on early release, and run the delete action only when the fill completes.
+NAMES: none needed
+VERIFY: Test two cases: early release runs no action and empties the fill; holding to the end runs the action exactly once.
+AVOID: Never run the action on pointer down or pointer up.
+NEEDS: Pointer events
+no names checked
+SEE: Widget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hold%20to%20confirm%20a%20delete

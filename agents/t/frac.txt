@@ -1,0 +1,5 @@
+Frac [General, core]
+PLAIN: Only the digits after the decimal point: 3.7 becomes 0.7.
+ASK: Take the frac of the scaled time to repeat the pattern.
+SEE: Floor; Modulo; Time
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frac

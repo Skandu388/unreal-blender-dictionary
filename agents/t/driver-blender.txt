@@ -1,0 +1,5 @@
+Driver (Blender) [Blender, pro]
+PLAIN: A way to make one value (a bone angle, a shape key) follow another value or a formula automatically.
+ASK: Add a driver so the corrective shape key follows the elbow rotation.
+SEE: Driver variable; Expression (driver); Graph Editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Driver%20%28Blender%29

@@ -1,0 +1,5 @@
+Compute shader [General, pro]
+PLAIN: A shader that does general number-crunching on the graphics card, not only drawing.
+ASK: Write a compute shader to fill the wind texture.
+SEE: Shader; Pixel shader
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Compute%20shader

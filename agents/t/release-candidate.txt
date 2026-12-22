@@ -1,0 +1,5 @@
+Release candidate [General, pro]
+PLAIN: A version that could become the final product unless a significant bug turns up.
+ASK: Tag this as release candidate 2 and test it.
+SEE: Gold master; Code freeze; Regression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Release%20candidate

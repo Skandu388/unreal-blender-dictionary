@@ -1,0 +1,10 @@
+Make a magnetic button [General, core]
+PLAIN: The button leans a little toward the cursor and its label leans further, so the button feels alive.
+DO: Listen to pointer movement near the button, shift the button a small fraction and the label a larger fraction toward the cursor, and reset both on pointer leave.
+NAMES: none needed
+VERIFY: Move the pointer near the button: both offsets follow it, the label further; leaving returns both to zero.
+AVOID: Keep offsets small and always reset on leave.
+NEEDS: Pointer events
+no names checked
+SEE: Widget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Make%20a%20magnetic%20button

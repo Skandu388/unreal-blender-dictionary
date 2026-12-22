@@ -1,0 +1,10 @@
+Cached shadows [Unreal, pro]
+PLAIN: Shadows saved from frame to frame and redrawn only when something changes.
+DO: Keep static lights Stationary or use Virtual Shadow Map caching.
+NAMES: UE cvar r.Shadow.Virtual.Cache; UE cvar r.Shadow.CachedShadowsCastFromMovablePrimitives; UE cvar r.Shadow.WholeSceneShadowCacheMb
+VERIFY: Read the cvar back; stat LightRendering must show lower shadow cost when still.
+AVOID: Do not move a shadow caster every frame without need.
+NEEDS: Virtual Shadow Maps
+names checked in: the installed engine
+SEE: VSM invalidation; Virtual Shadow Maps; Shadow casting cost
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cached%20shadows

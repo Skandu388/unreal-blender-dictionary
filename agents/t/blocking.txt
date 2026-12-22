@@ -1,0 +1,5 @@
+Blocking [General, core]
+PLAIN: Planning where the actors stand in the frame and how they and the camera move.
+ASK: Do a blockout of the fort with plain boxes so we can test the route before making art.
+SEE: Staging; Previs; Depth staging
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blocking

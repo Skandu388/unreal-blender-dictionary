@@ -1,0 +1,10 @@
+Image object [Blender, core]
+PLAIN: An empty that shows a picture in the viewport.
+DO: Add a reference image empty and set its size and depth.
+NAMES: Blender operator bpy.ops.object.empty_image_add; Blender prop Object.empty_image_depth
+VERIFY: obj.type prints 'EMPTY' and obj.data is the image.
+AVOID: Do not expect it to render; use an Image Plane for rendering.
+NEEDS: Reference image
+names checked in: the installed engine
+SEE: Reference image; Empty; Orthographic view
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Image%20object

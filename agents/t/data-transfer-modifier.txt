@@ -1,0 +1,9 @@
+Data Transfer modifier [Blender, pro]
+PLAIN: Copies data such as UV maps, colour attributes, custom normals or vertex groups from another mesh onto this one, matching each point to its nearest counterpart.
+DO: Transfer vertex normals or UVs from a source mesh with the Data Transfer modifier.
+NAMES: Blender modifier Data Transfer; Blender prop DataTransferModifier.object
+VERIFY: The target mesh shows the source normals in a matcap render.
+AVOID: Never transfer between meshes with very different topology.
+names checked in: the manual
+SEE: Normal Edit modifier; UV Project modifier; Vertex group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Data%20Transfer%20modifier

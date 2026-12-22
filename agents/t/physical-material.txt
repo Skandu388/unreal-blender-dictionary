@@ -1,0 +1,5 @@
+Physical material [Unreal, core]
+PLAIN: An asset that says how a surface behaves in physics: how grippy and bouncy it is and how dense, plus a Surface Type label.
+ASK: Make a Physical Material for ice with very low friction.
+SEE: Collision; Material slots; Friction
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physical%20material

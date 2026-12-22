@@ -1,0 +1,5 @@
+Percentile [General, pro]
+PLAIN: A way to describe spread: the 99th percentile is the value that 99 percent of the measurements stay under.
+ASK: Give the 95th percentile of load times, not the average.
+SEE: 1% lows; Frame time; Benchmark scene
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Percentile

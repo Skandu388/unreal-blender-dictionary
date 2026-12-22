@@ -1,0 +1,5 @@
+Fixed time step [General, pro]
+PLAIN: Running a simulation in equal slices of time (such as every 1/60 s) regardless of how fast frames are drawn.
+ASK: Run the physics on a fixed time step of 1/60 s.
+SEE: Simulation step; Delta time; Deterministic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fixed%20time%20step

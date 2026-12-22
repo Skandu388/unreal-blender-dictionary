@@ -1,0 +1,10 @@
+BC1 [General, pro]
+PLAIN: A block compression format for colour with no or one-bit alpha, 4 bits per pixel, the smallest.
+DO: Use BC1 for colour textures without smooth alpha.
+NAMES: UE value TC_Default; UE enum TextureCompressionSettings
+VERIFY: Texture details show BC1 or DXT1 as format; half the size of BC3.
+AVOID: Do not put smooth alpha in a BC1 texture.
+NEEDS: Compression Settings
+names checked in: the installed engine
+SEE: BC3; BC7; Texture compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BC1

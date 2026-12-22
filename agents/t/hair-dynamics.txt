@@ -1,0 +1,5 @@
+Hair Dynamics [Blender, pro]
+PLAIN: A Geometry Nodes node that moves hair curves, either following the animated surface or simulated as thin flexible rods.
+ASK: Use Hair Dynamics in Physics mode so the ponytail swings when the head turns.
+SEE: XPBD Solver; Hair curves; Cloth Dynamics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hair%20Dynamics

@@ -1,0 +1,9 @@
+Actor tag [Unreal, core]
+PLAIN: A simple text label on an Actor, such as Enemy, that code and Blueprints can search for.
+DO: Add a string to AActor::Tags and test it with ActorHasTag.
+NAMES: UE property AActor::Tags; UE function AActor::ActorHasTag; UE function UGameplayStatics::GetAllActorsWithTag
+VERIFY: Call Get All Actors With Tag with that name in PIE; the returned array holds the tagged Actors.
+AVOID: Do not use tags for state that changes often; use a variable.
+names checked in: the installed engine
+SEE: Gameplay Tag; Actor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Actor%20tag

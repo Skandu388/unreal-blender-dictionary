@@ -1,0 +1,9 @@
+Triangle [General, core]
+PLAIN: A face with exactly three sides.
+DO: Select triangles and convert them where possible.
+NAMES: Blender operator mesh.tris_convert_to_quads; Blender operator mesh.quads_convert_to_tris
+VERIFY: Select faces by sides equal to 3 returns the triangle list.
+AVOID: Never leave triangles on deforming areas.
+names checked in: the manual
+SEE: Mesh; Vertex; Winding order
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Triangle

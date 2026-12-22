@@ -1,0 +1,5 @@
+CubeGrid [Unreal, pro]
+PLAIN: A tool inside Modeling mode for building blockouts by drawing cubes on a grid.
+ASK: Use CubeGrid with a 100 cm grid to block out the castle walls.
+SEE: Blockout; Modeling mode; BSP
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=CubeGrid

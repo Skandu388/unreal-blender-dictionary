@@ -1,0 +1,5 @@
+Code freeze [General, pro]
+PLAIN: From this point no new code is added; only bugs are corrected.
+ASK: Call a code freeze two weeks before release.
+SEE: Release candidate; Beta; Gold master
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Code%20freeze

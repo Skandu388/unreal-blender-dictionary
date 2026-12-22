@@ -1,0 +1,5 @@
+HDR [General, core]
+PLAIN: Showing images on a screen that can reach much brighter highlights than a normal one.
+ASK: Render in HDR and tone map at the end so highlights are not clipped.
+SEE: SDR; Dynamic range; Tone mapping
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HDR

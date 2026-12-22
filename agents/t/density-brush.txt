@@ -1,0 +1,5 @@
+Density brush [Blender, pro]
+PLAIN: A Dyntopo-only brush that adds or removes mesh detail by collapsing short edges, for polishing and simplifying the mesh while you sculpt.
+ASK: With Dyntopo on, use the Density brush to simplify the over-dense cheek.
+SEE: Dyntopo; Detail size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Density%20brush

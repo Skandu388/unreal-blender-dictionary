@@ -1,0 +1,5 @@
+Surface snapping [Unreal, pro]
+PLAIN: Snapping that makes an object you drag stick to the surface under the cursor.
+ASK: Use surface snapping to place the boulders onto the hillside.
+SEE: Snapping; Transform; Set dressing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Surface%20snapping

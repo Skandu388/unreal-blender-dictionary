@@ -1,0 +1,5 @@
+Effekseer [Other engines and libraries, pro]
+PLAIN: A free, open-source program for designing particle effects such as fire, sparks, magic and hit effects, separate from any game engine.
+ASK: Can Effekseer effects play in my engine, which plugin version matches my engine version, and is the licence fine for a commercial game?
+SEE: Niagara; Particle system; Visual effect (VFX)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Effekseer

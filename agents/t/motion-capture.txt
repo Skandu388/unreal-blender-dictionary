@@ -1,0 +1,5 @@
+Motion capture [General, core]
+PLAIN: Recording a real person's movement into a computer so it can animate a digital character.
+ASK: Use motion capture data for the walk cycle and retarget it.
+SEE: Live Link; Facial capture; Take Recorder
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motion%20capture

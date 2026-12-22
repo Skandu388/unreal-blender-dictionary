@@ -1,0 +1,5 @@
+Erosion mask [General, pro]
+PLAIN: A map from a terrain tool showing where erosion wore the ground away and where the material settled.
+ASK: Use the erosion mask to paint sand in the deposit areas.
+SEE: Erosion; Weightmap; Gaea
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Erosion%20mask

@@ -1,0 +1,5 @@
+Establishing shot [General, core]
+PLAIN: A shot that gives a broad overview of where a scene takes place.
+ASK: Open with an establishing shot of the base.
+SEE: Wide shot; Extreme wide shot; Coverage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Establishing%20shot

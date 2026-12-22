@@ -1,0 +1,5 @@
+Blend time [Unreal, pro]
+PLAIN: How long the engine takes to fade from one animation to another.
+ASK: Set the blend time on the jump transition to 0.1 seconds.
+SEE: Transition; State machine; Inertialization
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blend%20time

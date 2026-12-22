@@ -1,0 +1,5 @@
+OBJ [General, core]
+PLAIN: A simple, old text-based mesh format that holds shape, UVs and normals but no animation or rigging.
+ASK: Export the sculpt as an OBJ to use in another program.
+SEE: FBX; STL; PLY
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=OBJ

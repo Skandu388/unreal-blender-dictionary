@@ -1,0 +1,9 @@
+Decimate modifier [Blender, core]
+PLAIN: Reducing the number of faces of a mesh automatically with little change to its shape.
+DO: Add a Decimate modifier and lower the ratio to cut triangles.
+NAMES: Blender modifier Decimate; Blender prop DecimateModifier.ratio
+VERIFY: Statistics shows triangles near ratio times the original; the silhouette stays recognisable.
+AVOID: Never decimate an animated or deforming mesh; retopologise instead.
+names checked in: the manual
+SEE: Remesh modifier; Triangulate modifier; Retopology
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Decimate%20modifier

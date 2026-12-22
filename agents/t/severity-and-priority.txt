@@ -1,0 +1,5 @@
+Severity and priority [General, pro]
+PLAIN: Severity is how much impact a bug has; priority is how important it is to fix compared with other bugs.
+ASK: Set severity high and priority medium for this crash.
+SEE: Bug; Triage; Ticket
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Severity%20and%20priority

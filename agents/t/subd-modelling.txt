@@ -1,0 +1,10 @@
+Subd modelling [Blender, pro]
+PLAIN: Modelling a simple low-detail mesh that gets smoothed by subdivision into a smooth, detailed surface.
+DO: Model a low-poly quad cage and use Subdivision Surface with creases.
+NAMES: Blender modifier Subdivision Surface; Blender operator transform.edge_crease
+VERIFY: The smooth result holds the form with no pinching.
+AVOID: Never model with triangles in curved regions.
+NEEDS: Subdivision surface
+names checked in: the manual
+SEE: Subdivision surface; Support loops; Control cage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subd%20modelling

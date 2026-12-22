@@ -1,0 +1,10 @@
+Controller [Unreal, core]
+PLAIN: A bone the animator selects and moves; it drives the bones that deform the mesh and does not have to deform anything itself.
+DO: Possess a Pawn with AController; use APlayerController for people and AAIController for AI.
+NAMES: UE class AController; UE function AController::Possess; UE function AController::GetControlRotation
+VERIFY: Get Controller on the Pawn returns the controller in PIE.
+AVOID: Do not store the controller on the Pawn when it can change.
+NEEDS: Pawn
+names checked in: the installed engine
+SEE: Player Controller; AI Controller; Pawn
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Controller

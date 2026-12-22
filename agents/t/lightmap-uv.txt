@@ -1,0 +1,9 @@
+Lightmap UV [Unreal, core]
+PLAIN: A second UV map used only to store baked lighting.
+DO: Enable Generate Lightmap UVs or provide a non-overlapping second UV set.
+NAMES: UE prop bGenerateLightmapUVs; UE prop LightMapCoordinateIndex; UE prop LightMapResolution
+VERIFY: The lightmap UV channel shows non-overlapping islands in the Static Mesh Editor.
+AVOID: Never use the same UV set as the texture UVs if they overlap.
+names checked in: the installed engine
+SEE: UV channel; Lightmap; Lightmap seams
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lightmap%20UV

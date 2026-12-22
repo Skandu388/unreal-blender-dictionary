@@ -1,0 +1,5 @@
+Add [Unreal, core]
+PLAIN: Adding colours together so it only gets brighter.
+ASK: Use Additive blend for the spark particles so they only brighten.
+SEE: Screen; Blend modes; Blend mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Add

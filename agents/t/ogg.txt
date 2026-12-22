@@ -1,0 +1,5 @@
+OGG [General, pro]
+PLAIN: A file extension for audio in the Ogg container, most often compressed with Vorbis, a free open format.
+ASK: Export the music as OGG to save space.
+SEE: WAV; Sample rate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=OGG

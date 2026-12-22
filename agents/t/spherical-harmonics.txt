@@ -1,0 +1,5 @@
+Spherical harmonics [General, expert]
+PLAIN: A maths shortcut that stores smooth light arriving from all directions using only a handful of numbers.
+ASK: Store the probe light as spherical harmonics.
+SEE: Light probe; Irradiance; Volumetric Lightmap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spherical%20harmonics

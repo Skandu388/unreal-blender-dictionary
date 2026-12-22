@@ -1,0 +1,11 @@
+Stepped [General, core]
+PLAIN: A key setting where the value holds until the next key and then jumps, with no in-between movement.
+DO: Set the key interpolation to Constant to hold the value until the next key.
+NAMES: Blender prop Keyframe.interpolation; Blender operator bpy.ops.graph.interpolation_type
+SET: Keyframe.interpolation = CONSTANT
+VERIFY: Read the key's interpolation; it is CONSTANT and the curve shows steps.
+AVOID: Do not forget to set it back before final animation.
+NEEDS: Anim curve
+names checked in: both
+SEE: Blocking; Interpolation; Splining
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stepped

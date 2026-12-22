@@ -1,0 +1,5 @@
+Import pipeline [Unreal, pro]
+PLAIN: In Interchange, a pipeline is a configurable set of rules that decides which assets to create from a file and with which settings.
+ASK: Create a custom Interchange pipeline that adds the SM_ prefix and turns Nanite on for every imported static mesh.
+SEE: Interchange; Content Browser; Naming convention
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Import%20pipeline

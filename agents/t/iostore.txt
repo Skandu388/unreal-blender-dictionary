@@ -1,0 +1,5 @@
+IoStore [Unreal, expert]
+PLAIN: Unreal's packaging format built for fast loading: .ucas files hold the data and .utoc files hold the table of contents.
+ASK: Use IoStore so loading is faster on SSDs.
+SEE: Pak file; I/O; Chunk
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=IoStore

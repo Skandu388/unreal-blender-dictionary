@@ -1,0 +1,5 @@
+Curve atlas [Unreal, expert]
+PLAIN: A texture storing many gradient curves that a Material samples to colour or remap values.
+ASK: Use a curve atlas to map age to colour.
+SEE: ColorRamp; Lerp
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curve%20atlas

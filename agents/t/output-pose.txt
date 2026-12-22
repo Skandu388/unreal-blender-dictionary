@@ -1,0 +1,10 @@
+Output Pose [Unreal, core]
+PLAIN: The last node in an AnimGraph, which receives the pose the character will show that frame.
+DO: Connect the final pose to the Output Pose node (the root node of each AnimGraph).
+NAMES: UE node Output Pose; UE struct FAnimNode_Root; UE class UAnimGraphNode_Root
+VERIFY: Compile; the Output Pose node's input pin shows a wire, and the preview is not in reference pose.
+AVOID: Do not create a second root; there is one Output Pose per graph.
+NEEDS: AnimGraph
+names checked in: the installed engine
+SEE: AnimGraph; Slot; State machine
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Output%20Pose

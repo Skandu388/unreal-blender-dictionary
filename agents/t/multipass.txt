@@ -1,0 +1,5 @@
+Multipass [General, pro]
+PLAIN: Rendering one shot as several separate images, each holding one kind of information, such as colours, depth or normals, and putting them back together later.
+ASK: Render with passes for depth and normals so I can change the fog in the compositor.
+SEE: Render pass; Compositing; AOV
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Multipass

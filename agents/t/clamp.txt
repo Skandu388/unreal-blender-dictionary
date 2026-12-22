@@ -1,0 +1,5 @@
+Clamp [General, core]
+PLAIN: Forcing a number to stay between a minimum and a maximum.
+ASK: Clamp the value between 0 and 1 so the glow never blows out.
+SEE: Saturate; Remap; Add
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Clamp

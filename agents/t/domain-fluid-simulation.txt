@@ -1,0 +1,10 @@
+Domain (fluid simulation) [Blender, core]
+PLAIN: The object that contains the whole fluid simulation.
+DO: Add a cube with Fluid type Domain that encloses every flow and effector object with margin.
+NAMES: Blender prop FluidModifier.fluid_type; Blender prop FluidDomainSettings.domain_type; Blender prop FluidDomainSettings.resolution_max
+VERIFY: Read modifiers['Fluid'].fluid_type == 'DOMAIN'; after the bake nothing is cut off at the domain walls.
+AVOID: Never let the effect leave the domain; outside it nothing is simulated.
+NEEDS: Mantaflow flow
+names checked in: the manual
+SEE: Voxel; Resolution; Mantaflow domain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Domain%20%28fluid%20simulation%29

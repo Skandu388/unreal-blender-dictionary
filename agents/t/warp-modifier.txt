@@ -1,0 +1,5 @@
+Warp modifier [Blender, expert]
+PLAIN: Moves parts of a mesh from one point to another with a falloff.
+ASK: Add a Warp modifier from the empty to the second empty with a falloff.
+SEE: Hook modifier; Displace modifier; Empty
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Warp%20modifier

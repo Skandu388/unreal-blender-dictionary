@@ -1,0 +1,9 @@
+N-gons in flat areas [General, pro]
+PLAIN: Faces with more than four sides are accepted on flat surfaces that will not bend or be smoothed.
+DO: Allow n-gons only on flat, non-deforming faces.
+NAMES: Blender operator mesh.select_face_by_sides
+VERIFY: Selected n-gons are flat in a side screenshot.
+AVOID: Never allow n-gons under a Subdivision Surface modifier.
+names checked in: the manual
+SEE: N-gon; Triangulate; Hard-surface modelling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=N-gons%20in%20flat%20areas

@@ -1,0 +1,5 @@
+Python Console [Blender, core]
+PLAIN: An interactive prompt inside Blender where you type Python commands and see the result immediately.
+ASK: In the Python Console, print the name of the active object.
+SEE: Python API; Info Editor; Operator
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Python%20Console

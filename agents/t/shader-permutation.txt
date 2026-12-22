@@ -1,0 +1,5 @@
+Shader permutation [Unreal, pro]
+PLAIN: One separately compiled version of a shader for each combination of options it must support.
+ASK: This material makes too many shader permutations; remove some static switches.
+SEE: Static switch parameter; Shader compilation; Master material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shader%20permutation

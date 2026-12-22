@@ -1,0 +1,10 @@
+Checker map [General, core]
+PLAIN: A test picture of squares put on the model to show whether its UVs are stretched or uneven.
+DO: Assign a checker texture to the mesh and check the squares for equal size and shape.
+NAMES: Blender node ShaderNodeTexChecker; Blender prop SpaceUVEditor.show_stretch
+VERIFY: Screenshot: squares are the same size on neighbouring parts and not stretched or sheared.
+AVOID: Do not judge UVs from the final texture; use the checker.
+NEEDS: UV distortion
+names checked in: the manual
+SEE: Texel density; UV distortion; Unwrap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Checker%20map

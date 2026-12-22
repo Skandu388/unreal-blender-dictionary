@@ -1,0 +1,5 @@
+Streaming volume [Unreal, pro]
+PLAIN: An invisible box in the level.
+ASK: Add a streaming volume at the town gate that loads the Town sublevel.
+SEE: Level Streaming; Sublevel; Trigger Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Streaming%20volume

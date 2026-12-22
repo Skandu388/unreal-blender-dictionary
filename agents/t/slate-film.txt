@@ -1,0 +1,5 @@
+Slate (film) [General, core]
+PLAIN: The board that names the scene and take at the start of a recording, with sticks that clap shut.
+ASK: Add a slate with scene 12, take 3.
+SEE: Take; Timecode; Dailies
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Slate%20%28film%29

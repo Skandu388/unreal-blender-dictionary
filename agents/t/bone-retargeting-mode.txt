@@ -1,0 +1,5 @@
+Bone retargeting mode [Unreal, expert]
+PLAIN: A per-bone setting telling Unreal whether animations keep that bone's length or scale it to the character (Animation, Skeleton, AnimationScaled and others).
+ASK: Set the retarget mode of the bones to Skeleton so lengths stay right.
+SEE: Animation retarget (legacy); Skeleton; IK Retargeter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bone%20retargeting%20mode

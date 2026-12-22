@@ -1,0 +1,9 @@
+Abs [General, pro]
+PLAIN: A node removing the minus sign from a number.
+DO: Add an Abs node to turn negative values positive, for example to mirror a -1 to 1 wave.
+NAMES: UE class UMaterialExpressionAbs
+VERIFY: A node input of -0.5 outputs 0.5 in the preview.
+AVOID: Do not use it on a vector where the sign carries direction.
+names checked in: the installed engine
+SEE: Sine; Remap range
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Abs

@@ -1,0 +1,5 @@
+Vorticity [General, pro]
+PLAIN: A measure of how much a fluid is spinning around at a given point.
+ASK: Increase vorticity so the smoke curls more.
+SEE: Turbulence; Viscosity; Niagara Fluids
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vorticity

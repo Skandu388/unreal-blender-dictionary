@@ -1,0 +1,5 @@
+Laplacian Deform modifier [Blender, expert]
+PLAIN: Deforms with anchor points while trying to keep the surface detail.
+ASK: Use a Laplacian Deform modifier with an anchor group to pull the tail.
+SEE: Hook modifier; Mesh Deform modifier; Vertex group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Laplacian%20Deform%20modifier

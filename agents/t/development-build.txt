@@ -1,0 +1,10 @@
+Development build [Unreal, core]
+PLAIN: A build that enables all but the most time-consuming optimisations, with debugging help, console and logging.
+DO: Use the Development configuration for daily testing and keep the console available.
+NAMES: UE UAT argument -clientconfig=Development; UE build configuration Development
+VERIFY: The packaged game opens the console and shows stat unit.
+AVOID: Never measure final speed on a Development build.
+NEEDS: Build
+names checked in: the installed engine
+SEE: Test build; Shipping build; Build configuration
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Development%20build

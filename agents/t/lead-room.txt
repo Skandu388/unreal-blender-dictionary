@@ -1,0 +1,5 @@
+Lead room [General, core]
+PLAIN: Extra space on the side of the frame that a subject faces or looks towards.
+ASK: Give more lead room in front of the runner.
+SEE: Headroom; Composition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lead%20room

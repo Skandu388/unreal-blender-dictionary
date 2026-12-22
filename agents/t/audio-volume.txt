@@ -1,0 +1,5 @@
+Audio Volume [Unreal, pro]
+PLAIN: A box that changes how sound behaves inside it, such as echo and loudness differences between rooms.
+ASK: Place an Audio Volume in the cave with long reverb.
+SEE: Reverb; Occlusion; Trigger Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Audio%20Volume

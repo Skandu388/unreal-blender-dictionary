@@ -1,0 +1,5 @@
+Index Switch [Blender, pro]
+PLAIN: A node that outputs one of its inputs chosen by a whole-number index; only the chosen input is evaluated.
+ASK: Use an Index Switch node to pick the rock variant by index.
+SEE: Menu Switch; Index; Geometry Nodes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Index%20Switch

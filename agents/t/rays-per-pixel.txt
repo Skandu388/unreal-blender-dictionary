@@ -1,0 +1,5 @@
+Rays per pixel [General, pro]
+PLAIN: How many light paths are traced for each pixel of the picture; each one is a random guess at what light reaches that pixel.
+ASK: Raise the rays per pixel to 2 to reduce the noise.
+SEE: Samples per pixel; Denoiser; Noise
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rays%20per%20pixel

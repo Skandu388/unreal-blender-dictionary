@@ -1,0 +1,10 @@
+IK Rig [Unreal, core]
+PLAIN: An Unreal asset describing a character's skeleton, IK goals and solvers; the basis of retargeting and in-engine IK.
+DO: Create an IK Rig asset for the skeletal mesh, set its retarget root, and add solvers and goals.
+NAMES: UE class UIKRigDefinition; UE class UIKRigController; UE class UIKRigSolver; UE class UIKRigFBIKSolver; UE struct FIKRigGoal
+VERIFY: Open the asset; the viewport shows the bones, goals appear in the hierarchy, and dragging a goal moves the chain.
+AVOID: Do not forget the Retarget Root (pelvis); retargeting then fails.
+NEEDS: Skeletal animation; Pelvis
+names checked in: the installed engine
+SEE: IK Retargeter; Full Body IK; Retarget chain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=IK%20Rig

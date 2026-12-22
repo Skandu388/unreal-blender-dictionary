@@ -1,0 +1,10 @@
+Overlapping action [General, core]
+PLAIN: A force that slows particles down, like moving through air or water.
+DO: Add Drag Force to Particle Update with a Drag value so particle speed decays toward zero.
+NAMES: UE module DragForce; UE module SolveForcesAndVelocity
+VERIFY: With no other force the length of Particles.Velocity falls steadily frame by frame in the preview.
+AVOID: Never multiply velocity by a constant per frame; it ties the result to frame rate.
+NEEDS: Force
+names checked in: the installed engine
+SEE: Follow-through; Secondary action; Offset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Overlapping%20action

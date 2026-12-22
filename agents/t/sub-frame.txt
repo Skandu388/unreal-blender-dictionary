@@ -1,0 +1,5 @@
+Sub-frame [Blender, expert]
+PLAIN: A point in time between two whole frames.
+ASK: Key at sub-frame 12.5 to land the hit between frames.
+SEE: Frame rate; Retiming; Anim curve
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sub-frame

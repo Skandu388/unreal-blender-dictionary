@@ -1,0 +1,5 @@
+Seam [Both, core]
+PLAIN: An edge where the model is cut open for unwrapping.
+ASK: Mark seams along the hidden edges of this crate and then unwrap it.
+SEE: UV Editor; UV unwrap; Texture paint mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Seam

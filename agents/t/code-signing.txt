@@ -1,0 +1,5 @@
+Code signing [General, pro]
+PLAIN: Putting a digital signature on a program so people can check who published it and that it has not changed since.
+ASK: Add code signing to the installer.
+SEE: Installer; Platform SDK; Launcher
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Code%20signing

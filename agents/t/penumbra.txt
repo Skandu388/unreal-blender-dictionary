@@ -1,0 +1,10 @@
+Penumbra [General, core]
+PLAIN: The soft, partly lit edge of a shadow, where the object blocks only part of the light source.
+DO: Increase the light's source size until the shadow edge fades gradually.
+NAMES: UE prop SourceRadius; UE prop LightSourceAngle; Blender prop SunLight.angle
+VERIFY: A zoomed screenshot must show a gradual edge.
+AVOID: Do not use a point-sized source for soft shadows.
+NEEDS: Soft light
+names checked in: both
+SEE: Umbra; Shadow; Source radius
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Penumbra

@@ -1,0 +1,5 @@
+Blender File view [Blender, pro]
+PLAIN: An Outliner view that lists all data-blocks in the file, even ones not used in the scene.
+ASK: Switch the Outliner to Blender File view and delete the unused materials.
+SEE: Orphan data; Outliner; Data-block
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blender%20File%20view

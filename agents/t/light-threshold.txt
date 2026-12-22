@@ -1,0 +1,5 @@
+Light threshold [Blender, expert]
+PLAIN: The minimum brightness for a light to count; it sets the distance where each light's reach is cut off.
+ASK: Lower the light threshold so the small lamp reaches further.
+SEE: Attenuation radius; EEVEE; Light culling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20threshold

@@ -1,0 +1,5 @@
+stat gpu [Unreal, core]
+PLAIN: Displays the graphics card's statistics for the frame, such as how long each rendering pass takes.
+ASK: Use stat gpu to see how much the shadows cost.
+SEE: GPU time; ProfileGPU; GPU Visualizer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20gpu

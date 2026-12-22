@@ -1,0 +1,10 @@
+Bleed [General, core]
+PLAIN: Colour that leaks across an island's edge into its neighbour or the empty background, usually seen as thin coloured lines at seams.
+DO: Extend island colours outward past each island edge so filtering never reads the neighbour.
+NAMES: Blender prop BakeSettings.margin; Blender prop BakeSettings.margin_type
+VERIFY: Render the model at distance and in a lower mip: no coloured fringe along seams.
+AVOID: Do not leave margin at 0 on a bake that gets mipmapped.
+NEEDS: Dilation; Bake margin
+names checked in: the manual
+SEE: Dilation; Padding; Mipmaps
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bleed

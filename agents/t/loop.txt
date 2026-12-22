@@ -1,0 +1,10 @@
+Loop [General, core]
+PLAIN: A section of sound that repeats.
+DO: Make the last frame match the first frame so the clip loops without a jump.
+NAMES: Blender type bpy.types.FModifierCycles; UE prop bLoop
+VERIFY: Compare the pose at the first frame and at the last frame plus one; they are equal.
+AVOID: Do not key the last frame to be the same as the first twice; the loop stutters.
+NEEDS: Walk cycle
+names checked in: both
+SEE: One-shot; Ambience; Loop
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Loop

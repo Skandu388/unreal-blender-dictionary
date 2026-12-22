@@ -1,0 +1,11 @@
+Boolean intersect [Blender, pro]
+PLAIN: Keeps only the space where two shapes overlap.
+DO: Set the Boolean modifier operation to Intersect to keep only the shared volume.
+NAMES: Blender modifier Boolean; Blender prop BooleanModifier.operation
+SET: operation = INTERSECT
+VERIFY: modifier.operation reads 'INTERSECT'; only the overlap region remains.
+AVOID: Never use it on open meshes.
+NEEDS: Boolean
+names checked in: the manual
+SEE: Boolean; Boolean difference
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Boolean%20intersect

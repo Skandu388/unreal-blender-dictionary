@@ -1,0 +1,5 @@
+Bilinear filtering [General, core]
+PLAIN: Blending the four nearest texels, so enlarged textures look smooth.
+ASK: Use bilinear filtering for the UI texture.
+SEE: Trilinear filtering; Nearest filtering
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bilinear%20filtering

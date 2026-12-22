@@ -1,0 +1,5 @@
+Vsync [General, core]
+PLAIN: Vertical sync: it makes the graphics card wait for the screen to finish its refresh before changing the image, which stops tearing.
+ASK: Turn vsync on in the options menu so there is no screen tearing.
+SEE: Refresh rate; Input lag; Screen tearing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vsync

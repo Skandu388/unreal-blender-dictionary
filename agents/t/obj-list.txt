@@ -1,0 +1,5 @@
+obj list [Unreal, expert]
+PLAIN: A console command that lists loaded objects by class with their size.
+ASK: Run obj list class=Texture2D to see the loaded textures.
+SEE: memreport; Size Map; Memory budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=obj%20list

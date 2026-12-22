@@ -1,0 +1,5 @@
+Asset naming suffix [General, pro]
+PLAIN: A short ending added to a file name that says its role or variant, such as _D, _N or _LOD1.
+ASK: Add _N to the normal maps and _D to base colour.
+SEE: Naming convention; T_
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20naming%20suffix

@@ -1,0 +1,10 @@
+Curvature bake [General, pro]
+PLAIN: Baking a map of how much the surface curves outward (convex) or inward (concave).
+DO: Bake the surface curvature into a map with convex and concave areas.
+NAMES: Blender operator bpy.ops.object.bake; Blender node ShaderNodeBevel; Blender node ShaderNodeAmbientOcclusion
+VERIFY: The baked map is mid-grey on flats, light on edges, dark in dents.
+AVOID: Do not read it as AO.
+NEEDS: Mesh maps
+names checked in: the manual
+SEE: Curvature map; Baking; Normal map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curvature%20bake

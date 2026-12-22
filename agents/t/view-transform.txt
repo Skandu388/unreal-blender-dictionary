@@ -1,0 +1,5 @@
+View transform [Blender, core]
+PLAIN: The setting that turns the scene's raw light values into the picture you see on a given display.
+ASK: Set the view transform to AgX.
+SEE: AgX; Filmic; Standard
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=View%20transform

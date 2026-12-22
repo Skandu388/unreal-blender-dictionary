@@ -1,0 +1,10 @@
+Unreal Header Tool [Unreal, core]
+PLAIN: A tool that reads your headers, finds the reflection macros (UCLASS, UPROPERTY...) and generates extra code before the normal compiler runs.
+DO: Let UBT run UHT automatically; fix errors in the headers named in the log.
+NAMES: UE macro GENERATED_BODY; UE macro UCLASS
+VERIFY: The log shows 'Parsing headers for' lines and no UHT errors.
+AVOID: Do not edit generated.h files.
+NEEDS: generated.h
+names checked in: the installed engine
+SEE: generated.h; Reflection; Unreal Build Tool
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unreal%20Header%20Tool

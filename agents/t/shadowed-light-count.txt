@@ -1,0 +1,5 @@
+Shadowed light count [Unreal, pro]
+PLAIN: The number of lights casting shadows in view, a main driver of lighting cost.
+ASK: Reduce the shadowed light count to ten.
+SEE: Overlapping light complexity; Shadow casting cost; MegaLights
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadowed%20light%20count

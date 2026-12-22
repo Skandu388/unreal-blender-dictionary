@@ -1,0 +1,5 @@
+Packing external files [Blender, core]
+PLAIN: Saving outside files, such as textures, inside the .blend so you can send a single file.
+ASK: Pack all resources so I can send one file to my friend.
+SEE: Relative path; Link; Image Editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Packing%20external%20files

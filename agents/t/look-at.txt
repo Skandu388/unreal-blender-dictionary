@@ -1,0 +1,5 @@
+Look-at [Both, pro]
+PLAIN: Making the head or eyes turn toward a target automatically.
+ASK: Add a look-at so the head follows the player within 60 degrees.
+SEE: Damped Track; Eye rig; Aim Offset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Look-at

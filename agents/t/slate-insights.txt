@@ -1,0 +1,5 @@
+Slate Insights [Unreal, expert]
+PLAIN: The Unreal Insights window for the cost of the user interface drawn by Slate (the editor and game menu system).
+ASK: Use Slate Insights to find which widgets cost the most per frame.
+SEE: Unreal Insights; UI cost; Invalidation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Slate%20Insights

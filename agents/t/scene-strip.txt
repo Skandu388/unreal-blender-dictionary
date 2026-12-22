@@ -1,0 +1,5 @@
+Scene strip [Blender, pro]
+PLAIN: A strip that plays the render of another scene directly, without rendering a video file first.
+ASK: Add Scene strips for Shot_01 and Shot_02 and cut them together.
+SEE: Scene; Video Sequencer; Strip
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scene%20strip

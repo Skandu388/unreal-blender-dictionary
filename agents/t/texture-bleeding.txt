@@ -1,0 +1,11 @@
+Texture bleeding [General, core]
+PLAIN: Spreading the colours at the edge of each island outward into empty space so nothing leaks when the texture is shrunk or filtered.
+DO: Grow edge colour of every UV island outward by the bake margin.
+NAMES: Blender prop BakeSettings.margin; Blender prop BakeSettings.margin_type
+SET: Margin Type = Extend or Adjacent Faces
+VERIFY: Read the baked image at an island edge: coloured pixels continue outside the island for the margin.
+AVOID: Do not set the margin to 0.
+NEEDS: Bleed
+names checked in: the manual
+SEE: UV seam; Mipmaps; Texture atlas
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20bleeding

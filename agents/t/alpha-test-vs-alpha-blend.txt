@@ -1,0 +1,10 @@
+Alpha test vs alpha blend [General, pro]
+PLAIN: Two ways to make part of a surface see-through.
+DO: Choose Masked (alpha test) for hard edges and Translucent (alpha blend) only for soft see-through.
+NAMES: UE enum EBlendMode BLEND_Masked; UE enum EBlendMode BLEND_Translucent
+VERIFY: Read back BlendMode; a masked leaf sorts correctly in front of others, a translucent one does not always.
+AVOID: Do not use alpha blend for many overlapping foliage cards.
+NEEDS: Masked; Translucent
+names checked in: the installed engine
+SEE: Masked; Translucent; Early Z
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Alpha%20test%20vs%20alpha%20blend

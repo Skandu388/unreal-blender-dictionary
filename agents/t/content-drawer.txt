@@ -1,0 +1,5 @@
+Content Drawer [Unreal, core]
+PLAIN: A temporary version of the Content Browser that slides up from the bottom of the editor and closes when you click away.
+ASK: Open the Content Drawer to drag the crate in.
+SEE: Content Browser
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Content%20Drawer

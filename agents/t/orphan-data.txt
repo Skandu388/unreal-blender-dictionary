@@ -1,0 +1,5 @@
+Orphan data [Blender, core]
+PLAIN: Data-blocks with no users (or only a protecting fake user) that sit in the file until you save and reload.
+ASK: Show me the orphan data in this file before we purge it.
+SEE: Purge; Users and fake user; Data-block
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Orphan%20data

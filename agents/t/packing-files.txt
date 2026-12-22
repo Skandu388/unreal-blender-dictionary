@@ -1,0 +1,5 @@
+Packing files [Blender, pro]
+PLAIN: Storing external files such as textures inside the .blend file, so it can be moved without breaking.
+ASK: Pack all external files before sending.
+SEE: Relative paths; Missing texture pink; Embed media
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Packing%20files

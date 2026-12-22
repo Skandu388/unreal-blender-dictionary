@@ -1,0 +1,5 @@
+Spline mesh [Unreal, pro]
+PLAIN: A model that is bent between a start and an end point.
+ASK: Use spline meshes to lay the pipe along the path.
+SEE: Spline; Construction Script; Curve modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spline%20mesh

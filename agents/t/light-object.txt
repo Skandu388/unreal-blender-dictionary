@@ -1,0 +1,9 @@
+Light object [Both, core]
+PLAIN: Objects that give off illumination, such as sun, point, spot and area lights.
+DO: Add a light of one type and set its energy.
+NAMES: Blender operator bpy.ops.object.light_add; Blender prop Light.energy; Blender prop Light.type
+VERIFY: light.data.type prints 'POINT', 'SUN', 'SPOT' or 'AREA'.
+AVOID: Do not compare energies across types; Sun uses strength in W/m2, others use watts.
+names checked in: both
+SEE: Light probe; World; EEVEE
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20object

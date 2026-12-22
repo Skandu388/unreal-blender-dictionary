@@ -1,0 +1,9 @@
+Data Table [Unreal, core]
+PLAIN: An asset holding rows of values like a spreadsheet, filled from a CSV or JSON file.
+DO: Create a Data Table from a row struct deriving FTableRowBase and import CSV or JSON.
+NAMES: UE class UDataTable; UE struct FTableRowBase; UE function UDataTable::FindRow; UE node Get Data Table Row
+VERIFY: Double-click the table; rows list; Get Data Table Row returns Row Found.
+AVOID: Do not change the row struct after import without reimport.
+names checked in: the installed engine
+SEE: Data Asset; USTRUCT; Curve table
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Data%20Table

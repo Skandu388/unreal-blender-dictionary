@@ -1,0 +1,5 @@
+Doppler effect [General, pro]
+PLAIN: The change in pitch of a sound when its source moves toward or away from you.
+ASK: Add Doppler to the passing train.
+SEE: Attenuation; Spatialisation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Doppler%20effect

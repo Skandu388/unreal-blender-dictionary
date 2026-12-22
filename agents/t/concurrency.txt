@@ -1,0 +1,5 @@
+Concurrency [Unreal, pro]
+PLAIN: Rules limiting how many copies of a sound can play at once.
+ASK: Limit footsteps with concurrency to 6 voices.
+SEE: Max Channels; Attenuation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Concurrency

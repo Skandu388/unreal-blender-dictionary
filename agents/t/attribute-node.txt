@@ -1,0 +1,9 @@
+Attribute node [Blender, pro]
+PLAIN: A Blender shader input reading mesh data such as colour attributes.
+DO: Add an Attribute node, type the attribute name and read it as a Fac or Color output (for example a vertex colour layer).
+NAMES: Blender node ShaderNodeAttribute
+VERIFY: The viewport shows the attribute values when the node output drives the base colour.
+AVOID: Do not misspell the attribute name; a wrong name outputs 0.
+names checked in: the manual
+SEE: Vertex colour; World position
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Attribute%20node

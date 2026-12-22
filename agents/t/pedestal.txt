@@ -1,0 +1,5 @@
+Pedestal [General, pro]
+PLAIN: Moving the whole camera straight up or down while the lens stays pointed the same way.
+ASK: Pedestal up to show the crowd.
+SEE: Tilt; Crane shot; Truck
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pedestal

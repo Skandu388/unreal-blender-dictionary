@@ -1,0 +1,10 @@
+Blend mode [Unreal, core]
+PLAIN: The setting that decides how a Material combines with what is already on screen: solid, cut-out, see-through, glowing, and so on.
+DO: Set the Material's Blend Mode to the cheapest value that gives the needed transparency.
+NAMES: UE prop UMaterial::BlendMode; UE enum EBlendMode BLEND_Opaque; UE enum EBlendMode BLEND_Masked; UE enum EBlendMode BLEND_Translucent; UE enum EBlendMode BLEND_Additive
+VERIFY: Read back Material.BlendMode and confirm it equals the intended enum value.
+AVOID: Do not use Translucent where Masked is enough.
+NEEDS: Opaque; Masked; Translucent
+names checked in: the installed engine
+SEE: Opaque; Masked; Translucent
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blend%20mode

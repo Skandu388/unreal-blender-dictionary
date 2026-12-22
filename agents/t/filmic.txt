@@ -1,0 +1,5 @@
+Filmic [Blender, pro]
+PLAIN: An older view transform for handling very bright and dark colours in a render.
+ASK: Use Filmic only for old scenes that need the same look.
+SEE: AgX; Color management (Blender); OpenEXR
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Filmic

@@ -1,0 +1,10 @@
+Blocking Volume [Unreal, core]
+PLAIN: An invisible solid box that stops the player and objects.
+DO: Place a Blocking Volume where invisible collision is needed and size it to the walkable limit.
+NAMES: UE class ABlockingVolume; UE menu Place Actors panel > Volumes
+VERIFY: Walk or sweep a pawn into the volume: movement stops; the Collision preset reads BlockAll in Details.
+AVOID: Do not use it as a replacement for proper mesh collision on props.
+NEEDS: Place Actors panel
+names checked in: the installed engine
+SEE: Playable area; Trigger Volume; Physics volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blocking%20Volume

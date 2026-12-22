@@ -1,0 +1,10 @@
+Global illumination [General, core]
+PLAIN: The simulation of light bouncing around a scene so shadows are filled with soft coloured light instead of black.
+DO: Enable indirect light so lit surfaces tint and brighten their neighbours.
+NAMES: UE prop DynamicGlobalIlluminationMethod; UE prop IndirectLightingIntensity; Blender prop CyclesRenderSettings.diffuse_bounces
+VERIFY: Put a red wall beside a white wall; the white wall must show a red tint near the corner.
+AVOID: Do not expect bounce light with indirect lighting disabled.
+NEEDS: Indirect lighting
+names checked in: both
+SEE: Ambient light; Emission; Color bleeding
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Global%20illumination

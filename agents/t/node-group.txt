@@ -1,0 +1,5 @@
+Node group [Blender, core]
+PLAIN: Several nodes packed into one reusable node, like a function: edit it once and every use changes.
+ASK: Group these nodes into a node group called Wear and mark it as an asset.
+SEE: Group input / Group output; Asset Browser; Node tree
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Node%20group

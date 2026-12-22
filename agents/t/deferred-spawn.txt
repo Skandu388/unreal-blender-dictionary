@@ -1,0 +1,10 @@
+Deferred spawn [Unreal, pro]
+PLAIN: Creating an Actor in two steps: make it, set its values, and only then finish so it starts.
+DO: Use SpawnActorDeferred, set properties, then FinishSpawning.
+NAMES: UE function UWorld::SpawnActorDeferred; UE function AActor::FinishSpawning; UE function UGameplayStatics::BeginDeferredActorSpawnFromClass
+VERIFY: The values set before FinishSpawning are visible in BeginPlay.
+AVOID: Do not forget FinishSpawning; the Actor never begins.
+NEEDS: Spawn
+names checked in: the installed engine
+SEE: Spawn; Expose on Spawn; Actor lifecycle
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Deferred%20spawn

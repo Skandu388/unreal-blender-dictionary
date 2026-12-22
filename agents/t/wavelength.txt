@@ -1,0 +1,5 @@
+Wavelength [General, core]
+PLAIN: The distance between waves of light, which sets its colour: people see roughly 380 nm (violet) to 750 nm (red).
+ASK: Use a yellow-orange single-colour light for the sodium street lamp.
+SEE: Spectrum; Colour temperature
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wavelength

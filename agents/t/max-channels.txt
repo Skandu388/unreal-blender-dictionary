@@ -1,0 +1,5 @@
+Max Channels [Unreal, pro]
+PLAIN: The most sounds the engine plays at the same time; extra, quieter ones are dropped.
+ASK: Cap voice count to 32.
+SEE: Concurrency; Audio thread
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Max%20Channels

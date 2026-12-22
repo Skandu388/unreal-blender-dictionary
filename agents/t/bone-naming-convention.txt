@@ -1,0 +1,5 @@
+Bone naming convention [General, pro]
+PLAIN: Agreed rules for naming bones, such as .L and .R suffixes or upperarm_l, so tools can find and mirror them.
+ASK: Rename the bones to the Unreal Mannequin convention, like upperarm_l.
+SEE: Mirror pose; Skeleton; IK Retargeter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bone%20naming%20convention

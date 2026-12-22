@@ -1,0 +1,5 @@
+Inertial mocap [General, expert]
+PLAIN: Motion capture using inertial sensors, with no external cameras or markers needed.
+ASK: Use an inertial suit for outdoor capture and fix the drift in cleanup.
+SEE: Motion capture; Optical mocap; Mocap cleanup
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Inertial%20mocap

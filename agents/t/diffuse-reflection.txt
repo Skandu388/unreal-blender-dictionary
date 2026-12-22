@@ -1,0 +1,5 @@
+Diffuse reflection [General, core]
+PLAIN: Light scattered in all directions by a matte surface, giving its basic colour.
+ASK: Keep the cloth purely diffuse with no highlight.
+SEE: Specular reflection; Albedo
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Diffuse%20reflection

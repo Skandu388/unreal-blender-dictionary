@@ -1,0 +1,5 @@
+Generate Mesh Distance Fields [Unreal, pro]
+PLAIN: A project setting that makes the engine build distance fields for static meshes, needed by some shadow and lighting methods.
+ASK: Enable Generate Mesh Distance Fields in the project settings.
+SEE: Mesh Distance Field; Static Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Generate%20Mesh%20Distance%20Fields

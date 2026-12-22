@@ -1,0 +1,5 @@
+Screen space effects [General, pro]
+PLAIN: Effects worked out only from what is visible in the finished picture, such as screen space reflections and screen space ambient occlusion.
+ASK: Which screen space effects are active in this view?
+SEE: Screen space reflections; Ambient occlusion; Depth buffer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Screen%20space%20effects

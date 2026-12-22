@@ -1,0 +1,5 @@
+Mobile renderer [Unreal, pro]
+PLAIN: The lighter rendering path used for phones and standalone VR.
+ASK: This must run on phones, so use the mobile renderer and remove the heavy post effects.
+SEE: Forward shading; Feature level; Deferred shading
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mobile%20renderer

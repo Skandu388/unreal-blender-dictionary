@@ -1,0 +1,5 @@
+Only deform bones [Blender, pro]
+PLAIN: An export option that writes only bones that deform the mesh, plus non-deforming ones that have deforming children.
+ASK: Export only deform bones to keep the skeleton clean.
+SEE: Leaf bones; Skeleton; FBX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Only%20deform%20bones

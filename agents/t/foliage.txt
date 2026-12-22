@@ -1,0 +1,5 @@
+Foliage [Unreal, core]
+PLAIN: Plants, grass and trees placed in a level, usually through the foliage tool or a procedural system.
+ASK: Add foliage with a cull distance of 50 metres.
+SEE: Instanced foliage; HISM
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Foliage

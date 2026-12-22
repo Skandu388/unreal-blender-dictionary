@@ -1,0 +1,5 @@
+Auto convex collision [Unreal, pro]
+PLAIN: A tool in the Static Mesh Editor that splits a mesh into several convex hulls automatically, in the way of V-HACD.
+ASK: Use auto convex collision with 4 hulls on this arch.
+SEE: V-HACD; Convex hull; Simple collision
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Auto%20convex%20collision

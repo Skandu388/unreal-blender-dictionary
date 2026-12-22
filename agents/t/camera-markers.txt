@@ -1,0 +1,5 @@
+Camera markers [Blender, pro]
+PLAIN: Timeline markers that are bound to cameras so the view switches at that frame.
+ASK: Bind cameras to markers to cut at frames 50 and 120.
+SEE: Timeline marker; Active camera; Multicam
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20markers

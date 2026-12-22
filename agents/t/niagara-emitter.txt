@@ -1,0 +1,10 @@
+Niagara Emitter [Unreal, core]
+PLAIN: A part of an effect that makes and controls one kind of particle, for example the sparks or the smoke.
+DO: Save one behaviour as its own emitter asset and add it to several systems instead of copying it.
+NAMES: UE class UNiagaraEmitter
+VERIFY: Edit the emitter asset once; every system that uses it shows the change after recompile.
+AVOID: Never copy an emitter into many systems; fixes then need many edits.
+NEEDS: Niagara System
+names checked in: the installed engine
+SEE: Niagara System; Particle; Module
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Niagara%20Emitter

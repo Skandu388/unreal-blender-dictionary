@@ -1,0 +1,5 @@
+Panini projection [Unreal, expert]
+PLAIN: A way of drawing a very wide view that keeps vertical lines straight and limits the stretching at the picture's edges.
+ASK: Use Panini projection for the wide 110 degree view.
+SEE: Field of view; Lens distortion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Panini%20projection

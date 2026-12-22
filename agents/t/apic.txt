@@ -1,0 +1,5 @@
+APIC [General, expert]
+PLAIN: A newer particle-and-grid liquid method that keeps swirls better than FLIP.
+ASK: Switch the liquid to APIC to keep the swirling motion.
+SEE: FLIP; Particles vs grids
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=APIC

@@ -1,0 +1,5 @@
+Deep compositing [General, expert]
+PLAIN: Compositing with images that store several depth samples per pixel in addition to colour and opacity.
+ASK: Render the smoke as deep images so the characters can walk through it in the composite.
+SEE: Compositing; Render pass
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Deep%20compositing

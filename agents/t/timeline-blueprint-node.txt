@@ -1,0 +1,10 @@
+Timeline (Blueprint node) [Unreal, core]
+PLAIN: A Blueprint node that holds keyframed values (numbers, vectors or colours) and events along a stretch of time and plays them, so a value changes smoothly, for example for a door opening...
+DO: Add a Timeline node, edit its tracks and drive properties from the Update pin.
+NAMES: UE class UTimelineComponent; UE class UTimelineTemplate; UE function UTimelineComponent::PlayFromStart
+VERIFY: Update fires each frame between 0 and the length; Finished fires at the end.
+AVOID: Do not use a Timeline for logic that needs fixed intervals; use a Timer.
+NEEDS: Curve (Unreal asset)
+names checked in: the installed engine
+SEE: Curve; Timer; Latent node
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Timeline%20%28Blueprint%20node%29

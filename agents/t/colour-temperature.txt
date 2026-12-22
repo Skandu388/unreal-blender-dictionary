@@ -1,0 +1,5 @@
+Colour temperature [Both, core]
+PLAIN: The warm or cool tint of white light, measured in kelvin: low numbers are orange like a candle, high numbers are blue like the sky.
+ASK: Set the key light to 3200 kelvin for a warm tungsten look.
+SEE: White balance; Warm vs cool; Warm and cool contrast
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Colour%20temperature

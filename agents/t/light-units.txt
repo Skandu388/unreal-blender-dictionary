@@ -1,0 +1,5 @@
+Light units [Both, pro]
+PLAIN: The choice of unit in which a light's brightness is typed in, such as lumens, candelas, lux or watts.
+ASK: Set the light units to lumens for all lamps.
+SEE: Lumen unit; Candela; Lux
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20units

@@ -1,0 +1,5 @@
+Scene Project [Blender, expert]
+PLAIN: A brush that projects the active object's vertices onto other visible meshes in the scene, as a local alternative to the Shrinkwrap modifier.
+ASK: Use the Scene Project brush to push the retopo patch onto the sculpt.
+SEE: Shrinkwrap; Retopology
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scene%20Project

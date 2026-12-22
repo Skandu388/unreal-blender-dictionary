@@ -1,0 +1,5 @@
+Near clip plane [General, pro]
+PLAIN: The closest distance from the camera at which anything is drawn; anything nearer is cut away.
+ASK: Set a smaller near clip plane so the wall does not cut away when I get close.
+SEE: Depth buffer; Z-fighting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Near%20clip%20plane

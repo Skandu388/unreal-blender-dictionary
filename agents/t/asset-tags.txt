@@ -1,0 +1,5 @@
+Asset tags [Unreal, pro]
+PLAIN: Labels stored with an asset: tags that the asset reports to the asset registry.
+ASK: Tag this asset needs LOD.
+SEE: Asset registry; Asset audit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20tags

@@ -1,0 +1,5 @@
+SK_ [Unreal, core]
+PLAIN: The prefix Epic's naming page gives to a Skeletal Mesh, a mesh that can bend with a skeleton, as in SK_Hero.
+ASK: Name the skeletal mesh SK_Hero.
+SEE: SM_; Skeletal Mesh; Naming convention
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=SK_

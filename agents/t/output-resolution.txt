@@ -1,0 +1,5 @@
+Output resolution [Blender, core]
+PLAIN: The width and height of the rendered image, plus a percentage scale.
+ASK: Set output resolution 1920 by 1080 at 100 percent.
+SEE: Resolution; Aspect ratio; Frame range
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Output%20resolution

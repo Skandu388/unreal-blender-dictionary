@@ -1,0 +1,5 @@
+Techvis [General, expert]
+PLAIN: A technical plan of how a shot could actually be filmed: camera position, lens, set size and equipment.
+ASK: Do techvis for the crane shot to check the lens and distance.
+SEE: Previs; Postvis
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Techvis

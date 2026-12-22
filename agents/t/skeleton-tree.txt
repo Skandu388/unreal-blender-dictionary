@@ -1,0 +1,5 @@
+Skeleton Tree [Unreal, pro]
+PLAIN: The panel in Unreal's skeleton and skeletal mesh editors that shows bones, sockets and virtual bones in a hierarchy.
+ASK: Check the Skeleton Tree for the missing root bone.
+SEE: Skeleton; Socket; Virtual bone
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skeleton%20Tree

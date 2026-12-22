@@ -1,0 +1,10 @@
+Dormancy [Unreal, expert]
+PLAIN: Marking an Actor as asleep for networking so it is not checked until it changes.
+DO: Set Net Dormancy to Dormant All and call FlushNetDormancy when it changes.
+NAMES: UE enum ENetDormancy; UE function AActor::SetNetDormancy; UE function AActor::FlushNetDormancy
+VERIFY: Dormant Actors produce no replication traffic (net stats).
+AVOID: Do not forget to flush on change.
+NEEDS: Replication
+names checked in: the installed engine
+SEE: Relevancy; Net update frequency; Replication
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dormancy

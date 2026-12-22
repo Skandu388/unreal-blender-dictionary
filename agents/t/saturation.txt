@@ -1,0 +1,5 @@
+Saturation [General, core]
+PLAIN: How vivid or how washed out a colour is: fully rich at one end, grey at the other.
+ASK: Reduce the saturation of the grass by 20 percent.
+SEE: Hue; Value; Colour grading
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Saturation

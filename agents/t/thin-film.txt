@@ -1,0 +1,5 @@
+Thin film [Blender, expert]
+PLAIN: A rainbow shift in colour from thin layers, like soap bubbles or oil.
+ASK: Add thin film iridescence to the bubble.
+SEE: Substrate slab; Fresnel; Principled BSDF
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Thin%20film

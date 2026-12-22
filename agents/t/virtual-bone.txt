@@ -1,0 +1,5 @@
+Virtual bone [Unreal, expert]
+PLAIN: A helper bone in Unreal that follows another bone with an offset (you pick a source and a target bone), made without changing the original model file; used as an IK or...
+ASK: Add a virtual bone from the hand to the gun grip for IK.
+SEE: Socket; IK Rig; Skeleton
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Virtual%20bone

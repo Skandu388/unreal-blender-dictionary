@@ -1,0 +1,9 @@
+Gameplay Ability System [Unreal, pro]
+PLAIN: A large framework for abilities, stats and effects such as spells, buffs, cooldowns and damage that also works in multiplayer.
+DO: Enable the GameplayAbilities plugin, add an ASC and an AttributeSet, grant abilities.
+NAMES: UE class UAbilitySystemComponent; UE class UGameplayAbility; UE class UGameplayEffect; UE class UAttributeSet
+VERIFY: showdebug abilitysystem displays abilities and attributes.
+AVOID: Do not build custom stat code beside it.
+names checked in: the installed engine
+SEE: Gameplay Ability; Gameplay Effect; Attribute Set
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gameplay%20Ability%20System

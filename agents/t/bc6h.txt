@@ -1,0 +1,11 @@
+BC6H [General, pro]
+PLAIN: A compression format for HDR floating-point colour images such as sky maps.
+DO: Use BC6H for HDR colour such as environment images.
+NAMES: UE value TC_HDR_Compressed; UE value TC_HDR
+SET: CompressionSettings = TC_HDR_Compressed
+VERIFY: Read compression_settings back: TC_HDR_COMPRESSED.
+AVOID: Do not use BC6H for ordinary 8-bit colour.
+NEEDS: HDR texture
+names checked in: the installed engine
+SEE: BC7; HDR texture; Texture compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BC6H

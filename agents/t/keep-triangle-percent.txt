@@ -1,0 +1,5 @@
+Keep Triangle Percent [Unreal, expert]
+PLAIN: A Nanite setting that throws away part of the mesh's triangles before Nanite builds it.
+ASK: Set the Nanite keep triangle percent to 0.5 on this scan to halve its size.
+SEE: Nanite; Fallback mesh; Preserve Area
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Keep%20Triangle%20Percent

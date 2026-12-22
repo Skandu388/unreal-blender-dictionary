@@ -1,0 +1,5 @@
+Colour correction [General, core]
+PLAIN: Adjusting the colour and brightness of footage; the word is often used as a synonym for colour grading.
+ASK: Colour correct the shots in this scene so the sky matches in every cut.
+SEE: Colour grade; LUT
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Colour%20correction

@@ -1,0 +1,5 @@
+Vertex [General, core]
+PLAIN: A single point in 3D space.
+ASK: Weld the duplicate vertices at the seam so the mesh is watertight.
+SEE: Triangle; Mesh; Vertex attributes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex

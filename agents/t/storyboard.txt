@@ -1,0 +1,5 @@
+Storyboard [General, core]
+PLAIN: A series of drawings, shown in order, that plan each shot of a film or animation.
+ASK: Draw a storyboard of the 6 shots, then time it as an animatic.
+SEE: Animatic; Shot list; Previs
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Storyboard

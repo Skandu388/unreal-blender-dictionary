@@ -1,0 +1,5 @@
+Multiresolution modifier [Blender, pro]
+PLAIN: Allows many levels of subdivision of a mesh to be sculpted, keeping lower levels.
+ASK: Add a Multiresolution modifier and subdivide four times before sculpting.
+SEE: Sculpt mode; Subdivision Surface modifier; Bake
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Multiresolution%20modifier

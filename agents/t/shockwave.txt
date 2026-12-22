@@ -1,0 +1,10 @@
+Shockwave [General, core]
+PLAIN: A sudden wave of pressure that races outward from a blast; in games it is usually drawn as an expanding ring, a ripple of the picture or a ring of dust.
+DO: Spawn one expanding ring (mesh ring or sprite) with a distortion material that scales up while fading out.
+NAMES: UE class UNiagaraMeshRendererProperties; UE module ScaleSpriteSize; UE module ScaleColor
+VERIFY: In the preview a single ring grows from the centre and gone in under a second.
+AVOID: Never loop the ring; spawn it once with a burst of count 1.
+NEEDS: Burst
+names checked in: the installed engine
+SEE: Distortion; Impact; Explosion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shockwave

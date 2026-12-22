@@ -1,0 +1,5 @@
+Landscape Component [Unreal, pro]
+PLAIN: A square tile of the landscape; the landscape is a grid of identical square components.
+ASK: Create a landscape with 63 quads per section, 2x2 sections per component and 16x16 components.
+SEE: Section; Landscape; Heightmap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Landscape%20Component

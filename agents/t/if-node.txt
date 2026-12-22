@@ -1,0 +1,10 @@
+If node [Unreal, pro]
+PLAIN: A node that picks one of three values depending on whether A is bigger than, equal to or smaller than B.
+DO: Add an If node with A, B and the three outputs to branch values by comparison.
+NAMES: UE class UMaterialExpressionIf
+VERIFY: In the preview the output switches at A equal to B.
+AVOID: Do not use it where a Static Switch Parameter would remove the branch at compile time.
+NEEDS: Static switch parameter
+names checked in: the installed engine
+SEE: Switch; Static switch parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=If%20node

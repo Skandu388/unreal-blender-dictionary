@@ -1,0 +1,10 @@
+Data Asset [Unreal, core]
+PLAIN: A project file that holds a set of values (numbers, names, asset links) with no behaviour of its own, defined by a class.
+DO: Subclass UDataAsset or UPrimaryDataAsset and create instances in the Content Browser.
+NAMES: UE class UDataAsset; UE class UPrimaryDataAsset
+VERIFY: Open the asset and edit values; a reference to it reads them at runtime.
+AVOID: Do not duplicate Blueprints just to change numbers.
+NEEDS: Data-driven design
+names checked in: the installed engine
+SEE: Data Table; Asset Manager; Data-driven design
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Data%20Asset

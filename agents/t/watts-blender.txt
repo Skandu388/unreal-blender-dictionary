@@ -1,0 +1,10 @@
+Watts (Blender) [Blender, core]
+PLAIN: Blender's unit for lamp power.
+DO: Enter Blender lamp power in watts and judge by test render, since watts are radiant power.
+NAMES: Blender prop PointLight.energy; Blender prop AreaLight.energy; Blender prop SunLight.energy
+VERIFY: Read light.data.energy back; test render a grey card, and the sun uses strength not watts.
+AVOID: Do not copy electric bulb watts into Blender.
+NEEDS: Light intensity
+names checked in: the manual
+SEE: Sun light; Area light; Lumen unit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Watts%20%28Blender%29

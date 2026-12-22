@@ -1,0 +1,5 @@
+Virtual Shadow Maps cost [Unreal, pro]
+PLAIN: Virtual Shadow Maps give very detailed shadows, but they cost GPU time.
+ASK: Measure the Virtual Shadow Maps cost in this scene with stat gpu.
+SEE: Light budget; Nanite cost; Scalability groups
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Virtual%20Shadow%20Maps%20cost

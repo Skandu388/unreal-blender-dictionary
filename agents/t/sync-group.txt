@@ -1,0 +1,5 @@
+Sync group [Unreal, pro]
+PLAIN: A named group of animations whose playback positions are kept in step.
+ASK: Put the walk and run in one sync group.
+SEE: Sync markers; Blend Space; Walk cycle
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sync%20group

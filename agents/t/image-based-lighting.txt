@@ -1,0 +1,5 @@
+Image-based lighting [General, pro]
+PLAIN: Lighting a scene with a captured 360-degree picture of a real place.
+ASK: Use image-based lighting with this HDRI.
+SEE: HDRI; Skylight; Cubemap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Image-based%20lighting

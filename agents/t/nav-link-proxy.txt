@@ -1,0 +1,5 @@
+Nav Link Proxy [Unreal, pro]
+PLAIN: An object that connects two disconnected parts of the navmesh so AI can jump or drop between them.
+ASK: Add a nav link proxy so enemies can drop from the balcony to the courtyard.
+SEE: NavMesh; Nav Modifier Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nav%20Link%20Proxy

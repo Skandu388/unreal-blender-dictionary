@@ -1,0 +1,5 @@
+A/B measurement [General, pro]
+PLAIN: Comparing two versions of one thing, changing only that one thing, and measuring both.
+ASK: Do an A/B measurement of shadows on versus off in the benchmark scene.
+SEE: Benchmark scene; Profile first; Percentile
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=A%2FB%20measurement

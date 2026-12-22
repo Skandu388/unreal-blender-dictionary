@@ -1,0 +1,10 @@
+Workflow: light and render a scene [Unreal, core]
+PLAIN: The order that gets a scene from an unlit level to a finished still or film: choose live or baked light, build sun, sky and lights, check shadows and reflections, set exposure...
+DO: Choose Lumen or baked light, add sun and sky, fog and lights, then set Post Process exposure, lens and grade, anti-aliasing and screen percentage, and render with Movie Render Pipeline.
+NAMES: UE cvar r.DynamicGlobalIlluminationMethod; UE cvar r.ReflectionMethod; UE cvar r.Shadow.Virtual.Enable; UE class UMoviePipelineDeferredPassBase; UE class UMoviePipelineAntiAliasingSetting; UE property bAtmosphereSunLight
+VERIFY: Both method cvars read Lumen; rendered frames land in the Output Directory at the set frame range.
+AVOID: Do not use Static mobility lights with Lumen.
+NEEDS: Lumen; Post Process Volume
+names checked in: the installed engine
+SEE: Lumen; Post Process Volume; Movie Render Queue
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Workflow%3A%20light%20and%20render%20a%20scene

@@ -1,0 +1,5 @@
+Skin weights [General, core]
+PLAIN: Numbers on each vertex saying how strongly each bone pulls on it.
+ASK: Smooth the skin weights around the elbow so it bends without creasing.
+SEE: Vertex attributes; Mesh; Skinning
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skin%20weights

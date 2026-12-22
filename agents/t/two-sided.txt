@@ -1,0 +1,11 @@
+Two sided [Unreal, core]
+PLAIN: A setting that draws both the front and back of each polygon instead of only the front.
+DO: Tick Two Sided on materials seen from both sides, such as leaves, flags and cloth cards.
+NAMES: UE prop UMaterial::TwoSided
+SET: TwoSided = true (leaves, cloth cards)
+VERIFY: Read back TwoSided; the back of a plane is visible and lit.
+AVOID: Do not enable it on closed solid meshes; it doubles the cost.
+NEEDS: Backface culling
+names checked in: the installed engine
+SEE: Backface culling; Two sided foliage; Normal
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Two%20sided

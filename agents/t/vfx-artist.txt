@@ -1,0 +1,10 @@
+VFX artist [General, core]
+PLAIN: An artist who makes visual effects for a game.
+DO: Order each effect with a trigger, a duration, a particle count limit and a platform.
+NAMES: UE class UNiagaraSystem
+VERIFY: The brief has duration, max particle count and the trigger name.
+AVOID: Never order an effect without a cost limit.
+NEEDS: Niagara cost
+names checked in: the installed engine
+SEE: Technical artist; Niagara cost; Overdraw
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=VFX%20artist

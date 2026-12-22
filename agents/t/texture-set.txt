@@ -1,0 +1,10 @@
+Texture set [General, pro]
+PLAIN: The part of a model with its own UVs and its own set of maps (colour, normal, roughness and so on).
+DO: Give each material region its own UV set and its own set of maps.
+NAMES: Blender node ShaderNodeTexImage
+VERIFY: Each set has its own Base Color, Normal and mask maps in the material.
+AVOID: Do not use more sets than needed.
+NEEDS: UV map
+names checked in: the manual
+SEE: Material slot; Channel packing; Texture atlas
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20set

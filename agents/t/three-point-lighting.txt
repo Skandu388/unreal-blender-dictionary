@@ -1,0 +1,10 @@
+Three-point lighting [General, core]
+PLAIN: The classic setup of a key light, a fill light and a back (rim) light.
+DO: Place key, fill and back lights around the subject and check each alone.
+NAMES: UE class ASpotLight; UE class ARectLight; Blender type AreaLight
+VERIFY: Each light switched alone must show its role; combined, the subject has depth.
+AVOID: Do not set all three equal.
+NEEDS: Key light; Fill light; Rim light
+names checked in: both
+SEE: Key light; Fill light; Rim light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Three-point%20lighting

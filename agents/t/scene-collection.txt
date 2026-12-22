@@ -1,0 +1,5 @@
+Scene collection [Blender, core]
+PLAIN: The top collection of a scene, which holds all other collections and loose objects.
+ASK: Move the loose objects out of the scene collection into Props.
+SEE: Collection; Scene; Outliner
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scene%20collection

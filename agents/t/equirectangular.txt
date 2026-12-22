@@ -1,0 +1,5 @@
+Equirectangular [General, pro]
+PLAIN: A way of flattening a full sphere view into one rectangular picture.
+ASK: Convert the panorama to equirectangular.
+SEE: HDRI; Cubemap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Equirectangular

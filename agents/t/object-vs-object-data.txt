@@ -1,0 +1,5 @@
+Object (vs object data) [Blender, core]
+PLAIN: An object is a thing placed in the scene with a position, rotation and scale.
+ASK: Is this transform stored on the object or on the mesh data?
+SEE: Linked duplicate; Data-block; Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Object%20%28vs%20object%20data%29

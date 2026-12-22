@@ -1,0 +1,5 @@
+Principled Volume [Blender, pro]
+PLAIN: One Blender shader that bundles smoke, fire and fog settings in one node.
+ASK: Use a Principled Volume for the campfire smoke.
+SEE: Volume scatter; Volume absorption; OpenVDB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Principled%20Volume

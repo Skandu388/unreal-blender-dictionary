@@ -1,0 +1,5 @@
+Purge [Blender, core]
+PLAIN: A command that deletes all data-blocks that nothing uses.
+ASK: Purge unused data recursively to shrink the file.
+SEE: Orphan data; Users and fake user; Autosave
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Purge

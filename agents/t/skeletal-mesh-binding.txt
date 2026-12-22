@@ -1,0 +1,5 @@
+Skeletal Mesh binding [Unreal, pro]
+PLAIN: A character's entry in Sequencer.
+ASK: Add the hero to Sequencer as a Skeletal Mesh Track.
+SEE: Animation Track; Control Rig in Sequencer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skeletal%20Mesh%20binding

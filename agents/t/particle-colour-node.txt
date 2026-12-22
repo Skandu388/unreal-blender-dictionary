@@ -1,0 +1,5 @@
+Particle colour node [Unreal, pro]
+PLAIN: A node reading a particle's colour from the effect system.
+ASK: Use the Particle Color node to tint the sprite.
+SEE: Parameter; Dynamic parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle%20colour%20node

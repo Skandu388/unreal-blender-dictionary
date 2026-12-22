@@ -1,0 +1,10 @@
+Clean topology [General, core]
+PLAIN: A mesh with no self-intersections and no doubled or stray elements, ideally with edges laid out to follow the shape.
+DO: Rebuild the mesh as quads with even loops, no n-gons, no poles on curved areas.
+NAMES: Blender operator mesh.select_face_by_sides; Blender operator mesh.quads_convert_to_tris; Blender operator mesh.tris_convert_to_quads
+VERIFY: Select faces by sides greater than 4: selection is empty; the wireframe shows continuous loops.
+AVOID: Never fix shading problems by hiding bad topology under smooth shading.
+NEEDS: Quad
+names checked in: the manual
+SEE: Edge flow; Quads only; Pole
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Clean%20topology

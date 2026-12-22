@@ -1,0 +1,5 @@
+Extrapolation [General, pro]
+PLAIN: Guessing values beyond the known ones, by continuing the trend.
+ASK: Set the animation curve's extrapolation to constant so the value holds after the last keyframe.
+SEE: Interpolation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Extrapolation

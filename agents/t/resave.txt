@@ -1,0 +1,5 @@
+Resave [Unreal, pro]
+PLAIN: Opening and saving assets again so they are written in the current engine's format.
+ASK: Resave all assets in the folder after the engine upgrade.
+SEE: Fix up redirectors; Commandlet; Redirector
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Resave

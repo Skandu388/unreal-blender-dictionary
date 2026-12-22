@@ -1,0 +1,5 @@
+Preserve Area [Unreal, expert]
+PLAIN: A Nanite setting that tries to keep the overall surface area of a mesh as detail is reduced, so thin things such as leaves do not shrink and fade away at a...
+ASK: Turn on Preserve Area for the leaf mesh.
+SEE: Nanite; Foliage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Preserve%20Area

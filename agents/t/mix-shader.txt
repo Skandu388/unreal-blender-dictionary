@@ -1,0 +1,10 @@
+Mix Shader [Blender, core]
+PLAIN: A Blender node that blends two shaders by a factor, like Lerp for whole looks.
+DO: Add a Mix Shader node, link two shaders into it and drive its Fac input with a mask.
+NAMES: Blender node ShaderNodeMixShader
+VERIFY: Fac 0 shows only the first shader and Fac 1 only the second in the viewport.
+AVOID: Do not mix two shaders to fake a colour blend; mix the colours before one BSDF.
+NEEDS: Add Shader
+names checked in: the manual
+SEE: Lerp; Principled BSDF; Add Shader
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mix%20Shader

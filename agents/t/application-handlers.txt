@@ -1,0 +1,5 @@
+Application handlers [Blender, expert]
+PLAIN: Functions that Blender calls for you at set moments, such as after the factory startup settings are loaded.
+ASK: Register a load_factory_startup_post handler that sets smooth shading on all meshes, and remove it in unregister.
+SEE: Python API; Add-on; Driver
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Application%20handlers

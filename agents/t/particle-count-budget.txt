@@ -1,0 +1,10 @@
+Particle count budget [General, core]
+PLAIN: The most particles an effect, or the whole scene, is allowed to use at once.
+DO: Assign a Niagara Effect Type to each system and cap the allowed count and significance.
+NAMES: UE class UNiagaraEffectType; UE cvar fx.Niagara.QualityLevel
+VERIFY: The Effect Type asset is set on the system; with many instances active the console command stat Niagara shows counts under the cap.
+AVOID: Never ship an effect with no Effect Type; it has no budget.
+NEEDS: Effect Type
+names checked in: the installed engine
+SEE: Overdraw; Fill rate; Effect Type
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle%20count%20budget

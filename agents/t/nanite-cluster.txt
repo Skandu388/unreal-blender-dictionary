@@ -1,0 +1,5 @@
+Nanite cluster [Unreal, pro]
+PLAIN: Groups of fracture pieces simulated as one body until damage breaks the group apart.
+ASK: Set two cluster levels so the wall breaks in big chunks first, then rubble.
+SEE: Nanite; Virtualised geometry; Geometry Collection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nanite%20cluster

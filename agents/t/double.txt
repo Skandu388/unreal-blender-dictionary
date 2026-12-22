@@ -1,0 +1,5 @@
+Double [General, pro]
+PLAIN: A decimal-number format of 64 bits, with much more precision than a float.
+ASK: Use double precision for the planet-scale positions so they do not jitter.
+SEE: Float; Large World Coordinates
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Double

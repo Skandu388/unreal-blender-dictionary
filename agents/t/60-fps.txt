@@ -1,0 +1,5 @@
+60 fps [General, pro]
+PLAIN: Sixty pictures per second, twice 30.
+ASK: Run the game cinematic at 60 fps.
+SEE: Frame rate; 30 fps
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=60%20fps

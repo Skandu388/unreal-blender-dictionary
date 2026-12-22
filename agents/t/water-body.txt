@@ -1,0 +1,5 @@
+Water body [Unreal, pro]
+PLAIN: A placed water shape such as a river, lake, ocean or custom area, from the Water plugin.
+ASK: Add a river water body that follows this spline down to the sea.
+SEE: Water plugin; Shoreline; Buoyancy
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Water%20body

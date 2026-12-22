@@ -1,0 +1,5 @@
+Splat map [General, pro]
+PLAIN: A picture, also called a weightmap or alpha map, that says how strongly each ground texture shows at each spot.
+ASK: Convert the splat map from the other tool into landscape weightmaps.
+SEE: Weightmap; Paint layer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Splat%20map

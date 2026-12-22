@@ -1,0 +1,10 @@
+Live Unwrap [Blender, pro]
+PLAIN: A Blender option where the UV map updates instantly as you move pinned points.
+DO: Switch on Live Unwrap in the UV Editor to see pinned changes update.
+NAMES: Blender prop SpaceUVEditor.use_live_unwrap
+VERIFY: Read use_live_unwrap == True; moving a pinned vertex re-flows the island.
+AVOID: Do not confuse with ToolSettings.use_edge_path_live_unwrap.
+NEEDS: Pinning
+names checked in: the manual
+SEE: Pinning; Unwrap; UV distortion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Live%20Unwrap

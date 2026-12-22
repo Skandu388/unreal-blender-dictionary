@@ -1,0 +1,5 @@
+Surface cache [Unreal, pro]
+PLAIN: The small stored picture of each surface's material and lighting that Lumen reads when a ray hits it, instead of running the full material.
+ASK: Check the surface cache view; the bookshelf looks black there.
+SEE: Mesh cards; Lumen scene; Lumen
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Surface%20cache

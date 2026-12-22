@@ -1,0 +1,5 @@
+World Outliner [Unreal, core]
+PLAIN: A list of everything placed in the current level, like a file tree for the scene.
+ASK: Filter the World Outliner to show only lights and group them in a folder.
+SEE: Actor; Actor folder; Details panel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20Outliner

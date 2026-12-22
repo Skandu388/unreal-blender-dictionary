@@ -1,0 +1,5 @@
+Pie menu [Blender, core]
+PLAIN: A circular menu that opens around the mouse; move toward an item and release to choose.
+ASK: Open the shading pie menu with Z and choose Material Preview.
+SEE: Viewport shading; Pivot point; 3D cursor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pie%20menu

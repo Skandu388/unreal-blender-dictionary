@@ -1,0 +1,5 @@
+Eye rig [Blender, pro]
+PLAIN: Controls that make the eyes look at a point and make the eyelids follow the eyeball.
+ASK: Make an eye rig with one aim control and lids that follow the eyeballs.
+SEE: Damped Track; Facial rig; MetaHuman
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Eye%20rig

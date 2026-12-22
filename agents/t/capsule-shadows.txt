@@ -1,0 +1,5 @@
+Capsule shadows [Unreal, expert]
+PLAIN: Cheap soft shadows from invisible capsule shapes around a character.
+ASK: Use capsule shadows under the character in the dark scene.
+SEE: Contact shadows; Soft shadows; Physics asset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Capsule%20shadows

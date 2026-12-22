@@ -1,0 +1,5 @@
+Keying set [Blender, pro]
+PLAIN: A saved list of properties keyed together with one press, such as the whole hand or only rotation.
+ASK: Use the Rotation keying set so I do not key location.
+SEE: Keyframe; Auto keying; Bone
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Keying%20set

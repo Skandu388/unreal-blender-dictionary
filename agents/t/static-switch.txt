@@ -1,0 +1,5 @@
+Static switch [Unreal, pro]
+PLAIN: A material option that is fixed when the material is compiled, not changed while the game plays.
+ASK: Use a static switch for the snow layer, not a runtime branch.
+SEE: Shader permutation; Material instance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Static%20switch

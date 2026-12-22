@@ -1,0 +1,5 @@
+Animation LOD [Unreal, pro]
+PLAIN: Making the animation of a character cheaper when it is far away or small on screen, by skipping some of the animation work.
+ASK: Set the LOD Threshold on the IK node to 1 so it stops running on far LODs, and enable update rate optimizations on the crowd characters.
+SEE: Update rate optimisation; LOD; Animation budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20LOD

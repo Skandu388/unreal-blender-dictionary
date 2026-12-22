@@ -1,0 +1,5 @@
+Line Art [Blender, pro]
+PLAIN: A modifier that makes Grease Pencil strokes from the outlines of 3D objects, giving a drawn comic look.
+ASK: Add a Line Art modifier to outline the character with creases and contours.
+SEE: Grease Pencil object; Grease Pencil modifier; Compositor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Line%20Art

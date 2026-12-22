@@ -1,0 +1,9 @@
+Grid fill [Blender, pro]
+PLAIN: Fills a hole with an even grid of quads.
+DO: Fill a boundary loop with a quad grid.
+NAMES: Blender operator mesh.fill_grid
+VERIFY: The hole is filled with quads, not triangles.
+AVOID: Never use Grid Fill on loops with an odd edge count.
+names checked in: the manual
+SEE: Fill; Bridge edge loops; Quads only
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Grid%20fill

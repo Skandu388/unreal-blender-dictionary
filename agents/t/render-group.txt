@@ -1,0 +1,10 @@
+Render group [Unreal, core]
+PLAIN: The last stack group, where you choose how particles are drawn on screen.
+DO: Add renderers in the emitter's Render group; an emitter with no renderer draws nothing.
+NAMES: UE class UNiagaraRendererProperties
+VERIFY: The emitter shows at least one renderer entry and particles are visible in the viewport.
+AVOID: Never debug missing particles in the spawn modules before checking for a renderer.
+NEEDS: Renderer
+names checked in: the installed engine
+SEE: Renderer; Sprite renderer; Mesh renderer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Render%20group

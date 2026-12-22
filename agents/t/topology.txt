@@ -1,0 +1,5 @@
+Topology [Blender, core]
+PLAIN: The way vertices, edges and faces are connected, apart from where they sit.
+ASK: Check the topology of the face for edge loops that follow the muscles.
+SEE: Edit mode; Retopology; Subdivision Surface modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Topology

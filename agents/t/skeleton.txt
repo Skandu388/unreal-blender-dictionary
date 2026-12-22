@@ -1,0 +1,5 @@
+Skeleton [Unreal, core]
+PLAIN: In Unreal, the asset that lists a character's bones and their parent-child layout; animations are made for one Skeleton asset, and every Skeletal Mesh that uses it can play them.
+ASK: Make the new animations use the same Skeleton asset as the Mannequin so they play on both characters.
+SEE: Skeletal Mesh; Armature; Leaf bones
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skeleton

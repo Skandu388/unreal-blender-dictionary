@@ -1,0 +1,5 @@
+Mirror pose [Blender, pro]
+PLAIN: Blender options for working on one side of a symmetrical armature and copying to the other, using left and right bone names.
+ASK: Turn on X-Axis Mirror, rig the left arm bones, then Symmetrize to build the right arm.
+SEE: Pose Mode; Bone; Bone naming convention
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mirror%20pose

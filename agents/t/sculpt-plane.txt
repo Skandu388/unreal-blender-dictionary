@@ -1,0 +1,5 @@
+Sculpt Plane [Blender, expert]
+PLAIN: A brush setting for the plane the brush works in: Area Plane (the surface under the brush), View Plane, or the X, Y or Z plane.
+ASK: Set the Sculpt Plane to View Plane so the Draw brush moves points toward the camera.
+SEE: Flatten; Scrape
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sculpt%20Plane

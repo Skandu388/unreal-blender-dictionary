@@ -1,0 +1,5 @@
+Letterbox [General, core]
+PLAIN: Empty bars above and below a wide picture that is shown on a narrower screen.
+ASK: Add letterbox bars during the cutscene.
+SEE: Aspect ratio; 2.39:1; Pillarbox
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Letterbox

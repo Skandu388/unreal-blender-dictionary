@@ -1,0 +1,5 @@
+Volumetric fog [Unreal, pro]
+PLAIN: Fog that fills space and catches light, making visible beams and haze.
+ASK: Turn on volumetric fog so the torch beam shows in the air.
+SEE: Volume domain; Exponential Height Fog; Volumetrics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volumetric%20fog

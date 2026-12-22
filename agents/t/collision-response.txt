@@ -1,0 +1,10 @@
+Collision response [Unreal, core]
+PLAIN: For each channel, whether an object blocks, overlaps or ignores it.
+DO: Set each channel's response to Block, Overlap or Ignore on the component, or pick a collision profile.
+NAMES: UE enum ECollisionResponse; UE func SetCollisionResponseToChannel; UE func SetCollisionProfileName
+VERIFY: GetCollisionResponseToChannel returns the value just set; a line trace on that channel hits for Block and passes for Ignore.
+AVOID: Never set responses on one body only; a hit needs both responses to match the other's object type.
+NEEDS: Block
+names checked in: the installed engine
+SEE: Block; Overlap; Ignore
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collision%20response

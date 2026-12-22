@@ -1,0 +1,5 @@
+Lightmass Importance Volume [Unreal, pro]
+PLAIN: A box placed around the play area that tells Lightmass where to spend its bake effort.
+ASK: Put a Lightmass importance volume around the playable area only.
+SEE: Lightmass; Volumetric Lightmap; Lightmap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lightmass%20Importance%20Volume

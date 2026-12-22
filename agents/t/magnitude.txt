@@ -1,0 +1,5 @@
+Magnitude [General, core]
+PLAIN: How long a vector is, ignoring direction.
+ASK: Get the magnitude of the velocity vector to read the speed.
+SEE: Vector; Normalise
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Magnitude

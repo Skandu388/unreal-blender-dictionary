@@ -1,0 +1,5 @@
+Focus settings [Unreal, pro]
+PLAIN: The camera's settings for where the sharp point lies: manual distance, tracking an actor, no override, or off.
+ASK: Set the Focus settings to manual distance 300 cm on the character.
+SEE: Tracking focus; Depth of field; Focus pull
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Focus%20settings

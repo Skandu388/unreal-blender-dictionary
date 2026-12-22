@@ -1,0 +1,9 @@
+Coplanar faces [General, core]
+PLAIN: Faces lying in the same plane at the same spot.
+DO: Merge coplanar neighbouring faces with Limited Dissolve.
+NAMES: Blender operator mesh.dissolve_limited
+VERIFY: Face count drops; the shape is unchanged in a before and after screenshot.
+AVOID: Never dissolve with an angle limit large enough to flatten curved areas.
+names checked in: the manual
+SEE: Z-fighting; Boolean
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Coplanar%20faces

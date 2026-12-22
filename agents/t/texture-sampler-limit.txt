@@ -1,0 +1,5 @@
+Texture sampler limit [Unreal, pro]
+PLAIN: A hardware limit on how many different textures one Material may read.
+ASK: Check whether the landscape Material stays under the texture sampler limit for mobile.
+SEE: Shared samplers; Texture sample; Texture parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20sampler%20limit

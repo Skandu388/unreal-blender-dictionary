@@ -1,0 +1,5 @@
+Flat shading [Both, core]
+PLAIN: Lighting where each face is one flat colour, so every triangle is visible.
+ASK: Switch to flat shading to inspect the real polygon layout.
+SEE: Smooth shading; Face normal; Shade smooth
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Flat%20shading

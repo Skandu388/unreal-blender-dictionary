@@ -1,0 +1,5 @@
+blender_manifest.toml [Blender, expert]
+PLAIN: The settings file inside an extension that names it and lists its version, licence, permissions and the Blender versions it supports.
+ASK: Write a blender_manifest.toml with id, version, blender_version_min and licence.
+SEE: Extensions platform; Add-on; Python API
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=blender_manifest.toml

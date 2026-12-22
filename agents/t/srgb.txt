@@ -1,0 +1,5 @@
+sRGB [General, core]
+PLAIN: The colour encoding most pictures and screens use, storing brightness in a non-linear way that matches how people see.
+ASK: Turn off sRGB on the roughness-metallic mask texture.
+SEE: Gamma; Colour space; Linear light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=sRGB

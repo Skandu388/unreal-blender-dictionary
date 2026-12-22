@@ -1,0 +1,5 @@
+Trim tool [Blender, pro]
+PLAIN: Tools that cut away or add geometry along a shape you draw (box, lasso, line or polyline), using a Boolean operation.
+ASK: Use Lasso Trim to cut the armour plate out of the sphere.
+SEE: Hard-surface sculpting; Voxel remesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Trim%20tool

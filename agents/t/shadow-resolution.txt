@@ -1,0 +1,10 @@
+Shadow resolution [General, core]
+PLAIN: How many pixels a shadow map has; more pixels give sharper, less jagged shadow edges.
+DO: Raise the shadow resolution only for the light that shows blocky edges.
+NAMES: UE cvar r.Shadow.MaxResolution; UE cvar r.Shadow.MaxCSMResolution; UE prop ShadowResolutionScale; Blender prop Light.shadow_maximum_resolution
+VERIFY: A close-up of the shadow edge must be smooth.
+AVOID: Do not set every light to the maximum.
+NEEDS: Shadow map
+names checked in: both
+SEE: Shadow map; Virtual Shadow Maps; Shadow bias
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadow%20resolution

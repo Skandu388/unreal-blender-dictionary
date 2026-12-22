@@ -1,0 +1,5 @@
+Temporal samples [Unreal, pro]
+PLAIN: In Movie Render Queue, how many sub-frames within the shutter time are rendered and blended, giving smooth motion blur and edges.
+ASK: Use 32 temporal samples for smooth motion blur.
+SEE: Spatial samples; Motion blur; Movie Render Queue
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Temporal%20samples

@@ -1,0 +1,5 @@
+Virtual Heightfield Mesh [Unreal, expert]
+PLAIN: A way to draw terrain from a heightfield stored in a virtual texture, so far terrain can cost little.
+ASK: Use a virtual heightfield mesh to add pebble detail on the landscape.
+SEE: Runtime Virtual Texture; Landscape; Nanite landscape
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Virtual%20Heightfield%20Mesh

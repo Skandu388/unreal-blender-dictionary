@@ -1,0 +1,5 @@
+Non-diegetic [General, core]
+PLAIN: Sound that belongs to the audience only, not to the story world, so the characters cannot hear it.
+ASK: Keep the score non-diegetic, with no speaker in the scene.
+SEE: Diegetic; Dynamic music
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Non-diegetic

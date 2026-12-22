@@ -1,0 +1,5 @@
+Handheld [General, core]
+PLAIN: The look of a camera carried by a person, which shakes a little.
+ASK: Give the chase a handheld feel.
+SEE: Camera Shake; Steadicam; Camera move
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Handheld

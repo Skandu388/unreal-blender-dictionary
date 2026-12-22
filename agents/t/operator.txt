@@ -1,0 +1,5 @@
+Operator [Blender, core]
+PLAIN: An action that Blender runs the moment you start it, such as extrude or add a cube; menu entries and shortcuts call operators.
+ASK: Call the FBX export operator from a script with these settings.
+SEE: Info Editor; bpy.ops; Adjust Last Operation panel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Operator

@@ -1,0 +1,5 @@
+Vertex Weight Edit modifier [Blender, expert]
+PLAIN: Changes the weights of a vertex group through a curve or presets, with an optional mask.
+ASK: Add a Vertex Weight Edit modifier to remap the group with a falloff curve.
+SEE: Vertex Weight Mix modifier; Vertex group; Weight paint mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20Weight%20Edit%20modifier

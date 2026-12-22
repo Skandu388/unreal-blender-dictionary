@@ -1,0 +1,5 @@
+Max samples [Blender, core]
+PLAIN: The upper limit of samples Cycles takes for each pixel in a final render.
+ASK: Set max samples to 1024.
+SEE: Noise threshold; Time limit; Adaptive sampling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Max%20samples

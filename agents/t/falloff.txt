@@ -1,0 +1,5 @@
+Falloff [General, core]
+PLAIN: A curve that sets how the brush effect fades from its centre to its edge.
+ASK: Use a soft smooth falloff on the Draw brush so the marks blend into the surface.
+SEE: Brush; Alpha; Stroke
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Falloff

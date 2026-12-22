@@ -1,0 +1,5 @@
+Octave [General, pro]
+PLAIN: One layer of a layered noise, with twice the frequency of the one before and, usually, half the strength.
+ASK: Reduce the noise to three octaves to keep it cheap.
+SEE: fBm; Noise
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Octave

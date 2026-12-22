@@ -1,0 +1,5 @@
+utrace file [Unreal, expert]
+PLAIN: The file a trace capture is saved in, with the extension .utrace.
+ASK: Save the capture as a .utrace file so I can open it in Insights.
+SEE: Unreal Insights; Trace channel; Capture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=utrace%20file

@@ -1,0 +1,9 @@
+Material expression [Unreal, core]
+PLAIN: A single node in a Material graph, such as a texture sample, a multiply or a constant.
+DO: Add a Material Expression node from the palette to compute a value, and link its output to a pin of the main node.
+NAMES: UE class UMaterialExpression
+VERIFY: The node preview shows a value and the connected main node pin turns active.
+AVOID: Do not leave an unconnected expression in a shipping graph; remove dead nodes.
+names checked in: the installed engine
+SEE: Material; Material Function
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20expression

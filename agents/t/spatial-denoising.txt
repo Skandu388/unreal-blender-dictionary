@@ -1,0 +1,5 @@
+Spatial denoising [General, expert]
+PLAIN: Reducing noise in a picture using the neighbouring pixels of the same frame.
+ASK: Use spatial denoising on the reflections only.
+SEE: Denoiser; Temporal accumulation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spatial%20denoising

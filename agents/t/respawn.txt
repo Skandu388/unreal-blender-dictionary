@@ -1,0 +1,10 @@
+Respawn [General, core]
+PLAIN: The reappearance of a character or object after it died or was destroyed.
+DO: Call RestartPlayer on the Game Mode after destroying the Pawn.
+NAMES: UE function AGameModeBase::RestartPlayer; UE function AGameModeBase::RestartPlayerAtPlayerStart; UE function AController::UnPossess
+VERIFY: A new Pawn is spawned and possessed at a Player Start.
+AVOID: Do not respawn on the client.
+NEEDS: Game Mode
+names checked in: the installed engine
+SEE: Spawn; Checkpoint; Player Controller
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Respawn

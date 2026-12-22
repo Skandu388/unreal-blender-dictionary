@@ -1,0 +1,5 @@
+Rigify [Blender, core]
+PLAIN: An add-on that builds a full character control rig from a template of bones (a metarig).
+ASK: Use Rigify with the human meta-rig and generate the rig.
+SEE: Armature; Bone collection; Inverse kinematics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rigify

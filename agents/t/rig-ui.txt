@@ -1,0 +1,5 @@
+Rig UI [General, pro]
+PLAIN: The panels and buttons that give animators easy access to the rig's switches, sliders and visibility toggles.
+ASK: Build a rig UI panel with the IK/FK sliders for each limb.
+SEE: Custom property; Control Rig; Picker
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rig%20UI

@@ -1,0 +1,5 @@
+Shutter angle [General, pro]
+PLAIN: The film way of stating exposure time as the open part of a spinning shutter disc, in degrees.
+ASK: Set the shutter angle to 180 degrees.
+SEE: Shutter speed; Motion blur; 180-degree shutter rule
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shutter%20angle

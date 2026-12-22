@@ -1,0 +1,10 @@
+Keep a player hooked: the four-beat loop [General, core]
+PLAIN: A way to pace an intro, a quest or a level so the player always has a reason to go on.
+DO: Structure each quest, level or intro as four beats: stakes (someone to care about, something to lose, a clock), a big question, a head fake, then an instant rehook that opens a smaller loop.
+NAMES: none needed
+VERIFY: Mark the four beats on a timeline of the scene: each exists, the answer is held back, and the rehook follows the payoff with no pause.
+AVOID: Plant the false lead earlier so the turn feels earned.
+NEEDS: Storyboard
+no names checked
+SEE: Cutscene; Pacing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Keep%20a%20player%20hooked%3A%20the%20four-beat%20loop

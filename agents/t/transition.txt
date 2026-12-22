@@ -1,0 +1,5 @@
+Transition [Unreal, core]
+PLAIN: An arrow between two states with a rule and a blend time, moving the character from one animation to the next.
+ASK: Add a transition from Idle to Run when speed is above 10.
+SEE: Cut; Fade Track; Dissolve
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Transition

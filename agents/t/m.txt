@@ -1,0 +1,5 @@
+M_ [Unreal, core]
+PLAIN: The prefix Epic's naming page gives to a Material, the recipe that decides how a surface looks.
+ASK: Name the master M_Master_Surface.
+SEE: T_; Material instance; MI_
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=M_

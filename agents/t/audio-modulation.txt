@@ -1,0 +1,5 @@
+Audio modulation [Unreal, expert]
+PLAIN: A system of control buses that change many audio values at once.
+ASK: Use audio modulation to fade the music on pause.
+SEE: Submix; MetaSounds
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Audio%20modulation

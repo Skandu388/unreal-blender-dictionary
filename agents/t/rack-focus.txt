@@ -1,0 +1,5 @@
+Rack focus [General, core]
+PLAIN: Shifting the focus from one subject to another within a shot.
+ASK: Rack focus from the foreground gun to the villain.
+SEE: Focus pull; Depth of field
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rack%20focus

@@ -1,0 +1,5 @@
+Stabilisation [Blender, pro]
+PLAIN: Smoothing shaky footage using tracked motion.
+ASK: Stabilise the footage with 2D stabilisation.
+SEE: Motion tracking; Overscan
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stabilisation

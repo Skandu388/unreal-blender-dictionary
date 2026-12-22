@@ -1,0 +1,5 @@
+Python scripting for pipelines [Both, pro]
+PLAIN: Writing Python code that drives Blender or Unreal to do asset steps automatically.
+ASK: Write a Python script that exports all props from the .blend into the Unreal folder.
+SEE: Headless mode; Automation; Python in the editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Python%20scripting%20for%20pipelines

@@ -1,0 +1,5 @@
+Layer brush [Blender, pro]
+PLAIN: A brush like Draw but with a fixed maximum height, giving the look of a flat layer on the surface.
+ASK: Use the Layer brush to raise the armour plates to an even height.
+SEE: Draw brush; Clay Strips
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Layer%20brush

@@ -1,0 +1,5 @@
+Diegetic [General, core]
+PLAIN: Sound that belongs to the story world, so the characters can hear it too.
+ASK: Make the radio diegetic, so it gets quieter when the camera leaves the room.
+SEE: Non-diegetic; Mix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Diegetic

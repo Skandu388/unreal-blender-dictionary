@@ -1,0 +1,5 @@
+Outline [General, pro]
+PLAIN: A line drawn around the edge of an object.
+ASK: Add a thick white outline when the player looks at an item.
+SEE: Custom depth and stencil; Post process material; Stencil buffer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Outline

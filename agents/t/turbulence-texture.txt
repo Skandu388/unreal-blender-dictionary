@@ -1,0 +1,10 @@
+Turbulence texture [General, pro]
+PLAIN: Chaotic, uneven movement in a flow, with swirls at many sizes.
+DO: Add a noise texture node with detail and distortion for turbulent patterns.
+NAMES: Blender node ShaderNodeTexNoise
+VERIFY: Preview shows billowing, swirling noise.
+AVOID: Do not use it as an exact repeat.
+NEEDS: Gradient
+names checked in: the manual
+SEE: fBm; Noise; Procedural texture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Turbulence%20texture

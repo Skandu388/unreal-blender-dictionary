@@ -1,0 +1,9 @@
+Material (Unreal) [Unreal, core]
+PLAIN: The definition of an object's surface in Unreal: like paint applied to a mesh, it tells the renderer how the surface should interact with the light in the scene.
+DO: Create the Material asset in the Content Browser and name it with the M_ prefix.
+NAMES: UE class UMaterial; UE class UMaterialInterface
+VERIFY: The asset opens in the Material Editor and the Apply button compiles it without errors.
+AVOID: Do not apply a Material with compile errors; it falls back to the default material.
+names checked in: the installed engine
+SEE: Material Instance; Master material; Shader
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20%28Unreal%29

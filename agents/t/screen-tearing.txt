@@ -1,0 +1,5 @@
+Screen tearing [General, core]
+PLAIN: A visible horizontal split in the picture where part shows the new frame and part still shows the old one.
+ASK: I see screen tearing when turning fast; enable vsync or variable refresh.
+SEE: Vsync; Swap chain; Back buffer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Screen%20tearing

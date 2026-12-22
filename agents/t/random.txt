@@ -1,0 +1,5 @@
+Random [General, core]
+PLAIN: Numbers you cannot predict by looking at them.
+ASK: Give each tree a random rotation around Z.
+SEE: Seed; Deterministic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Random

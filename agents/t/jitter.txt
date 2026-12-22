@@ -1,0 +1,5 @@
+Jitter [General, pro]
+PLAIN: A tiny deliberate shift of the picture each frame, smaller than a pixel, so that successive frames sample different spots inside each pixel.
+ASK: My custom shader flickers because it ignores the TAA jitter.
+SEE: TAA; TSR; Motion vectors
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Jitter

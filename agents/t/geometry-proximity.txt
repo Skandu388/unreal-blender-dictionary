@@ -1,0 +1,5 @@
+Geometry Proximity [Blender, pro]
+PLAIN: A node that finds the closest point, edge or face of a target shape and how far it is.
+ASK: Use Geometry Proximity to make moss grow only near the wall.
+SEE: Raycast; Sample nodes; Fields
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Geometry%20Proximity

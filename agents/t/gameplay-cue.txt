@@ -1,0 +1,10 @@
+Gameplay Cue [Unreal, pro]
+PLAIN: A cosmetic reaction (sound, particle, flash) triggered by a tag when an effect or ability happens.
+DO: Fire cues by tag: ExecuteGameplayCue or from a Gameplay Effect.
+NAMES: UE class UGameplayCueNotify_Static; UE class AGameplayCueNotify_Actor; UE function UAbilitySystemComponent::ExecuteGameplayCue
+VERIFY: The cue notify plays its effect on the target.
+AVOID: Do not put gameplay logic in cues.
+NEEDS: Gameplay Tag
+names checked in: the installed engine
+SEE: Gameplay Ability System; Gameplay Tag; Gameplay Effect
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gameplay%20Cue

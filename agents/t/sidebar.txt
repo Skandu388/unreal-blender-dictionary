@@ -1,0 +1,5 @@
+Sidebar [Blender, core]
+PLAIN: A panel that slides out on the right of an editor when you press N.
+ASK: Open the sidebar and type exact location values in the Item tab.
+SEE: Toolbar; Properties editor; Add-on
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sidebar

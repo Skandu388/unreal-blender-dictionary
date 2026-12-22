@@ -1,0 +1,5 @@
+Geometry cache [Unreal, pro]
+PLAIN: An Unreal asset that plays back a mesh animation saved as stored vertex positions, such as a simulation from another program.
+ASK: Import the Alembic as a geometry cache and play it in the sequence.
+SEE: Alembic; Skeletal Mesh; Bake animation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Geometry%20cache

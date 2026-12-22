@@ -1,0 +1,5 @@
+Layer Weight [Blender, pro]
+PLAIN: A Blender node giving angle-based masks, Fresnel and Facing.
+ASK: Use Layer Weight Fresnel for the edge glow.
+SEE: Fresnel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Layer%20Weight

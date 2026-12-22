@@ -1,0 +1,5 @@
+Pre-skinned local bounds [Unreal, expert]
+PLAIN: The size box (bounds) of a skeletal mesh before animation is applied.
+ASK: The character disappears at the edge of the screen, so widen the bounds.
+SEE: Skeletal Mesh; Animation Sequence; Culling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pre-skinned%20local%20bounds

@@ -1,0 +1,9 @@
+Shrinkwrap modifier [Blender, core]
+PLAIN: A modifier that moves each point of one mesh onto the surface of another, with a wrap method and an offset.
+DO: Add a Shrinkwrap modifier to wrap a mesh on a target.
+NAMES: Blender modifier Shrinkwrap; Blender prop ShrinkwrapModifier.target
+VERIFY: The mesh sits on the target surface.
+AVOID: Never shrinkwrap onto a low-poly target for a smooth result.
+names checked in: the manual
+SEE: Retopology; Surface Deform modifier; Snapping
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shrinkwrap%20modifier

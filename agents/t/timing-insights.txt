@@ -1,0 +1,5 @@
+Timing Insights [Unreal, pro]
+PLAIN: The Unreal Insights window that shows frames, threads and function (timer) times along a timeline, with Frames, Timing and Log panels and Timers and Counters tabs.
+ASK: Open Timing Insights and find what runs on the game thread during the hitch.
+SEE: Unreal Insights; Hitch; Game thread
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Timing%20Insights

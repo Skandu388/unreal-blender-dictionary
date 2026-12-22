@@ -1,0 +1,5 @@
+Final comp [General, core]
+PLAIN: The finished composite of a shot, in which all the picture elements are combined into one final image.
+ASK: Deliver the final comp of shot 40 after the director's notes.
+SEE: Compositing; Slap comp; Dailies
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Final%20comp

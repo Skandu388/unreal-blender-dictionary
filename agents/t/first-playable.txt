@@ -1,0 +1,5 @@
+First playable [General, pro]
+PLAIN: A version with representative gameplay and assets.
+ASK: Aim for a first playable in four weeks.
+SEE: Prototype; Vertical slice; Greybox
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=First%20playable

@@ -1,0 +1,5 @@
+DirectX 12 [General, core]
+PLAIN: Microsoft's low-level graphics system for Windows and Xbox.
+ASK: Switch the project to DirectX 12 so hardware ray tracing works.
+SEE: RHI; Shader model; Vulkan
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=DirectX%2012

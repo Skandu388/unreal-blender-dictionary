@@ -1,0 +1,5 @@
+Ease in and ease out [General, core]
+PLAIN: Motion that starts slowly, speeds up, then slows to a stop, instead of moving at one constant speed.
+ASK: Add ease in and ease out to the door opening so it does not move like a switch.
+SEE: Interpolation; Keyframe; Camera move
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ease%20in%20and%20ease%20out

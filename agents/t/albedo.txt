@@ -1,0 +1,10 @@
+Albedo [Both, core]
+PLAIN: The plain colour of a surface under neutral light, with no highlights or shadows.
+DO: Wire the albedo texture into the Base Color input of the material, in sRGB, with no lighting baked in.
+NAMES: UE prop UMaterial::BaseColor; Blender node ShaderNodeBsdfPrincipled
+VERIFY: Read the Base Color pin link; the Lit viewport mode shows the texture without painted shadows.
+AVOID: Do not paint light and shadow into the base colour; Unreal lights it again.
+NEEDS: PBR
+names checked in: both
+SEE: Diffuse reflection; Metal vs dielectric; Global illumination
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Albedo

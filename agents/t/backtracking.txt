@@ -1,0 +1,5 @@
+Backtracking [General, pro]
+PLAIN: Returning to an earlier area, often after unlocking something new.
+ASK: Add a shortcut so backtracking to the hub takes seconds.
+SEE: Gating; Critical path; Flow
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Backtracking

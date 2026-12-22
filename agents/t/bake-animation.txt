@@ -1,0 +1,5 @@
+Bake animation [Both, pro]
+PLAIN: Converting animation made with constraints, drivers or other helpers into plain keyframes so it plays anywhere.
+ASK: Bake animation on export so the constraints do not matter.
+SEE: FBX; Alembic; Armature
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bake%20animation

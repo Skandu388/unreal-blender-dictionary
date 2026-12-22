@@ -1,0 +1,5 @@
+Seed [General, core]
+PLAIN: The starting number for a random generator.
+ASK: Keep the seed at 42 so the rocks land the same way each run.
+SEE: Random; Deterministic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Seed

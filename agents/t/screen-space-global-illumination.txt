@@ -1,0 +1,5 @@
+Screen space global illumination [Unreal, pro]
+PLAIN: A cheap bounce-light method that only uses what is visible on screen.
+ASK: Do not use screen space GI here; use Lumen so off-screen light still bounces.
+SEE: Lumen; Screen space reflections; Global illumination
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Screen%20space%20global%20illumination

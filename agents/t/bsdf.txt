@@ -1,0 +1,5 @@
+BSDF [General, pro]
+PLAIN: A BRDF extended to also include light passing through.
+ASK: Use a Principled BSDF for the surface, not a plain diffuse.
+SEE: BRDF; Transmission; Principled BSDF
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BSDF

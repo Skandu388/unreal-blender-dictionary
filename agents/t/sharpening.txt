@@ -1,0 +1,5 @@
+Sharpening [General, core]
+PLAIN: Boosting contrast along edges to make an image look crisper.
+ASK: Lower the sharpening, it is making halos.
+SEE: TSR; Upscaling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sharpening

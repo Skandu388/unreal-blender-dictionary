@@ -1,0 +1,5 @@
+Cine Camera Actor [Unreal, core]
+PLAIN: Unreal's film-style camera with real-world lens and sensor settings.
+ASK: Use a Cine Camera Actor with a Super 35 filmback for the hero shots.
+SEE: Filmback; Focal length; Aperture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cine%20Camera%20Actor

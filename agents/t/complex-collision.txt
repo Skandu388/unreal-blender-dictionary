@@ -1,0 +1,5 @@
+Complex collision [Unreal, pro]
+PLAIN: Collision that uses the visible mesh's own triangles, exact but slow.
+ASK: Use complex collision for the exact line trace.
+SEE: Simple collision; Complex as simple; Collision presets
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Complex%20collision

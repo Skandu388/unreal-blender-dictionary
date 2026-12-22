@@ -1,0 +1,5 @@
+Git LFS [General, pro]
+PLAIN: An add-on to Git that replaces large files, such as textures and videos, with small text pointers in the repository and keeps the real contents on a remote host.
+ASK: Track png, fbx and uasset files with Git LFS.
+SEE: Git; Perforce; Lock
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Git%20LFS

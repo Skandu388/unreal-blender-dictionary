@@ -1,0 +1,5 @@
+Mobile material [Unreal, pro]
+PLAIN: A Material made to run on phone and tablet graphics chips.
+ASK: Make a mobile material with a base colour and a normal map only, and test it at feature level ES3_1.
+SEE: Feature level; Quality switch
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mobile%20material

@@ -1,0 +1,10 @@
+Build a terrain: sculpt, paint, trees, grass [Unreal, core]
+PLAIN: An outdoor level is built in a fixed order: shape the ground, paint its surface, plant big plants, then add grass.
+DO: Create a Landscape, sculpt hills, build a Landscape Material with Layer Blend, paint layers, paint foliage trees, and add grass through a Landscape Grass Type fed by a Grass Output node.
+NAMES: UE class ALandscape; UE class ULandscapeLayerInfoObject; UE class UMaterialExpressionLandscapeLayerBlend; UE class UMaterialExpressionLandscapeLayerCoords; UE class ULandscapeGrassType; UE class UMaterialExpressionLandscapeGrassOutput
+VERIFY: The Landscape has the material assigned, layer info assets exist, painted layers show in the viewport, and grass appears on the grass layer in play.
+AVOID: Create layer info assets before painting; Nanite meshes ignore cull distance.
+NEEDS: Landscape; Foliage
+names checked in: the installed engine
+SEE: Landscape; Landscape layer; Layer Info
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Build%20a%20terrain%3A%20sculpt%2C%20paint%2C%20trees%2C%20grass

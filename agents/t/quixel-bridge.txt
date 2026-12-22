@@ -1,0 +1,5 @@
+Quixel Bridge [General, pro]
+PLAIN: The plugin that linked Unreal to the Megascans library; Epic now points to Fab for the same content.
+ASK: Download the medium-quality version of the cliff scan with Quixel Bridge.
+SEE: Megascans; Fab
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quixel%20Bridge

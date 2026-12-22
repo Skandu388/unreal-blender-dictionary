@@ -1,0 +1,5 @@
+MSAA [General, pro]
+PLAIN: Anti-aliasing that checks edges at several points per pixel.
+ASK: Use 4x MSAA in the VR forward renderer.
+SEE: Forward shading; TAA; Anti-aliasing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=MSAA

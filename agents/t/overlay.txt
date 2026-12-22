@@ -1,0 +1,5 @@
+Overlay [General, core]
+PLAIN: A blend that combines multiply and screen: dark areas of the base get darker, light areas get lighter, mid-grey leaves the top layer unchanged.
+ASK: Use Overlay to add the detail texture on top of the colour.
+SEE: Multiply; Screen; Blend modes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Overlay

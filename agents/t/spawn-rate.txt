@@ -1,0 +1,10 @@
+Spawn rate [Unreal, core]
+PLAIN: How many particles an emitter makes per second.
+DO: Add Spawn Rate to Emitter Update and set the rate in particles per second.
+NAMES: UE module SpawnRate
+VERIFY: The live particle count in the preview levels off near rate times lifetime.
+AVOID: Never use Spawn Rate for a one-shot; use a burst.
+NEEDS: Burst
+names checked in: the installed engine
+SEE: Burst; Lifetime; Particle count budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spawn%20rate

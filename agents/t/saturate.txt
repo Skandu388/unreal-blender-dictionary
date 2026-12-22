@@ -1,0 +1,5 @@
+Saturate [General, core]
+PLAIN: Clamp a value to between 0 and 1.
+ASK: Pass the result through Saturate before connecting it to Opacity.
+SEE: Clamp; Saturation; Lerp
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Saturate

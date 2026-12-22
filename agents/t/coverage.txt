@@ -1,0 +1,5 @@
+Coverage [General, core]
+PLAIN: All the footage shot of a scene, from different angles and sizes, so the editor has enough to cut with.
+ASK: Plan coverage: wide, two close-ups and an insert.
+SEE: Master shot; Cutaway; Shot list
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Coverage

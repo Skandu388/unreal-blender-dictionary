@@ -1,0 +1,9 @@
+Bezier [General, core]
+PLAIN: A curve shaped by points with handles you pull, like a bent wire.
+DO: Add a Bezier curve and set handle types on its control points.
+NAMES: Blender operator curve.primitive_bezier_curve_add; Blender operator curve.handle_type_set; Blender prop BezierSplinePoint.handle_left_type
+VERIFY: Read spline.bezier_points[i].handle_left_type and handle_right_type; the curve in a viewport screenshot has no kinks where Aligned or Vector is not intended.
+AVOID: Never place points off-plane by accident; check the curve in two orthographic views.
+names checked in: the manual
+SEE: Spline; Easing; Curve
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bezier

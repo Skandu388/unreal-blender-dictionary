@@ -1,0 +1,5 @@
+FBX animation take [General, pro]
+PLAIN: A named animation clip stored inside an FBX file; one file can hold several.
+ASK: Export every action as a separate take in the FBX.
+SEE: FBX; Action; Animation Sequence
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FBX%20animation%20take

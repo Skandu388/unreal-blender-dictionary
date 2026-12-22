@@ -1,0 +1,9 @@
+Dynamic mesh [Unreal, pro]
+PLAIN: A mesh Unreal can change while running, kept in a form made for editing and procedural shapes, unlike a static mesh which is fixed once built.
+DO: Use a Dynamic Mesh for runtime-edited geometry.
+NAMES: UE class UDynamicMesh; UE class ADynamicMeshActor; UE class UDynamicMeshComponent
+VERIFY: The actor shows the generated geometry in PIE.
+AVOID: Never use it for static meshes that never change; use a Static Mesh.
+names checked in: the installed engine
+SEE: Geometry Script; Modeling Mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dynamic%20mesh

@@ -1,0 +1,5 @@
+Parallax [General, core]
+PLAIN: Nearby things appearing to shift more than far things when your viewpoint moves.
+ASK: Add layers for stronger parallax in the dolly shot.
+SEE: Dolly; Truck; Depth staging
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Parallax

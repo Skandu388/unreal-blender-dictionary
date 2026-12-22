@@ -1,0 +1,5 @@
+Minimap (World Partition) [Unreal, expert]
+PLAIN: A flat overview image of the world used by the World Partition Editor.
+ASK: Rebuild the World Partition minimap after moving the town.
+SEE: World Partition Editor; Level
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Minimap%20%28World%20Partition%29

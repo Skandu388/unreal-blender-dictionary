@@ -1,0 +1,5 @@
+Film grain [General, core]
+PLAIN: A fine speckle added to imitate film stock or break up banding.
+ASK: Add light film grain.
+SEE: Banding; Dithering; Noise
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Film%20grain

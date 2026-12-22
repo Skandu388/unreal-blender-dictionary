@@ -1,0 +1,5 @@
+Distance [General, core]
+PLAIN: How far apart two points are: the length of the vector between them.
+ASK: Trigger the door when the distance to the player is under 300 units.
+SEE: Falloff; Magnitude
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distance

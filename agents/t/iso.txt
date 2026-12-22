@@ -1,0 +1,5 @@
+ISO [General, core]
+PLAIN: A number for how sensitive the film or sensor is to light.
+ASK: Set ISO 800 for the dim room and expect more grain.
+SEE: Exposure triangle; Dynamic range; Aperture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ISO

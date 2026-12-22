@@ -1,0 +1,5 @@
+Grooming [Unreal, pro]
+PLAIN: Making hair, fur or feathers as many individual strands that can be styled; Unreal calls the asset a groom.
+ASK: Groom the beard as strands and keep a hair-card version for low settings.
+SEE: Hair cards; Strands; Hair strands
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Grooming

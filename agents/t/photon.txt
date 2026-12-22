@@ -1,0 +1,5 @@
+Photon [General, core]
+PLAIN: A single quantum of light, the unit it comes in.
+ASK: Add a warm light above the table so the bounce light reaches the far wall.
+SEE: Light; Radiance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Photon

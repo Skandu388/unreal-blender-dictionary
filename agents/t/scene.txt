@@ -1,0 +1,5 @@
+Scene [Blender, core]
+PLAIN: A complete world inside the file with its own objects, camera, render settings and frame range.
+ASK: Add a new scene for shot two and link the character into it.
+SEE: View layer; Video Sequencer; Frame range
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scene

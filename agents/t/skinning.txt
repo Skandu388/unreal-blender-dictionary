@@ -1,0 +1,5 @@
+Skinning [General, core]
+PLAIN: Attaching a model's surface to the bones so it follows them when they move.
+ASK: Skin the mesh to the armature with automatic weights, then fix the shoulders.
+SEE: Armature; Skeletal Mesh; Skin weights
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skinning

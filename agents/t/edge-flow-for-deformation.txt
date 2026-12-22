@@ -1,0 +1,5 @@
+Edge flow for deformation [General, pro]
+PLAIN: Building a mesh whose edge loops follow the body's natural contours, with loops where it must bend, such as around joints.
+ASK: Add three edge loops at the elbow for clean deformation.
+SEE: Skinning; Skin weights; Corrective shape
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edge%20flow%20for%20deformation

@@ -1,0 +1,5 @@
+GC clustering [Unreal, expert]
+PLAIN: Grouping related objects so garbage collection can treat them as a unit.
+ASK: Enable GC clustering for the level's static objects.
+SEE: Garbage collection; Hitch; Pooling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=GC%20clustering

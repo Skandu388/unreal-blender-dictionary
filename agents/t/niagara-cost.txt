@@ -1,0 +1,5 @@
+Niagara cost [Unreal, pro]
+PLAIN: How much processor or graphics-card time the particle effects of a scene use.
+ASK: Open the Niagara Effect Type for the explosion and set a max distance and a max instance count, then check stat niagara.
+SEE: stat niagara; Overdraw; Scalability settings
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Niagara%20cost

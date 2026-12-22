@@ -1,0 +1,5 @@
+Reimport [Unreal, core]
+PLAIN: Re-reading the original file for an asset that is already in the project, to update it after the source changed.
+ASK: Reimport the mesh after I fixed it in Blender.
+SEE: Source asset; Interchange; Round trip
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reimport

@@ -1,0 +1,5 @@
+Nanite Skeletal Mesh [Unreal, pro]
+PLAIN: Unreal's support for using Nanite on animated, skinned characters, so they can have very high triangle counts and still draw cheaply.
+ASK: Enable Nanite on this skeletal mesh and tell me which parts, such as morph targets for the face, stop working.
+SEE: Nanite; Skeletal mesh; Morph target
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nanite%20Skeletal%20Mesh

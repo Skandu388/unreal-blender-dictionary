@@ -1,0 +1,10 @@
+Shape key [Both, core]
+PLAIN: Blender's name for stored alternate shapes of a mesh that are blended in and out, used for expressions and corrections.
+DO: Create a shape key (Blender) or Morph Target (Unreal) with the same name on both sides and drive its value from 0 to 1.
+NAMES: Blender operator bpy.ops.object.shape_key_add; Blender prop ShapeKey.value; Blender prop ShapeKey.slider_min; UE class UMorphTarget; UE function SetMorphTarget
+VERIFY: Set the key value 0 then 1 and read vertex positions; they differ. In UE SetMorphTarget moves the mesh.
+AVOID: Do not rename a shape key after export; names must match.
+NEEDS: Skeletal Mesh Editor
+names checked in: both
+SEE: Driver; Mesh; Vertex group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shape%20key

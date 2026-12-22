@@ -1,0 +1,5 @@
+Fix up redirectors [Unreal, core]
+PLAIN: The editor command that updates everything pointing at an old location to the new one and removes the redirector files.
+ASK: Fix up redirectors in the Props folder after the move.
+SEE: Redirector; Resave
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fix%20up%20redirectors

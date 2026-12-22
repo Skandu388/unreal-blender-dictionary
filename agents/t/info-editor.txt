@@ -1,0 +1,5 @@
+Info Editor [Blender, pro]
+PLAIN: An editor that prints a log of the operators you run, as Python-like lines.
+ASK: Check the Info Editor for the exact operator my last click ran.
+SEE: Operator; Python API; Python Console
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Info%20Editor

@@ -1,0 +1,5 @@
+Sync markers [Unreal, pro]
+PLAIN: Named labels placed on an animation that mark moments, such as a foot touching down, so that blended animations can line up.
+ASK: Add left and right foot sync markers to the walk and run.
+SEE: Sync group; Blend Space; Walk cycle
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sync%20markers

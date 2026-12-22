@@ -1,0 +1,5 @@
+Light probe [Blender, pro]
+PLAIN: Objects in EEVEE that record surrounding light for indirect lighting and reflections.
+ASK: Add a light probe at the doorway so the character is lit correctly.
+SEE: Light object; EEVEE; Bake
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20probe

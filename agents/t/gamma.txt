@@ -1,0 +1,5 @@
+Gamma [General, core]
+PLAIN: A curve that squeezes brightness to match how people see and how old screens behaved; typical value 2.2.
+ASK: The image looks washed out; I think the gamma is applied twice.
+SEE: Linear light; sRGB; Linear colour
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gamma

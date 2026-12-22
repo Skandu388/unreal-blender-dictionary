@@ -1,0 +1,5 @@
+Depth precision [General, pro]
+PLAIN: How finely the depth buffer can tell two nearby distances apart.
+ASK: Move the near clip plane out a little to improve depth precision at distance.
+SEE: Z-fighting; Near and far clip planes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Depth%20precision

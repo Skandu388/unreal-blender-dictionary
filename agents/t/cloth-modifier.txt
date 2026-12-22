@@ -1,0 +1,5 @@
+Cloth modifier [Blender, pro]
+PLAIN: Simulates cloth, fabric that falls, folds and hangs.
+ASK: Add a Cloth modifier to the plane and pin the top edge with a vertex group.
+SEE: Force field; Bake; Modifier stack
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cloth%20modifier

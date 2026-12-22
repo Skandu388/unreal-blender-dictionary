@@ -1,0 +1,5 @@
+Meta-rig [Blender, pro]
+PLAIN: A simple skeleton of bone chains that Rigify turns into the full rig.
+ASK: Fit the human meta-rig to my character before pressing Generate Rig.
+SEE: Rigify; Armature; Rest pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Meta-rig

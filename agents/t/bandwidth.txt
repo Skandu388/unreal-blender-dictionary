@@ -1,0 +1,5 @@
+Bandwidth [General, pro]
+PLAIN: How much data can be read from or written to memory per second.
+ASK: Memory bandwidth is the limit here, so lower the texture size.
+SEE: Fill rate; Bottleneck
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bandwidth

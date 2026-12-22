@@ -1,0 +1,5 @@
+Colour space [General, core]
+PLAIN: A definition of what colour numbers mean, so the same numbers always give the same colour.
+ASK: Make sure the texture colour space is correct, since it looks washed out.
+SEE: sRGB; Gamut; ACES
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Colour%20space

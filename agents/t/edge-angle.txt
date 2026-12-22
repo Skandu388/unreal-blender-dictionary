@@ -1,0 +1,9 @@
+Edge angle [Blender, pro]
+PLAIN: The angle between two faces that meet at an edge.
+DO: Smooth by angle: edges above the threshold stay sharp.
+NAMES: Blender operator object.shade_auto_smooth
+VERIFY: A matcap render shows creases only above the angle.
+AVOID: Never set the angle so high that hard edges smooth.
+names checked in: the manual
+SEE: Sharp edge; Shade auto smooth
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edge%20angle

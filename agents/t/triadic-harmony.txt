@@ -1,0 +1,5 @@
+Triadic harmony [General, pro]
+PLAIN: A colour scheme of three colours equally spaced around the colour wheel.
+ASK: Use a triadic palette: red, yellow and blue, with one as the main colour.
+SEE: Colour wheel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Triadic%20harmony

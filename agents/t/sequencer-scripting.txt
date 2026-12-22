@@ -1,0 +1,5 @@
+Sequencer scripting [Unreal, expert]
+PLAIN: Controlling Sequencer from Python or Blueprint code instead of by hand.
+ASK: Use Sequencer scripting in Python to add a camera cut for every shot.
+SEE: Level Sequence; Track; Sequencer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sequencer%20scripting

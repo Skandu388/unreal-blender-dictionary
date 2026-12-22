@@ -1,0 +1,5 @@
+Startup file [Blender, core]
+PLAIN: The file Blender opens when it starts, holding your default scene and workspaces.
+ASK: Save the current layout as my startup file.
+SEE: Application template; Workspace; Preferences
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Startup%20file

@@ -1,0 +1,5 @@
+Lumen scene [Unreal, pro]
+PLAIN: A simplified copy of the world that Lumen keeps for tracing rays, made from simple mesh cards and distance fields rather than full detail.
+ASK: Open the Lumen Scene view to see why the corridor looks dark.
+SEE: Surface cache; Mesh cards; Software ray tracing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lumen%20scene

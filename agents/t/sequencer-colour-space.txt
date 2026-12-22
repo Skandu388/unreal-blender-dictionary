@@ -1,0 +1,5 @@
+Sequencer colour space [Blender, expert]
+PLAIN: The colour space the Video Sequencer works in; sRGB by default.
+ASK: Set the Sequencer colour space to sRGB.
+SEE: Colour space; Video Sequencer; View transform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sequencer%20colour%20space

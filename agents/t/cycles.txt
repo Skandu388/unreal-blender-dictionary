@@ -1,0 +1,9 @@
+Cycles [Blender, core]
+PLAIN: Blender's physically based path-tracing render engine, which follows light rays for realistic results.
+DO: Set the render engine to Cycles, then set device and samples.
+NAMES: Blender enum CYCLES; Blender prop RenderSettings.engine; Blender prop CyclesRenderSettings.samples; Blender prop CyclesRenderSettings.device
+VERIFY: scene.render.engine prints 'CYCLES'.
+AVOID: Do not assume a GPU is used; check the device and the preferences.
+names checked in: both
+SEE: EEVEE; Denoising; Render engine
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cycles

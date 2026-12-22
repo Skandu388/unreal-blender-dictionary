@@ -1,0 +1,10 @@
+Budget [General, core]
+PLAIN: The agreed limit of triangles, textures or memory allowed for an asset.
+DO: Set a triangle budget per asset class and compare the measured count against it.
+NAMES: Blender menu Overlays > Statistics; UE console stat unit
+VERIFY: Statistics overlay triangle count is at or below the budget number written in the asset list.
+AVOID: Never judge the budget by vertex count when the target counts triangles.
+NEEDS: Triangle count
+names checked in: the manual
+SEE: Triangle count; LOD chain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Budget

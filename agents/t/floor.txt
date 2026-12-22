@@ -1,0 +1,5 @@
+Floor [General, core]
+PLAIN: Rounding a number down to the whole number below it.
+ASK: Use Floor of the UV times 8 to get grid cells.
+SEE: Ceil; Frac
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Floor

@@ -1,0 +1,10 @@
+Sky Texture [Blender, core]
+PLAIN: A Blender node that makes a physically based sky.
+DO: Add a Sky Texture node into the World background and set its sun position.
+NAMES: Blender node Sky Texture; Blender type ShaderNodeTexSky; Blender node Background
+VERIFY: The World background must show a sky; changing Sun Elevation must change colour and light.
+AVOID: Do not forget to connect it to the Background node.
+NEEDS: World shader
+names checked in: the manual
+SEE: World shader; Sun light; Aerial perspective
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sky%20Texture

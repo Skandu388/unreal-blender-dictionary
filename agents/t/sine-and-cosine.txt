@@ -1,0 +1,5 @@
+Sine and cosine [General, core]
+PLAIN: Smooth waves that swing between -1 and 1 forever.
+ASK: Use a sine wave on time to make the lamp bob up and down.
+SEE: Delta time; Remap; Lerp
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sine%20and%20cosine

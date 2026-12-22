@@ -1,0 +1,5 @@
+Stabilize Stroke [General, pro]
+PLAIN: A setting that makes the stroke lag behind the cursor and follow a smoothed path, so shaky hand movement is evened out.
+ASK: Turn on Stabilize Stroke with a radius of 40 so the panel lines come out clean.
+SEE: Stroke; Brush
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stabilize%20Stroke

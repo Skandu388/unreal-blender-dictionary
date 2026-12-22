@@ -1,0 +1,10 @@
+Lighting Only view [Unreal, core]
+PLAIN: View mode showing only the lighting result on plain grey surfaces.
+DO: Switch the viewport to Lighting Only to see light on white surfaces.
+NAMES: UE view mode VMI_LightingOnly; UE console command viewmode lightingonly
+VERIFY: The screenshot must show white-grey surfaces with no textures.
+AVOID: Do not judge material colour here.
+NEEDS: Detail Lighting view
+names checked in: the installed engine
+SEE: Detail Lighting view; Clay render; Lookdev
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lighting%20Only%20view

@@ -1,0 +1,5 @@
+Edit Mode (armature) [Blender, pro]
+PLAIN: The Blender mode in which you create, move and delete bones to define the skeleton's rest shape.
+ASK: In armature Edit Mode, move the elbow bone back 2 centimetres.
+SEE: Pose Mode; Bone roll; Rest pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edit%20Mode%20%28armature%29

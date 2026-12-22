@@ -1,0 +1,5 @@
+Camera Cut Track [Unreal, core]
+PLAIN: A track that decides which camera the viewer sees at each moment.
+ASK: Use a Camera Cut Track to switch from camera A to B at frame 120.
+SEE: Cine Camera Actor; Shot Track; Cut
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20Cut%20Track

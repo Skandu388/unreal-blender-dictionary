@@ -1,0 +1,5 @@
+Shader to RGB [Blender, expert]
+PLAIN: A Blender EEVEE node that converts a lit result into colours for stylised or toon looks.
+ASK: Use Shader to RGB then a ColorRamp for a toon look in Eevee.
+SEE: Unlit; Toon shading
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shader%20to%20RGB

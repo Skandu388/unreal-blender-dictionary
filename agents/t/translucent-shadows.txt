@@ -1,0 +1,5 @@
+Translucent shadows [Unreal, expert]
+PLAIN: Shadows from see-through things like smoke, which are lighter than solid shadows.
+ASK: Allow translucent shadows only on the smoke plume.
+SEE: Volumetric shadows; Shadow map; Translucency lighting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Translucent%20shadows

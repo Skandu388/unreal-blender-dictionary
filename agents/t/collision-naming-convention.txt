@@ -1,0 +1,5 @@
+Collision naming convention [Unreal, core]
+PLAIN: The rule that names collision shapes inside an FBX so Unreal picks them up on import: UBX_ box, UCP_ capsule, USP_ sphere, UCX_ convex, each followed by the render mesh's exact name...
+ASK: Name the collision shapes UBX_ and UCX_ with the exact name of Tree_01 so Unreal imports them as collision.
+SEE: UBX_; UCX_; USP_
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collision%20naming%20convention

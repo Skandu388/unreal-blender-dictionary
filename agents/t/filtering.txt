@@ -1,0 +1,10 @@
+Filtering [General, core]
+PLAIN: How the graphics card blends neighbouring texels to produce a smooth colour.
+DO: Choose the texture filter to match the look: smooth or sharp texels.
+NAMES: UE property UTexture::Filter; UE value TF_Nearest; UE value TF_Bilinear; UE value TF_Trilinear; Blender node ShaderNodeTexImage interpolation Closest
+VERIFY: Zoom in close: Nearest shows hard square texels; Bilinear blends them.
+AVOID: Do not use Nearest on photographic textures.
+NEEDS: Mip Gen Settings
+names checked in: both
+SEE: Bilinear filtering; Trilinear filtering; Anisotropic filtering
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Filtering

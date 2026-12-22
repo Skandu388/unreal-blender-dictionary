@@ -1,0 +1,5 @@
+Python API [Blender, core]
+PLAIN: Blender's Python API: the set of commands that lets a script do many of the things the interface can do.
+ASK: Use bpy to loop over the collection and export each object.
+SEE: bpy.data; bpy.context; bpy.ops
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Python%20API

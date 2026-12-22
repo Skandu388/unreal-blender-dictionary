@@ -1,0 +1,5 @@
+Latency [General, core]
+PLAIN: The time delay between a cause and its effect.
+ASK: Cut the input latency of the controls to under 50 ms.
+SEE: Input lag; Frame time; Vsync
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Latency

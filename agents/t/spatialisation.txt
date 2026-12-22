@@ -1,0 +1,5 @@
+Spatialisation [Unreal, core]
+PLAIN: Placing a sound in 3D so it seems to come from a direction: simple panning between speakers, or binaural HRTF for headphones.
+ASK: Turn on spatialisation for the radio.
+SEE: HRTF; Attenuation; Binaural
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spatialisation

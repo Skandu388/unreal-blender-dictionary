@@ -1,0 +1,5 @@
+Stage [Unreal, pro]
+PLAIN: Putting the cooked game and the files it needs into a staging folder.
+ASK: Stage the cooked game into the Saved folder.
+SEE: Cook; Package; Pak file
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stage

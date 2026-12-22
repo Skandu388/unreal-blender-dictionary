@@ -1,0 +1,10 @@
+Design and build interface motion [Both, core]
+PLAIN: Motion in an interface (a menu sliding in, a button reacting, a card changing) is there to tell the player or visitor what just happened, not to decorate.
+DO: For each state change write the motion's purpose in one sentence, animate position, scale, rotation or opacity, pick the shortest readable duration with ease out, and add a reduced-motion version.
+NAMES: UE class UWidgetAnimation; UE class UUserWidget; UE class UInvalidationBox
+VERIFY: Each motion has a one-sentence purpose; with reduce-motion on, large movement is a fade or removed; frame rate holds on the slow device.
+AVOID: Never use linear easing for things that appear.
+NEEDS: Easing; Widget Blueprint
+names checked in: the installed engine
+SEE: Widget animation; Widget Blueprint; UMG
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Design%20and%20build%20interface%20motion

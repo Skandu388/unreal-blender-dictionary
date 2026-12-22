@@ -1,0 +1,5 @@
+Max influences [General, pro]
+PLAIN: The most bones allowed to move one vertex of the skin.
+ASK: Limit the skin weights to 4 bone influences per vertex, then normalise, so it works with Unreal's default skinning.
+SEE: Skin weights; Normalise weights; Skeletal Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Max%20influences

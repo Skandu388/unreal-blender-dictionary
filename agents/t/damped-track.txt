@@ -1,0 +1,5 @@
+Damped Track [Blender, pro]
+PLAIN: Constraints that make a bone or object point at a target, used for eyes, heads and turrets.
+ASK: Add a Damped Track on each eye bone aimed at one look-at control.
+SEE: Constraint; Eye rig; Aim Offset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Damped%20Track

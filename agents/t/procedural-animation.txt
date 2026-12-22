@@ -1,0 +1,5 @@
+Procedural animation [General, pro]
+PLAIN: Animation generated automatically by rules or maths while the game runs, instead of keyed by hand.
+ASK: Make the spider legs procedural so they step to the terrain.
+SEE: Control Rig; Full Body IK; Rigid body
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Procedural%20animation

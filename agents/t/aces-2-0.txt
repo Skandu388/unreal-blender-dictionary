@@ -1,0 +1,5 @@
+ACES 2.0 [Blender, pro]
+PLAIN: The newer version of the ACES view transform with a more neutral look.
+ASK: Use the ACES 2.0 view transform for a more neutral highlight roll-off.
+SEE: ACES; ACES 1.3; View transform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ACES%202.0

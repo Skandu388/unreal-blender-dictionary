@@ -1,0 +1,5 @@
+Luminance weights [General, pro]
+PLAIN: The factors used to turn red, green and blue into one grey value; for Rec.
+ASK: Convert to greyscale using the standard luminance weights 0.2126, 0.7152, 0.0722.
+SEE: Luminance; RGB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Luminance%20weights

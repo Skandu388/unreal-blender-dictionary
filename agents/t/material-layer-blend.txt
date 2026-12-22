@@ -1,0 +1,5 @@
+Material Layer Blend [Unreal, pro]
+PLAIN: A saved asset that says how one Material Layer is mixed onto the layer below it, usually using a mask.
+ASK: Use a Material Layer Blend with a height mask so rust collects in the cracks.
+SEE: Material Layer; Height lerp; Lerp
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20Layer%20Blend

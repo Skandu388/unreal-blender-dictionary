@@ -1,0 +1,5 @@
+LOD group [Unreal, pro]
+PLAIN: A named preset in the engine config that sets default LOD count, reduction and light map size for a type of asset.
+ASK: Assign the small prop LOD group to these meshes.
+SEE: LOD; Auto LOD; LOD screen size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=LOD%20group

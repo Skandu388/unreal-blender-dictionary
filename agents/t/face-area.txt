@@ -1,0 +1,9 @@
+Face area [General, expert]
+PLAIN: How big a face is.
+DO: Set Weighted Normal's weighting mode to Face Area.
+NAMES: Blender modifier Weighted Normal; Blender prop WeightedNormalModifier.mode
+VERIFY: Larger faces dominate the vertex normal.
+AVOID: Never use Face Area on uneven topology without checking.
+names checked in: the manual
+SEE: Quad; Weighted normals
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Face%20area

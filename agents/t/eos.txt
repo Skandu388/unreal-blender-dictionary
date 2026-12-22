@@ -1,0 +1,5 @@
+EOS [Unreal, pro]
+PLAIN: Epic's free set of online services for login, friends, matchmaking and voice, usable on any platform.
+ASK: Add EOS for friends and matchmaking.
+SEE: Online Subsystem; Session; Peer-to-peer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=EOS

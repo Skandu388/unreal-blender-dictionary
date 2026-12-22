@@ -1,0 +1,5 @@
+Hex colour [General, core]
+PLAIN: A colour written as six characters like #FF8800, two each for red, green and blue.
+ASK: Use the hex colour #1E90FF.
+SEE: RGB; sRGB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hex%20colour

@@ -1,0 +1,10 @@
+Animation Sequence [Unreal, core]
+PLAIN: An Unreal asset holding one clip of animation, such as a walk, tied to a skeleton.
+DO: Import or create an Animation Sequence on a Skeleton and play it in the Animation Sequence Editor.
+NAMES: UE class UAnimSequence; UE class USkeleton; UE class UAnimDataModel; UE prop RateScale
+VERIFY: Open the asset; Frames and Length are non-zero and the preview mesh plays the clip.
+AVOID: Do not assign a sequence to a skeleton it was not made for; it will not play.
+NEEDS: Skeletal animation
+names checked in: the installed engine
+SEE: Skeleton; Animation Blueprint; Animation compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20Sequence

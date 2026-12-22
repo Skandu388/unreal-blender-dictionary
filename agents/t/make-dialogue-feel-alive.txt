@@ -1,0 +1,10 @@
+Make dialogue feel alive [General, core]
+PLAIN: Dialogue that pops onto the screen reads as a document.
+DO: Reveal dialogue text letter by letter with pauses at commas and full stops, a blip sound per letter, waving or shaking words by mood, and a bobbing speaker.
+NAMES: UE class URichTextBlock; UE class UTextBlock; UE class UWidgetAnimation; UE function UGameplayStatics::PlaySoundAtLocation; UE function SetTimer
+VERIFY: Run one line and log reveal times: letters appear one by one, a longer gap follows each comma and full stop, one sound per letter.
+AVOID: Never print the whole line at once.
+NEEDS: Typewriter effect; Widget Blueprint
+names checked in: the installed engine
+SEE: Widget; Sound Cue
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Make%20dialogue%20feel%20alive

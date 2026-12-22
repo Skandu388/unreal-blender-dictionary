@@ -1,0 +1,5 @@
+Memory leak [General, pro]
+PLAIN: Memory that was taken and never given back, so usage creeps up until the game slows or crashes.
+ASK: Load the level ten times and compare memory use to check for a memory leak.
+SEE: Memory fragmentation; Pooling; RAM
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Memory%20leak

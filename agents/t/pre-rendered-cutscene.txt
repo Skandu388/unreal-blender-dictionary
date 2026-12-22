@@ -1,0 +1,5 @@
+Pre-rendered cutscene [General, pro]
+PLAIN: A cutscene rendered in advance and played back as a video file.
+ASK: Render the opening as a pre-rendered cutscene at 4K and play it from the menu.
+SEE: In-game cinematic; Cutscene; Movie Render Queue
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pre-rendered%20cutscene

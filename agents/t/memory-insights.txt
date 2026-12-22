@@ -1,0 +1,5 @@
+Memory Insights [Unreal, expert]
+PLAIN: The part of Unreal Insights that tracks memory allocations over time.
+ASK: Use Memory Insights to see what allocates most during loading.
+SEE: Unreal Insights; Memory leak; memreport
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Memory%20Insights

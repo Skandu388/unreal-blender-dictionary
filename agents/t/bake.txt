@@ -1,0 +1,10 @@
+Bake [Blender, core]
+PLAIN: Calculating something once and storing the result in a texture, instead of recalculating it every frame.
+DO: Bake the pass to an image that is assigned to an Image Texture node in the material.
+NAMES: Blender operator bpy.ops.object.bake; Blender prop BakeSettings.use_selected_to_active
+VERIFY: The baked image has pixels that are not the default colour: sum(img.pixels) > 0.
+AVOID: Do not bake without a UV map and a selected image node.
+NEEDS: Seam; Cycles
+names checked in: both
+SEE: Simulation zone; Bake node; Cycles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bake

@@ -1,0 +1,9 @@
+Do Once [Unreal, core]
+PLAIN: A node that lets execution through once, then blocks it until its Reset input is triggered.
+DO: Put a Do Once node in the execution path and Reset it when the action may run again.
+NAMES: UE node DoOnce
+VERIFY: Printing after it only prints the first time until Reset runs.
+AVOID: Do not use a raw Boolean flag when Do Once exists.
+names checked in: the installed engine
+SEE: Gate; Branch; Cooldown
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Do%20Once

@@ -1,0 +1,5 @@
+PNG [General, core]
+PLAIN: A common lossless image format that can carry transparency.
+ASK: Export the icons as PNG with transparency.
+SEE: TGA; TIFF; EXR
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PNG

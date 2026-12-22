@@ -1,0 +1,5 @@
+Mocap cleanup [General, pro]
+PLAIN: Fixing recording errors in motion capture, such as noise and markers that swap places.
+ASK: Clean up the mocap: remove jitter and fix the foot sliding.
+SEE: Motion capture; Solving
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mocap%20cleanup

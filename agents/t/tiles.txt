@@ -1,0 +1,5 @@
+Tiles [Blender, pro]
+PLAIN: Splitting a high-resolution render into tiles of a set size to save memory.
+ASK: Set larger tiles for the GPU.
+SEE: Persistent data; Cycles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tiles

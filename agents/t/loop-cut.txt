@@ -1,0 +1,10 @@
+Loop cut [Blender, core]
+PLAIN: A chain of edges running through consecutive quads; it ends at a pole or a boundary, otherwise it closes into a ring.
+DO: Add a loop cut at an edge with a number of cuts, then slide it.
+NAMES: Blender operator bpy.ops.mesh.loopcut_slide; Blender prop number_cuts
+VERIFY: len(mesh.edges) rises by number_cuts times the ring length.
+AVOID: Do not loop cut across triangles or n-gons; the loop stops there.
+NEEDS: Edit mode
+names checked in: both
+SEE: Topology; Subdivision Surface modifier; Bevel modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Loop%20cut

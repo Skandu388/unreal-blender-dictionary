@@ -1,0 +1,9 @@
+Frame rate [Blender, core]
+PLAIN: How many pictures the game draws every second.
+DO: Set fps and fps_base together for the intended rate.
+NAMES: Blender prop RenderSettings.fps; Blender prop RenderSettings.fps_base
+VERIFY: scene.render.fps / scene.render.fps_base prints the intended rate, e.g. 30.0.
+AVOID: Do not change the rate after keying without retiming the keys.
+names checked in: both
+SEE: Frame range; Timeline; Video Sequencer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame%20rate

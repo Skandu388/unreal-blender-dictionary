@@ -1,0 +1,5 @@
+MetaSound Source [Unreal, core]
+PLAIN: A MetaSound asset that can be played like any sound.
+ASK: Make a MetaSound Source with a Volume input.
+SEE: MetaSounds; MetaSound Patch
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=MetaSound%20Source

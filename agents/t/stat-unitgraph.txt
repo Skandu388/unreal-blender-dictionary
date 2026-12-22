@@ -1,0 +1,5 @@
+stat unitgraph [Unreal, pro]
+PLAIN: Draws the stat unit times as a live graph over the last seconds.
+ASK: Use stat unitgraph while I run through the room to see the spikes.
+SEE: stat unit; Hitch; Frame time
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20unitgraph

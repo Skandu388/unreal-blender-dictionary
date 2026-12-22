@@ -1,0 +1,5 @@
+Gamut [General, core]
+PLAIN: The range of colours a colour space or a device can reproduce.
+ASK: Check that the brand colours fit inside the sRGB gamut.
+SEE: Colour space; sRGB; Rec.2020
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gamut

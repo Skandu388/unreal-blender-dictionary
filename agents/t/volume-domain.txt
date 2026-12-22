@@ -1,0 +1,5 @@
+Volume domain [Unreal, expert]
+PLAIN: A Material that describes thick matter like smoke or fog inside a space rather than a surface.
+ASK: Make a Volume domain material for a drifting fog bank.
+SEE: Material domain; Volumetric fog
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volume%20domain

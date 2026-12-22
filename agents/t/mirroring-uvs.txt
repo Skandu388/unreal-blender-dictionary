@@ -1,0 +1,10 @@
+Mirroring UVs [Both, pro]
+PLAIN: Flipping the UVs of one half of a symmetrical model onto the other half so both halves share the same piece of texture.
+DO: Mirror one half onto the other so both share one UV space.
+NAMES: Blender operator bpy.ops.uv.copy_mirrored_faces
+VERIFY: Open the UV Editor: mirrored halves lie exactly over each other, and a checker looks equal.
+AVOID: Do not mirror when each half needs different baked detail.
+NEEDS: Stacking
+names checked in: the manual
+SEE: Overlapping UVs; Stacking; Tangent space normal map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mirroring%20UVs

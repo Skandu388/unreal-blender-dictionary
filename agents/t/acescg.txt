@@ -1,0 +1,5 @@
+ACEScg [Both, expert]
+PLAIN: A colour space from the ACES system meant for CG work: linear values with wide primaries.
+ASK: Render in ACEScg.
+SEE: ACES; Working colour space; OpenColorIO
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ACEScg

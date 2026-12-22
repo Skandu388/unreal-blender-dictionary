@@ -1,0 +1,5 @@
+Relative path [Blender, core]
+PLAIN: A file path written from the .blend's own folder, such as //textures/wood.png, instead of the full drive path.
+ASK: Make all paths relative before I move the project folder.
+SEE: Packing external files; Link; File Browser
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Relative%20path

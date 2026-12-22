@@ -1,0 +1,5 @@
+Nit [General, core]
+PLAIN: A unit for the brightness of a screen: one candela per square metre.
+ASK: Keep the emissive screen at about 300 nits so exposure matches the room.
+SEE: HDR; Luminance; Lux
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nit

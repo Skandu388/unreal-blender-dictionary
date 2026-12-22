@@ -1,0 +1,5 @@
+ZRemesher [General, pro]
+PLAIN: ZBrush's automatic retopology tool; it builds new topology for an existing mesh and can be steered with PolyGroups, creased edges and Detect Edge.
+ASK: Run ZRemesher with PolyGroups on the eye and mouth areas so the loops follow them.
+SEE: Auto-retopology; Quad Remesher; ZBrush
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ZRemesher

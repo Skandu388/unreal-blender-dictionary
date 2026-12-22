@@ -1,0 +1,5 @@
+Onion skinning [Blender, pro]
+PLAIN: A display of ghost images of the frames before and after the current one, to help draw animation.
+ASK: Turn on onion skinning showing three frames before and after.
+SEE: Grease Pencil object; Grease Pencil Draw mode; Dope Sheet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Onion%20skinning

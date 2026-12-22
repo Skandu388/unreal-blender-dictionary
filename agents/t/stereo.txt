@@ -1,0 +1,5 @@
+Stereo [General, core]
+PLAIN: Sound on two channels, left and right, that gives an impression of sound coming from different directions.
+ASK: Keep the music stereo and the dialogue centred.
+SEE: Mono; Surround; Binaural
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stereo

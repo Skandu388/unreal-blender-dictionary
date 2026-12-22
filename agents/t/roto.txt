@@ -1,0 +1,5 @@
+Roto [General, pro]
+PLAIN: Tracing around a person or object in footage, frame by frame, to cut it out so it can be placed over another background.
+ASK: Roto the actor's arm in shots 12 to 18 so the new background shows behind it.
+SEE: Matte; Chroma key; Reference footage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Roto

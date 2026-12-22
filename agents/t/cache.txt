@@ -1,0 +1,10 @@
+Cache [Both, core]
+PLAIN: A saved record of a simulation so it can be played back without calculating it again.
+DO: Bake the simulation to its cache before rendering or exporting, so playback does not recompute it.
+NAMES: Blender op bpy.ops.ptcache.bake; Blender prop PointCache.is_baked; UE plugin NiagaraSimCaching; UE class UNiagaraSimCache
+VERIFY: Read point_cache.is_baked == True; scrubbing the timeline then shows the same result every pass. Unreal: the system plays from the cache asset.
+AVOID: Never change simulation settings after baking without freeing the bake; the cache stays stale.
+NEEDS: Physics cache
+names checked in: both
+SEE: Bake; Physics cache; Alembic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cache

@@ -1,0 +1,5 @@
+Additive mixing [General, core]
+PLAIN: Mixing coloured lights: red, green and blue light added together at full strength make white.
+ASK: Mix the red and green beams additively to get yellow.
+SEE: Subtractive mixing; RGB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Additive%20mixing

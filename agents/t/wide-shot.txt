@@ -1,0 +1,5 @@
+Wide shot [General, core]
+PLAIN: A shot that shows the environment around the subjects, usually the whole person and much of the surroundings.
+ASK: Cut to a wide shot showing both fighters.
+SEE: Medium shot; Establishing shot; Shot size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wide%20shot

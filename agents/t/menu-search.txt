@@ -1,0 +1,9 @@
+Menu Search [Blender, core]
+PLAIN: A search box that finds any menu command by typing part of its name, and shows where in the menus it lives.
+DO: Run a command through Menu Search by typing part of its name.
+NAMES: Blender operator bpy.ops.wm.search_menu
+VERIFY: The search lists the command with its menu path.
+AVOID: Do not use it in a script; call the operator directly.
+names checked in: both
+SEE: Operator; Quick Favorites; Keymap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Menu%20Search

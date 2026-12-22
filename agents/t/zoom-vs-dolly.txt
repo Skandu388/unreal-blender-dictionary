@@ -1,0 +1,5 @@
+Zoom vs dolly [General, pro]
+PLAIN: A zoom changes the lens to magnify the picture from a fixed spot; a dolly moves the camera itself, which changes perspective.
+ASK: Use a dolly, not a zoom, to keep the depth natural.
+SEE: Dolly; Zoom lens; Dolly zoom
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Zoom%20vs%20dolly

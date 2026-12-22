@@ -1,0 +1,5 @@
+Expression (driver) [Blender, pro]
+PLAIN: A short formula, for example var * 2, that a driver uses to compute its value from its variables.
+ASK: Set the driver expression to var * 0.5 so the shape key moves half as much.
+SEE: Driver; Driver variable; Python API
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Expression%20%28driver%29

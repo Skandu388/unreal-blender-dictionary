@@ -1,0 +1,5 @@
+Virtualised geometry [Unreal, pro]
+PLAIN: Geometry that is loaded on demand, so only the detail that is visible needs to sit in memory.
+ASK: Use virtualised geometry so the scan with millions of triangles still runs.
+SEE: Nanite; Nanite cluster; Streaming
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Virtualised%20geometry

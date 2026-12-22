@@ -1,0 +1,5 @@
+FXAA [General, pro]
+PLAIN: A cheap blur-based filter run on the finished image to soften edges.
+ASK: Use FXAA for the low-end preset.
+SEE: Anti-aliasing; TAA; MSAA
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FXAA

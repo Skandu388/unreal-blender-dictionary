@@ -1,0 +1,5 @@
+Combine meshes [Unreal, pro]
+PLAIN: An import option that merges all meshes in an FBX into one static mesh instead of one asset for each.
+ASK: Combine meshes on import for the lamp.
+SEE: Static Mesh; Import settings
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Combine%20meshes

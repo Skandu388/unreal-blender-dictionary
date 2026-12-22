@@ -1,0 +1,5 @@
+Technical director [General, pro]
+PLAIN: The senior technical person responsible for overseeing and coordinating the technical aspects of a project.
+ASK: Ask the technical director to sign off the performance targets.
+SEE: Engine programmer; Producer; Art director
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Technical%20director

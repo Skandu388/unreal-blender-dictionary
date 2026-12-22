@@ -1,0 +1,5 @@
+Pole angle [Blender, expert]
+PLAIN: A rotation offset on Blender's IK constraint that turns the chain's bend around the pole target.
+ASK: The leg twists sideways after adding the pole target, so set the pole angle to -90.
+SEE: Pole target; IK constraint; Bone roll
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pole%20angle

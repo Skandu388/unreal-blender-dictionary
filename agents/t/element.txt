@@ -1,0 +1,5 @@
+Element [Unreal, pro]
+PLAIN: The 'Element 0, Element 1...' labels Unreal shows for the entries of a mesh's material list; each one is a material slot.
+ASK: Assign the glass to element 1.
+SEE: Draw call; Material slots
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Element

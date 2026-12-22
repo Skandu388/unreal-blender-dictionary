@@ -1,0 +1,10 @@
+Soft reference [Unreal, core]
+PLAIN: A reference by asset name that does not load the asset until you ask for it.
+DO: Use TSoftObjectPtr or TSoftClassPtr and load on demand.
+NAMES: UE class TSoftObjectPtr; UE class TSoftClassPtr; UE struct FSoftObjectPath; UE node Async Load Asset
+VERIFY: Reference Viewer shows only a soft dependency; the asset is not loaded until Load runs.
+AVOID: Do not call LoadSynchronous on the game thread during play.
+NEEDS: Async loading
+names checked in: the installed engine
+SEE: Hard reference; Async loading; Streamable Manager
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Soft%20reference

@@ -1,0 +1,10 @@
+Holding edges [General, pro]
+PLAIN: Another name for support loops: extra edges close to a corner that keep it tight when the mesh is smoothed.
+DO: Add support loops near edges to hold the shape under subdivision.
+NAMES: Blender operator mesh.loopcut_slide; Blender modifier Subdivision Surface
+VERIFY: The corner stays tight at subdivision level 2 in a matcap render.
+AVOID: Never add holding loops where creases would do.
+NEEDS: Subdivision surface
+names checked in: the manual
+SEE: Support loops; Subd modelling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Holding%20edges

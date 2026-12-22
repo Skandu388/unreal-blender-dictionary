@@ -1,0 +1,5 @@
+Instant Meshes [General, expert]
+PLAIN: An interactive remeshing program from the 2015 research paper 'Instant Field-Aligned Meshes' by Wenzel Jakob, Marco Tarini, Daniele Panozzo and Olga Sorkine-Hornung (ACM Transactions on Graphics, SIGGRAPH Asia 2015).
+ASK: Try Instant Meshes for a quick clean base of the statue, but check its licence first.
+SEE: Auto-retopology; Quad Remesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Instant%20Meshes

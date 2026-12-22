@@ -1,0 +1,5 @@
+Frame-rate independence [General, core]
+PLAIN: Making things move at the same real speed whether the game runs at 30 or 144 frames per second.
+ASK: Make the movement frame-rate independent using delta time.
+SEE: Delta time; Fixed time step
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame-rate%20independence

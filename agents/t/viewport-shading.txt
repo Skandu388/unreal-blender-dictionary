@@ -1,0 +1,5 @@
+Viewport shading [Blender, core]
+PLAIN: How the 3D viewport draws your scene while you work: Wireframe, Solid, Material Preview or Rendered.
+ASK: Set the viewport shading to Material Preview so I can judge the textures.
+SEE: X-ray; Overlays; EEVEE
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Viewport%20shading

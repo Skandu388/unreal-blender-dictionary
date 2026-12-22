@@ -1,0 +1,10 @@
+Water splash [General, core]
+PLAIN: The burst of droplets thrown up when something hits water.
+DO: Use a FLIP liquid with spray, foam and bubble particles and a flip_ratio near the manual's advice.
+NAMES: Blender prop FluidDomainSettings.simulation_method; Blender prop FluidDomainSettings.use_spray_particles; Blender prop FluidDomainSettings.use_foam_particles; Blender prop FluidDomainSettings.use_bubble_particles; Blender prop FluidDomainSettings.flip_ratio
+VERIFY: The baked result shows secondary spray and foam around the main liquid body.
+AVOID: Never use the plain smoke domain for splashes; the type must be Liquid.
+NEEDS: Liquid
+names checked in: the manual
+SEE: Impact; Debris
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Water%20splash

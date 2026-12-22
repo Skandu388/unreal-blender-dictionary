@@ -1,0 +1,5 @@
+Texture memory [General, core]
+PLAIN: The memory a texture takes on the graphics card, set by its size, format and compression.
+ASK: Cut texture memory by compressing the textures and lowering the 4K ones to 2K.
+SEE: VRAM; Mipmap; Bandwidth
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20memory

@@ -1,0 +1,5 @@
+Stochastic texture sampling [General, expert]
+PLAIN: A trick where a shader picks one randomly chosen texture sample instead of blending many, and later smoothing averages the noise away.
+ASK: Hide the tiling on the grass with a tiling-breakup Material Function; do not assume a stochastic sampling checkbox exists.
+SEE: Tiling breakup
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stochastic%20texture%20sampling

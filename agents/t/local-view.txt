@@ -1,0 +1,9 @@
+Local view [Blender, core]
+PLAIN: A view that shows only the selected objects and hides everything else, without changing the scene.
+DO: Isolate the selected objects with Local View and leave it before rendering or exporting.
+NAMES: Blender operator bpy.ops.view3d.localview
+VERIFY: space.local_view is not None while active and None after leaving.
+AVOID: Do not forget to exit; objects stay hidden in that viewport.
+names checked in: both
+SEE: Collection; 3D Viewport; Quad view
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Local%20view

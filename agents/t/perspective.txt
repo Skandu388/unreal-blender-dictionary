@@ -1,0 +1,5 @@
+Perspective [Both, core]
+PLAIN: The way real cameras and eyes see: far things look smaller and parallel lines meet in the distance.
+ASK: Use a perspective camera with a 35 mm lens.
+SEE: Orthographic; Field of view
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Perspective

@@ -1,0 +1,5 @@
+Rest pose [Blender, core]
+PLAIN: The starting transform of a bone or whole armature, set by each bone's head, tail and roll in Armature Edit Mode.
+ASK: Rig the character in a clean rest pose before painting weights.
+SEE: Bone; Auto weights; Bind pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rest%20pose

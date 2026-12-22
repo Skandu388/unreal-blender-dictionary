@@ -1,0 +1,5 @@
+Level Sequence [Unreal, core]
+PLAIN: An asset that stores one timeline: what moves, plays or changes and when.
+ASK: Create a Level Sequence for the door-opening cutscene and play it when the player enters.
+SEE: Sequencer; Master Sequence; Shot
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Level%20Sequence

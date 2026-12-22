@@ -1,0 +1,5 @@
+Roughness [General, core]
+PLAIN: How blurry or sharp the reflections on a surface are.
+ASK: Raise the roughness of the table so it looks matte.
+SEE: Specular reflection; BRDF; Base colour
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Roughness

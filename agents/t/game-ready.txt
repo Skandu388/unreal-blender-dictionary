@@ -1,0 +1,10 @@
+Game-ready [General, core]
+PLAIN: A label for an asset that has been prepared to run in a real-time engine.
+DO: Reduce the mesh to its triangle budget with clean UVs, baked maps and named materials.
+NAMES: Blender operator bpy.ops.uv.unwrap; Blender operator bpy.ops.object.bake; Blender menu Overlays > Statistics
+VERIFY: Statistics triangle count within budget, UV layout shows no overlaps, and baked maps exist for each material slot.
+AVOID: Never export the sculpt as the game mesh.
+NEEDS: Budget; High to low
+names checked in: the manual
+SEE: Low poly; Budget; LOD chain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Game-ready

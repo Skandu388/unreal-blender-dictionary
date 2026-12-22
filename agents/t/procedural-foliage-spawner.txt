@@ -1,0 +1,5 @@
+Procedural Foliage Spawner [Unreal, pro]
+PLAIN: An asset and volume that grows forests by simulating plants spreading, ageing and competing.
+ASK: Fill this box with a procedural foliage spawner so trees grow in natural clusters.
+SEE: Foliage mode; PCG; Foliage type
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Procedural%20Foliage%20Spawner

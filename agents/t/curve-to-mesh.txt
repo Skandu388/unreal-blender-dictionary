@@ -1,0 +1,5 @@
+Curve to Mesh [Blender, pro]
+PLAIN: A node that turns curves into a mesh; with a profile curve it sweeps that cross-section along the curve to make a tube-like surface.
+ASK: Use Curve to Mesh with a circle profile to make the cable.
+SEE: Curve nodes; Mesh; Curve
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curve%20to%20Mesh

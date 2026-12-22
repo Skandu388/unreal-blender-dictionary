@@ -1,0 +1,5 @@
+Light function [Unreal, pro]
+PLAIN: A material that is multiplied with a light so the light can show patterns, such as moving cloud shadows or a window pattern.
+ASK: Add a light function material of moving clouds to the sun for passing cloud shadows.
+SEE: Gobo; Directional light; Light units
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20function

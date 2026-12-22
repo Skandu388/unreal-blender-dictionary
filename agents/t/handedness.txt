@@ -1,0 +1,5 @@
+Handedness [General, core]
+PLAIN: Two mirror-image ways of arranging X, Y and Z.
+ASK: Explain the left-handed versus right-handed difference between my two programs, then check why my imported text is mirrored.
+SEE: Up axis; Forward axis; Cross product
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Handedness

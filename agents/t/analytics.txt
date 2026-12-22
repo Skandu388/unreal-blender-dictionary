@@ -1,0 +1,5 @@
+Analytics [General, pro]
+PLAIN: Measuring, collecting and studying data on how people use something, to improve it.
+ASK: Use analytics to see where players quit.
+SEE: Telemetry; Live ops; Playtest
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Analytics

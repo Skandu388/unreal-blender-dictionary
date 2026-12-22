@@ -1,0 +1,5 @@
+Bokeh [General, core]
+PLAIN: The look of the blur in the out-of-focus parts of a picture.
+ASK: Use round bokeh on the city lights in the background.
+SEE: Depth of field; Aperture; Anamorphic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bokeh

@@ -1,0 +1,5 @@
+CUDA [Blender, pro]
+PLAIN: Nvidia's older general computing interface that Cycles can use for GPU rendering.
+ASK: Use CUDA since the card is a GTX.
+SEE: OptiX; HIP; Metal
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=CUDA

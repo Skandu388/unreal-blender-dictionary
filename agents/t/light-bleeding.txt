@@ -1,0 +1,5 @@
+Light bleeding [General, pro]
+PLAIN: Light showing in an area that should be fully in shadow.
+ASK: Reduce the light bleeding near the thin wall with a bias change.
+SEE: Light leak; Shadow bias; Color bleeding
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20bleeding

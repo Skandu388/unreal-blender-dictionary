@@ -1,0 +1,5 @@
+Surface Deform modifier [Blender, pro]
+PLAIN: A modifier that makes one mesh follow another mesh's surface and motion.
+ASK: Use Surface Deform so the detailed mesh follows the simulated proxy mesh.
+SEE: Mesh Deform modifier; Shrinkwrap modifier; Cloth modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Surface%20Deform%20modifier

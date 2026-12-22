@@ -1,0 +1,5 @@
+Path mode [Blender, pro]
+PLAIN: An export option that decides how texture file paths are written: absolute, relative, copied next to the file, or stripped.
+ASK: Set path mode to copy so the textures travel with the FBX.
+SEE: Embed media; Relative paths; Missing texture pink
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Path%20mode

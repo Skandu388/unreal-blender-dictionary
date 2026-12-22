@@ -1,0 +1,5 @@
+Axis [General, core]
+PLAIN: One of the straight lines you measure along, like the length, width and height of a room.
+ASK: Lock the move to the X axis so the crate only slides left and right.
+SEE: X, Y and Z; Origin; Gizmo
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Axis

@@ -1,0 +1,9 @@
+Socket [Unreal, core]
+PLAIN: A named attachment point on a static mesh or on a bone, where things such as a weapon or a hat can be attached.
+DO: Add a socket to the static mesh for attachments.
+NAMES: UE class UStaticMeshSocket
+VERIFY: The socket appears in the Static Mesh Editor socket list.
+AVOID: Never rename a socket after it is referenced by Blueprints.
+names checked in: the installed engine
+SEE: Static Mesh Editor; Empty; Skeletal Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Socket

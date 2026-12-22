@@ -1,0 +1,5 @@
+Nanite cost [Unreal, pro]
+PLAIN: Nanite makes the cost of geometry depend mostly on pixels on screen, not on triangles in the scene.
+ASK: Check the Nanite cost of this level against the 60 FPS budget.
+SEE: Overdraw; LOD; Draw call
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nanite%20cost

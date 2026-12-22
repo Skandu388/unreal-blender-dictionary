@@ -1,0 +1,5 @@
+Ambisonics [General, expert]
+PLAIN: A way to store sound from all directions around a listening point, including above and below.
+ASK: Record the forest ambience in ambisonics so I can decode it for any speaker layout.
+SEE: Spatialisation; Binaural
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ambisonics

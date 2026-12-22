@@ -1,0 +1,5 @@
+Mesh budget by type [General, pro]
+PLAIN: Agreed limits on triangles for each kind of asset, such as props or characters.
+ASK: Check the mesh budget by type for a hero prop.
+SEE: Triangle budget; Naming and budget sheet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20budget%20by%20type

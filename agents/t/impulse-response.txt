@@ -1,0 +1,5 @@
+Impulse response [General, expert]
+PLAIN: A recording of how a space or a piece of equipment answers a short sharp sound; it can be used to make other sounds sound as if they were there.
+ASK: Load an impulse response of a stone cathedral into the convolution reverb.
+SEE: Convolution reverb
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Impulse%20response

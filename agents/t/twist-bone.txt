@@ -1,0 +1,5 @@
+Twist bone [General, pro]
+PLAIN: An extra bone along the forearm or upper arm that takes a share of the rotation so the skin twists smoothly.
+ASK: Add two twist bones in the forearm that each take half the wrist rotation.
+SEE: Candy-wrapper artefact; Deform bone; Copy Rotation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Twist%20bone

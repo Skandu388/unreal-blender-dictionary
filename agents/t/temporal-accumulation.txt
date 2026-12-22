@@ -1,0 +1,5 @@
+Temporal accumulation [General, pro]
+PLAIN: Blending the results of many successive frames to improve quality.
+ASK: The noise settles over time due to temporal accumulation; reset on camera cuts.
+SEE: TAA; Ghosting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Temporal%20accumulation

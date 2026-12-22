@@ -1,0 +1,10 @@
+Pixel shader [General, core]
+PLAIN: The shader step that runs for every pixel and decides its colour.
+DO: Put per-pixel work in the material's colour pins and keep the instruction count low, since it runs for every covered pixel.
+NAMES: UE command viewmode shadercomplexity
+VERIFY: Alt+8 shader complexity view shows green to orange, not red or white, on the mesh.
+AVOID: Do not stack layers of math per pixel on large screen-filling surfaces.
+NEEDS: Shader complexity view
+names checked in: the installed engine
+SEE: Vertex shader; Instruction count; Overdraw
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pixel%20shader

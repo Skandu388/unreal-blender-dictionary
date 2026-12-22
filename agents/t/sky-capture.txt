@@ -1,0 +1,5 @@
+Sky capture [Unreal, pro]
+PLAIN: Photographing the distant scene or sky into a cubemap (a six-sided picture) so the Sky Light can use it as light.
+ASK: Recapture the sky after changing the sun angle.
+SEE: Sky Light; Real time capture; Reflection capture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sky%20capture

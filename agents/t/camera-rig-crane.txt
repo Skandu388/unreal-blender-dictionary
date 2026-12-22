@@ -1,0 +1,5 @@
+Camera Rig Crane [Unreal, pro]
+PLAIN: A virtual camera crane: you animate the arm's pitch, yaw and length, and an attached camera follows.
+ASK: Use a Camera Rig Crane for a rising reveal over the castle wall.
+SEE: Camera Rig Rail; Crane shot; Cine Camera Actor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20Rig%20Crane

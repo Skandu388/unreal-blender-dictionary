@@ -1,0 +1,9 @@
+Power [General, core]
+PLAIN: A node that raises a value to an exponent, used to sharpen or soften a gradient.
+DO: Add a Power node to sharpen a 0 to 1 mask: Base is the mask, Exp above 1 narrows it.
+NAMES: UE class UMaterialExpressionPower
+VERIFY: A linear gradient through Power with Exp 2 or more bends toward black in the preview.
+AVOID: Do not feed a negative base; the result is undefined.
+names checked in: the installed engine
+SEE: Fresnel; Saturate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Power

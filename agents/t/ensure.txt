@@ -1,0 +1,10 @@
+ensure [Unreal, core]
+PLAIN: A check in C++ code that, when its condition is false, reports the problem with a call stack but lets the game keep running.
+DO: Use ensure(expr) for conditions that must hold but should not crash; it logs a callstack once.
+NAMES: UE macro ensure; UE macro ensureMsgf; UE macro ensureAlways
+VERIFY: A false ensure prints a callstack in the Output Log and continues.
+AVOID: Do not use it for expected failures; that spams logs.
+NEEDS: check
+names checked in: the installed engine
+SEE: check; UE_LOG
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ensure

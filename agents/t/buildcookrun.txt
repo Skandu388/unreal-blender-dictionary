@@ -1,0 +1,5 @@
+BuildCookRun [Unreal, pro]
+PLAIN: The main UAT command that compiles, cooks, stages, packages and runs a game in one go.
+ASK: Run BuildCookRun for Win64 Shipping with IoStore.
+SEE: Unreal Automation Tool; Package; Build configuration
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BuildCookRun

@@ -1,0 +1,5 @@
+Collision Complexity [Unreal, pro]
+PLAIN: A per-mesh setting that decides which kind of collision the mesh uses.
+ASK: Set Collision Complexity on this mesh to Use Complex Collision As Simple because it is static scenery.
+SEE: Simple collision; Complex collision; Complex as simple
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collision%20Complexity

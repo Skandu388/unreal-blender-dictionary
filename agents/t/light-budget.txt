@@ -1,0 +1,5 @@
+Light budget [General, pro]
+PLAIN: The limit on how many real-time lights, especially ones that cast shadows, a scene may use.
+ASK: Set a light budget of 8 shadow-casting lights per view.
+SEE: Movable light cost; Virtual Shadow Maps cost; Lumen cost
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20budget

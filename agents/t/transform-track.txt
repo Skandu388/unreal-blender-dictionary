@@ -1,0 +1,5 @@
+Transform Track [Unreal, core]
+PLAIN: A track that moves, rotates and scales an object over time.
+ASK: Add a Transform Track to the camera and move it forward over 3 seconds.
+SEE: Keyframe; Possessable; Spawnable
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Transform%20Track

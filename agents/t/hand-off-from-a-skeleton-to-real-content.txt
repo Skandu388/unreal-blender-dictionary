@@ -1,0 +1,10 @@
+Hand off from a skeleton to real content [General, core]
+PLAIN: Grey placeholder blocks shimmer while data loads, then the real content appears in the same place with nothing jumping.
+DO: Show grey blocks in the exact shapes and places of the real content with a sweeping light band, then swap each block for its real content with a short fade.
+NAMES: none needed
+VERIFY: Compare element boxes before and after the swap: positions and sizes are identical and no frame jumps.
+AVOID: Keep the layout identical so nothing jumps.
+NEEDS: Skeleton screen
+no names checked
+SEE: Widget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hand%20off%20from%20a%20skeleton%20to%20real%20content

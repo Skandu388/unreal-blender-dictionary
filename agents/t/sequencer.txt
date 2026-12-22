@@ -1,0 +1,5 @@
+Sequencer [Unreal, core]
+PLAIN: Unreal's timeline editor for building cutscenes and films.
+ASK: Make a Sequencer flythrough of the valley that starts when the level loads.
+SEE: Level Sequence; Track; Keyframe
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sequencer

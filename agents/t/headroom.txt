@@ -1,0 +1,5 @@
+Headroom [General, core]
+PLAIN: The space between the top of a person's head and the top of the frame.
+ASK: Reduce the headroom a bit.
+SEE: Lead room; Composition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Headroom

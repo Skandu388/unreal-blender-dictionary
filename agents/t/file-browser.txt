@@ -1,0 +1,10 @@
+File Browser [Blender, core]
+PLAIN: The editor for opening, saving, importing and exporting files, with folders, bookmarks and previews.
+DO: Pass explicit file paths to the file operators; the browser only picks them.
+NAMES: Blender API bpy.types.SpaceFileBrowser
+VERIFY: The called operator reports the path and returns {'FINISHED'}.
+AVOID: Do not use absolute paths when the file is shared; make them relative.
+NEEDS: Relative path
+names checked in: both
+SEE: Asset Browser; Relative path; Packing external files
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=File%20Browser

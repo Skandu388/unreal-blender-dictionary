@@ -1,0 +1,5 @@
+PCG Spawner [Unreal, pro]
+PLAIN: A node that turns points into real meshes or actors in the level.
+ASK: Use a static mesh spawner with five tree variations, weighted toward the smaller ones.
+SEE: PCG; PCG Point; Instanced Static Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Spawner

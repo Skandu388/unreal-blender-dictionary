@@ -1,0 +1,5 @@
+Master Sequence [Unreal, core]
+PLAIN: The top sequence that holds all the shots of a film in order.
+ASK: Make a Master Sequence that holds shots 010 to 050 in order.
+SEE: Level Sequence; Shot; Subsequence
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Master%20Sequence

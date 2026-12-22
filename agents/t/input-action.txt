@@ -1,0 +1,10 @@
+Input Action [Unreal, core]
+PLAIN: An asset that names one thing a player can do, such as Jump, and says what kind of value it gives.
+DO: Create an Input Action asset, choose its Value Type, add it to a Mapping Context and bind it on UEnhancedInputComponent.
+NAMES: UE class UInputAction; UE enum EInputActionValueType; UE function UEnhancedInputComponent::BindAction
+VERIFY: PIE: the bound event fires on key press with ETriggerEvent Triggered.
+AVOID: Do not poll raw keys; bind an Action.
+NEEDS: Input Mapping Context; Enhanced Input
+names checked in: the installed engine
+SEE: Input Mapping Context; Enhanced Input; Input Trigger
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Input%20Action

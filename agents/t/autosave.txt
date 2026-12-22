@@ -1,0 +1,9 @@
+Autosave [Blender, core]
+PLAIN: Blender automatically saves a temporary copy of your work every few minutes so you can recover after a crash.
+DO: Read the autosave interval and location from the preferences before relying on recovery.
+NAMES: Blender prop PreferencesFilePaths.use_auto_save_temporary_files; Blender prop PreferencesFilePaths.auto_save_time
+VERIFY: bpy.context.preferences.filepaths.auto_save_time prints the minutes.
+AVOID: Do not rely on autosave for Sculpt, Texture Paint or Edit mode changes; save manually.
+names checked in: both
+SEE: .blend1; Undo history; Startup file
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Autosave

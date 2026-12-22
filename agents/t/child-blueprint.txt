@@ -1,0 +1,10 @@
+Child Blueprint [Unreal, core]
+PLAIN: A Blueprint whose parent class is another class.
+DO: Create a child by right-clicking a Blueprint and choosing Create Child Blueprint Class; override parent events.
+NAMES: UE menu Create Child Blueprint Class; UE class UBlueprint
+VERIFY: Class Settings shows the parent; Add Call to Parent Function appears on overrides.
+AVOID: Do not duplicate a Blueprint when a child would share its logic.
+NEEDS: Blueprint class
+names checked in: the installed engine
+SEE: Blueprint class; Composition over inheritance; Class Default Object
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Child%20Blueprint

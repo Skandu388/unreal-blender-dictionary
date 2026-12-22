@@ -1,0 +1,5 @@
+Packed Level Actor [Unreal, pro]
+PLAIN: A Level Instance turned into one Blueprint actor (named BPP_ plus the level name) whose meshes are merged into instanced mesh components, so repeats draw cheaply.
+ASK: Pack this wall segment as a Packed Level Actor so the repeats draw cheaply.
+SEE: Merge actors; Instanced Static Mesh; Level Instance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Packed%20Level%20Actor

@@ -1,0 +1,9 @@
+Modeling Mode [Unreal, core]
+PLAIN: An Unreal Editor mode with tools to create, sculpt and edit 3D geometry directly in the editor.
+DO: Switch the editor to Modeling mode to edit meshes in the level.
+NAMES: UE plugin ModelingToolsEditorMode
+VERIFY: The mode dropdown shows Modeling and the tool palettes appear.
+AVOID: Never modify an imported asset's source geometry without keeping a copy.
+names checked in: the installed engine
+SEE: Greybox; Static mesh; Dynamic mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Modeling%20Mode

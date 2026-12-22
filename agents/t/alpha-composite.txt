@@ -1,0 +1,5 @@
+Alpha composite [Unreal, expert]
+PLAIN: A translucent blend mode that treats colour as already multiplied by opacity, which makes fades behave correctly.
+ASK: Set the Blend Mode to AlphaComposite (Premultiplied Alpha) so the fading UI icon keeps clean edges.
+SEE: Translucent; Blend mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Alpha%20composite

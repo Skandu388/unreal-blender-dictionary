@@ -1,0 +1,5 @@
+Workbench [Blender, core]
+PLAIN: A fast engine for plain shaded views, used for working in the viewport and previews.
+ASK: Render the blockout animation with Workbench to check timing.
+SEE: Render engine; Viewport shading; Camera view
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Workbench

@@ -1,0 +1,5 @@
+Sound Class [Unreal, pro]
+PLAIN: A group tag for sounds, such as music or effects, with shared volume.
+ASK: Put music in its own Sound Class.
+SEE: Sound Mix; Submix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sound%20Class

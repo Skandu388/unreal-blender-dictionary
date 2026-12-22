@@ -1,0 +1,5 @@
+ID map [General, pro]
+PLAIN: A flat-coloured image where each colour marks a different part of a model, so a tool can pick out and paint or tint that part alone.
+ASK: Use an ID map so the player can tint the jacket separately from the trousers.
+SEE: Channel packing; Texture sample; Mask
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ID%20map

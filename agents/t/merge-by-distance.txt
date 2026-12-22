@@ -1,0 +1,5 @@
+Merge by Distance [Blender, core]
+PLAIN: A node that merges points that lie closer together than a set distance.
+ASK: Add Merge by Distance with 1 mm after Join Geometry.
+SEE: Weld modifier; Join Geometry; Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Merge%20by%20Distance

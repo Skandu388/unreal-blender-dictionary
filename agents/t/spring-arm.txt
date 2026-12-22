@@ -1,0 +1,10 @@
+Spring Arm [Unreal, core]
+PLAIN: A Component that holds a camera at a distance behind a character and pulls it closer when walls get in the way.
+DO: Attach a USpringArmComponent to the root with TargetArmLength and the camera to its socket.
+NAMES: UE class USpringArmComponent; UE property USpringArmComponent::TargetArmLength; UE property USpringArmComponent::bDoCollisionTest; UE property USpringArmComponent::bUsePawnControlRotation
+VERIFY: In PIE the camera pulls in at walls and stays at TargetArmLength in the open.
+AVOID: Do not parent the camera to the capsule directly.
+NEEDS: Camera Component
+names checked in: the installed engine
+SEE: Camera Component; Collision channel; Camera Manager
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spring%20Arm

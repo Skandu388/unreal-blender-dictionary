@@ -1,0 +1,5 @@
+Slot [Unreal, pro]
+PLAIN: A named place in the AnimGraph where montages are inserted, for example full body or upper body only.
+ASK: Add an UpperBody slot node so the attack montage only moves the torso.
+SEE: Animation Montage; Layered blend per bone; AnimGraph
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Slot

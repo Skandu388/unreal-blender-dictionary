@@ -1,0 +1,9 @@
+Edge ring select [Blender, pro]
+PLAIN: Selecting a ring of edges with Ctrl+Alt+click.
+DO: Select a ring of parallel edges for loop cuts or edge slides.
+NAMES: Blender operator mesh.loop_multi_select
+VERIFY: The ring of parallel edges is selected.
+AVOID: Never confuse rings with loops.
+names checked in: the manual
+SEE: Edge ring; Edge loop
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edge%20ring%20select

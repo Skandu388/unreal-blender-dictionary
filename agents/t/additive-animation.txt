@@ -1,0 +1,5 @@
+Additive animation [Unreal, pro]
+PLAIN: An animation stored as the difference from a base pose, so it can be added on top of another animation, for example a lean or a breath on top of a run.
+ASK: Make the lean an additive animation and layer it on the run.
+SEE: Animation layers; Aim Offset; Reference pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Additive%20animation

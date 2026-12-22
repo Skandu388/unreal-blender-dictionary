@@ -1,0 +1,5 @@
+Scale reference [General, core]
+PLAIN: An object of known size, like a person, a vehicle or a ruler, placed next to something to show how big it is.
+ASK: Put a 1.8 metre scale reference next to the model.
+SEE: Scale and units; Blockout
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scale%20reference

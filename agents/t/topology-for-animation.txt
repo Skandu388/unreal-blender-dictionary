@@ -1,0 +1,5 @@
+Topology for animation [General, pro]
+PLAIN: Mesh layout built so a model bends cleanly, with edges following important features.
+ASK: Retopologise the character with edge flow that follows the muscles and joints.
+SEE: Joint loops; Edge flow; Skinning
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Topology%20for%20animation

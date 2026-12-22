@@ -1,0 +1,5 @@
+Shadow terminator [Blender, pro]
+PLAIN: A harsh dark staircase line where light turns to shadow on low polygon curved objects in Cycles.
+ASK: Fix the shadow terminator on the sphere with the offset setting.
+SEE: Cycles; Smooth shading; Normal
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadow%20terminator

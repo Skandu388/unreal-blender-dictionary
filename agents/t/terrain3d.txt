@@ -1,0 +1,5 @@
+Terrain3D [Other engines and libraries, pro]
+PLAIN: A terrain tool for the Godot engine: you sculpt and paint a landscape with hills and textures.
+ASK: Which Godot terrain addon gives heightmap sculpting and texture painting, and what is Unreal's equivalent?
+SEE: Landscape; Heightmap; Texture splatting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Terrain3D

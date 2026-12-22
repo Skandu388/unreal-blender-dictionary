@@ -1,0 +1,5 @@
+Instanced foliage [Unreal, pro]
+PLAIN: Foliage stored as many copies of one mesh, drawn efficiently in batches.
+ASK: Keep the forest as instanced foliage, not individual actors.
+SEE: Foliage; HISM; Instanced Static Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Instanced%20foliage

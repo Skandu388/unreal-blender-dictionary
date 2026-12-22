@@ -1,0 +1,9 @@
+Animation [General, core]
+PLAIN: Making things change over time by giving their values different settings on different frames.
+DO: Change a value over time by setting keys on it at different frames, then play the frame range to read the result.
+NAMES: Blender operator bpy.ops.anim.keyframe_insert_by_name; Blender prop RenderSettings.fps; Blender prop Scene.frame_start; Blender prop Scene.frame_end
+VERIFY: Set scene.frame_current to two frames; the animated property reads two different values.
+AVOID: Do not set the value by script at one frame only; no key means it snaps back.
+names checked in: both
+SEE: Keyframe; Timing; Spacing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation

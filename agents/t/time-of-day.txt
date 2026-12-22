@@ -1,0 +1,5 @@
+Time of day [Unreal, pro]
+PLAIN: A system that moves the sun and sky through the day.
+ASK: Build a time of day system that rotates the sun and recaptures the sky.
+SEE: Sky Atmosphere; Real time capture; Golden hour
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Time%20of%20day

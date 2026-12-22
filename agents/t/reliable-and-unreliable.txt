@@ -1,0 +1,5 @@
+Reliable and unreliable [Unreal, pro]
+PLAIN: Two ways to send a networked message.
+ASK: Make the door-open RPC reliable and the footstep sound RPC unreliable.
+SEE: RPC; Replication; Net update frequency
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reliable%20and%20unreliable

@@ -1,0 +1,5 @@
+Cut [General, core]
+PLAIN: The change from one shot to the next.
+ASK: Cut on her turn.
+SEE: Match cut; Jump cut; Transition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cut

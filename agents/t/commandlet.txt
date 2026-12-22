@@ -1,0 +1,5 @@
+Commandlet [Unreal, expert]
+PLAIN: A small program built into Unreal that runs a task in the editor's code with no normal interface, such as resaving or checking many assets.
+ASK: Write a commandlet that resaves every asset in the Props folder.
+SEE: Headless mode; Resave; Data Validation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Commandlet

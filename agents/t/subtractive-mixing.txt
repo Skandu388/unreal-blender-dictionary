@@ -1,0 +1,5 @@
+Subtractive mixing [General, core]
+PLAIN: Mixing paints, inks or filters: each layer absorbs some of the light, so less is left to reach the eye.
+ASK: Mix the colours subtractively, like paint: more layers, darker result.
+SEE: Additive mixing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subtractive%20mixing

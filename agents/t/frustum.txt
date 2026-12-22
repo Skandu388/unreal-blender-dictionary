@@ -1,0 +1,5 @@
+Frustum [General, core]
+PLAIN: The block of space a camera can see, shaped like a pyramid with its tip cut off.
+ASK: Cull everything outside the camera frustum.
+SEE: Inner frustum; Field of view; Near and far clip planes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frustum

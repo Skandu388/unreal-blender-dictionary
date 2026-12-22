@@ -1,0 +1,5 @@
+Data Layer Asset [Unreal, expert]
+PLAIN: A project-level asset that defines a Data Layer, so several levels can use the same layer.
+ASK: Create a Data Layer asset called Winter that several levels can use.
+SEE: Data Layers; World Partition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Data%20Layer%20Asset

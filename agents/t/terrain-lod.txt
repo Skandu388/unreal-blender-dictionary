@@ -1,0 +1,5 @@
+Terrain LOD [Unreal, pro]
+PLAIN: Terrain drawn with fewer triangles the farther it is from the camera.
+ASK: Adjust the landscape LOD distance so the terrain does not visibly pop.
+SEE: Landscape; LOD; Section
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Terrain%20LOD

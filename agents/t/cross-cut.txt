@@ -1,0 +1,5 @@
+Cross-cut [General, pro]
+PLAIN: Cutting back and forth between actions that happen at the same time.
+ASK: Cross-cut between the bomb and the hero.
+SEE: Cut; Cutaway
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cross-cut

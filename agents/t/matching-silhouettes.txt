@@ -1,0 +1,5 @@
+Matching silhouettes [General, pro]
+PLAIN: Keeping the low poly's outline close to the high poly's outline.
+ASK: Add triangles on the low poly's outline so the silhouette matches the high poly.
+SEE: Silhouette; Low poly; High poly
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Matching%20silhouettes

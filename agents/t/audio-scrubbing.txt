@@ -1,0 +1,5 @@
+Audio scrubbing [Blender, pro]
+PLAIN: Hearing the sound while dragging the playhead.
+ASK: Turn on audio scrubbing to sync the lips.
+SEE: Playback sync; Sound strip; Lip sync
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Audio%20scrubbing

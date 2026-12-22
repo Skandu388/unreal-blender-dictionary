@@ -1,0 +1,5 @@
+Burn-in [Unreal, pro]
+PLAIN: Text written onto the picture itself, such as shot name, frame number or timecode, so reviewers can point at exact frames.
+ASK: Add a burn-in with shot name and frame number to the review render.
+SEE: Movie Render Queue; Timecode; Dailies
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Burn-in

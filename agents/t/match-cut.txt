@@ -1,0 +1,5 @@
+Match cut [General, pro]
+PLAIN: A cut between two shots linked because their composition matches through the action or subject.
+ASK: Do a match cut from the moon to the lamp.
+SEE: Cut; Continuity
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Match%20cut

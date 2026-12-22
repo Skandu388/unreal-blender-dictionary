@@ -1,0 +1,5 @@
+Layered blend per bone [Unreal, pro]
+PLAIN: An AnimGraph node that blends two animations only from a chosen bone upward, such as upper body aiming while legs run.
+ASK: Use Layered blend per bone from spine_01 so the arms can reload while running.
+SEE: Slot; Animation layers; AnimGraph
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Layered%20blend%20per%20bone

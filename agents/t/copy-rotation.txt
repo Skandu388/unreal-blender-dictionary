@@ -1,0 +1,5 @@
+Copy Rotation [Blender, pro]
+PLAIN: A constraint that makes a bone or object match the rotation of another one.
+ASK: Add a Copy Rotation constraint on the twist bone with influence 0.5.
+SEE: Constraint; Twist bone; Deform bone
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Copy%20Rotation

@@ -1,0 +1,5 @@
+Euler angles [General, core]
+PLAIN: Three turn amounts, one around each axis, applied one after another.
+ASK: Show the rotation as Euler angles in degrees so I can type 0, 0, 90.
+SEE: Gimbal lock; Quaternion; Rotation order
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Euler%20angles

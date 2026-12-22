@@ -1,0 +1,5 @@
+Gauntlet [Unreal, expert]
+PLAIN: Unreal's framework for running sessions of a project that perform tests and check the results, across platforms.
+ASK: Use Gauntlet to start the game on the test console and collect the CSV.
+SEE: Automated performance test; CI/CD; Unreal Automation Tool
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gauntlet

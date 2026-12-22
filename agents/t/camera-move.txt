@@ -1,0 +1,5 @@
+Camera move [General, core]
+PLAIN: Any change of the camera's position or direction during a shot.
+ASK: Plan a slow camera move toward the door.
+SEE: Pan; Tilt; Dolly
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20move

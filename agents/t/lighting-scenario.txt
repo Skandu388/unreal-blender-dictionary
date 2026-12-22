@@ -1,0 +1,5 @@
+Lighting scenario [Unreal, pro]
+PLAIN: A saved level containing a set of baked lights, such as day and night, that can be switched.
+ASK: Make a day and a night lighting scenario.
+SEE: Lightmass; Static light; Time of day
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lighting%20scenario

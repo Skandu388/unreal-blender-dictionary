@@ -1,0 +1,9 @@
+Particle [General, core]
+PLAIN: One small item in an effect, such as a single spark or puff of smoke.
+DO: Treat a particle as one short-lived row of attributes: position, velocity, colour, size, age.
+NAMES: none needed
+VERIFY: Preview with one emitter at spawn count 1 and watch the single sprite follow its attributes.
+AVOID: Never spawn thousands of particles where tens of larger ones read the same.
+no names checked
+SEE: Niagara Emitter; Particle count budget; Sprite
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle

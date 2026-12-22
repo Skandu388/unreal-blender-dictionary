@@ -1,0 +1,5 @@
+Streaming Source [Unreal, pro]
+PLAIN: Something that tells World Partition where to load the world.
+ASK: Add a World Partition streaming source at the teleport target so the area is loaded in time.
+SEE: World Partition; Loading Range; Cell
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Streaming%20Source

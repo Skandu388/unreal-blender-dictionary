@@ -1,0 +1,10 @@
+Emissive light [Both, core]
+PLAIN: A glowing material (like a neon sign or screen) that also throws real light on nearby surfaces.
+DO: Give the glowing material an emissive output and let Lumen or baking turn it into light.
+NAMES: UE material property MP_EmissiveColor; Blender node Emission; Blender node Principled BSDF
+VERIFY: Look at neighbouring surfaces; they must show a tint from the glow.
+AVOID: Do not expect a tiny emissive object to light a large room.
+NEEDS: Lumen
+names checked in: the manual
+SEE: Mesh light; Lumen; Emissive intensity
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Emissive%20light

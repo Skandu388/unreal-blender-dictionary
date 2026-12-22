@@ -1,0 +1,5 @@
+Dailies [General, pro]
+PLAIN: Unedited footage from production, reviewed soon after it is made.
+ASK: Post the new shots for dailies.
+SEE: Take; Burn-in; Slate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dailies

@@ -1,0 +1,5 @@
+FACS [General, pro]
+PLAIN: A system that describes every visible face movement as numbered pieces called action units, such as inner brow raiser.
+ASK: Build the face shapes following FACS action units.
+SEE: Facial rig; ARKit blendshapes; Blend shape
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FACS

@@ -1,0 +1,5 @@
+Postvis [General, expert]
+PLAIN: Rough temporary effects placed into the filmed footage so the film can be edited before the final effects exist.
+ASK: Make a postvis comp of the dragon over the plate for the editor.
+SEE: Previs; Plate; Slap comp
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Postvis

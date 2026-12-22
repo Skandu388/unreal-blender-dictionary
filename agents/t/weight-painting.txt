@@ -1,0 +1,5 @@
+Weight painting [Blender, core]
+PLAIN: Assigning vertices to a vertex group with a weight between 0 and 1, by painting on the mesh.
+ASK: Switch to Weight Paint mode and fix the shoulder weights after Auto Weights.
+SEE: Vertex group; Auto weights; Skin weights
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weight%20painting

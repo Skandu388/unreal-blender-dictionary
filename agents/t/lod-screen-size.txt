@@ -1,0 +1,5 @@
+LOD screen size [Unreal, pro]
+PLAIN: The fraction of the screen height an object covers at which the engine switches to the next LOD; a lower number means further away.
+ASK: Set LOD 1 to appear at a screen size of 0.4.
+SEE: LOD; LOD group; Auto LOD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=LOD%20screen%20size

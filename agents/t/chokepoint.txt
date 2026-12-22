@@ -1,0 +1,10 @@
+Chokepoint [General, core]
+PLAIN: A narrow place in a level that players must pass through, like a bridge or corridor.
+DO: Narrow a route to a single passage and measure its width against the player capsule.
+NAMES: none needed
+VERIFY: Passage width in centimetres is stated and exceeds the player capsule diameter; a nav path exists through it.
+AVOID: Do not narrow below the width the player and AI can both pass.
+NEEDS: Nav Mesh Bounds Volume; Player metrics
+no names checked
+SEE: Arena; Flow; Critical path
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Chokepoint

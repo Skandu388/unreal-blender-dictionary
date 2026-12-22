@@ -1,0 +1,5 @@
+Console in shipping [Unreal, pro]
+PLAIN: Shipping builds strip out console commands, stats and profiling tools, so the developer console is not available.
+ASK: Disable the console in shipping builds.
+SEE: Shipping build; Console variable; Telemetry
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Console%20in%20shipping

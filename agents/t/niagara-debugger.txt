@@ -1,0 +1,5 @@
+Niagara Debugger [Unreal, pro]
+PLAIN: A set of on-screen tools that show which systems are alive, their particle counts and cost.
+ASK: Open the Niagara Debugger and tell me which system has the most particles.
+SEE: Particle count budget; Niagara; Stat commands
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Niagara%20Debugger

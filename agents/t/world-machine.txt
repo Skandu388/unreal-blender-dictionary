@@ -1,0 +1,5 @@
+World Machine [General, expert]
+PLAIN: A standalone program that builds terrain from a node graph and simulates erosion.
+ASK: Generate the mountain range in World Machine and export a 16-bit heightmap.
+SEE: Gaea; Houdini heightfield; Heightmap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20Machine

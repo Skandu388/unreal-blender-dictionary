@@ -1,0 +1,11 @@
+Object space normal map [Both, pro]
+PLAIN: A normal map stored relative to the whole object instead of the surface, so it stays stuck to the object when it is moved or rotated.
+DO: Bake the normal map with Space set to Object for rigid, static meshes.
+NAMES: Blender prop BakeSettings.normal_space
+SET: Space = Object
+VERIFY: Read normal_space back; the map shows colours that change with face direction.
+AVOID: Do not use it on deforming meshes.
+NEEDS: Tangent space normal map
+names checked in: the manual
+SEE: Normal map; Baking; Tangent space normal map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Object%20space%20normal%20map

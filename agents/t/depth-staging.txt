@@ -1,0 +1,5 @@
+Depth staging [General, pro]
+PLAIN: Arranging what is in a shot so that it reads as having depth.
+ASK: Add foreground branches for depth staging.
+SEE: Parallax; Composition; Blocking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Depth%20staging

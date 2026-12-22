@@ -1,0 +1,5 @@
+IK/FK switch [General, pro]
+PLAIN: A control that swaps a limb between IK (move the hand, the arm follows) and FK (rotate each bone) so the animator can use whichever suits the moment.
+ASK: Add an IK/FK switch on the arms with snapping so there is no pop.
+SEE: Forward kinematics; Inverse kinematics; Custom property
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=IK%2FFK%20switch

@@ -1,0 +1,5 @@
+Content Browser collection [Unreal, pro]
+PLAIN: A saved list of assets from anywhere in the project, shown together without moving them.
+ASK: Make a collection called Needs Review.
+SEE: Content Browser; Review
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Content%20Browser%20collection

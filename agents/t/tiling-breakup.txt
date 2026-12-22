@@ -1,0 +1,5 @@
+Tiling breakup [General, pro]
+PLAIN: Methods to hide the visible repeating pattern of a tiled texture.
+ASK: Add tiling breakup to the floor by blending the texture at two scales.
+SEE: Macro variation; Detail texturing; Texture coordinate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tiling%20breakup

@@ -1,0 +1,5 @@
+Cloth asset [Unreal, pro]
+PLAIN: The asset that stores cloth settings for a mesh in Unreal, set up in the Cloth editor.
+ASK: Create a Cloth asset for the skirt with a low-poly simulation mesh.
+SEE: Constraint; Chaos Cloth
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cloth%20asset

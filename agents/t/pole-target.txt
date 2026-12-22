@@ -1,0 +1,5 @@
+Pole target [Blender, pro]
+PLAIN: An extra control that tells an IK chain which way to bend, for example where the elbow or knee points.
+ASK: Add a pole target in front of each knee so the legs bend forward.
+SEE: Inverse kinematics; IK constraint; Pole angle
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pole%20target

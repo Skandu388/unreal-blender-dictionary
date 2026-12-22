@@ -1,0 +1,10 @@
+Overlapping UVs [General, core]
+PLAIN: Two surface areas sharing the same spot in the UV map, so they use the same bit of texture.
+DO: Find and remove unintended overlap between different islands.
+NAMES: Blender operator bpy.ops.uv.select_overlap; Blender operator bpy.ops.uv.pack_islands
+VERIFY: Run select_overlap: it selects nothing after fixing (apart from deliberate mirrors).
+AVOID: Do not bake with overlap; it merges different surface areas.
+NEEDS: Island; Stacking
+names checked in: the manual
+SEE: Stacking; Mirroring UVs; Lightmap UV
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Overlapping%20UVs

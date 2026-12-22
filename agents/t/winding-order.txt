@@ -1,0 +1,5 @@
+Winding order [General, pro]
+PLAIN: The order in which a triangle's corners are listed, clockwise or anticlockwise, which decides which side is the front.
+ASK: The faces vanish after the mirror; check the winding order.
+SEE: Backface; Face normal; Handedness
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Winding%20order

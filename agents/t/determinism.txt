@@ -1,0 +1,5 @@
+Determinism [Unreal, expert]
+PLAIN: An effect that plays out exactly the same every time given the same starting values.
+ASK: Make this effect deterministic with a fixed random seed so every render matches.
+SEE: Warm-up; Niagara System
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Determinism

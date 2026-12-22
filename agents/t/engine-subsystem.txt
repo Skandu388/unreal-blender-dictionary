@@ -1,0 +1,10 @@
+Engine Subsystem [Unreal, pro]
+PLAIN: A Subsystem that lives as long as the engine itself, including in the editor.
+DO: Subclass UEngineSubsystem for editor and runtime services living with the engine.
+NAMES: UE class UEngineSubsystem; UE macro GEngine
+VERIFY: GEngine->GetEngineSubsystem<T>() returns an instance.
+AVOID: Do not use for per-world state.
+NEEDS: Subsystem
+names checked in: the installed engine
+SEE: Subsystem; Game Instance Subsystem
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Engine%20Subsystem

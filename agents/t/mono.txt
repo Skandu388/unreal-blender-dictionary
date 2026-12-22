@@ -1,0 +1,5 @@
+Mono [General, core]
+PLAIN: Sound on a single channel, as if it came from one place.
+ASK: Make the voice-over mono so it sits in the centre.
+SEE: Stereo; Surround
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mono

@@ -1,0 +1,5 @@
+Coordinate system [General, core]
+PLAIN: An agreed way to describe where things are: which point is zero and which directions count as forward, right and up.
+ASK: Tell me which coordinate system these numbers use, world or local, before I paste them into the level.
+SEE: World space; Local space; Origin
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Coordinate%20system

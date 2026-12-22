@@ -1,0 +1,5 @@
+Weather [General, pro]
+PLAIN: Rain, snow, fog, clouds and wind shown in the game world, usually combined from sky, fog, particle, material and sound parts.
+ASK: Add a rain weather state with wet ground materials and puddle decals.
+SEE: Time of day; Foliage wind; Volumetric Clouds
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weather

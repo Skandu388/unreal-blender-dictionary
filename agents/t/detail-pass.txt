@@ -1,0 +1,10 @@
+Detail pass [General, core]
+PLAIN: The last stage of a sculpt, when fine surface details are added after the big shapes (primary forms) and the medium shapes (secondary forms) work.
+DO: Add fine surface detail only on the highest sculpt level, after primary and secondary forms are approved.
+NAMES: Blender prop MultiresModifier.sculpt_levels; Blender prop MultiresModifier.total_levels
+VERIFY: Read back sculpt_levels equals total_levels only during this pass; lower-level silhouette is unchanged in a side screenshot.
+AVOID: Never add detail before the large forms read correctly.
+NEEDS: Secondary forms; Sculpt level
+names checked in: the manual
+SEE: Tertiary forms; Micro detail; Sculpt layer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Detail%20pass

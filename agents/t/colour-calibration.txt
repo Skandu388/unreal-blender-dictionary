@@ -1,0 +1,5 @@
+Colour calibration [General, pro]
+PLAIN: Adjusting the LED screens and the camera so the colours that reach the camera look as intended.
+ASK: Run colour calibration so the LED wall matches the camera.
+SEE: LED volume; ICVFX; LUT
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Colour%20calibration

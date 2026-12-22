@@ -1,0 +1,10 @@
+Parameter override [Unreal, core]
+PLAIN: Ticking a parameter in a Material Instance so it uses its own value instead of the parent's.
+DO: Tick the override box next to a parameter in the Material Instance and enter the new value.
+NAMES: UE class UMaterialInstanceConstant
+VERIFY: The parameter shows a ticked box and the instance preview differs from the parent.
+AVOID: Do not override every parameter; leave unchanged ones inherited.
+NEEDS: Material Instance
+names checked in: the installed engine
+SEE: Material Instance; Parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Parameter%20override

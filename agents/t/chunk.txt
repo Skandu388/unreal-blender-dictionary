@@ -1,0 +1,5 @@
+Chunk [Unreal, expert]
+PLAIN: A numbered collection of assets that the engine's asset management recognises, which is turned into its own pak file so it can be distributed separately.
+ASK: Put the DLC levels in their own chunk.
+SEE: Pak file; Patch; DLC
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Chunk

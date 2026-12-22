@@ -1,0 +1,5 @@
+Bundles [Blender, expert]
+PLAIN: A single link that carries several named values at once, like a labelled bag.
+ASK: Pack the settings into a Bundle so the group needs only one input.
+SEE: Closures; Node group; Group input / Group output
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bundles

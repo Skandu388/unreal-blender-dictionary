@@ -1,0 +1,5 @@
+Rotation [General, core]
+PLAIN: Turning an object around one or more axes.
+ASK: Rotate the sign 45 degrees around Z.
+SEE: Euler angles; Quaternion; Gimbal lock
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rotation

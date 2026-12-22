@@ -1,0 +1,5 @@
+Subtitles [General, core]
+PLAIN: Text on the screen that shows what is said in the audio, either as written down or translated.
+ASK: Add subtitles in two languages.
+SEE: Closed captions; Dialogue
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subtitles

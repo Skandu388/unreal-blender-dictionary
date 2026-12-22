@@ -1,0 +1,5 @@
+Make single user [Blender, core]
+PLAIN: A command that turns shared data into a private copy, so changing one object no longer changes the others that shared it.
+ASK: Make this barrel single user so I can dent it without changing the other barrels.
+SEE: Duplicate vs linked duplicate; Users and fake user; Library override
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Make%20single%20user

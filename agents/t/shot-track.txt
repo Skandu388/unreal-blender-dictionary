@@ -1,0 +1,5 @@
+Shot Track [Unreal, core]
+PLAIN: A Sequencer track that holds shots as strips, each pointing at its own sequence.
+ASK: Add a Shot Track to the master and drop the five shot sequences in it.
+SEE: Subsequence; Master Sequence; Level Sequence
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shot%20Track

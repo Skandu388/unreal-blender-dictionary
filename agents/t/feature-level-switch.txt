@@ -1,0 +1,5 @@
+Feature level switch [Unreal, expert]
+PLAIN: A node that gives different Material parts for different hardware feature levels, such as mobile or desktop.
+ASK: Use a Feature level switch to give mobile a simpler path.
+SEE: Feature level; Quality switch
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Feature%20level%20switch

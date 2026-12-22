@@ -1,0 +1,5 @@
+Filter width [Blender, pro]
+PLAIN: The way Cycles averages samples around each pixel to soften edges.
+ASK: Switch the pixel filter to Gaussian with a width of 1.5.
+SEE: Anti-aliasing; Samples per pixel; Cycles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Filter%20width

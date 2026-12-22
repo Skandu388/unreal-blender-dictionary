@@ -1,0 +1,5 @@
+Light [General, core]
+PLAIN: Energy that travels as electromagnetic waves, which the eyes turn into brightness and colour.
+ASK: Add a warm light above the table.
+SEE: Photon; Wavelength; Intensity
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light

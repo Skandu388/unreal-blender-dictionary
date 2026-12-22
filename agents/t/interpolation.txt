@@ -1,0 +1,5 @@
+Interpolation [Both, core]
+PLAIN: How a value changes between two keyframes: held, in a straight line, or along a curve.
+ASK: Change the key Interpolation to linear so the pan has constant speed.
+SEE: Keyframe; Curve Editor; Ease in and ease out
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Interpolation

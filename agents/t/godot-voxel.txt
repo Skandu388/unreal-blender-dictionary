@@ -1,0 +1,5 @@
+godot_voxel [Other engines and libraries, pro]
+PLAIN: A Godot add-on for terrain made of tiny cubes or smooth voxel surfaces, like caves you can dig into.
+ASK: Is there a voxel terrain module for Godot, and what does Unreal offer instead?
+SEE: Voxel; Voxel remesh; Landscape
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=godot_voxel

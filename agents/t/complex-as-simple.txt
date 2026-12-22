@@ -1,0 +1,5 @@
+Complex as simple [Unreal, pro]
+PLAIN: The Collision Complexity value 'Use Complex Collision As Simple': the mesh's own triangles are used for every collision test, not only the exact traces.
+ASK: Set complex as simple for the static building.
+SEE: Complex collision; Use simple as complex; Simple collision
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Complex%20as%20simple

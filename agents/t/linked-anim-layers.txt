@@ -1,0 +1,5 @@
+Linked Anim Layers [Unreal, expert]
+PLAIN: A way to split an Animation Blueprint into swappable parts, so different weapons or characters use different animation sets at runtime.
+ASK: Use Linked Anim Layers so each weapon brings its own animation set.
+SEE: Animation Blueprint; AnimGraph; Motion Matching
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Linked%20Anim%20Layers

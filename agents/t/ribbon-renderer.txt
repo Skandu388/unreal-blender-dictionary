@@ -1,0 +1,5 @@
+Ribbon renderer [Unreal, pro]
+PLAIN: Joins particles into a continuous strip, which makes trails, lightning and beams.
+ASK: Add a ribbon renderer so the magic orb leaves a tapering trail.
+SEE: Trail; Beam; Sprite renderer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ribbon%20renderer

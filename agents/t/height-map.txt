@@ -1,0 +1,10 @@
+Height map [General, core]
+PLAIN: A grayscale picture where brightness means height: dark is low, bright is high.
+DO: Import a 16-bit greyscale PNG or r16 file as landscape height.
+NAMES: UE menu Modes > Landscape > Manage > New > Import from File; UE file format .r16; UE file format 16-bit PNG
+VERIFY: The new landscape's Overall Resolution matches the file and the terrain shows the same shapes.
+AVOID: Do not use an 8-bit image; it steps the terrain.
+NEEDS: Landscape
+names checked in: the installed engine
+SEE: Parallax occlusion mapping; Height lerp; Displacement
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Height%20map

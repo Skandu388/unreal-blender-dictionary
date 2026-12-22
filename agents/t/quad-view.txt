@@ -1,0 +1,5 @@
+Quad view [Blender, pro]
+PLAIN: A split of the 3D Viewport into four views at once: top, front and right orthographic views and one perspective view.
+ASK: Switch the viewport to quad view so I can line up the front and side.
+SEE: Orthographic view; Camera view; Snapping
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quad%20view

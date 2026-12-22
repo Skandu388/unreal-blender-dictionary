@@ -1,0 +1,5 @@
+Subsurface scattering [Unreal, core]
+PLAIN: Light entering a surface, wandering inside and leaving elsewhere, which gives skin, wax and leaves their soft glow.
+ASK: Assign a Subsurface profile to the face material so the ears glow when backlit.
+SEE: Scattering; Translucency; Rim light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subsurface%20scattering

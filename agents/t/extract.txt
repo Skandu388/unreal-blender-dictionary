@@ -1,0 +1,5 @@
+Extract [Blender, pro]
+PLAIN: A tool that copies a masked area (or a face set) into a new mesh object.
+ASK: Mask the jacket area and Extract it as a separate shell with some thickness.
+SEE: Mask; Face Sets
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Extract

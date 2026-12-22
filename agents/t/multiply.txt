@@ -1,0 +1,5 @@
+Multiply [General, core]
+PLAIN: A node that multiplies two things, often used to darken, tint or scale a value.
+ASK: Multiply the dirt texture over the albedo.
+SEE: Screen; Blend modes; Add
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Multiply

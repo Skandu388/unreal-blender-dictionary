@@ -1,0 +1,5 @@
+Lightmass settings [Unreal, pro]
+PLAIN: The world settings for a Lightmass bake: number of indirect and sky light bounces, indirect lighting quality and ambient occlusion.
+ASK: Raise the Lightmass settings for final quality.
+SEE: Lightmass; Light baking; Lightmass Importance Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lightmass%20settings

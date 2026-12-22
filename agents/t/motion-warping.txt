@@ -1,0 +1,5 @@
+Motion Warping [Unreal, pro]
+PLAIN: A system that stretches or bends a root motion animation so it ends exactly on a target, such as a vault over a specific wall.
+ASK: Use Motion Warping so the vault lands on the marker on top of the wall.
+SEE: Root motion; Animation Montage; Foot sliding
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motion%20Warping

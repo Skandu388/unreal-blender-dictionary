@@ -1,0 +1,10 @@
+Texel density checker [General, pro]
+PLAIN: A view or tool that colours the model by how many texels it has, so uneven density is easy to see.
+DO: Show the checker view on all objects and compare the squares between them.
+NAMES: Blender node ShaderNodeTexChecker; UE view mode Mesh UV Densities Accuracy
+VERIFY: Screenshot: checker squares have the same size on neighbouring objects.
+AVOID: Do not check density with different UV scales.
+NEEDS: Texel size
+names checked in: both
+SEE: Texel density; Checker map; Packing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texel%20density%20checker

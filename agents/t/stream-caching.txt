@@ -1,0 +1,5 @@
+Stream caching [Unreal, pro]
+PLAIN: Unreal's way of loading long audio from disk in pieces as it plays instead of keeping it all in memory.
+ASK: Stream the music files.
+SEE: Sound Wave; Compression format
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stream%20caching

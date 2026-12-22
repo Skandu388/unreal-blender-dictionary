@@ -1,0 +1,5 @@
+LUT [General, core]
+PLAIN: Look-up table: a table of numbers that turns each input colour into a fixed output colour.
+ASK: Apply a film-print LUT to the preview but do not bake it into the files.
+SEE: Colour grade; Colour correction; Colour grading
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=LUT

@@ -1,0 +1,5 @@
+Cooking Insights [Unreal, expert]
+PLAIN: The Unreal Insights window for what the cook spends its time on.
+ASK: Capture a cook with Unreal Insights and use Cooking Insights to find the slowest packages.
+SEE: Unreal Insights; Cook; Build machine
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cooking%20Insights

@@ -1,0 +1,5 @@
+Build engineer [General, pro]
+PLAIN: A person who looks after the compiling, assembling and delivering of the product: build scripts, build machines and releases.
+ASK: Ask the build engineer to speed up the nightly build.
+SEE: Build machine; CI/CD; Tools programmer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Build%20engineer

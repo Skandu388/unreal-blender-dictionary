@@ -1,0 +1,5 @@
+Frame pacing [General, pro]
+PLAIN: How evenly the pictures are delivered over time.
+ASK: The game feels uneven; check frame pacing and cap the rate to match the display.
+SEE: Hitch; Frame time; 1% lows
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame%20pacing

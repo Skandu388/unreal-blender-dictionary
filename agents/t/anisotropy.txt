@@ -1,0 +1,5 @@
+Anisotropy [General, pro]
+PLAIN: Stretching a reflection in one direction, like streaks on brushed metal, hair or a vinyl record.
+ASK: Give the pan base anisotropic reflections for a brushed-metal look.
+SEE: Roughness; Tangent; Hair shading model
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Anisotropy

@@ -1,0 +1,5 @@
+Conform [General, pro]
+PLAIN: Rebuilding the edited film from the original full-quality material after the film was cut using small, low-quality copies.
+ASK: Conform the cut from the edit decision list using the full-quality renders.
+SEE: DI; Proxy
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Conform

@@ -1,0 +1,10 @@
+Make an ice attack feel juicy [General, core]
+PLAIN: One icicle looks weak.
+DO: Build the ice attack from charge burst, many ground spikes growing toward the enemy with smaller tilted spikes beside them, cracked floor, big finish, shatter and lingering frost.
+NAMES: UE class UNiagaraSystem; UE class UNiagaraMeshRendererProperties; UE class UDecalComponent; UE function APlayerController::ClientStartCameraShake; UE class UCameraShakeBase
+VERIFY: Capture frames: spikes larger nearer the enemy, side spikes tilted outward, cracks, shake at the finish, shards after melt, mist left.
+AVOID: Use many spikes, never one icicle.
+NEEDS: Niagara; Camera shake
+names checked in: the installed engine
+SEE: Anticipation; Camera Shake; Niagara
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Make%20an%20ice%20attack%20feel%20juicy

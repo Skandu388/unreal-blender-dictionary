@@ -1,0 +1,5 @@
+Turn in place [Unreal, pro]
+PLAIN: An animation for a standing character who rotates on the spot without walking.
+ASK: Add turn in place clips for 90 and 180 degrees.
+SEE: Locomotion; Foot sliding; Root motion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Turn%20in%20place

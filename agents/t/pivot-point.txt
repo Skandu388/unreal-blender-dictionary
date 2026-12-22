@@ -1,0 +1,9 @@
+Pivot point [Both, core]
+PLAIN: A setting that decides what scaling and rotating happen around: median point, active element, individual origins, 3D cursor or bounding box centre.
+DO: Set the object origin where it should rotate or snap from.
+NAMES: Blender operator object.origin_set; Blender prop ToolSettings.transform_pivot_point
+VERIFY: obj.location equals the intended pivot position.
+AVOID: Never move the origin after placing instances.
+names checked in: the manual
+SEE: 3D cursor; Transform orientation; Origin
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pivot%20point

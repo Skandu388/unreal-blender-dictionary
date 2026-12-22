@@ -1,0 +1,5 @@
+ZBrush [General, core]
+PLAIN: A digital sculpting program, now made by Maxon, that combines 3D and 2.5D modelling, texturing and painting.
+ASK: Sculpt the dense detail in ZBrush and export an OBJ to Blender.
+SEE: Sculpting; ZRemesher; Dyntopo
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ZBrush

@@ -1,0 +1,10 @@
+Module [Unreal, core]
+PLAIN: A small reusable block of behaviour in Niagara, such as 'add gravity' or 'start with a random colour'.
+DO: Create a module with a .Build.cs file, a module class implementing IModuleInterface, and register it in the .uproject or .uplugin.
+NAMES: UE class IModuleInterface; UE macro IMPLEMENT_MODULE; UE macro IMPLEMENT_PRIMARY_GAME_MODULE; UE class ModuleRules
+VERIFY: Build succeeds and the module shows in the editor log as loaded.
+AVOID: Do not forget the module entry in the Modules array.
+NEEDS: Build.cs
+names checked in: the installed engine
+SEE: Plugin; Build.cs; Unreal Build Tool
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Module

@@ -1,0 +1,5 @@
+ID name [Blender, pro]
+PLAIN: The unique name of a data-block.
+ASK: Rename every object to remove the .001 suffixes before export.
+SEE: Data-block; Duplicate vs linked duplicate; Outliner
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ID%20name

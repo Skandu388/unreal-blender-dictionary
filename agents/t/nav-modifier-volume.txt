@@ -1,0 +1,5 @@
+Nav Modifier Volume [Unreal, pro]
+PLAIN: A box that changes how the navmesh behaves inside it, such as marking an area as blocked or costly.
+ASK: Add a nav modifier volume over the lava so enemies avoid it.
+SEE: NavMesh; Nav Link Proxy; Nav Mesh Bounds Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nav%20Modifier%20Volume

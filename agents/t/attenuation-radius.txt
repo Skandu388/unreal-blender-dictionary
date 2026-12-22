@@ -1,0 +1,10 @@
+Attenuation radius [Unreal, core]
+PLAIN: The distance where a point or spot light stops lighting anything, so the engine can skip it beyond that.
+DO: Set AttenuationRadius on the point or spot light so it just reaches the objects it must light and no further.
+NAMES: UE class ULocalLightComponent; UE prop AttenuationRadius
+VERIFY: Enable the Light Complexity view; the light's sphere must cover only the intended area, and read AttenuationRadius back.
+AVOID: Do not leave a huge radius on many lights; every pixel inside counts as lit by it.
+NEEDS: Point light
+names checked in: the installed engine
+SEE: Inverse square falloff; Light culling; Point light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Attenuation%20radius

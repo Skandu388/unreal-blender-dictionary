@@ -1,0 +1,5 @@
+Wind (environment) [Unreal, pro]
+PLAIN: An Unreal actor that gives the level a wind direction (an arrow you can rotate).
+ASK: Add a wind directional source blowing east at medium strength.
+SEE: Foliage wind; Weather; Pivot painter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wind%20%28environment%29

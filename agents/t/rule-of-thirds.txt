@@ -1,0 +1,5 @@
+Rule of thirds [General, core]
+PLAIN: A guideline: imagine the frame cut into nine equal parts by two horizontal and two vertical lines, and put key elements on those lines or where they cross.
+ASK: Frame her on the left third line.
+SEE: Composition; Headroom; Lead room
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rule%20of%20thirds

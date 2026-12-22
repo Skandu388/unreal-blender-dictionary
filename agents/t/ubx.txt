@@ -1,0 +1,5 @@
+UBX_ [Unreal, core]
+PLAIN: The prefix for a BOX collision shape in the FBX, as in UBX_Crate_01_00.
+ASK: Name the collision box UBX_Crate_01.
+SEE: UCX_; USP_; UCP_
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UBX_

@@ -1,0 +1,5 @@
+Field of view [General, core]
+PLAIN: How much of the scene the camera sees, usually given as an angle in degrees.
+ASK: Set the field of view to 90 degrees for the player camera.
+SEE: Focal length; Lens distortion; Sensor size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Field%20of%20view

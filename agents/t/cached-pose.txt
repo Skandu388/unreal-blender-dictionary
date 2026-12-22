@@ -1,0 +1,5 @@
+Cached Pose [Unreal, pro]
+PLAIN: An AnimGraph node that stores a pose once so several places in the graph can use it without recalculating.
+ASK: Save the locomotion as a cached pose and use it for both slots.
+SEE: AnimGraph; State machine; Slot
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cached%20Pose

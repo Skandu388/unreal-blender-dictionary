@@ -1,0 +1,5 @@
+Previs [General, core]
+PLAIN: A rough early version of a scene made to plan camera angles, staging and effects before the expensive work.
+ASK: Make a previs of the chase with grey boxes and a moving camera.
+SEE: Techvis; Postvis; Animatic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Previs

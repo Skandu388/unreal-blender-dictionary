@@ -1,0 +1,5 @@
+Mask by Color [Blender, pro]
+PLAIN: A tool where you click a colour on the mesh and everything of that colour (within a Threshold) becomes a mask, based on the active color attribute.
+ASK: Use Mask by Color on the red paint with a low Threshold, then Extract it.
+SEE: Mask; Polypaint; Vertex colour
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mask%20by%20Color

@@ -1,0 +1,5 @@
+Volumetric Clouds [Unreal, core]
+PLAIN: Unreal's real 3D clouds that cast shadows and glow at sunset.
+ASK: Add volumetric clouds with a stormy layer.
+SEE: Sky Atmosphere; Exponential Height Fog; Sky Light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volumetric%20Clouds

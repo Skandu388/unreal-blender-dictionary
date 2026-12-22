@@ -1,0 +1,5 @@
+Wave modifier [Blender, expert]
+PLAIN: Adds a moving wave across a mesh.
+ASK: Add a Wave modifier to the plane for a ripple moving along X.
+SEE: Displace modifier; Ocean modifier; Timeline
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wave%20modifier

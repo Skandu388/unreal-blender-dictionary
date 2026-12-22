@@ -1,0 +1,5 @@
+Translucency lighting [Unreal, pro]
+PLAIN: How a see-through or thin material is lit, chosen by its lighting mode.
+ASK: Enable translucency lighting on the leaves.
+SEE: Subsurface scattering; Translucent shadows; Rim light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Translucency%20lighting

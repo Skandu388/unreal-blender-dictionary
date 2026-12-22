@@ -1,0 +1,5 @@
+Automated performance test [General, pro]
+PLAIN: A benchmark that runs by itself on a build machine and records speed without a person.
+ASK: Add an automated performance test that flies the camera through the level every night.
+SEE: Gauntlet; Benchmark scene; Regression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Automated%20performance%20test

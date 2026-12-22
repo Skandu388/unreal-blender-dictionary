@@ -1,0 +1,10 @@
+Colour grade [General, core]
+PLAIN: Adjusting colours of a picture to set the mood or match shots.
+DO: Apply the final grade through a post process and check it on a neutral scene.
+NAMES: UE struct FPostProcessSettings ColorSaturation; UE prop ColorGamma; UE prop ColorGain; UE prop ColorGradingLUT; Blender prop ColorManagedViewSettings.look
+VERIFY: Compare screenshots before and after on a grey card; only the intended tint and contrast may change.
+AVOID: Do not grade to hide a lighting error; fix the light first.
+NEEDS: Post Process Volume
+names checked in: both
+SEE: Colour correction; LUT; DI
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Colour%20grade

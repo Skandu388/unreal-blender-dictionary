@@ -1,0 +1,5 @@
+Static component mask parameter [Unreal, expert]
+PLAIN: A static parameter that turns individual colour channels (red, green, blue, alpha) on or off before running.
+ASK: Use a static component mask parameter to choose which channel of the packed map drives the mask.
+SEE: Static switch parameter; Append and mask
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Static%20component%20mask%20parameter

@@ -1,0 +1,5 @@
+Live Link [Both, pro]
+PLAIN: Unreal's system for streaming live data into the engine, such as motion capture, face tracking or camera tracking.
+ASK: Connect Live Link Face from the iPhone to drive the character's face.
+SEE: Live Link Face; Virtual Camera; Motion capture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Live%20Link

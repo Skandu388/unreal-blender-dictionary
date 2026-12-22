@@ -1,0 +1,5 @@
+PCG Filter [Unreal, pro]
+PLAIN: A node that keeps or removes points based on a rule such as height, slope or random chance.
+ASK: Add a PCG filter that removes points below the waterline.
+SEE: PCG; PCG Point
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Filter

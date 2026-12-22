@@ -1,0 +1,5 @@
+Cinematic Viewport [Unreal, pro]
+PLAIN: A viewport mode that shows only what the camera sees, with film markings.
+ASK: Switch to the Cinematic Viewport to check framing and safe areas.
+SEE: Safe area; Aspect ratio; Cine Camera Actor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cinematic%20Viewport

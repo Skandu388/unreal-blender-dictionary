@@ -1,0 +1,10 @@
+Make a dash feel fast [General, core]
+PLAIN: A dash that only moves the character looks like sliding on ice.
+DO: Add to the dash move six layers: wind-up lean, squash and stretch, whoosh and skid sounds, fading afterimages, speed lines with a dust kick, and a camera that leads.
+NAMES: UE function ACharacter::LaunchCharacter; UE class UPoseableMeshComponent; UE class UNiagaraSystem; UE function UNiagaraFunctionLibrary::SpawnSystemAtLocation; UE class USpringArmComponent; UE property CameraLagSpeed
+VERIFY: Record the dash and step the frames: lean before launch, stretch along travel, copies trailing behind, dust at the start, camera ahead.
+AVOID: Keep every layer small; the wind-up lasts only a few frames, or control feels laggy.
+NEEDS: Squash and stretch; Anticipation; Niagara
+names checked in: the installed engine
+SEE: Squash and stretch; Anticipation; Niagara
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Make%20a%20dash%20feel%20fast

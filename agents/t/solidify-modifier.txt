@@ -1,0 +1,10 @@
+Solidify modifier [Blender, core]
+PLAIN: Gives a flat surface thickness by adding a back and sides.
+DO: Add a Solidify modifier with thickness and offset.
+NAMES: Blender modifier Solidify; Blender prop SolidifyModifier.thickness; Blender prop SolidifyModifier.offset
+VERIFY: Read thickness back; the cross-section screenshot shows the wall.
+AVOID: Never solidify with flipped normals; the shell goes inward.
+NEEDS: Recalculate normals
+names checked in: the manual
+SEE: Bevel modifier; Wireframe modifier; Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Solidify%20modifier

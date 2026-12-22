@@ -1,0 +1,5 @@
+Multicam [Blender, pro]
+PLAIN: An editing mode where several camera angle strips are cut between like a live switcher.
+ASK: Use multicam editing to cut the three angles.
+SEE: Video Sequencer; Camera markers
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Multicam

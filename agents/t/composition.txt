@@ -1,0 +1,5 @@
+Composition [General, core]
+PLAIN: How the visual elements are arranged inside the picture.
+ASK: Improve the composition of this view so the tower sits on a third.
+SEE: Rule of thirds; Leading lines; Framing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Composition

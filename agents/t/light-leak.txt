@@ -1,0 +1,10 @@
+Light leak [General, core]
+PLAIN: Unwanted light appearing in a dark space through a wall, floor or seam that should be solid.
+DO: Close the gap where light shows in a dark area, or thicken the wall mesh.
+NAMES: UE view mode Lighting Only; UE prop ShadowBias; UE prop ShadowSlopeBias
+VERIFY: A screenshot from inside the sealed room must be dark; no bright line along edges.
+AVOID: Do not raise shadow bias to fix a modelled gap.
+NEEDS: Light bleeding
+names checked in: the installed engine
+SEE: Lumen limits; Lightmap seams; Light bleeding
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20leak

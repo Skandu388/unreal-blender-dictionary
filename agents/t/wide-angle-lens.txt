@@ -1,0 +1,5 @@
+Wide angle lens [General, core]
+PLAIN: A lens with a short focal length that sees a large angle of the scene.
+ASK: Shoot the room with a 18mm wide angle lens.
+SEE: Normal lens; Telephoto lens; Focal length
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wide%20angle%20lens

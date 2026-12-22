@@ -1,0 +1,5 @@
+Bake mesh [General, pro]
+PLAIN: The meshes used as input to a bake: the high poly source and the low poly target.
+ASK: Check the bake meshes are aligned before baking.
+SEE: Bake; High poly; Cage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bake%20mesh

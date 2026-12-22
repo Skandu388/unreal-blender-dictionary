@@ -1,0 +1,9 @@
+Annotate tool [Blender, core]
+PLAIN: A tool for drawing quick notes on the screen that are not part of the model.
+DO: Draw review notes with the Annotate tool so they stay out of the model data.
+NAMES: Blender operator bpy.ops.gpencil.annotate; Blender tool builtin.annotate
+VERIFY: Screenshot shows the drawn line; no mesh object was added to the outliner.
+AVOID: Do not draw notes with a mesh or Grease Pencil object when only a note is meant.
+names checked in: both
+SEE: Toolbar; Grease Pencil object; 3D Viewport
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Annotate%20tool

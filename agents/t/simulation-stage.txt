@@ -1,0 +1,5 @@
+Simulation Stage [Unreal, expert]
+PLAIN: A GPU-only Niagara step that runs extra passes over particles or a grid, as many times as you ask, in one frame.
+ASK: Add a simulation stage that blurs the grid density three times per frame.
+SEE: GPU simulation; Grid2D collection; Grid3D collection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Simulation%20Stage

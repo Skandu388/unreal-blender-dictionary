@@ -1,0 +1,5 @@
+Vertex Weight Mix modifier [Blender, expert]
+PLAIN: Mixes a second vertex group (or a plain value) into the first with a chosen operation.
+ASK: Use a Vertex Weight Mix modifier to add group A and B into a mask.
+SEE: Vertex Weight Edit modifier; Vertex group; Mask modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20Weight%20Mix%20modifier

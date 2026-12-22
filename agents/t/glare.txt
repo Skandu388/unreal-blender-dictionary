@@ -1,0 +1,5 @@
+Glare [Blender, pro]
+PLAIN: A compositor node adding glow, streaks and fog around bright areas.
+ASK: Add a fog glow glare.
+SEE: Bloom; Compositor; Lens flare
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Glare

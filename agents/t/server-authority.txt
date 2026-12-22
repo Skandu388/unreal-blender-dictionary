@@ -1,0 +1,10 @@
+Server authority [Unreal, core]
+PLAIN: The principle that the server owns the true state, and clients only ask and display.
+DO: Run gameplay decisions only where HasAuthority is true.
+NAMES: UE function AActor::HasAuthority; UE enum value ROLE_Authority
+VERIFY: On a client HasAuthority is false for server-spawned Actors.
+AVOID: Do not trust values sent by clients.
+NEEDS: Authority check
+names checked in: the installed engine
+SEE: Replication; Cheating and trust; Prediction and reconciliation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Server%20authority

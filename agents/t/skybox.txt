@@ -1,0 +1,5 @@
+Skybox [General, core]
+PLAIN: A cube (or, for a skydome, a sphere or half-sphere) wrapped around the level, with sky and far scenery mapped onto its faces, so the level looks larger than it is.
+ASK: Replace the skybox with a physically based sky.
+SEE: Backdrop; Sky Atmosphere; HDRI world
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skybox

@@ -1,0 +1,5 @@
+Node gizmos [Blender, expert]
+PLAIN: Gizmo nodes (Linear, Dial, Transform) put handles in the 3D viewport so a modifier value can be dragged instead of typed.
+ASK: Add a Linear Gizmo node so I can drag the height in the viewport.
+SEE: Gizmo; Modifier inputs; Geometry Nodes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Node%20gizmos

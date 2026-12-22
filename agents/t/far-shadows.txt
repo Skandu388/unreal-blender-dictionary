@@ -1,0 +1,5 @@
+Far shadows [Unreal, expert]
+PLAIN: Shadows for very distant things, handled by a cheaper method since the main shadows stop at some range.
+ASK: Extend the far shadow distance so the mountains cast shadows.
+SEE: Cascaded shadow maps; Distance field shadows; Directional light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Far%20shadows

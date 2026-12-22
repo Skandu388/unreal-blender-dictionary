@@ -1,0 +1,5 @@
+Jaw [General, pro]
+PLAIN: The lower jaw of the face.
+ASK: Add a jaw bone with rotation limited to 25 degrees.
+SEE: Viseme; Facial rig
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Jaw

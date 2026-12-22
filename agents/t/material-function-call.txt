@@ -1,0 +1,10 @@
+Material function call [Unreal, core]
+PLAIN: The node that places a Material Function into your graph.
+DO: Add a Material Function Call node and set its function asset to reuse a node group.
+NAMES: UE class UMaterialExpressionMaterialFunctionCall
+VERIFY: The node lists the function's inputs and outputs and the material compiles.
+AVOID: Do not call a function with a missing input; it feeds a default 0.
+NEEDS: Material Function
+names checked in: the installed engine
+SEE: Material Function; Material Layer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20function%20call

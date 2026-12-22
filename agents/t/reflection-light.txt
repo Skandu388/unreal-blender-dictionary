@@ -1,0 +1,5 @@
+Reflection (light) [General, core]
+PLAIN: Light bouncing off a surface.
+ASK: Add a reflection to the wet floor.
+SEE: Specular reflection; Diffuse reflection; Refraction
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reflection%20%28light%29

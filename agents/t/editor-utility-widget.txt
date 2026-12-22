@@ -1,0 +1,5 @@
+Editor Utility Widget [Unreal, pro]
+PLAIN: A user interface panel built in the editor that adds your own buttons and tools to the editor itself.
+ASK: Build an Editor Utility Widget to rename selected assets.
+SEE: Blutility; Python in the editor; Tech art
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Editor%20Utility%20Widget

@@ -1,0 +1,9 @@
+Weighted Normal modifier [Blender, pro]
+PLAIN: Changes a mesh's custom normals by giving each face a weight (by area, corner angle or both) so large flat faces shade flat.
+DO: Add a Weighted Normal modifier.
+NAMES: Blender modifier Weighted Normal
+VERIFY: A matcap shows even shading on flat and bevelled areas.
+AVOID: Never use without sharp edges marked.
+names checked in: the manual
+SEE: Bevel modifier; Normal Edit modifier; Triangulate modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weighted%20Normal%20modifier

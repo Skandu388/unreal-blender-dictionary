@@ -1,0 +1,10 @@
+Screen space reflections [General, core]
+PLAIN: Reflections made only from what is already visible on screen.
+DO: Use screen space reflections only as a cheap fill and set the quality.
+NAMES: UE cvar r.SSR.Quality; UE prop ScreenSpaceReflectionQuality; Blender prop RaytraceEEVEE.screen_trace_quality
+VERIFY: Objects off screen must be missing from the reflection; read the cvar back.
+AVOID: Do not expect off-screen objects to reflect.
+NEEDS: Lumen reflections
+names checked in: both
+SEE: Lumen reflections; Reflection capture; Planar reflection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Screen%20space%20reflections

@@ -1,0 +1,5 @@
+Kill Z [Unreal, pro]
+PLAIN: A height below which objects are destroyed, to stop them falling forever.
+ASK: Set Kill Z below the lowest cliff so players who fall off respawn.
+SEE: World Settings; Physics volume; Pain-causing volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Kill%20Z

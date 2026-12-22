@@ -1,0 +1,5 @@
+Truck [General, core]
+PLAIN: Moving the whole camera sideways, left or right.
+ASK: Truck left alongside her as she walks.
+SEE: Dolly; Pan; Pedestal
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Truck

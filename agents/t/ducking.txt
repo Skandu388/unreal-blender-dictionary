@@ -1,0 +1,5 @@
+Ducking [General, core]
+PLAIN: Automatically lowering the level of one sound while another sound is present.
+ASK: Duck the music by 6 dB whenever dialogue plays.
+SEE: Sidechain; Mix; Sound Mix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ducking

@@ -1,0 +1,5 @@
+stat rhi [Unreal, expert]
+PLAIN: Displays render hardware interface memory and performance statistics, including draw counts.
+ASK: Check stat rhi for triangle and draw call numbers.
+SEE: RHI thread; Draw call; VRAM
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20rhi

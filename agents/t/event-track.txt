@@ -1,0 +1,5 @@
+Event Track [Unreal, pro]
+PLAIN: A track that fires a Blueprint event or function at a chosen time.
+ASK: Use an Event Track to open the gate at frame 200.
+SEE: Sequencer in gameplay; Sequencer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Event%20Track

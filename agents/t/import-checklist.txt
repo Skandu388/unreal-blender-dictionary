@@ -1,0 +1,5 @@
+Import checklist [Unreal, pro]
+PLAIN: A short list of checks you run on every asset after importing it, to catch mistakes before they spread.
+ASK: Run the import checklist on this mesh.
+SEE: Data Validation; Asset audit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Import%20checklist

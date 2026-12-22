@@ -1,0 +1,5 @@
+Unreal Engine licence and royalty [Unreal, pro]
+PLAIN: Unreal Engine is source-available commercial software; commercial use is licensed under a royalty model.
+ASK: Check Epic's current licence and royalty terms before we plan revenue.
+SEE: EULA; Licence tracking; Store
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unreal%20Engine%20licence%20and%20royalty

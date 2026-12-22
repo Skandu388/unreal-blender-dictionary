@@ -1,0 +1,5 @@
+Buffer [General, pro]
+PLAIN: A region of memory that holds data temporarily while it is being moved or used.
+ASK: Put the particle data in a structured buffer.
+SEE: Index buffer; Depth; VRAM
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Buffer

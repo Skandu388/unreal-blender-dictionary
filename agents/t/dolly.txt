@@ -1,0 +1,5 @@
+Dolly [General, core]
+PLAIN: Moving the whole camera towards or away from the subject, usually on a wheeled cart.
+ASK: Dolly in slowly on the hero.
+SEE: Zoom vs dolly; Truck; Camera Rig Rail
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dolly

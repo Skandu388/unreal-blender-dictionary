@@ -1,0 +1,5 @@
+Teleport volume [General, pro]
+PLAIN: An area that moves the player to another place when entered.
+ASK: Add a teleport volume to the portal that moves the player to the arena.
+SEE: Trigger Volume; Streaming Source; World Partition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Teleport%20volume

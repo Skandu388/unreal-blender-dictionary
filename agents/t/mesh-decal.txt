@@ -1,0 +1,5 @@
+Mesh decal [Unreal, pro]
+PLAIN: One of the two kinds of decal in Unreal Engine; the other is the Deferred Decal, placed with a Decal actor.
+ASK: Use a Mesh decal on the curved pipe so the stain follows its surface.
+SEE: Deferred decal; Z-fighting; Material domain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20decal

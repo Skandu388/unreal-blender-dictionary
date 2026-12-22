@@ -1,0 +1,5 @@
+Index of refraction [General, pro]
+PLAIN: A number telling how much light bends entering a transparent material.
+ASK: Set the IOR to 1.5 for the glass and 1.33 for water.
+SEE: Refraction; Fresnel effect; Fresnel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Index%20of%20refraction

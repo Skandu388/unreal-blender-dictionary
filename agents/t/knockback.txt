@@ -1,0 +1,10 @@
+Knockback [Unreal, core]
+PLAIN: A quick shove that sends a character or object away from whatever hit it, so a hit has weight.
+DO: Call LaunchCharacter on the hit character with a launch velocity away from the attacker.
+NAMES: UE function ACharacter::LaunchCharacter; UE property bXYOverride; UE property bZOverride; UE class UCharacterMovementComponent
+VERIFY: After the hit the character moves away along the launch vector and enters the falling state; read its velocity the next frame.
+AVOID: Choose override or add for the horizontal and vertical parts separately.
+NEEDS: Hit reaction
+names checked in: the installed engine
+SEE: Hit stop
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Knockback

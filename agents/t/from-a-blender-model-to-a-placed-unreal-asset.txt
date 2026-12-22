@@ -1,0 +1,10 @@
+From a Blender model to a placed Unreal asset [Both, core]
+PLAIN: The whole road of one prop from a Blender file to a collidable, textured mesh standing in an Unreal level: model, unwrap, bake, textures, export, import, material, collision, LODs or Nanite and...
+DO: Build at real size, apply scale, unwrap, bake normals, export FBX with collision shapes, import, make a material instance, set Nanite, place it.
+NAMES: Blender operator bpy.ops.object.transform_apply; Blender operator bpy.ops.uv.unwrap; Blender operator bpy.ops.uv.pack_islands; Blender operator bpy.ops.object.bake; Blender operator bpy.ops.export_scene.fbx; Blender prop bake_space_transform; UE class UStaticMesh; UE property bBuildNanite
+VERIFY: Object scale reads 1 in Blender; in Unreal the mesh shows collision, right size, material instance.
+AVOID: Name collision UBX_ plus the mesh name.
+NEEDS: Texel density; Normal map
+names checked in: both
+SEE: FBX exporter options; UCX_; Collision
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=From%20a%20Blender%20model%20to%20a%20placed%20Unreal%20asset

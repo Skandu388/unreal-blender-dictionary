@@ -1,0 +1,5 @@
+Path Tracer [Unreal, core]
+PLAIN: Unreal's physically accurate offline-quality renderer inside the editor, used as a reference or for final stills.
+ASK: Use the Path Tracer for the reference render.
+SEE: Path tracing; Movie Render Queue; Denoiser
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Path%20Tracer

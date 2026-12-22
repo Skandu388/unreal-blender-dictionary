@@ -1,0 +1,5 @@
+Camera Rig Rail [Unreal, pro]
+PLAIN: A spline track that a camera rides along, like a film dolly track.
+ASK: Put the camera on a Camera Rig Rail and animate it along the street.
+SEE: Camera Rig Crane; Dolly; Cine Camera Actor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20Rig%20Rail

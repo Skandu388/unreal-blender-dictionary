@@ -1,0 +1,5 @@
+.blend [Blender, core]
+PLAIN: Blender's own file format (a blend-file).
+ASK: Keep the .blend in the source folder, not in the game content.
+SEE: Source asset; Packing files; FBX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=.blend

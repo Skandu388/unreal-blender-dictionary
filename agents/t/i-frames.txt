@@ -1,0 +1,5 @@
+I-frames [General, pro]
+PLAIN: A brief period in which a character cannot take damage, such as during a dodge roll.
+ASK: Give the dodge roll i-frames for the middle of the animation, switched on and off by an Anim Notify State.
+SEE: Hitbox; Hurtbox; Cooldown
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=I-frames

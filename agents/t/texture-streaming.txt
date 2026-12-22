@@ -1,0 +1,5 @@
+Texture streaming [Unreal, core]
+PLAIN: Loading only the mip levels of a texture needed at the moment, getting more detailed as the camera comes closer.
+ASK: Increase the texture streaming pool; textures look blurry.
+SEE: Mipmaps; Virtual texture streaming; Texture budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20streaming

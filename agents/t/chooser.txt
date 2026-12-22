@@ -1,0 +1,5 @@
+Chooser [Unreal, expert]
+PLAIN: An Unreal asset (Chooser Table) that picks an asset, such as an animation or a Pose Search Database, from a table of rules based on game data.
+ASK: Use a Chooser to pick the injured database when health is low.
+SEE: Motion Matching; Pose Search; Animation Blueprint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Chooser
