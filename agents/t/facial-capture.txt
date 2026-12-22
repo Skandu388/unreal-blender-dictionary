@@ -1,0 +1,10 @@
+Facial capture [General, pro, Reference]
+PLAIN: Recording the movements of a performer's face so they can drive a digital face.
+DO: Record the performer's face as animation curves on the target face rig through Live Link or a depth video solve.
+NAMES: UE class ULiveLinkComponentController; UE class ULiveLinkFaceSourceSettings
+VERIFY: Play the recording; the target face moves with the performer and the curve tracks are present on the face rig.
+AVOID: Never capture with an uneven face light; shadows break the solve.
+NEEDS: Live Link Face; MetaHuman Animator
+names checked in: the installed engine
+SEE: MetaHuman Animator; Live Link Face; Lip sync
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Facial%20capture

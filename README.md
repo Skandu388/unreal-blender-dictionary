@@ -1,13 +1,12 @@
-# Unreal Engine and Blender - the asset maker's dictionary
+# Unreal Engine and Blender - the professional's dictionary
 
 **Open it here: https://skandu388.github.io/unreal-blender-dictionary/**
 
-290 words for making top-quality game assets in Unreal Engine and Blender. Each entry is the word, its
-meaning in plain language, and an example picture.
+About 2,750 professional terms for Unreal Engine 5 and Blender, from first idea to shipped game:
+modelling, texturing, rigging, materials, lighting, shadows, rendering, effects, gameplay,
+optimisation and shipping.
 
-The page follows the order of the work: other engines and libraries first, then whole workflows and
-recipes, then the making stages from concept and modelling to lighting, rendering and effects.
-Type a word or part of its meaning to search.
-
-Pictures marked "Frame from a short video by ..." are quoted from their makers' videos, with the maker
-named under each. All other pictures are illustrations made for this dictionary.
+- Type a word, or describe what you mean in your own words - the translator gives the professional name.
+- Every term: a plain explanation, a professional's note, where to find it, and a ready sentence to ask an AI helper or an artist.
+- Every term is checked against a source: the official documentation, the installed software, or a recognised reference. Checked means the meaning, names and where to find it were compared with the page or software named beside it; the professional's note and the how-to-ask line are this dictionary's own advice.
+- One self-contained file (`index.html`): download it and it works offline.

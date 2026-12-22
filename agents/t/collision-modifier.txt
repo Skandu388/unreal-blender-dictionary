@@ -1,0 +1,10 @@
+Collision modifier [Blender, pro, Reference]
+PLAIN: Makes an object solid so that cloth, soft bodies and particles bounce off it.
+DO: Add Collision to the object that cloth or particles must bounce off.
+NAMES: Blender modifier Collision; Blender prop CollisionSettings.thickness_outer
+VERIFY: The simulated cloth stops at the surface instead of passing through.
+AVOID: Do not apply on a moving object without keyframes; no velocity.
+NEEDS: Cloth modifier
+names checked in: both
+SEE: Force field; Bake; Modifier stack
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collision%20modifier

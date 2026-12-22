@@ -1,0 +1,10 @@
+Runtime generation [Unreal, expert, Useful]
+PLAIN: Creating PCG content while the game is running, near the player, rather than saving it in the level.
+DO: Set the PCG Component's Generation Trigger to Generate At Runtime and set generation radii.
+NAMES: UE property GenerationTrigger; UE enum GenerateAtRuntime; UE property RuntimeGenerationRadii
+VERIFY: In play, content appears near the player and disappears outside the radius.
+AVOID: Do not generate heavy graphs at runtime.
+NEEDS: PCG Graph; PCG Partitioned generation
+names checked in: the installed engine
+SEE: PCG; PCG Partitioned generation; Streaming hitch
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Runtime%20generation

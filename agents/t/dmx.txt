@@ -1,0 +1,10 @@
+DMX [Unreal, expert, Reference]
+PLAIN: DMX (DMX512) is a standard signal that theatre and stage lighting uses.
+DO: Create a DMX library with fixture types and patches and drive fixtures with the DMX component.
+NAMES: UE class UDMXLibrary; UE class UDMXComponent; UE class UDMXEntityFixturePatch
+VERIFY: Change a fixture channel value; the matching fixture in the level changes.
+AVOID: Never patch two fixtures to overlapping channels.
+NEEDS: Timecode
+names checked in: the installed engine
+SEE: ICVFX; LED volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=DMX

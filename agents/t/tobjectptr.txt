@@ -1,0 +1,10 @@
+TObjectPtr [Unreal, pro, Useful]
+PLAIN: The modern pointer type for UObject variables inside classes, which the garbage collector understands.
+DO: Declare UPROPERTY members as TObjectPtr<UType>.
+NAMES: UE class TObjectPtr
+VERIFY: The build compiles; pointer shows in editor with access tracking.
+AVOID: Do not use raw pointers in UPROPERTY members.
+NEEDS: UPROPERTY
+names checked in: the installed engine
+SEE: Weak pointer; Soft reference; Garbage collection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=TObjectPtr

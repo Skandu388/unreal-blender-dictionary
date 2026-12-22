@@ -1,0 +1,10 @@
+Volumetric Lightmap [Unreal, pro, Useful]
+PLAIN: A 3D grid of baked light samples that lights moving objects with baked lighting.
+DO: Build lighting so a Volumetric Lightmap exists and tune its detail cell size.
+NAMES: UE prop VolumetricLightmapDetailCellSize; UE class AWorldSettings; UE enum VLM_VolumetricLightmap
+VERIFY: Moving objects must pick up baked light in the Volumetric Lightmap visualization.
+AVOID: Do not set a tiny cell size on large levels.
+NEEDS: Baked lighting
+names checked in: the installed engine
+SEE: Light probe; Lightmass Importance Volume; Static light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volumetric%20Lightmap

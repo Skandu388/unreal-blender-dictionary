@@ -1,0 +1,10 @@
+Content-only project [Unreal, core, Reference]
+PLAIN: A project with no C++ code of its own, made from Blueprints and assets alone.
+DO: Make the project from Blueprints and assets only, and add C++ only when a feature needs it.
+NAMES: UE file .uproject; UE uproject key Modules
+VERIFY: The .uproject has no Modules entry.
+AVOID: Do not add C++ for something a Blueprint can do.
+NEEDS: .uproject
+names checked in: the installed engine
+SEE: .uproject; Blueprint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Content-only%20project

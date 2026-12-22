@@ -1,0 +1,10 @@
+Screenshot comparison [Unreal, expert, Reference]
+PLAIN: A test that takes pictures of the game and compares them to approved pictures, and flags differences.
+DO: Take a screenshot at a fixed camera and settings, compare it to the approved picture, and fail above a set difference.
+NAMES: none needed
+VERIFY: The test lists a difference value against the threshold.
+AVOID: Never compare shots from different resolutions.
+NEEDS: Automated test
+no names checked
+SEE: Automated test; Regression; QA
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Screenshot%20comparison

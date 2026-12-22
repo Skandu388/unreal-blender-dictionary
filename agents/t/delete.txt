@@ -1,0 +1,9 @@
+Delete [Blender, core, Reference]
+PLAIN: Removes the selected points, lines or faces of a model, which can leave a hole.
+DO: Delete the selected vertices, edges or faces, or the selected objects.
+NAMES: Blender operator mesh.delete; Blender operator object.delete
+VERIFY: Statistics shows the counts reduced; no stray vertices remain.
+AVOID: Never delete vertices when faces were meant; pick the type, or open holes appear.
+names checked in: the manual
+SEE: Dissolve; Loose geometry
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Delete

@@ -1,0 +1,10 @@
+Show in viewport / show in render [Blender, core, Reference]
+PLAIN: Per-modifier switches in its header that decide whether the modifier works in the viewport, in the render, and in Edit Mode.
+DO: Disable show_viewport on heavy modifiers while working and keep show_render on for final output.
+NAMES: Blender prop Modifier.show_viewport; Blender prop Modifier.show_render
+VERIFY: Print modifier.show_viewport and show_render for each; they must match the intended pairing.
+AVOID: Do not apply final output with show_render off.
+NEEDS: Modifier stack
+names checked in: both
+SEE: Modifier stack; Subdivision Surface modifier; Outliner
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Show%20in%20viewport%20%2F%20show%20in%20render

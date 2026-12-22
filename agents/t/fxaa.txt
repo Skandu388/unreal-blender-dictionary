@@ -1,0 +1,11 @@
+FXAA [General, pro, Useful]
+PLAIN: A cheap blur-based filter run on the finished image to soften edges.
+DO: Select FXAA as a cheap smoothing filter when TAA is not wanted.
+NAMES: UE cvar r.AntiAliasingMethod; UE enum value AAM_FXAA
+SET: r.AntiAliasingMethod = 1 (AAM_FXAA, enum order)
+VERIFY: Console command r.AntiAliasingMethod prints 1; thin lines look softer.
+AVOID: Do not use it for fine texture detail; it blurs everything.
+NEEDS: Anti-aliasing; TAA
+names checked in: the installed engine
+SEE: Anti-aliasing; TAA; MSAA
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FXAA

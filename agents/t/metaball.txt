@@ -1,0 +1,9 @@
+Metaball [Blender, expert, Reference]
+PLAIN: A blob shape that merges smoothly with nearby metaballs.
+DO: Add a Metaball and place several close together so they merge.
+NAMES: Blender data bpy.data.metaballs; Blender object type META; Blender menu Add > Metaball
+VERIFY: bpy.context.object.type prints 'META'; nearby balls merge in the viewport.
+AVOID: Never use it for final topology; convert to a mesh first.
+names checked in: both
+SEE: Mesh; Volume to Mesh modifier; Remesh modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Metaball

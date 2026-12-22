@@ -1,0 +1,11 @@
+Debug build [Unreal, pro, Reference]
+SAME AS: DebugGame build
+PLAIN: A build with no optimisations for the engine and game code, so a programmer can step through it easily.
+DO: Use the Debug configuration only to step through code; expect it to run very slowly.
+NAMES: UE build configuration Debug
+VERIFY: The debugger stops on a breakpoint with local values.
+AVOID: Never measure speed on a Debug build.
+NEEDS: DebugGame build
+names checked in: the installed engine
+SEE: DebugGame build; Development build; Build configuration
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Debug%20build

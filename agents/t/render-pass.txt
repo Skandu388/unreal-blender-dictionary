@@ -1,0 +1,10 @@
+Render pass [Blender, core, Useful]
+PLAIN: One separate part of a render such as diffuse, shadow or depth, saved for later mixing.
+DO: Enable the passes in Properties > View Layer > Passes and connect them in the compositor.
+NAMES: Blender prop ViewLayer.use_pass_combined; Blender prop ViewLayer.use_pass_z; Blender prop ViewLayer.use_pass_normal; Blender prop ViewLayer.use_pass_diffuse_color
+VERIFY: Read back each use_pass_* property as True; the Render Layers node shows the matching output socket after a render.
+AVOID: Never turn on all passes; each adds render time and memory.
+NEEDS: View layer
+names checked in: both
+SEE: Compositor; View layer; OpenEXR
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Render%20pass

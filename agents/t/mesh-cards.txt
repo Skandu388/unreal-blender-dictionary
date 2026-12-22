@@ -1,0 +1,10 @@
+Mesh cards [Unreal, pro, Reference]
+PLAIN: Flat sticker-like boxes Lumen builds around a mesh to record its colour and light for GI.
+DO: Check meshes' Lumen cards and fix those with bad coverage.
+NAMES: UE view mode VMI_VisualizeLumen
+VERIFY: Visualized mesh cards must cover the whole mesh.
+AVOID: Do not use on thin meshes.
+NEEDS: Lumen scene
+names checked in: the installed engine
+SEE: Surface cache; Lumen scene; Static mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20cards

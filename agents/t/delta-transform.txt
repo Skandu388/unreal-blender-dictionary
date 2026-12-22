@@ -1,0 +1,9 @@
+Delta transform [Blender, expert, Reference]
+PLAIN: An extra offset added on top of an object's position, rotation or scale.
+DO: Use the Delta Transforms panel for an extra offset on top of the normal transform.
+NAMES: Blender prop Object.delta_location; Blender prop Object.delta_rotation_euler; Blender prop Object.delta_scale
+VERIFY: Read back obj.delta_location; the world matrix includes it.
+AVOID: Never apply it to a parent and forget it.
+names checked in: both
+SEE: Origin; Apply transforms; Custom property
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Delta%20transform

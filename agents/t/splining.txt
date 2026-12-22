@@ -1,0 +1,10 @@
+Splining [General, pro, Reference]
+PLAIN: Letting the software draw smooth curves (splines) between your key poses so the in-between frames appear.
+DO: Use curves with handles, then check the curve in the Graph Editor; keep the splines smooth.
+NAMES: Blender operator bpy.ops.graph.handle_type; Blender operator bpy.ops.graph.interpolation_type
+VERIFY: Curves between keys show smooth handles with no kinks.
+AVOID: Do not convert all keys to Auto-clamped when ease is needed.
+NEEDS: Bezier handle
+names checked in: the manual
+SEE: Blocking; Graph editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Splining

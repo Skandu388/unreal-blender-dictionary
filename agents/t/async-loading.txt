@@ -1,0 +1,10 @@
+Async loading [Unreal, core, Useful]
+PLAIN: Loading an asset in the background so the game does not stall while it waits.
+DO: Load assets without blocking the game thread using a soft reference with Async Load Asset or FStreamableManager.
+NAMES: UE struct FStreamableManager; UE function UAssetManager::GetStreamableManager; UE class UAsyncActionLoadPrimaryAsset
+VERIFY: Run stat unit in PIE during the load; Game time shows no long spike.
+AVOID: Do not call a synchronous load in gameplay code.
+NEEDS: Soft reference
+names checked in: the installed engine
+SEE: Soft reference; Streamable Manager; Level streaming
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Async%20loading

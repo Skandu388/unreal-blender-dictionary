@@ -1,0 +1,10 @@
+Ambient light [General, core, Useful]
+PLAIN: A small, even light that reaches every surface from no particular direction, so nothing is ever completely black.
+DO: Fill shadows with sky or world light at low strength, not a bright constant fill.
+NAMES: UE class USkyLightComponent; Blender node ShaderNodeBackground
+VERIFY: Shadowed side of an object is lifted but still darker than the lit side: measured luminance lit > shadow.
+AVOID: Never raise ambient until shapes go flat.
+NEEDS: Global illumination
+names checked in: both
+SEE: Global illumination; Shadow; Sky Light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ambient%20light

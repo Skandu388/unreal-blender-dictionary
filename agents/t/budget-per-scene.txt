@@ -1,0 +1,10 @@
+Budget per scene [General, pro, Useful]
+PLAIN: A limit on how much one area may cost the machine, for example how many triangles it may draw in a frame.
+DO: State limits per scene for triangles, draw calls, texture memory and actors, and measure against them.
+NAMES: none needed
+VERIFY: Stats in the editor (stat unit, stat scenerendering) stay under each stated limit.
+AVOID: Do not set a budget without measuring it.
+NEEDS: Metrics sheet
+no names checked
+SEE: Asset list; Distance culling; Triangle count
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Budget%20per%20scene

@@ -1,0 +1,10 @@
+Construction Script [Unreal, core, Useful]
+PLAIN: A Blueprint graph that runs when an Actor is placed or changed in the editor, so it can adjust itself, such as building a fence from a length value.
+DO: Put placement-time logic in the Construction Script; it re-runs on any edit.
+NAMES: UE function AActor::OnConstruction; UE node Construction Script
+VERIFY: Move the Actor in the editor; the generated components update. Print String also fires in the editor.
+AVOID: Do not spawn Actors or run heavy loops there.
+NEEDS: Actor lifecycle
+names checked in: the installed engine
+SEE: Constructor; BeginPlay; Blueprint class
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Construction%20Script

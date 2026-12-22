@@ -1,0 +1,10 @@
+Foot locking [Unreal, pro, Reference]
+PLAIN: Keeping a foot fixed on the ground while it should be planted, and bending the leg to follow, so feet do not slide.
+DO: Add a Foot Placement node (and Leg IK) to the AnimGraph and name the foot bones, so planted feet stay fixed.
+NAMES: UE struct FAnimNode_FootPlacement; UE node Foot Placement; UE node Leg IK; UE cvar a.AnimNode.FootPlacement.Enable; UE cvar a.AnimNode.LegIK.Enable
+VERIFY: Draw debug with a.AnimNode.FootPlacement.Debug; planted feet show locked and the feet do not slide.
+AVOID: Do not run the node when the Animation Warping plugin is off.
+NEEDS: Foot sliding
+names checked in: the installed engine
+SEE: Foot sliding; Inverse kinematics; Full Body IK
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Foot%20locking

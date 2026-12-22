@@ -1,0 +1,10 @@
+Simple collision [Unreal, core, Essential]
+PLAIN: Collision made of basic shapes (boxes, spheres, capsules and convex hulls) that is fast to test.
+DO: Add box, sphere, capsule or convex shapes to the mesh and keep the count low.
+NAMES: UE function AddSimpleCollisions; UE function SetConvexDecompositionCollisions; UE function GetSimpleCollisionCount; UE function RemoveCollisions
+VERIFY: unreal.EditorStaticMeshLibrary.get_simple_collision_count(mesh) is at least 1 and the Collision view shows the shapes.
+AVOID: Do not use one huge convex hull for a hollow object.
+NEEDS: Collision
+names checked in: the installed engine
+SEE: Complex collision; Convex hull; Auto convex collision
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Simple%20collision

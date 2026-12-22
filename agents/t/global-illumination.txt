@@ -1,0 +1,10 @@
+Global illumination [General, core, Essential]
+PLAIN: The simulation of light bouncing around a scene so shadows are filled with soft coloured light instead of black.
+DO: Enable bounced light and check it with a coloured wall next to a white floor.
+NAMES: UE cvar r.DynamicGlobalIlluminationMethod; UE cvar r.Lumen.DiffuseIndirect.Allow; Blender prop CyclesRenderSettings.max_bounces
+VERIFY: Render a red wall beside a white floor: the floor near the wall takes a red tint; with bounces at 0 it stays white.
+AVOID: Never light interiors with extra fill lights before global illumination is on.
+NEEDS: Ambient light; Light
+names checked in: both
+SEE: Ambient light; Emission; Color bleeding
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Global%20illumination

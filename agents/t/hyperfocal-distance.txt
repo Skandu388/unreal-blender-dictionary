@@ -1,0 +1,10 @@
+Hyperfocal distance [General, expert, Reference]
+PLAIN: The focus distance at which everything from half that distance out to infinity is acceptably sharp.
+DO: Compute the hyperfocal distance from focal length, aperture and circle of confusion and set the focus to it.
+NAMES: UE prop FCameraFocusSettings.ManualFocusDistance; UE prop UCineCameraComponent.CurrentAperture
+VERIFY: Read back ManualFocusDistance; objects from half that distance to infinity look sharp.
+AVOID: Never apply the formula without the correct circle of confusion for the sensor.
+NEEDS: Focus settings
+names checked in: the installed engine
+SEE: Depth of field; Aperture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hyperfocal%20distance

@@ -1,0 +1,10 @@
+Export preset [Blender, pro, Reference]
+PLAIN: A saved set of export options that can be reused so every export is done the same way.
+DO: Save the export options as an operator preset and use the same preset for every export.
+NAMES: Blender operator bpy.ops.export_scene.fbx
+VERIFY: Two exports from the same preset give files with identical settings.
+AVOID: Do not change options by hand between exports.
+NEEDS: FBX exporter options
+names checked in: the manual
+SEE: FBX; Batch export
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Export%20preset

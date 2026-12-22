@@ -1,0 +1,10 @@
+FBX [Blender, core, Essential]
+PLAIN: A file format from Autodesk that holds meshes, skeletons, animation, materials and cameras; the long-time standard for getting art into game engines.
+DO: Export with the FBX exporter for a game engine, with scale and axes set for that engine.
+NAMES: Blender operator bpy.ops.export_scene.fbx; Blender prop global_scale; Blender prop axis_forward
+VERIFY: Re-import the file and compare dimensions: object size equals the source in metres.
+AVOID: Do not export with unapplied scale or rotation.
+NEEDS: Apply transforms
+names checked in: both
+SEE: glTF; Apply transforms; Unit scale
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FBX

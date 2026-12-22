@@ -1,0 +1,10 @@
+Saturation [General, core, Useful]
+PLAIN: How vivid or how washed out a colour is: fully rich at one end, grey at the other.
+DO: Raise or lower colour saturation with a Hue Saturation or Desaturation step and keep the other channels untouched.
+NAMES: Blender node ShaderNodeHueSaturation; UE node Desaturation; UE struct FPostProcessSettings
+VERIFY: Set saturation to 0 and the output is grey (R equals G equals B); set 1 and the output equals the input.
+AVOID: Never push saturation past the display range; clipped channels lose detail.
+NEEDS: Value
+names checked in: both
+SEE: Hue; Value; Colour grading
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Saturation

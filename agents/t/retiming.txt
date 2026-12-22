@@ -1,0 +1,10 @@
+Retiming [Blender, pro, Useful]
+PLAIN: Changing the speed or length of footage or animation after it was made.
+DO: Change the clip speed in the Compositor with a Retime node, or in the action with time scaling in the editors.
+NAMES: Blender operator bpy.ops.transform.transform
+VERIFY: The clip's length in frames changes by the retime factor.
+AVOID: Do not retime keys by hand when scaling the time is enough.
+NEEDS: Timing
+names checked in: the manual
+SEE: Frame rate; Dope sheet; Animation Sequence
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Retiming

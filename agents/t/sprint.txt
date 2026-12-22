@@ -1,0 +1,10 @@
+Sprint [General, core, Useful]
+PLAIN: A fixed period in which the team works toward one chosen goal.
+DO: Set one goal, pick backlog items that fit, and close the sprint with a build that proves the goal.
+NAMES: none needed
+VERIFY: The sprint end has a build and a list of items done against the goal.
+AVOID: Never add items mid-sprint without removing others.
+NEEDS: Backlog
+no names checked
+SEE: Backlog; Milestone; Ticket
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sprint

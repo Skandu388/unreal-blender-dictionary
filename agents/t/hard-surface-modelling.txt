@@ -1,0 +1,10 @@
+Hard-surface modelling [General, core, Useful]
+PLAIN: Making man-made, machined things such as armour, weapons and machines, which are thought of as having sharp edges and angular shapes.
+DO: Model with clean panels, bevelled edges and modifiers kept live.
+NAMES: Blender modifier Bevel; Blender modifier Weighted Normal; Blender operator mesh.mark_sharp
+VERIFY: Screenshot shows consistent bevel highlights and no shading streaks on flat panels.
+AVOID: Never use Boolean cuts without cleaning the resulting n-gons.
+NEEDS: Bevel
+names checked in: the manual
+SEE: Bevels for highlights; Boolean; Weighted normals
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hard-surface%20modelling

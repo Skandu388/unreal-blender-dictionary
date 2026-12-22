@@ -1,0 +1,9 @@
+Merge [Blender, core, Useful]
+PLAIN: Joins selected vertices into one at a chosen location.
+DO: Merge selected vertices at the centre, first, last or cursor.
+NAMES: Blender operator mesh.merge; Blender operator mesh.remove_doubles
+VERIFY: Statistics shows fewer vertices; no gap at the join.
+AVOID: Never merge across UV seams you need to keep.
+names checked in: the manual
+SEE: Weld; Merge by distance; Dissolve
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Merge

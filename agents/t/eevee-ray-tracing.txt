@@ -1,0 +1,10 @@
+EEVEE ray tracing [Blender, pro, Useful]
+PLAIN: An EEVEE switch that shoots rays from each surface to find indirect light more accurately; when off, EEVEE falls back to pre-filtered light probes.
+DO: Enable raytracing on the scene and set screen trace quality.
+NAMES: Blender prop SceneEEVEE.use_raytracing; Blender prop RaytraceEEVEE.screen_trace_quality; Blender prop RaytraceEEVEE.use_denoise
+VERIFY: Read scene.eevee.use_raytracing as True; reflections must show indirect light.
+AVOID: Do not expect it to catch off-screen objects with screen trace.
+NEEDS: Ray tracing
+names checked in: the manual
+SEE: EEVEE; Screen space reflections; Light probe
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=EEVEE%20ray%20tracing

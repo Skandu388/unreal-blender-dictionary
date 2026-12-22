@@ -1,0 +1,10 @@
+Prefab [General, core, Useful]
+PLAIN: A pre-built bundle of objects saved so you can place copies of it.
+DO: Package a repeated arrangement as one reusable unit and place instances of it.
+NAMES: UE class ALevelInstance; UE class APackedLevelActor
+VERIFY: Editing the source once changes every placed instance.
+AVOID: Do not duplicate by copy-paste when the unit may change.
+NEEDS: Actor group
+names checked in: the installed engine
+SEE: Blueprint actor; Level Instance; Packed Level Actor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Prefab

@@ -1,0 +1,10 @@
+Virtual Shadow Map visualization [Unreal, pro, Useful]
+PLAIN: A view mode showing which shadow pages are used and how much each costs.
+DO: Visualize virtual shadow maps to find shadow cost and resolution.
+NAMES: UE cvar r.Shadow.Virtual.Visualize; UE cvar r.Shadow.Virtual.Enable; UE console command viewmode VisualizeVirtualShadowMap
+VERIFY: The viewport shows the debug colours of the shadow maps.
+AVOID: Do not judge look in it.
+NEEDS: View mode
+names checked in: the installed engine
+SEE: Virtual Shadow Maps; Nanite; View mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Virtual%20Shadow%20Map%20visualization

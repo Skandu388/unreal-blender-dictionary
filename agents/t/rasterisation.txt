@@ -1,0 +1,10 @@
+Rasterisation [General, core, Useful]
+PLAIN: The classic fast method that takes a list of shapes (triangles) and works out which screen pixels each one covers.
+DO: Treat rasterisation as the real-time default; take light and shadow tests from a real-time viewport, not a path-traced one.
+NAMES: none needed
+VERIFY: State which renderer a screenshot came from: the view mode label in the corner reads Lit for real-time.
+AVOID: Do not expect physically exact reflections or refraction from it.
+NEEDS: Real-time rendering
+no names checked
+SEE: Ray tracing; Path tracing; Hybrid rendering
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rasterisation

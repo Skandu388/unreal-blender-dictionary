@@ -1,0 +1,10 @@
+Commandlet [Unreal, expert, Reference]
+PLAIN: A small program built into Unreal that runs a task in the editor's code with no normal interface, such as resaving or checking many assets.
+DO: Run a commandlet from the command line as UnrealEditor-Cmd Project.uproject -run=<Name> and read its exit code.
+NAMES: UE class UCommandlet; UE class UResavePackagesCommandlet; UE command-line argument -run=
+VERIFY: The log ends with the commandlet's result and the process exits 0.
+AVOID: Do not run a commandlet while the same project is open in the editor.
+NEEDS: Resave
+names checked in: the installed engine
+SEE: Headless mode; Resave; Data Validation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Commandlet

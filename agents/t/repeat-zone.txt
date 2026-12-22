@@ -1,0 +1,10 @@
+Repeat zone [Blender, pro, Useful]
+PLAIN: A Geometry Nodes section that runs its contents a fixed number of times in one go, with output fed back as input.
+DO: Add a Repeat Zone and set its Iterations input; put the per-step logic between Repeat Input and Output.
+NAMES: Blender node Repeat Zone; Blender node id GeometryNodeRepeatInput; Blender node id GeometryNodeRepeatOutput
+VERIFY: The Spreadsheet changes when Iterations changes (for example point count after n splits).
+AVOID: Never link a value from inside the zone to a node outside it.
+NEEDS: Simulation zone
+names checked in: both
+SEE: Simulation zone; For Each Element zone; Geometry Nodes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Repeat%20zone

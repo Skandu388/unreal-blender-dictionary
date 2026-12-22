@@ -1,0 +1,10 @@
+Ceil [General, core, Reference]
+PLAIN: Rounding a number up to the next whole number.
+DO: Round a value up to the next whole number, for example to count tiles or steps.
+NAMES: UE node Ceil; Blender node ShaderNodeMath operation Ceil
+VERIFY: Feed 2.1: the output is 3; feed 3.0: the output stays 3.
+AVOID: Never confuse with Round or Truncate; negative values behave differently.
+NEEDS: Floor
+names checked in: both
+SEE: Floor; Frac
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ceil

@@ -1,0 +1,10 @@
+Stretch [General, pro, Useful]
+PLAIN: Letting a bone or chain get longer when pulled, for cartoon limbs, tails and tentacles.
+DO: Allow a bone to stretch with a Stretch To constraint or an IK stretch, and keep the volume.
+NAMES: Blender constraint Stretch To; Blender prop StretchToConstraint.volume; Blender prop KinematicConstraint.use_stretch
+VERIFY: Move the target away; the bone scales along its length and keeps its width by volume.
+AVOID: Do not leave the stretch on for a rig that exports to a game.
+NEEDS: Squash and stretch
+names checked in: both
+SEE: Squash and stretch; Spline IK; Volume preservation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stretch

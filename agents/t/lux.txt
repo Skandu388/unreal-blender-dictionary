@@ -1,0 +1,10 @@
+Lux [General, core, Useful]
+PLAIN: The unit of light landing on a surface: one lumen per square metre.
+DO: Set and measure illumination in lux (lumens per square metre).
+NAMES: Blender prop Light.energy; UE class ULightComponent
+VERIFY: A 1 lumen lamp over 1 m2 gives 1 lux when all light lands there.
+AVOID: Never read lux as lamp power.
+NEEDS: Illuminance
+names checked in: both
+SEE: Lumen (unit of light); Illuminance; Lumen unit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lux

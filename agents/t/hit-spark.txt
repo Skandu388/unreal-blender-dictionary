@@ -1,0 +1,10 @@
+Hit spark [General, core, Useful]
+PLAIN: Small bright streaks thrown off when metal hits something.
+DO: Emit a short burst of Velocity Aligned sprites with gravity and drag, fading in under half a second.
+NAMES: UE enum ENiagaraSpriteAlignment; UE module SpawnBurst_Instantaneous; UE module GravityForce; UE module DragForce
+VERIFY: In the preview sparks streak along their direction of travel, fall, and vanish within the lifetime.
+AVOID: Never use unaligned round sprites for sparks; they do not streak.
+NEEDS: Burst; Sprite renderer
+names checked in: the installed engine
+SEE: Impact; Embers; Sprite
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hit%20spark

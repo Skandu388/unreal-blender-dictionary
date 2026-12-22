@@ -1,0 +1,10 @@
+Parallax occlusion mapping [Unreal, pro, Useful]
+PLAIN: A trick that makes a flat surface look deep by shifting the texture according to the view angle and a height map.
+DO: Insert the parallax occlusion function into the texture coordinate chain, with the height map and a depth scale.
+NAMES: UE material function ParallaxOcclusionMapping; UE material function ParallaxOcclusionMapping_BoundedUVs; UE class UMaterialExpressionBumpOffset
+VERIFY: View at a grazing angle: bricks and stones appear to have depth; the silhouette stays flat.
+AVOID: Never use on silhouette-critical surfaces or long distances; the cost is high.
+NEEDS: Height map
+names checked in: the installed engine
+SEE: Bump offset; Height map; Displacement
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Parallax%20occlusion%20mapping

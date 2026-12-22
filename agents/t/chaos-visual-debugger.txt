@@ -1,0 +1,9 @@
+Chaos Visual Debugger [Unreal, pro, Reference]
+PLAIN: A tool inside the editor and also a separate program that records a Chaos physics simulation so you can replay it frame by frame and see bodies, contacts and forces.
+DO: Record a physics session with the Chaos Visual Debugger and step through frames to inspect bodies and contacts.
+NAMES: UE plugin Chaos Visual Debugger
+VERIFY: The recorded file opens in the tool and shows bodies per frame with a timeline.
+AVOID: Do not judge from the game view alone; recorded frames show contacts that vanish live.
+names checked in: the installed engine
+SEE: Chaos Physics; Sub-stepping; Collision
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Chaos%20Visual%20Debugger

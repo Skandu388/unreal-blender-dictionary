@@ -1,0 +1,11 @@
+Frame time [General, core, Essential]
+PLAIN: How long one picture takes to make, in milliseconds (thousandths of a second).
+DO: Measure frame time in milliseconds and compare to the budget: 16.7 ms for 60 fps.
+NAMES: UE cvar t.MaxFPS
+SET: 60 fps = 16.7 ms
+VERIFY: Stat unit or equivalent shows frame time below the budget on the target.
+AVOID: Never use average fps; look at the slowest frames.
+NEEDS: Bottleneck
+names checked in: the installed engine
+SEE: Frame rate; Bottleneck; Game thread
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame%20time

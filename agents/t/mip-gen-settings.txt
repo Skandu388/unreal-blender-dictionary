@@ -1,0 +1,10 @@
+Mip Gen Settings [Unreal, pro, Essential]
+PLAIN: The Unreal texture setting for how the smaller mip levels are made: averaged, sharpened, blurred, or not made at all.
+DO: Set MipGenSettings per texture.
+NAMES: UE property UTexture::MipGenSettings; UE value TMGS_FromTextureGroup; UE value TMGS_NoMipmaps; UE value TMGS_Sharpen0
+VERIFY: Read mip_gen_settings back; the mip chain in the Texture Editor matches.
+AVOID: Do not turn mips off for 3D surfaces; they shimmer.
+NEEDS: Texture filtering
+names checked in: the installed engine
+SEE: Mipmaps; LOD Bias; Texture Group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mip%20Gen%20Settings

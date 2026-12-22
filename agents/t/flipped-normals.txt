@@ -1,0 +1,9 @@
+Flipped normals [Blender, core, Useful]
+PLAIN: Faces whose front side points into the model instead of out, so the surface is turned inside out.
+DO: Select the red faces and recalculate normals outside, flipping only if still wrong.
+NAMES: Blender operator mesh.normals_make_consistent; Blender operator mesh.flip_normals; Blender prop View3DOverlay.show_face_orientation
+VERIFY: Face Orientation overlay shows the whole closed mesh blue from outside.
+AVOID: Never flip a whole closed mesh when only some faces are wrong.
+names checked in: the manual
+SEE: Normal; Backface culling; Recalculate normals
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Flipped%20normals

@@ -1,0 +1,9 @@
+Poke faces [Blender, pro, Reference]
+PLAIN: Adds a vertex in the centre of each selected face and joins it to the corners.
+DO: Poke faces to add a centre vertex.
+NAMES: Blender operator mesh.poke
+VERIFY: Each face has a new centre vertex with triangles.
+AVOID: Never poke before a quad-only workflow.
+names checked in: the manual
+SEE: Inset; Tri
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Poke%20faces

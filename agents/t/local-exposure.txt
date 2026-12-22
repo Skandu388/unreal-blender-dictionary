@@ -1,0 +1,10 @@
+Local exposure [Unreal, pro, Essential]
+PLAIN: A post effect that brightens dark areas and tames bright areas separately, instead of one brightness for the whole picture, like a camera adjusting for a bright window and a dim room.
+DO: Enable local exposure and tune highlight and shadow contrast scales.
+NAMES: UE struct FPostProcessSettings LocalExposureHighlightContrastScale; UE cvar r.DefaultFeature.LocalExposure
+VERIFY: Bright windows must be less blown while dark corners lift.
+AVOID: Do not overdo; it flattens the picture.
+NEEDS: Auto exposure
+names checked in: the installed engine
+SEE: Auto exposure; Lumen; Tone mapping
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Local%20exposure

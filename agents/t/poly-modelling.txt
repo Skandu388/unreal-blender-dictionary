@@ -1,0 +1,10 @@
+Poly modelling [General, core, Useful]
+PLAIN: Building a model from polygons, shaping its surface face by face.
+DO: Shape the mesh vertex by vertex and loop by loop, keeping quads.
+NAMES: Blender operator mesh.loopcut_slide; Blender operator mesh.extrude_region_move
+VERIFY: The wireframe screenshot shows quads only.
+AVOID: Never add vertices without a loop to carry them.
+NEEDS: Quad
+names checked in: the manual
+SEE: Box modelling; Clean topology
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Poly%20modelling

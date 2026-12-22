@@ -1,0 +1,10 @@
+Relighting [Blender, pro, Reference]
+PLAIN: Changing the lighting of an already rendered image by editing separate passes instead of rendering again.
+DO: Use separate light passes to change the balance in compositing.
+NAMES: Blender operator bpy.ops.scene.view_layer_add_lightgroup; Blender prop ViewLayer.use_pass_diffuse_direct
+VERIFY: The sum of the changed passes must match the original when weights are one.
+AVOID: Do not mix passes from different renders.
+NEEDS: Light group
+names checked in: the manual
+SEE: Light group; Light pass; Compositing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Relighting

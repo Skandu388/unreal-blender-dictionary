@@ -1,0 +1,10 @@
+Live Coding [Unreal, core, Essential]
+PLAIN: A feature that recompiles changed C++ while the editor runs and patches it in, so you do not restart.
+DO: Press Ctrl+Alt+F11 or the Compile button to patch C++ without a restart; use only for function-body changes.
+NAMES: UE menu Enable Live Coding; UE class ILiveCodingModule
+VERIFY: The Live Coding console prints 'Patch creation successful'; changed behaviour shows in PIE.
+AVOID: Do not Live-Code header or UPROPERTY changes; close the editor and build.
+NEEDS: Build configuration
+names checked in: the installed engine
+SEE: Hot Reload; Unreal Build Tool; Compile
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Live%20Coding

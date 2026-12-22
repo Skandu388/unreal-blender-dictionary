@@ -1,0 +1,10 @@
+Sculpt Plane [Blender, expert, Reference]
+PLAIN: A brush setting for the plane the brush works in: Area Plane (the surface under the brush), View Plane, or the X, Y or Z plane.
+DO: Set the Sculpt Plane so Clay or Scrape follows the view, area normal or X/Y/Z axis.
+NAMES: Blender prop Brush.sculpt_plane
+VERIFY: Read back Brush.sculpt_plane; a stroke flattens along the chosen plane.
+AVOID: Never leave Sculpt Plane on Area Plane for a flat axis-aligned cut.
+NEEDS: Flatten
+names checked in: the manual
+SEE: Flatten; Scrape
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sculpt%20Plane

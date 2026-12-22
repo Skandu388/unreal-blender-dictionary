@@ -1,0 +1,10 @@
+Bilinear filtering [General, core, Reference]
+PLAIN: Blending the four nearest texels, so enlarged textures look smooth.
+DO: Use bilinear filtering for smooth texture sampling and nearest only for deliberate pixel art.
+NAMES: UE enum TF_Bilinear; UE enum TF_Nearest; Blender node ShaderNodeTexImage prop interpolation (Linear, Closest)
+VERIFY: Zoom a texture closely: bilinear shows soft blended texels, nearest shows hard squares.
+AVOID: Never use bilinear on lookup or mask textures that must keep exact values.
+NEEDS: Nearest filtering; Mipmap
+names checked in: both
+SEE: Trilinear filtering; Nearest filtering
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bilinear%20filtering

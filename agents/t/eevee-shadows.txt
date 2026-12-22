@@ -1,0 +1,10 @@
+EEVEE shadows [Blender, pro, Useful]
+PLAIN: EEVEE's shadows use Virtual Shadow Mapping plus Shadow Map Raytracing: shadow detail only where needed, with soft shadows from tracing a few rays per light.
+DO: Enable shadows in EEVEE and adjust Shadow Pool Size and Resolution Scale.
+NAMES: Blender prop SceneEEVEE.use_shadows; Blender prop SceneEEVEE.shadow_ray_count; Blender prop SceneEEVEE.shadow_step_count; Blender prop SceneEEVEE.shadow_resolution_scale
+VERIFY: Read the properties back; shadows must be clean in the viewport.
+AVOID: Do not raise rays without checking render time.
+NEEDS: Cast shadows
+names checked in: the manual
+SEE: EEVEE; Soft shadows; Light threshold
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=EEVEE%20shadows

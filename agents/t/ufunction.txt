@@ -1,0 +1,9 @@
+UFUNCTION [Unreal, core, Essential]
+PLAIN: The macro placed above a function so Blueprints, the network, timers or delegates can call it.
+DO: Annotate a function with UFUNCTION(BlueprintCallable, Category="X").
+NAMES: UE macro UFUNCTION; UE specifier BlueprintCallable; UE specifier BlueprintImplementableEvent; UE specifier BlueprintNativeEvent
+VERIFY: The function appears in the Blueprint right-click menu.
+AVOID: Do not omit Category; it lands in Default.
+names checked in: the installed engine
+SEE: UPROPERTY; RPC; Blueprint class
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UFUNCTION

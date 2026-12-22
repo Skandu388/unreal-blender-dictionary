@@ -1,0 +1,11 @@
+BC5 [General, pro, Useful]
+PLAIN: A compression format for two channels, the standard for normal maps (the third direction is calculated).
+DO: Use BC5 for normal maps.
+NAMES: UE value TC_Normalmap
+SET: CompressionSettings = TC_Normalmap
+VERIFY: Read compression_settings back: TC_NORMALMAP; the viewport lighting looks correct.
+AVOID: Do not use BC5 for anything other than two-channel data.
+NEEDS: Tangent space normal map
+names checked in: the installed engine
+SEE: BC4; Normal map; Texture compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BC5

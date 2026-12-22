@@ -1,0 +1,10 @@
+Curve nodes [Blender, pro, Useful]
+PLAIN: Nodes for making and changing curves: lines, circles, resampling, filleting, converting to meshes and more.
+DO: Use curve nodes such as Curve Circle, Resample Curve and Fillet Curve to make and edit curves in a node tree.
+NAMES: Blender node Curve Circle; Blender node Resample Curve; Blender node Fillet Curve
+VERIFY: Spreadsheet: the Curve domain shows the control point counts.
+AVOID: Do not forget curves have no faces; convert to mesh to render a surface.
+NEEDS: Curve to Mesh
+names checked in: the manual
+SEE: Curve; Curve to Mesh; Hair curves
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curve%20nodes

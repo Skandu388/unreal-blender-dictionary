@@ -1,0 +1,10 @@
+Vertex interpolator [Unreal, expert, Useful]
+PLAIN: A node that moves maths from the pixel stage to the vertex stage so it runs fewer times.
+DO: Add a Vertex Interpolator node so a vertex-stage value is interpolated to the pixel stage.
+NAMES: UE class UMaterialExpressionVertexInterpolator; UE material input MP_CustomizedUVs0
+VERIFY: The Material compiles and the pixel stage reads the vertex value.
+AVOID: Never route a value that needs per-pixel detail through it.
+NEEDS: Custom UV
+names checked in: the installed engine
+SEE: Vertex shader; Pixel shader; Custom UV
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20interpolator

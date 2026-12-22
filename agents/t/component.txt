@@ -1,0 +1,10 @@
+Component [Unreal, core, Essential]
+PLAIN: A reusable piece of behaviour or data you attach to an Actor, such as health, movement or a mesh.
+DO: Add components to an Actor via the Components panel or CreateDefaultSubobject.
+NAMES: UE class UActorComponent; UE function AActor::AddComponentByClass; UE function UObject::CreateDefaultSubobject
+VERIFY: The Components panel lists them; Get Components by Class on the Actor returns them.
+AVOID: Do not subclass Actor just to reuse a behaviour; use a Component.
+NEEDS: Actor
+names checked in: the installed engine
+SEE: Actor; Scene Component; Primitive Component
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Component

@@ -1,0 +1,9 @@
+Manifold [Blender, core, Useful]
+PLAIN: A mesh with no holes, so it forms a fully closed volume (what Blender's glossary calls a manifold mesh).
+DO: Make the mesh closed with every edge shared by exactly two faces.
+NAMES: Blender operator mesh.select_non_manifold
+VERIFY: Select non-manifold selects nothing.
+AVOID: Never run Booleans or solidify on a non-manifold mesh.
+names checked in: the manual
+SEE: Non-manifold; Boolean; Doubles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Manifold

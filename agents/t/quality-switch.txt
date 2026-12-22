@@ -1,0 +1,10 @@
+Quality switch [Unreal, pro, Useful]
+PLAIN: A node that gives a cheaper version of part of a Material at lower quality settings.
+DO: Add a Quality Switch node and wire a cheaper branch to Low and Medium.
+NAMES: UE class UMaterialExpressionQualitySwitch; UE enum EMaterialQualityLevel Low
+VERIFY: Changing the quality level in the preview changes the branch.
+AVOID: Do not leave inputs empty.
+NEEDS: Material quality level
+names checked in: the installed engine
+SEE: Material quality level; Feature level switch
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quality%20switch

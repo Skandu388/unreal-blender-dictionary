@@ -1,0 +1,9 @@
+Rest pose [Blender, core, Useful]
+PLAIN: The starting transform of a bone or whole armature, set by each bone's head, tail and roll in Armature Edit Mode.
+DO: Edit the bones in Armature Edit Mode for the rest pose; clear pose transforms to return to it.
+NAMES: Blender operator bpy.ops.pose.transforms_clear; Blender operator bpy.ops.pose.armature_apply; Blender prop Armature.pose_position
+VERIFY: Set armature.pose_position = 'REST': bones show unposed; every pose bone location reads (0,0,0) after clearing.
+AVOID: Never change the rest pose after skinning without re-checking the weights.
+names checked in: both
+SEE: Bone; Auto weights; Bind pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rest%20pose

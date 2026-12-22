@@ -1,0 +1,10 @@
+UV packing [Blender, core, Useful]
+PLAIN: Arranging the islands inside the 0-1 square so as little space as possible is wasted.
+DO: Pack all UV islands into the 0 to 1 square with a margin that avoids bleeding.
+NAMES: Blender operator bpy.ops.uv.pack_islands; Blender operator bpy.ops.uv.average_islands_scale
+VERIFY: UV editor: islands fill the square, none overlap or leave it; margin leaves a visible gap.
+AVOID: Never pack before islands have equal texel density.
+NEEDS: Unwrap
+names checked in: the manual
+SEE: Unwrap; Texel density; Island
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UV%20packing

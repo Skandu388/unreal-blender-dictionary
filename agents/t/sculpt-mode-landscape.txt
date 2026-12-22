@@ -1,0 +1,10 @@
+Sculpt mode (Landscape) [Unreal, core, Essential]
+PLAIN: The Landscape editing mode's Sculpt tools, which raise and lower the ground with a brush.
+DO: Switch to Landscape mode, choose Sculpt, and use brush tools to raise or lower height.
+NAMES: UE menu Modes > Landscape > Sculpt; UE class ALandscape
+VERIFY: The Sculpt tab shows brush tools; the terrain height changes under the stroke.
+AVOID: Do not sculpt with a brush size larger than the feature.
+NEEDS: Landscape
+names checked in: the installed engine
+SEE: Landscape; Edit Layers; Erosion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sculpt%20mode%20%28Landscape%29

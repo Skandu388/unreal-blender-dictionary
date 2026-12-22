@@ -1,0 +1,10 @@
+AI Perception [Unreal, core, Useful]
+PLAIN: The system that gives AI senses such as sight, hearing and damage, and reports what it noticed.
+DO: Add UAIPerceptionComponent to the AI Controller, add a sense config (sight or hearing), and bind OnTargetPerceptionUpdated.
+NAMES: UE class UAIPerceptionComponent; UE class UAISenseConfig_Sight; UE class UAISenseConfig_Hearing; UE class UAIPerceptionStimuliSourceComponent
+VERIFY: Console command showdebug AIPerception in PIE draws the sight cone; the bound event fires when a target enters it.
+AVOID: Do not forget a stimuli source on the target; without it nothing is perceived.
+NEEDS: AI Controller
+names checked in: the installed engine
+SEE: AI Controller; Blackboard; Environment Query System
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=AI%20Perception

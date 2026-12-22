@@ -1,0 +1,11 @@
+Blueprint Macro Library [Unreal, expert, Reference]
+SAME AS: Macro (Blueprint)
+PLAIN: A Blueprint asset that holds macros so they can be used by Blueprint classes and Level Blueprints across the project.
+DO: Create a Blueprint Macro Library asset and put shared custom flow macros in it.
+NAMES: UE enum BPTYPE_MacroLibrary
+VERIFY: A Blueprint can place the macro as a node; after editing, using Blueprints recompile.
+AVOID: Do not edit a macro without recompiling its users.
+NEEDS: Macro (Blueprint)
+names checked in: the installed engine
+SEE: Macro (Blueprint); Blueprint Function Library
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blueprint%20Macro%20Library

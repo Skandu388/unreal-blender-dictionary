@@ -1,0 +1,10 @@
+Water body [Unreal, pro, Useful]
+PLAIN: A placed water shape such as a river, lake, ocean or custom area, from the Water plugin.
+DO: Place the matching Water Body actor: river, lake, ocean or custom, and shape its spline.
+NAMES: UE class AWaterBodyRiver; UE class AWaterBodyLake; UE class AWaterBodyOcean; UE class AWaterBodyCustom; UE plugin Water; UE cvar r.Water.Enabled
+VERIFY: The water mesh appears and r.Water.Enabled 0 hides it.
+AVOID: Do not use Custom when river, lake or ocean fits.
+NEEDS: Buoyancy
+names checked in: the installed engine
+SEE: Water plugin; Shoreline; Buoyancy
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Water%20body

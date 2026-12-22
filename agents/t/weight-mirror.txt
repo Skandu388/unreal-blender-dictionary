@@ -1,0 +1,10 @@
+Weight mirror [Blender, pro, Essential]
+PLAIN: Copying skin weights from one side of a model to the other.
+DO: Mirror the weights from one side to the other with Mirror Vertex Groups.
+NAMES: Blender operator bpy.ops.object.vertex_group_mirror; Blender prop Mesh.use_mirror_vertex_groups
+VERIFY: Left and right vertex weights match for each pair of mirrored vertices.
+AVOID: Do not mirror with the groups unnamed by side.
+NEEDS: Bone naming convention
+names checked in: both
+SEE: Weight painting; Vertex group; Mirror pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weight%20mirror

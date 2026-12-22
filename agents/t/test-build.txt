@@ -1,0 +1,10 @@
+Test build [Unreal, pro, Useful]
+PLAIN: Like Shipping, but with some console commands, stats and profiling tools left in.
+DO: Use the Test configuration to measure speed while keeping some stats and profiling.
+NAMES: UE build configuration Test; UE UAT argument -clientconfig=Test
+VERIFY: The build runs without editor and still shows the stats you need.
+AVOID: Never confuse Test with Shipping; Shipping has no profiling.
+NEEDS: Console in shipping
+names checked in: the installed engine
+SEE: Development build; Shipping build; Build configuration
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Test%20build

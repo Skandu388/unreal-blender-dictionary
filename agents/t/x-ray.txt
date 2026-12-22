@@ -1,0 +1,10 @@
+X-ray [Blender, core, Reference]
+PLAIN: A viewport option that makes objects see-through so you can select and see hidden parts.
+DO: Toggle X-ray with Alt+Z to select through geometry; show_xray in the shading settings.
+NAMES: Blender prop View3DShading.show_xray; Blender prop View3DShading.xray_alpha
+VERIFY: Read space.shading.show_xray True; hidden vertices behind show in the screenshot.
+AVOID: Do not box-select without X-ray when hidden elements must be included.
+NEEDS: Selection modes
+names checked in: both
+SEE: Viewport shading; Edit mode; Local view
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=X-ray

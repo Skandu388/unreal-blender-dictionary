@@ -1,0 +1,10 @@
+memreport [Unreal, pro, Useful]
+PLAIN: A console command that writes a text report of what is in memory.
+DO: Run memreport (add -full for the long form) before and after the action and diff the two reports.
+NAMES: UE console command memreport; UE console command memreport -full
+VERIFY: A report file is written under Saved/Profiling/MemReports and lists the sections.
+AVOID: Never compare reports from different maps.
+NEEDS: Memory budget
+names checked in: the installed engine
+SEE: Memory leak; stat memory; Size Map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=memreport

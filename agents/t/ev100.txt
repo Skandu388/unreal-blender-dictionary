@@ -1,0 +1,10 @@
+EV100 [Unreal, core, Useful]
+PLAIN: A single number that describes how bright a scene is, on a log scale in which each step (one stop) doubles or halves the light.
+DO: Convert between scene brightness and exposure value and write limits in EV100.
+NAMES: UE prop AutoExposureMinBrightness; UE prop AutoExposureMaxBrightness; UE cvar r.DefaultFeature.AutoExposure.ExtendDefaultLuminanceRange
+VERIFY: Read the min and max back; with extended range the values read as EV100.
+AVOID: Do not type EV100 numbers into the old luminance fields.
+NEEDS: Auto exposure
+names checked in: the installed engine
+SEE: Exposure; Auto exposure; Exposure compensation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=EV100

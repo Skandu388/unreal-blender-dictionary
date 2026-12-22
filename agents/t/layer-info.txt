@@ -1,0 +1,10 @@
+Layer Info [Unreal, pro, Essential]
+PLAIN: A small asset that belongs to one paint layer and stores its weightmap, with a blending type such as weight-blended.
+DO: Create a Layer Info per paint layer with the plus icon in Target Layers, and keep them in one folder.
+NAMES: UE class ULandscapeLayerInfoObject; UE property LayerName; UE property bNoWeightBlend; UE menu Modes > Landscape > Paint > Target Layers
+VERIFY: Each layer has a Layer Info; a brush stroke changes the layer's weight.
+AVOID: Do not paint with a layer that has no Layer Info.
+NEEDS: Paint layer
+names checked in: the installed engine
+SEE: Paint layer; Weightmap; Landscape Material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Layer%20Info

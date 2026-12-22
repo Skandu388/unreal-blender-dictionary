@@ -1,0 +1,10 @@
+Reflections view [Unreal, pro, Reference]
+PLAIN: View mode showing only reflections with all surfaces made mirror-like.
+DO: Switch the viewport to the reflections view mode and check reflection captures and Lumen reflections.
+NAMES: UE enum VMI_ReflectionOverride; UE cvar r.ReflectionEnvironment
+VERIFY: All surfaces render as mirrors and each capture shows a reflected scene, not black.
+AVOID: Do not tune materials in this view.
+NEEDS: Reflection capture
+names checked in: the installed engine
+SEE: Reflection capture; Lumen reflections; View mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reflections%20view

@@ -1,0 +1,10 @@
+Replicated property [Unreal, core, Useful]
+PLAIN: A variable marked to be copied from server to clients automatically when it changes.
+DO: Declare UPROPERTY(Replicated), add the property in GetLifetimeReplicatedProps with DOREPLIFETIME, and enable bReplicates.
+NAMES: UE specifier Replicated; UE macro DOREPLIFETIME; UE function AActor::GetLifetimeReplicatedProps
+VERIFY: In PIE with two players change the value on the server; the client reads the new value.
+AVOID: Do not set it on the client and expect the server to see it.
+NEEDS: Replication
+names checked in: the installed engine
+SEE: RepNotify; Replication; Relevancy
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Replicated%20property

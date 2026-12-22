@@ -1,0 +1,10 @@
+Pixel depth [Unreal, pro, Reference]
+PLAIN: A node giving how far this very pixel is from the camera.
+DO: Add a Pixel Depth node for distance of the pixel from the camera plane.
+NAMES: UE class UMaterialExpressionPixelDepth
+VERIFY: The value grows with distance in the preview.
+AVOID: Do not mix with Scene Depth; they differ for translucents.
+NEEDS: Scene depth
+names checked in: the installed engine
+SEE: Scene depth; Depth fade
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pixel%20depth

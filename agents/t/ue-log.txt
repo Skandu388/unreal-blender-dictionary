@@ -1,0 +1,10 @@
+UE_LOG [Unreal, core, Useful]
+PLAIN: The C++ macro that writes a formatted line into the log, taking a log category, a verbosity level and a printf-style message.
+DO: Declare a category with DECLARE_LOG_CATEGORY_EXTERN or DEFINE_LOG_CATEGORY and call UE_LOG(Category, Verbosity, TEXT("%s"), ...).
+NAMES: UE macro UE_LOG; UE macro DEFINE_LOG_CATEGORY; UE macro DECLARE_LOG_CATEGORY_EXTERN; UE enum ELogVerbosity
+VERIFY: The Output Log shows lines with the category name.
+AVOID: Do not pass an FString without *.
+NEEDS: Log category
+names checked in: the installed engine
+SEE: Log category; Print String; check
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UE_LOG

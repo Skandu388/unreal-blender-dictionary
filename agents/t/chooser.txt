@@ -1,0 +1,10 @@
+Chooser [Unreal, expert, Reference]
+PLAIN: An Unreal asset (Chooser Table) that picks an asset, such as an animation or a Pose Search Database, from a table of rules based on game data.
+DO: Create a Chooser Table with rows of conditions and an asset result, and call it to pick the animation.
+NAMES: UE class UChooserTable; UE plugin Chooser
+VERIFY: Evaluate the table with test inputs; the row that meets the conditions returns its asset.
+AVOID: Do not leave without a fallback row.
+NEEDS: Pose Search
+names checked in: the installed engine
+SEE: Motion Matching; Pose Search; Animation Blueprint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Chooser

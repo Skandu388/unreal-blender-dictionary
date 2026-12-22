@@ -1,0 +1,10 @@
+Moving to C++ [Unreal, pro, Reference]
+PLAIN: Rewriting slow Blueprint logic in C++ after profiling shows it is a bottleneck.
+DO: Move a Blueprint to C++ only after profiling names it, keep the same function names, and compare the stat before and after.
+NAMES: UE console command stat game
+VERIFY: stat game: the time of the moved logic falls and the behaviour tests still pass.
+AVOID: Never rewrite Blueprints that are not on the profile.
+NEEDS: Blueprint cost; Profile first
+names checked in: the installed engine
+SEE: Blueprint cost; Profile first; Tick
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Moving%20to%20C%2B%2B

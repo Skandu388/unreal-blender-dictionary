@@ -1,0 +1,10 @@
+ARKit blendshapes [General, pro, Reference]
+PLAIN: A standard set of 52 named face-movement values (such as EyeBlinkLeft and JawOpen) that Apple's face tracking reports each frame; a character with matching shapes can be driven by them.
+DO: Name the face shapes with the ARKit 52 names so live face data can drive them, e.g. EyeBlinkLeft, JawOpen.
+NAMES: UE enum EARFaceBlendShape; Blender prop ShapeKey.name
+VERIFY: List the mesh's morph targets; all 52 ARKit names exist exactly and each is driven from 0 to 1.
+AVOID: Do not shorten or change case of the names.
+NEEDS: Blend shape; Facial rig
+names checked in: the installed engine
+SEE: Live Link; FACS; Blend shape
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ARKit%20blendshapes

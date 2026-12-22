@@ -1,0 +1,10 @@
+Emission [Unreal, core, Essential]
+PLAIN: A map for parts of a surface that glow by themselves, such as screens and neon.
+DO: Drive glow through the emissive input and give it values above 1 when it must bloom.
+NAMES: UE material input EmissiveColor; Blender node ShaderNodeEmission; Blender node ShaderNodeBsdfPrincipled input Emission Color
+VERIFY: Render in the dark: the surface stays lit by itself, and with bloom on it shows a halo.
+AVOID: Never expect an emissive surface to light its neighbours without global illumination.
+NEEDS: HDR; Global illumination
+names checked in: both
+SEE: Intensity; Global illumination; Emissive lighting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Emission

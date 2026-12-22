@@ -1,0 +1,10 @@
+Hierarchical generation [Unreal, expert, Useful]
+PLAIN: Running parts of a PCG graph at different cell sizes, such as large rocks at a big scale and grass at a small one.
+DO: Enable Use Hierarchical Generation on the PCG Graph and set HiGen Default Grid Size and per-node grid sizes.
+NAMES: UE property bUseHierarchicalGeneration; UE property HiGenGridSize; UE class UPCGGraph
+VERIFY: The graph shows grid-size labels on nodes; generation runs per grid cell.
+AVOID: Do not enable it for small graphs.
+NEEDS: PCG Graph; PCG Partitioned generation
+names checked in: the installed engine
+SEE: PCG; PCG Partitioned generation; PCG Graph
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hierarchical%20generation

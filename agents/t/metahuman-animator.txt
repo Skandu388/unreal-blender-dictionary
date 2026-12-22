@@ -1,0 +1,10 @@
+MetaHuman Animator [Unreal, core, Reference]
+PLAIN: Epic's tool that turns video of a face, from a supported iPhone or head-mounted camera, into detailed facial animation on a MetaHuman.
+DO: Import the captured face video, make a performance asset and process it into animation on the MetaHuman.
+NAMES: UE class UMetaHumanPerformance; UE class UMetaHumanPerformanceExportUtils
+VERIFY: The performance asset processes without error and the exported animation plays on the face.
+AVOID: Never use footage with the head turned far away or the face partly hidden.
+NEEDS: Facial capture
+names checked in: the installed engine
+SEE: Live Link Face; Facial capture; Facial rig
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=MetaHuman%20Animator

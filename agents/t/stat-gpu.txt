@@ -1,0 +1,10 @@
+stat gpu [Unreal, core, Essential]
+PLAIN: Displays the graphics card's statistics for the frame, such as how long each rendering pass takes.
+DO: Run stat gpu and read the pass costs listed by name.
+NAMES: UE console command stat gpu
+VERIFY: A list of GPU passes with ms is on screen.
+AVOID: Never use it when you need a tree; use ProfileGPU.
+NEEDS: ProfileGPU
+names checked in: the installed engine
+SEE: GPU time; ProfileGPU; GPU Visualizer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20gpu

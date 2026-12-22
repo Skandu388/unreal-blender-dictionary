@@ -1,0 +1,10 @@
+AnimDynamics [Unreal, pro, Reference]
+PLAIN: A light AnimGraph node that adds simple spring-like motion to bone chains, for hair, cloth tips or antennas.
+DO: Add an AnimDynamics node after the pose and set its bound bone chain, then adjust its springs and constraints.
+NAMES: UE struct FAnimNode_AnimDynamics; UE class UAnimGraphNode_AnimDynamics; UE node AnimDynamics
+VERIFY: Move the character; the chain bones lag and swing, and stop when the character stops.
+AVOID: Do not use it for strong collisions; it is a light spring.
+NEEDS: Spring bone
+names checked in: the installed engine
+SEE: Rigid body; Spring bone; Secondary action
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=AnimDynamics

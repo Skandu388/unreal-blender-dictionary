@@ -1,0 +1,10 @@
+Collision channel [Unreal, core, Essential]
+PLAIN: A named category of collision.
+DO: Add object or trace channels in Project Settings > Engine > Collision and set response per channel.
+NAMES: UE enum ECollisionChannel; UE enum ECollisionResponse; UE function UPrimitiveComponent::SetCollisionResponseToChannel
+VERIFY: Collision preset in the component shows the new channel; a trace on it hits only components set to Block or Overlap.
+AVOID: Do not reuse Visibility for unrelated gameplay traces.
+NEEDS: Collision preset
+names checked in: the installed engine
+SEE: Collision preset; Overlap; Line trace
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collision%20channel

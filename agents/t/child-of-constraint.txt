@@ -1,0 +1,10 @@
+Child Of constraint [Blender, pro, Reference]
+PLAIN: A constraint that parents an object or bone to another only while switched on, so things can be picked up and put down.
+DO: Add a Child Of constraint, pick the target, set the inverse, and key its Influence to switch.
+NAMES: Blender constraint Child Of; Blender prop ChildOfConstraint.inverse_matrix; Blender prop ChildOfConstraint.set_inverse_pending; Blender prop Constraint.influence
+VERIFY: Move the target with influence 1 and the owner follows; at influence 0 it does not.
+AVOID: Do not skip Set Inverse; the child jumps when the constraint turns on.
+NEEDS: Space switching
+names checked in: both
+SEE: Space switching; Parenting; Constraint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Child%20Of%20constraint

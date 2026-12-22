@@ -1,0 +1,11 @@
+Houdini heightfield [General, expert, Reference]
+PLAIN: Terrain stored as a flat 2D grid of height values inside the program Houdini, not as ordinary polygons.
+DO: Export the heightfield as a 16-bit image at an allowed landscape size and import it with Import from File.
+NAMES: UE menu Modes > Landscape > Manage > New > Import from File
+SET: sizes 127, 253, 505, 1009, 2017, 4033, 8129 pixels square
+VERIFY: Overall Resolution in the New Landscape panel equals the exported size.
+AVOID: Do not export floating-point height without remapping to 16-bit.
+NEEDS: Heightmap; Landscape resolution rules
+names checked in: the installed engine
+SEE: Heightmap; Gaea; World Machine
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Houdini%20heightfield

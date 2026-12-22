@@ -1,0 +1,10 @@
+Tangent space [General, pro, Essential]
+PLAIN: A small coordinate system on every point of a surface (tangent, bitangent, normal) used to interpret normal maps.
+DO: Store normal maps in tangent space and bake and render with the same tangent basis.
+NAMES: Blender node ShaderNodeNormalMap; UE prop bUseMikkTSpace; UE enum TC_Normalmap
+VERIFY: Flat normal map colour (128, 128, 255) leaves the shading unchanged; baked details show no seams.
+AVOID: Never import a tangent-space normal map as sRGB.
+NEEDS: Normal map; Tangent
+names checked in: both
+SEE: Normal; Tangent; Bitangent
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tangent%20space

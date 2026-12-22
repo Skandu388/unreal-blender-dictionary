@@ -1,0 +1,10 @@
+Specular scale [Unreal, expert, Reference]
+PLAIN: A light setting that makes the shiny highlight from this light stronger or weaker.
+DO: Change Specular Scale on the light for highlight strength.
+NAMES: UE prop SpecularScale
+VERIFY: Highlights on a sphere must change.
+AVOID: Do not use for the brightness.
+NEEDS: Specular
+names checked in: the installed engine
+SEE: Specular; Light intensity; Lighting channels
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Specular%20scale

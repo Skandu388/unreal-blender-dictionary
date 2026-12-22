@@ -1,0 +1,10 @@
+Subsurface [Unreal, pro, Useful]
+PLAIN: A shading model for materials where light enters and scatters inside, like wax or jade, using a simple glow.
+DO: Set the shading model to Subsurface and feed Subsurface Color and Opacity, which sets how much light enters the surface.
+NAMES: UE enum EMaterialShadingModel MSM_Subsurface; UE material input MP_SubsurfaceColor; UE cvar r.SSS.Scale
+VERIFY: A backlit sample glows in the subsurface color at the thin parts.
+AVOID: Never use it for skin; use Subsurface Profile.
+NEEDS: Subsurface profile
+names checked in: the installed engine
+SEE: Subsurface scattering; Subsurface profile; Shading model
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subsurface

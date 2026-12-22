@@ -1,0 +1,10 @@
+Node group [Blender, core, Useful]
+PLAIN: Several nodes packed into one reusable node, like a function: edit it once and every use changes.
+DO: Select related nodes and press Ctrl+G to make a node group; expose only the inputs the caller must change.
+NAMES: Blender operator bpy.ops.node.group_make; Blender operator bpy.ops.node.group_ungroup; Blender operator bpy.ops.node.group_edit
+VERIFY: Check bpy.data.node_groups lists the new group and its user count equals the number of group nodes using it.
+AVOID: Do not duplicate a group to tweak one use; edit the shared group or make a single-user copy on purpose.
+NEEDS: Node; Node tree
+names checked in: both
+SEE: Group input / Group output; Asset Browser; Node tree
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Node%20group

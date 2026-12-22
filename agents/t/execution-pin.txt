@@ -1,0 +1,9 @@
+Execution pin [Unreal, core, Reference]
+PLAIN: The white arrow-shaped pin on a Blueprint node that passes 'your turn now' from one node to the next.
+DO: Wire white execution pins in order; data pins are coloured and carry values.
+NAMES: UE variable PC_Exec; UE class UEdGraphSchema_K2
+VERIFY: Compile reports no 'not connected' warnings; execution flows through all wired nodes.
+AVOID: Do not leave a latent node's out pin unconnected.
+names checked in: the installed engine
+SEE: Event Graph; Branch; Sequence
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Execution%20pin

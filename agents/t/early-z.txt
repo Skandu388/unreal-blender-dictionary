@@ -1,0 +1,11 @@
+Early Z [General, expert, Reference]
+SAME AS: Depth prepass
+PLAIN: Throwing away a hidden pixel as soon as its depth shows something nearer is already drawn, so its expensive shading never runs.
+DO: Use the early depth pass for opaque objects, and avoid pixel depth offset or masked clipping where it can be skipped.
+NAMES: UE cvar r.EarlyZPass; UE cvar r.EarlyZPassOnlyMaterialMasking
+VERIFY: Read r.EarlyZPass; the overdraw view shows fewer layered pixels.
+AVOID: Never change it per project without comparing frame times.
+NEEDS: Overdraw
+names checked in: the installed engine
+SEE: Depth prepass; Masked; Pixel depth offset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Early%20Z

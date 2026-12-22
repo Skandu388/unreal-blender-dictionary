@@ -1,0 +1,10 @@
+Retopology [Blender, core, Essential]
+PLAIN: A viewport overlay that makes the mesh you are editing see-through so the sculpt below shows, with an Offset to draw it in front of nearby geometry.
+DO: Build a clean low-poly mesh over the sculpt with face snapping on, then bake details back to textures.
+NAMES: Blender prop ToolSettings.use_snap; Blender prop ToolSettings.snap_elements; Blender modifier Shrinkwrap
+VERIFY: Read the face count of the retopo object; it must be far below the sculpt, with no n-gons: Mesh Analysis shows quads.
+AVOID: Do not decimate a sculpt as a substitute; edge flow stays broken.
+NEEDS: Topology; Shape key
+names checked in: both
+SEE: Shrinkwrap modifier; Remesh modifier; Snapping
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Retopology

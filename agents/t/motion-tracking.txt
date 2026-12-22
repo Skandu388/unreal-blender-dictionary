@@ -1,0 +1,10 @@
+Motion tracking [Blender, pro, Reference]
+PLAIN: Following points in video to learn how the real camera moved.
+DO: Track the real footage, solve the camera, and use the solved camera in the CG scene.
+NAMES: Blender operator bpy.ops.clip.track_markers; Blender operator bpy.ops.clip.solve_camera; Blender operator bpy.ops.clip.setup_tracking_scene
+VERIFY: After solving, read the solve error; a CG object placed on the ground stays fixed to the footage through the shot.
+AVOID: Never solve with markers on moving objects or reflections.
+NEEDS: Motion tracking; Lens distortion
+names checked in: the manual
+SEE: Tracking marker; Camera solve; Plate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motion%20tracking

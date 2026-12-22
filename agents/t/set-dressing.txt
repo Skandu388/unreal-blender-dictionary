@@ -1,0 +1,10 @@
+Set dressing [General, core, Essential]
+PLAIN: Adding props and details such as furniture, crates and clutter to make a space feel lived in.
+DO: Place small props that tell the space's use; put them in a dedicated Actor folder.
+NAMES: UE menu World Outliner right-click > Create Folder
+VERIFY: Folder for dressing exists; props sit on surfaces with no floating or clipping.
+AVOID: Do not let dressing block the critical path.
+NEEDS: Actor folder; Storytelling props
+names checked in: the installed engine
+SEE: Storytelling props; Kitbash; Composition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Set%20dressing

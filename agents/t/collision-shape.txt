@@ -1,0 +1,10 @@
+Collision shape [Both, core, Essential]
+PLAIN: A simple invisible shape, such as a box or capsule, that physics uses instead of the detailed model.
+DO: Use the simplest shape that fits: box, sphere, capsule or convex hull; keep per-triangle collision for static bodies.
+NAMES: Blender prop RigidBodyObject.collision_shape; UE enum CTF_UseSimpleAsComplex; UE enum CTF_UseComplexAsSimple
+VERIFY: Blender: read rigid_body.collision_shape. Unreal: the viewport Show > Collision overlay shows the simple shapes around the mesh.
+AVOID: Never use Mesh collision on a moving rigid body; it is slow and unstable.
+NEEDS: Rigid body simulation
+names checked in: both
+SEE: Physics Asset; Rigid body; Convex hull
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collision%20shape

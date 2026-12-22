@@ -1,0 +1,9 @@
+MikkTSpace [General, core, Useful]
+PLAIN: The standard algorithm for computing the tangent and bitangent directions per vertex, which a tangent-space normal map is read against.
+DO: Compute tangents with MikkTSpace in the engine to match baked normal maps.
+NAMES: UE prop bUseMikkTSpace; UE struct FMeshBuildSettings
+VERIFY: Normal map shading shows no seams on a test sphere.
+AVOID: Never bake with one tangent basis and import with another.
+names checked in: the installed engine
+SEE: Normal map; Recompute Normals; Tangent space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=MikkTSpace

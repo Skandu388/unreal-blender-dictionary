@@ -1,0 +1,10 @@
+Vista [General, core, Useful]
+PLAIN: An exceptionally deep view that shows the player the next area.
+DO: Open a long sightline toward distant scenery and block foreground clutter on it.
+NAMES: none needed
+VERIFY: Screenshot from the vista point shows the distant scenery with no foreground object covering it.
+AVOID: Do not fill the vista with detail that is never reachable.
+NEEDS: Sightline; Backdrop
+no names checked
+SEE: Skybox; Backdrop; Playable area
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vista

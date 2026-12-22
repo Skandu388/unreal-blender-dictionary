@@ -1,0 +1,10 @@
+Real-world scale [General, core, Essential]
+PLAIN: Making objects the size they would be in real life.
+DO: Build every object at its real size in metres and check it against a known reference such as a 1.8 m person.
+NAMES: Blender prop UnitSettings.system; Blender prop UnitSettings.scale_length; Blender prop Object.dimensions
+VERIFY: Read Object.dimensions in metres: a door is about 2.0 m high, a chair seat about 0.45 m. Imported size in Unreal matches in centimetres.
+AVOID: Never fix wrong size by scaling the object; apply the size in the mesh and keep scale at 1.
+NEEDS: Units; Unreal unit
+names checked in: the manual
+SEE: Units; Greybox; Mannequin scale
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Real-world%20scale

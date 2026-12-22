@@ -1,0 +1,10 @@
+Essentials [Blender, core, Reference]
+PLAIN: The asset library that ships with Blender, containing the default brushes, hair node groups, Smooth by Angle and other bundled assets.
+DO: Duplicate an Essentials asset before changing it; the original is read-only.
+NAMES: Blender enum ESSENTIALS
+VERIFY: The duplicate appears in the current file's library and the original is unchanged.
+AVOID: Do not edit Essentials assets directly.
+NEEDS: Asset library
+names checked in: the installed engine
+SEE: Asset library; Brush asset; Asset Browser
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Essentials

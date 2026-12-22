@@ -1,0 +1,9 @@
+Analytical collision [Unreal, pro, Useful]
+PLAIN: Collision against simple shapes such as a plane, box or sphere that you describe with numbers.
+DO: Add the module Analytical Collision Query to Particle Update and define the plane, sphere or box collider it tests.
+NAMES: UE module AnalyticalCollisionQuery; UE module Collision
+VERIFY: Particles dropped onto the collider bounce or stop at its surface instead of passing through in the preview.
+AVOID: Never rely on it for arbitrary level geometry; it only knows simple shapes.
+names checked in: the installed engine
+SEE: Depth buffer collision; Distance field collision; Collision
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Analytical%20collision

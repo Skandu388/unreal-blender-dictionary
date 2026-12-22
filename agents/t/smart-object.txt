@@ -1,0 +1,10 @@
+Smart Object [Unreal, pro, Useful]
+PLAIN: A world object, such as a bench or workstation, that advertises that something can be done here and can be reserved by an AI.
+DO: Make a Smart Object Definition for the interactive spot, place it, and let agents claim it through the subsystem.
+NAMES: UE class USmartObjectDefinition; UE class USmartObjectSubsystem
+VERIFY: An agent finds, claims and releases the slot at runtime; the log shows the claim.
+AVOID: Do not leave a slot claimed after use.
+NEEDS: State Tree
+names checked in: the installed engine
+SEE: State Tree; Behavior Tree; Mass entity framework
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smart%20Object

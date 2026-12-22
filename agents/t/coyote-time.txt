@@ -1,0 +1,10 @@
+Coyote time [General, pro, Useful]
+PLAIN: A short grace period after the player walks off a ledge, during which they can still jump.
+DO: Allow jump for a short window after leaving a ledge with a timer.
+NAMES: UE function UCharacterMovementComponent::IsMovingOnGround; UE function FTimerManager::SetTimer
+VERIFY: A jump pressed within the window after leaving the edge succeeds; later fails.
+AVOID: Do not extend the window beyond about 0.1 seconds without playtest.
+NEEDS: Timer
+names checked in: the installed engine
+SEE: Input buffering; Game feel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Coyote%20time

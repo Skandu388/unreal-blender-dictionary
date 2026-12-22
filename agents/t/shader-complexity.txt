@@ -1,0 +1,9 @@
+Shader complexity [Unreal, pro, Essential]
+PLAIN: Editor views that colour the screen by how expensive each pixel is to draw (Shader Complexity) and by how many triangle layers overlap (Quad Overdraw).
+DO: Switch the viewport to Shader Complexity or Quad Overdraw and look for hot colours on the effect.
+NAMES: UE view mode VMI_ShaderComplexity; UE view mode VMI_QuadOverdraw
+VERIFY: The effect shows in green to red; red means too many overlapping layers.
+AVOID: Do not judge from the lit view alone.
+names checked in: the installed engine
+SEE: Overdraw; Material instance; GPU-bound
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shader%20complexity

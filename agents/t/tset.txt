@@ -1,0 +1,9 @@
+TSet [Unreal, core, Useful]
+PLAIN: A collection of unique items where order does not matter, with very fast add, find and remove.
+DO: Use TSet<T> for unique membership and Contains.
+NAMES: UE class TSet; UE function TSet::Contains; UE function TSet::Add
+VERIFY: Add of a duplicate leaves Num unchanged.
+AVOID: Do not use it where order matters.
+names checked in: the installed engine
+SEE: TArray; TMap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=TSet

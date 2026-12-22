@@ -1,0 +1,10 @@
+Reflection vector [Unreal, pro, Reference]
+PLAIN: The direction a view ray bounces off a surface, used for cubemap lookups and fake reflections.
+DO: Add a Reflection Vector node to sample a cubemap or compute fake reflections.
+NAMES: UE class UMaterialExpressionReflectionVectorWS
+VERIFY: The sampled cubemap follows the viewing angle.
+AVOID: Do not use it as a normal; it is a direction.
+NEEDS: Camera vector
+names checked in: the installed engine
+SEE: Camera vector; Interior mapping
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reflection%20vector

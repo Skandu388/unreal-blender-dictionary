@@ -1,0 +1,10 @@
+Scalar parameter [Unreal, core, Useful]
+PLAIN: A parameter holding one number, such as roughness amount or tiling.
+DO: Add a Scalar Parameter node, set its Parameter Name and Default Value, and use it for a single number such as roughness.
+NAMES: UE class UMaterialExpressionScalarParameter; UE func SetScalarParameterValue
+VERIFY: A Material Instance lists the name and the call SetScalarParameterValue with that name changes the render.
+AVOID: Do not use spaces or a changed name between versions; call sites break.
+NEEDS: Parameter
+names checked in: the installed engine
+SEE: Parameter; Vector parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scalar%20parameter

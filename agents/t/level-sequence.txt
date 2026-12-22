@@ -1,0 +1,10 @@
+Level Sequence [Unreal, core, Essential]
+PLAIN: An asset that stores one timeline: what moves, plays or changes and when.
+DO: Create a Level Sequence asset, then add bindings and tracks for what moves or plays in it.
+NAMES: UE class ULevelSequence; UE class ALevelSequenceActor; UE class ULevelSequenceEditorBlueprintLibrary
+VERIFY: Open the asset: the Sequencer lists the bindings; scrubbing shows the changes.
+AVOID: Never edit a sequence that other shots depend on without checking its subsequences.
+NEEDS: Sequencer
+names checked in: the installed engine
+SEE: Sequencer; Master Sequence; Shot
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Level%20Sequence

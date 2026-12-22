@@ -1,0 +1,10 @@
+Near clip plane [General, pro, Reference]
+PLAIN: The closest distance from the camera at which anything is drawn; anything nearer is cut away.
+DO: Set the near clip distance as large as the scene allows.
+NAMES: UE console command r.SetNearClipPlane (in cm); Blender prop camera.clip_start
+VERIFY: Read it back; objects closer than the value are cut and depth flicker on distant surfaces stops.
+AVOID: Do not set it to 0 or near it; depth precision breaks.
+NEEDS: Depth buffer
+names checked in: both
+SEE: Depth buffer; Z-fighting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Near%20clip%20plane

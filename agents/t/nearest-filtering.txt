@@ -1,0 +1,10 @@
+Nearest filtering [General, core, Reference]
+PLAIN: Sampling a texture without blending so each texel stays a sharp square.
+DO: Use nearest filtering only for pixel art and data textures, never for smooth colour maps.
+NAMES: UE enum TF_Nearest; Blender node ShaderNodeTexImage prop interpolation = Closest
+VERIFY: Zoom the texture: individual texels show as hard squares with no blending.
+AVOID: Never use it on tiling colour textures; they shimmer in motion.
+NEEDS: Bilinear filtering; Filtering
+names checked in: both
+SEE: Bilinear filtering; Filtering; Texture filtering
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nearest%20filtering

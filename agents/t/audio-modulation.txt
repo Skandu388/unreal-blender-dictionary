@@ -1,0 +1,10 @@
+Audio modulation [Unreal, expert, Reference]
+PLAIN: A system of control buses that change many audio values at once.
+DO: Create control buses, control bus mixes and modulators, and attach them to parameters.
+NAMES: UE class USoundControlBus; UE class UAudioBus
+VERIFY: Change the bus value; every parameter on it changes together.
+AVOID: Never connect two modulators to the same parameter without checking the mix.
+NEEDS: Submix
+names checked in: the installed engine
+SEE: Submix; MetaSounds
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Audio%20modulation

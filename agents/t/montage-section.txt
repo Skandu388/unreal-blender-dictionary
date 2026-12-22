@@ -1,0 +1,10 @@
+Montage section [Unreal, pro, Useful]
+PLAIN: A named part of a montage that can be jumped to or looped, such as start, loop and end of a reload.
+DO: Add a named section in the Animation Montage and jump between sections with Montage_JumpToSection or Montage_SetNextSection.
+NAMES: UE struct FCompositeSection; UE function Montage_JumpToSection; UE function Montage_SetNextSection; UE function Montage_GetCurrentSection
+VERIFY: Call Montage_GetCurrentSection; it returns the section's name after the jump.
+AVOID: Do not use a misspelled section name; the jump is ignored.
+NEEDS: Animation Montage
+names checked in: the installed engine
+SEE: Animation Montage; Slot; Animation Notify
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Montage%20section

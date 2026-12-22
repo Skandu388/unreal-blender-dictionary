@@ -1,0 +1,10 @@
+Instance Editable [Unreal, core, Useful]
+PLAIN: A Blueprint variable option that shows the variable in the details panel of each placed copy, so designers can change it per copy.
+DO: Tick Instance Editable on a variable so each placed instance can override it in Details.
+NAMES: UE specifier EditAnywhere; UE specifier EditInstanceOnly; UE specifier ExposeOnSpawn
+VERIFY: Select a placed instance; the variable is editable in Details.
+AVOID: Do not make everything Instance Editable; only tuning values.
+NEEDS: Blueprint class
+names checked in: the installed engine
+SEE: Expose on Spawn; Variable (Blueprint); Specifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Instance%20Editable

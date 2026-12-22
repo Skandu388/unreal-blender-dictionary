@@ -1,0 +1,10 @@
+Matte painting [General, pro, Reference]
+PLAIN: Far-away scenery that is only there to be looked at, such as mountains painted on a picture or made from a few simple models, placed outside the area the player can reach.
+DO: Paint or compose a backdrop image and place it on a card or dome positioned behind the action.
+NAMES: UE class UStaticMeshComponent
+VERIFY: In the camera view the backdrop covers the frame edge to edge, with no visible card edge and the perspective matches the shot.
+AVOID: Never move the camera beyond what the painted perspective supports.
+NEEDS: Set extension
+names checked in: the installed engine
+SEE: Set extension; Plate; Skybox
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Matte%20painting

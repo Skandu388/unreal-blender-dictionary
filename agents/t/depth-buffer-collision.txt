@@ -1,0 +1,10 @@
+Depth buffer collision [Unreal, pro, Useful]
+PLAIN: Particles bounce off whatever the camera can see, by testing against the picture of the scene depth.
+DO: Use the Collision module in a GPU emitter with the Scene Depth collision mode so particles hit visible surfaces.
+NAMES: UE module Collision; UE module SceneDepthTest; UE module SceneDepthCollisionQueryMethod
+VERIFY: GPU particles bounce off visible floors and walls in the viewport.
+AVOID: Do not expect hits on surfaces hidden from the camera; only what is on screen collides.
+NEEDS: GPU simulation
+names checked in: the installed engine
+SEE: Distance field collision; Analytical collision; GPU simulation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Depth%20buffer%20collision

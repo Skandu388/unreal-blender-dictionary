@@ -1,0 +1,10 @@
+Analytics [General, pro, Useful]
+PLAIN: Measuring, collecting and studying data on how people use something, to improve it.
+DO: Log named events with a build id and a session id, and count them per session to study use.
+NAMES: none needed
+VERIFY: A test session produces the expected event names with counts in the output.
+AVOID: Never log personal data without consent.
+NEEDS: Telemetry
+no names checked
+SEE: Telemetry; Live ops; Playtest
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Analytics

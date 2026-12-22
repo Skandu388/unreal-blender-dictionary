@@ -1,0 +1,10 @@
+Far shadows [Unreal, expert, Reference]
+PLAIN: Shadows for very distant things, handled by a cheaper method since the main shadows stop at some range.
+DO: Set far shadow cascades and distance on the directional light.
+NAMES: UE prop FarShadowCascadeCount; UE prop FarShadowDistance; UE cvar r.Shadow.FarShadow
+VERIFY: Distant mountains must show shadows.
+AVOID: Do not use many cascades.
+NEEDS: Cascaded shadow maps
+names checked in: the installed engine
+SEE: Cascaded shadow maps; Distance field shadows; Directional light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Far%20shadows

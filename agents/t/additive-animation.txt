@@ -1,0 +1,11 @@
+Additive animation [Unreal, pro, Essential]
+PLAIN: An animation stored as the difference from a base pose, so it can be added on top of another animation, for example a lean or a breath on top of a run.
+DO: Set Additive Anim Type and the base pose on the clip, then add it on a base pose with an Apply Additive node.
+NAMES: UE prop AdditiveAnimType; UE enum EAdditiveAnimationType; UE enum EAdditiveBasePoseType; UE struct FAnimNode_ApplyAdditive; UE struct FAnimNode_ApplyMeshSpaceAdditive
+SET: AdditiveAnimType = AAT_LocalSpaceBase
+VERIFY: Preview the clip: with weight 0 the base pose shows, with weight 1 the additive motion is added on top.
+AVOID: Do not apply a clip as additive when its type is None; it plays as a full pose.
+NEEDS: Animation Sequence
+names checked in: the installed engine
+SEE: Animation layers; Aim Offset; Reference pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Additive%20animation

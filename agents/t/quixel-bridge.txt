@@ -1,0 +1,10 @@
+Quixel Bridge [General, pro, Reference]
+PLAIN: The plugin that linked Unreal to the Megascans library; Epic now points to Fab for the same content.
+DO: Enable the Bridge plugin, open it from the editor, and download assets into the project.
+NAMES: UE plugin Bridge; UE menu Edit > Plugins
+VERIFY: The downloaded asset appears in the Content Browser and imports without error.
+AVOID: Do not use a download with the wrong resolution for the level's budget.
+NEEDS: Budget per scene
+names checked in: the installed engine
+SEE: Megascans; Fab
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quixel%20Bridge

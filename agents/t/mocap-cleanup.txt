@@ -1,0 +1,10 @@
+Mocap cleanup [General, pro, Reference]
+PLAIN: Fixing recording errors in motion capture, such as noise and markers that swap places.
+DO: Remove noise and foot slide from the clip, and fill gaps, then reduce keys.
+NAMES: Blender operator bpy.ops.graph.clean; Blender operator bpy.ops.graph.euler_filter; Blender operator bpy.ops.graph.smooth; Blender operator bpy.ops.graph.decimate
+VERIFY: Count the keys before and after; the key count drops and the curve shape is held, with no rotation flips.
+AVOID: Do not smooth the foot contact keys.
+NEEDS: Euler filter
+names checked in: both
+SEE: Motion capture; Solving
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mocap%20cleanup

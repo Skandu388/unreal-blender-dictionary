@@ -1,0 +1,10 @@
+Warp modifier [Blender, expert, Reference]
+PLAIN: Moves parts of a mesh from one point to another with a falloff.
+DO: Add a Warp modifier and set the From and To objects.
+NAMES: Blender modifier type WARP; Blender operator bpy.ops.object.modifier_add
+VERIFY: Moving the To object bends the mesh.
+AVOID: Never leave the From and To fields empty.
+NEEDS: Modifier stack
+names checked in: both
+SEE: Hook modifier; Displace modifier; Empty
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Warp%20modifier

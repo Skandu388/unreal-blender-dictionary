@@ -1,0 +1,10 @@
+Cylinder projection [General, core, Reference]
+PLAIN: Wrapping the texture around the model like a label on a can.
+DO: Run a cylinder UV projection on the selected faces.
+NAMES: Blender operator bpy.ops.uv.cylinder_project
+VERIFY: Open the UV Editor: islands wrap as one strip; a checker map shows no stretch on the sides.
+AVOID: Do not use it on caps; they stretch.
+NEEDS: UV map
+names checked in: the manual
+SEE: Cube projection; Sphere projection; UV map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cylinder%20projection

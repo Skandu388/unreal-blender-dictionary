@@ -1,0 +1,10 @@
+Frame-rate independence [General, core, Essential]
+PLAIN: Making things move at the same real speed whether the game runs at 30 or 144 frames per second.
+DO: Scale per-frame changes by delta time, and use a fixed or substepped step for physics.
+NAMES: UE func GetDeltaSeconds; UE prop UEngine::bUseFixedFrameRate; UE prop UPhysicsSettings::bSubstepping; UE prop UPhysicsSettings::MaxSubstepDeltaTime
+VERIFY: Run with t.MaxFPS 30 and 60: the object travels the same distance in the same seconds.
+AVOID: Never tie speed, timers or damping to the number of ticks.
+NEEDS: Delta time; Fixed time step
+names checked in: the installed engine
+SEE: Delta time; Fixed time step
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame-rate%20independence

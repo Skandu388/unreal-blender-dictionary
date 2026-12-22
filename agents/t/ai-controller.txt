@@ -1,0 +1,10 @@
+AI Controller [Unreal, core, Essential]
+PLAIN: A Controller run by code instead of a person.
+DO: Make a Blueprint or C++ subclass of AAIController and set it as the Pawn's AI Controller Class.
+NAMES: UE class AAIController; UE property APawn::AIControllerClass; UE property APawn::AutoPossessAI; UE function AAIController::RunBehaviorTree
+VERIFY: In PIE the Pawn's Details show the controller instance; Get Controller on the Pawn returns it.
+AVOID: Do not leave Auto Possess AI on Disabled for placed Pawns.
+NEEDS: Pawn; Behavior Tree
+names checked in: the installed engine
+SEE: Behavior Tree; State Tree; AI Perception
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=AI%20Controller

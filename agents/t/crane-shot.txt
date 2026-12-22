@@ -1,0 +1,10 @@
+Crane shot [General, pro, Reference]
+PLAIN: A shot taken by a camera mounted on a moving crane or jib arm.
+DO: Animate the camera along a crane or jib path: key a boom arm, or attach a camera to a rig that rotates and lifts.
+NAMES: UE class ACineCameraActor; UE class UCineCameraComponent
+VERIFY: Scrub the shot; the camera path is a smooth arc and the frame at the start differs in height from the frame at the end.
+AVOID: Never key position only; also key the aim so the subject stays framed.
+NEEDS: Pedestal
+names checked in: the installed engine
+SEE: Camera Rig Crane; Pedestal; Camera move
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Crane%20shot

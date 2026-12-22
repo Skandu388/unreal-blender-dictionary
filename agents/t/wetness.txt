@@ -1,0 +1,9 @@
+Wetness [General, pro, Useful]
+PLAIN: Making a surface look wet, as after rain.
+DO: Darken base color, lower roughness and add a thin clear layer with one wetness parameter that can be driven from gameplay.
+NAMES: UE class UMaterialParameterCollection; UE class UMaterialInstanceDynamic; UE node LinearInterpolate
+VERIFY: Wetness 0 and 1 compare: the surface turns darker and glossier.
+AVOID: Never apply the same amount to every material; porous surfaces darken more.
+names checked in: the installed engine
+SEE: Roughness; Base colour; Height lerp
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wetness

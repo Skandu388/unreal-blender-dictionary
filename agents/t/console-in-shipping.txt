@@ -1,0 +1,10 @@
+Console in shipping [Unreal, pro, Useful]
+PLAIN: Shipping builds strip out console commands, stats and profiling tools, so the developer console is not available.
+DO: Do not rely on console commands in a Shipping build; test with a Test or Development build instead.
+NAMES: UE build configuration Shipping; UE build configuration Test
+VERIFY: The command works in Development and is absent in Shipping.
+AVOID: Never plan profiling on Shipping.
+NEEDS: Test build
+names checked in: the installed engine
+SEE: Shipping build; Console variable; Telemetry
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Console%20in%20shipping

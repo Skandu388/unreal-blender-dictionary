@@ -1,0 +1,9 @@
+Silhouette [General, core, Useful]
+PLAIN: The outline of an object seen as a flat solid shape, usually black, with no interior detail.
+DO: Check the silhouette in a flat black fill from the main camera angles.
+NAMES: Blender prop View3DShading.light
+VERIFY: A black-fill screenshot from front, side and 3/4 views shows the intended outline.
+AVOID: Never judge a silhouette from a textured view.
+names checked in: the manual
+SEE: Blockout; Polycount; Normal map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Silhouette

@@ -1,0 +1,10 @@
+Make gunfire feel punchy [General, core, Essential]
+PLAIN: A shot that only spawns a bullet feels weak.
+DO: Layer gunfire: barrel flash and gun kick, spread bullets with trail and sparks, target flash and knockback, camera recoil, shells and blood, layered sound, a frame freeze on the kill.
+NAMES: UE function APlayerController::ClientStartCameraShake; UE class UCameraShakeBase; UE class UNiagaraSystem; UE class USoundNodeModulator; UE function UGameplayStatics::SetGlobalTimeDilation
+VERIFY: Fire one shot and read frames: flash and kick on the shot frame, camera moved by the shake, target reacting; the kill shot holds a moment.
+AVOID: Use few sound samples and nudge pitch each shot, or repeats sound identical.
+NEEDS: Camera shake; Sound cue
+names checked in: the installed engine
+SEE: Hit stop; Camera Shake; Niagara
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Make%20gunfire%20feel%20punchy

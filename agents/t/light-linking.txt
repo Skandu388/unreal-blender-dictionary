@@ -1,0 +1,10 @@
+Light linking [Blender, pro, Useful]
+PLAIN: A Cycles feature that lets you choose which objects a light does or does not light.
+DO: Set which objects a light affects with the object's light linking collections.
+NAMES: Blender prop Object.light_linking; Blender operator bpy.ops.object.light_linking_receivers_link; Blender operator bpy.ops.object.light_linking_blockers_link
+VERIFY: Render; linked-out objects must stay unlit by that light.
+AVOID: Do not expect it to work in EEVEE.
+NEEDS: Shadow linking
+names checked in: the manual
+SEE: Shadow linking; Lighting channels; Light group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20linking

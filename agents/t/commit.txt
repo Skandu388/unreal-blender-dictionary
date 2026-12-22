@@ -1,0 +1,10 @@
+Commit [General, core, Useful]
+PLAIN: Recording a set of changes into version control together with a message.
+DO: Commit by explicit file path with a message that says what changed and why.
+NAMES: git add <path>; git commit -m
+VERIFY: git show --stat HEAD lists only the intended files.
+AVOID: Never stage everything with git add -A.
+NEEDS: Branch (version control)
+names checked in: the manual
+SEE: Changelist; Pull request; Git
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Commit

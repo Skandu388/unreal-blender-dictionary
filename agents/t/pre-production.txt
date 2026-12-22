@@ -1,0 +1,10 @@
+Pre-production [General, core, Reference]
+PLAIN: The planning stage focused on idea and concept development, before the main building starts.
+DO: Produce the concept, a prototype of the core loop and a scope list before any production assets.
+NAMES: none needed
+VERIFY: The prototype runs the core loop and the scope list has priorities.
+AVOID: Never build final assets before the core loop is fun.
+NEEDS: First playable
+no names checked
+SEE: Production; Prototype; Vertical slice
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pre-production

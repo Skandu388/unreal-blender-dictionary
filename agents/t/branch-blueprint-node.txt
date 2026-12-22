@@ -1,0 +1,9 @@
+Branch (Blueprint node) [Unreal, core, Essential]
+PLAIN: A Blueprint node that sends execution down its True or False output depending on a true/false value.
+DO: Add a Branch node and wire a Boolean condition into it; connect True and False execution pins.
+NAMES: UE node Branch; UE class UK2Node_IfThenElse
+VERIFY: PIE with breakpoint shows execution leaving by the pin that matches the condition.
+AVOID: Do not leave the False pin unconnected when it needs a fallback.
+names checked in: the installed engine
+SEE: Sequence; Gate; Do Once
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Branch%20%28Blueprint%20node%29

@@ -1,0 +1,10 @@
+Jump cut [General, pro, Reference]
+PLAIN: An edit that removes footage from the middle of a continuous shot, so the subject seems to skip forward in time.
+DO: Cut out a middle part of one continuous shot so the subject appears to jump, or avoid it by changing angle and size.
+NAMES: Blender operator bpy.ops.sequencer.split
+VERIFY: Compare the frames either side of the cut; the subject position or pose jumps while the background stays.
+AVOID: Never cut two takes of the same angle and size back to back unless a jump is wanted.
+NEEDS: Cross-cut
+names checked in: the manual
+SEE: Cut; Continuity
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Jump%20cut

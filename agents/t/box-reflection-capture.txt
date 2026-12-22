@@ -1,0 +1,10 @@
+Box reflection capture [Unreal, pro, Useful]
+PLAIN: A reflection probe that influences a box area, a better fit for rooms.
+DO: Place a box reflection capture and fit its influence box to the room.
+NAMES: UE class ABoxReflectionCapture; UE menu Build > Build Reflection Captures
+VERIFY: A mirror inside the room must show the room's walls.
+AVOID: Do not make the box larger than the room.
+NEEDS: Reflection capture
+names checked in: the installed engine
+SEE: Sphere reflection capture; Reflection capture; Planar reflection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Box%20reflection%20capture

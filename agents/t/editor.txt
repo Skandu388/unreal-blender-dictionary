@@ -1,0 +1,10 @@
+Editor [Blender, core, Reference]
+PLAIN: One kind of window inside Blender, for example the 3D Viewport, the Timeline or the Shader Editor.
+DO: Switch an area to another editor by setting its ui_type.
+NAMES: Blender prop Area.ui_type; Blender prop Area.type
+VERIFY: area.ui_type prints the intended editor id, e.g. 'ShaderNodeTree'.
+AVOID: Do not set area.type for node editors when a specific tree type is meant; use ui_type.
+NEEDS: Area
+names checked in: both
+SEE: Area; Workspace; 3D Viewport
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Editor

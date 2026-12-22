@@ -1,0 +1,10 @@
+Max influences [General, pro, Essential]
+PLAIN: The most bones allowed to move one vertex of the skin.
+DO: Set the maximum bone influences per vertex for the mesh and limit them when exporting; use Unlimited Bone Influences only if needed.
+NAMES: UE cvar r.GPUSkin.UnlimitedBoneInfluences; UE cvar r.GPUSkin.UnlimitedBoneInfluencesThreshold; UE cvar r.GPUSkin.Limit2BoneInfluences; Blender operator bpy.ops.object.vertex_group_limit_total
+VERIFY: Count each vertex's groups; the maximum equals the limit and the engine imports without a warning.
+AVOID: Do not limit after painting without normalising.
+NEEDS: Normalise weights
+names checked in: both
+SEE: Skin weights; Normalise weights; Skeletal Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Max%20influences

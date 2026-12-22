@@ -1,0 +1,10 @@
+Straight ahead [General, pro, Reference]
+PLAIN: Animating frame after frame from start to end, without first planning every pose.
+DO: Animate pose to pose frame by frame from the first frame to the last, then fix timing.
+NAMES: none needed
+VERIFY: Every frame in the range has a key and the motion reads in order.
+AVOID: Do not use it for acting that needs planned poses.
+NEEDS: Pose to pose
+no names checked
+SEE: Pose to pose; Overlapping action; Follow-through
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Straight%20ahead

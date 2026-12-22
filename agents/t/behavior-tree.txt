@@ -1,0 +1,10 @@
+Behavior Tree [Unreal, core, Essential]
+PLAIN: A tree-shaped plan for AI decisions: it tries branches left to right until one works, such as attack, else chase, else patrol.
+DO: Create a Behavior Tree asset with a Blackboard, then run it from an AI Controller with Run Behavior Tree.
+NAMES: UE class UBehaviorTree; UE class UBehaviorTreeComponent; UE function AAIController::RunBehaviorTree
+VERIFY: In PIE open the tree and pick the AI Pawn in the debug dropdown; the active branch is highlighted.
+AVOID: Do not put logic in Tick; use Tasks, Services and Decorators.
+NEEDS: Blackboard; AI Controller
+names checked in: the installed engine
+SEE: Blackboard; BT Task; BT Decorator
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Behavior%20Tree

@@ -1,0 +1,10 @@
+Headroom [General, core, Reference]
+PLAIN: The space between the top of a person's head and the top of the frame.
+DO: Leave a small gap between the top of the head and the top of the frame.
+NAMES: none needed
+VERIFY: In a screenshot the gap above the head is visible and smaller than the head height.
+AVOID: Never cut off the top of the head unless it is a deliberate tight shot.
+NEEDS: Framing
+no names checked
+SEE: Lead room; Composition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Headroom

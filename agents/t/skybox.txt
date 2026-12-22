@@ -1,0 +1,10 @@
+Skybox [General, core, Essential]
+PLAIN: A cube (or, for a skydome, a sphere or half-sphere) wrapped around the level, with sky and far scenery mapped onto its faces, so the level looks larger than it is.
+DO: Add a Sky Atmosphere actor and a Sky Light actor for the sky, or an HDRI for a captured one.
+NAMES: UE class ASkyAtmosphere; UE class ASkyLight; UE class AVolumetricCloud; Blender node Environment Texture
+VERIFY: Viewport shows sky and horizon; Sky Light is present in the Outliner and ambient light is not black.
+AVOID: Do not place a huge sphere mesh when a sky actor exists.
+NEEDS: HDRI world
+names checked in: both
+SEE: Backdrop; Sky Atmosphere; HDRI world
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skybox

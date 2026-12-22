@@ -1,0 +1,11 @@
+Subsequence Track [Unreal, pro, Reference]
+SAME AS: Subsequence
+PLAIN: A track that plays other sequences at chosen times.
+DO: Add a Subsequence track and place sequences as sections.
+NAMES: UE class UMovieSceneSubTrack; UE class UMovieSceneSubSection
+VERIFY: The track holds one section per sequence and each plays when the playhead is inside it.
+AVOID: Never overlap sections by accident.
+NEEDS: Section
+names checked in: the installed engine
+SEE: Subsequence; Shot Track
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subsequence%20Track

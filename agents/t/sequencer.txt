@@ -1,0 +1,10 @@
+Sequencer [Unreal, core, Essential]
+PLAIN: Unreal's timeline editor for building cutscenes and films.
+DO: Open Sequencer on a Level Sequence and build the timeline from tracks and sections.
+NAMES: UE class ULevelSequence; UE class UMovieSceneTrack; UE class UMovieSceneSection
+VERIFY: The timeline lists tracks; scrubbing changes the viewport accordingly.
+AVOID: Never move an actor without a key or auto-key on and expect the move to be stored.
+NEEDS: Level Sequence
+names checked in: the installed engine
+SEE: Level Sequence; Track; Keyframe
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sequencer

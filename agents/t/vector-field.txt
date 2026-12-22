@@ -1,0 +1,10 @@
+Vector field [General, pro, Reference]
+PLAIN: A 3D block of arrows that tells particles which way to move at each point in space.
+DO: Sample a vector field with the Vector Field data interface to push particles along it.
+NAMES: UE class UNiagaraDataInterfaceVectorField
+VERIFY: Particles flow along the field in the preview.
+AVOID: Do not forget the field's bounds; outside it has no effect.
+NEEDS: Data Interface
+names checked in: the installed engine
+SEE: Curl noise; Force; VDB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vector%20field

@@ -1,0 +1,10 @@
+Denoising [Blender, core, Useful]
+PLAIN: Software that removes the grain from a noisy rendered image without tracing more rays.
+DO: Enable denoising and choose the denoiser, then compare noise at equal samples.
+NAMES: Blender prop CyclesRenderSettings.use_denoising; Blender prop CyclesRenderSettings.denoiser; Blender enum OPENIMAGEDENOISE
+VERIFY: scene.cycles.use_denoising prints True and the render shows less grain than the undenoised one.
+AVOID: Do not denoise a render with very low samples; detail smears.
+NEEDS: Cycles
+names checked in: both
+SEE: Cycles; Render engine; Compositor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Denoising

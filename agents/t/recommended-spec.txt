@@ -1,0 +1,10 @@
+Recommended spec [General, core, Reference]
+PLAIN: The machine on which the game is meant to run well at normal settings.
+DO: State the machine for the normal settings and prove it by running the benchmark scene there at the Epic or High preset.
+NAMES: UE console command stat unit
+VERIFY: stat unit on that machine stays within the frame budget at the stated preset.
+AVOID: Never write specs from a vendor list without a measurement.
+NEEDS: Min spec; Frame budget
+names checked in: the installed engine
+SEE: Min spec; Target hardware; Quality preset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Recommended%20spec

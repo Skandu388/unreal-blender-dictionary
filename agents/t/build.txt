@@ -1,0 +1,10 @@
+Build [General, core, Useful]
+PLAIN: Turning source code and other files into a program that can run; also the finished result of doing so.
+DO: Run the project's build command from a clean state and read its exit code and error lines.
+NAMES: UE tool RunUAT BuildCookRun; UE tool UnrealBuildTool
+VERIFY: Exit code 0 and the log's last line reports success; the output binary has a new timestamp.
+AVOID: Never report a build as good from a cached or older result.
+NEEDS: Incremental build
+names checked in: the installed engine
+SEE: Compile; Cook; Package
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Build

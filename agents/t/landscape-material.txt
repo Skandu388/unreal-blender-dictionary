@@ -1,0 +1,10 @@
+Landscape material [Unreal, core, Useful]
+PLAIN: The master Material applied to terrain, mixing many paint layers by weight maps.
+DO: Build one master Material with a Landscape Layer Blend and layer-coordinate nodes, assign it to the landscape.
+NAMES: UE class UMaterialExpressionLandscapeLayerBlend; UE class UMaterialExpressionLandscapeLayerCoords; UE class UMaterialExpressionLandscapeGrassOutput; UE prop ALandscapeProxy::LandscapeMaterial
+VERIFY: Read ALandscapeProxy LandscapeMaterial; each layer paints a distinct surface.
+AVOID: Never multiply blend nodes without caps; cost and sampler count grow quickly.
+NEEDS: Landscape layer; Texture sampler limit
+names checked in: the installed engine
+SEE: Landscape layer blend; Runtime virtual texturing; Macro variation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Landscape%20material

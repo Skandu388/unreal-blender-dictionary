@@ -1,0 +1,10 @@
+Player Start [Unreal, core, Useful]
+PLAIN: A marker Actor in the level showing where a player may appear.
+DO: Place APlayerStart actors in the level; the Game Mode picks one on spawn.
+NAMES: UE class APlayerStart; UE function AGameModeBase::FindPlayerStart; UE function AGameModeBase::ChoosePlayerStart
+VERIFY: PIE spawns the Pawn at the start; with none the Pawn spawns at the origin.
+AVOID: Do not place Player Starts in geometry.
+NEEDS: Game Mode
+names checked in: the installed engine
+SEE: Game Mode; Default Pawn; Respawn
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Player%20Start

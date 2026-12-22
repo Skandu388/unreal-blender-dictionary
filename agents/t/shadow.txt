@@ -1,0 +1,10 @@
+Shadow [General, core, Essential]
+PLAIN: The dark area on a surface where an object blocks light from a source.
+DO: Place a light that casts shadows and check that the occluder, receiver and light all have shadows enabled.
+NAMES: UE class ULightComponent; UE cvar r.Shadow.MaxResolution; Blender prop Light.use_shadow; Blender prop Light.shadow_soft_size
+VERIFY: Render or capture: a dark region lies on the receiver opposite the light; Light.use_shadow reads True.
+AVOID: Never raise shadow resolution first; fix bias and light size before cost.
+NEEDS: Light
+names checked in: both
+SEE: Umbra; Penumbra; Ambient light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadow

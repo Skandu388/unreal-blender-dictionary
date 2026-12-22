@@ -1,0 +1,10 @@
+Code freeze [General, pro, Reference]
+PLAIN: From this point no new code is added; only bugs are corrected.
+DO: From the freeze date accept only bug fixes that a ticket justifies, and merge them through review.
+NAMES: none needed
+VERIFY: Every change after the date cites a bug ticket.
+AVOID: Never slip a feature into the freeze as a fix.
+NEEDS: Beta
+no names checked
+SEE: Release candidate; Beta; Gold master
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Code%20freeze

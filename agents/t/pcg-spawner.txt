@@ -1,0 +1,10 @@
+PCG Spawner [Unreal, pro, Useful]
+PLAIN: A node that turns points into real meshes or actors in the level.
+DO: End a PCG graph with a spawner node that turns points into meshes or actors.
+NAMES: UE node Static Mesh Spawner; UE node Spawn Actor; UE class UPCGStaticMeshSpawnerSettings; UE class UPCGSpawnActorSettings; UE class UPCGSkinnedMeshSpawnerSettings
+VERIFY: After Generate, instances appear at the points; instance count equals the incoming point count.
+AVOID: Do not use Spawn Actor for thousands of points; use Static Mesh Spawner.
+NEEDS: PCG Point; PCG Graph
+names checked in: the installed engine
+SEE: PCG; PCG Point; Instanced Static Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Spawner

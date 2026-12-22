@@ -1,0 +1,10 @@
+Instanced static mesh [Unreal, pro, Useful]
+PLAIN: Hierarchical Instanced Static Mesh: an instanced mesh component that also groups instances into clusters for culling and LODs.
+DO: Use the hierarchical instanced component for thousands of copies that need culling and LOD.
+NAMES: UE class UHierarchicalInstancedStaticMeshComponent; UE property InstanceStartCullDistance; UE property InstanceEndCullDistance
+VERIFY: Draw calls stay low and far instances vanish at the end cull distance.
+AVOID: Never edit instances every frame; rebuilds are costly.
+NEEDS: Instancing
+names checked in: the installed engine
+SEE: Instance; Modular kit; Draw call
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Instanced%20static%20mesh

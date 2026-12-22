@@ -1,0 +1,10 @@
+Streaming Source [Unreal, pro, Essential]
+PLAIN: Something that tells World Partition where to load the world.
+DO: Enable the streaming source on the player controller or add a World Partition Streaming Source Component to an actor.
+NAMES: UE property bEnableStreamingSource; UE class UWorldPartitionStreamingSourceComponent
+VERIFY: In play, cells around the source load; the World Partition Editor shows them loaded.
+AVOID: Do not rely on the editor camera as a streaming source in play.
+NEEDS: Loading Range
+names checked in: the installed engine
+SEE: World Partition; Loading Range; Cell
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Streaming%20Source

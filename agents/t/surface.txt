@@ -1,0 +1,9 @@
+Surface [Blender, expert, Reference]
+PLAIN: A smooth sheet defined by a grid of control points.
+DO: Add a Surface with Add > Surface and shape it with control points.
+NAMES: Blender object type SURFACE; Blender menu Add > Surface
+VERIFY: bpy.context.object.type prints 'SURFACE'.
+AVOID: Never use it for production topology; convert to a mesh.
+names checked in: both
+SEE: Curve; Mesh; Metaball
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Surface

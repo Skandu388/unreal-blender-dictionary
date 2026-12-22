@@ -1,0 +1,10 @@
+Shared DDC [Unreal, pro, Useful]
+PLAIN: A Derived Data Cache that a whole team uses, kept on a network drive or a Zen server on the local network.
+DO: Point every machine at the same shared derived data cache path so shaders and assets compile once.
+NAMES: UE env UE-SharedDataCachePath
+VERIFY: A second machine opens the project with far fewer compile jobs.
+AVOID: Never share a cache across engine versions.
+NEEDS: Build machine
+names checked in: the installed engine
+SEE: Derived Data Cache; Zen Storage Server; Version control
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shared%20DDC

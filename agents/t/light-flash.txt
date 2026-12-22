@@ -1,0 +1,10 @@
+Light flash [Unreal, core, Reference]
+PLAIN: A short, bright burst of light, as from a muzzle flash or a hit.
+DO: Add a Light Renderer to the emitter and fade its colour out over a very short life.
+NAMES: UE class UNiagaraLightRendererProperties; UE module ScaleColor
+VERIFY: The preview scene is lit for a few frames around the emitter, then returns to normal.
+AVOID: Never keep particle lights alive long or in large numbers; each is a real light.
+NEEDS: Light renderer
+names checked in: the installed engine
+SEE: Muzzle flash; Light renderer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20flash

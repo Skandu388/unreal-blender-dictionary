@@ -1,0 +1,10 @@
+Reimport [Unreal, core, Useful]
+PLAIN: Re-reading the original file for an asset that is already in the project, to update it after the source changed.
+DO: Reimport from the stored source file after the source changes, and check the options are the same as the first import.
+NAMES: UE class UAssetImportData; UE class UAssetImportTask; UE property bReplaceExisting; UE context-menu item Reimport
+VERIFY: The asset's source file timestamp in its import data matches the file on disk and the mesh shows the change.
+AVOID: Do not reimport into a different asset path.
+NEEDS: Source path
+names checked in: the installed engine
+SEE: Source asset; Interchange; Round trip
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reimport

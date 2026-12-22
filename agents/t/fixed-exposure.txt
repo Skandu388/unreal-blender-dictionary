@@ -1,0 +1,10 @@
+Fixed exposure [Unreal, pro, Essential]
+PLAIN: Turning off automatic brightness adaptation and setting one exposure value.
+DO: Set the exposure method to Manual so brightness stays constant across shots.
+NAMES: UE struct FPostProcessSettings, property AutoExposureMethod = AEM_Manual; UE property AutoExposureBias
+VERIFY: Walk a camera from a dark to a bright room: the picture does not brighten or darken over time.
+AVOID: Do not leave adaptation on for look reference captures.
+NEEDS: Tone mapper
+names checked in: the installed engine
+SEE: Auto exposure; EV100; Exposure
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fixed%20exposure

@@ -1,0 +1,10 @@
+Surface Deform modifier [Blender, pro, Reference]
+PLAIN: A modifier that makes one mesh follow another mesh's surface and motion.
+DO: Add the modifier, set the Target mesh and press Bind while both are in their rest state.
+NAMES: Blender modifier type SURFACE_DEFORM; Blender operator bpy.ops.object.modifier_add
+VERIFY: The modifier shows Unbind after binding; moving the target moves the bound mesh.
+AVOID: Never change the target's vertex count after binding.
+NEEDS: Modifier stack
+names checked in: both
+SEE: Mesh Deform modifier; Shrinkwrap modifier; Cloth modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Surface%20Deform%20modifier

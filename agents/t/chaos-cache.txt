@@ -1,0 +1,9 @@
+Chaos Cache [Unreal, expert, Reference]
+PLAIN: A recorded Chaos simulation, such as destruction, that can be played back instead of simulated.
+DO: Enable the ChaosCaching plugin and record the simulation to a cache.
+NAMES: UE plugin ChaosCaching
+VERIFY: The cache replays the motion without simulating.
+AVOID: Do not expect it ready; it is Experimental.
+names checked in: the installed engine
+SEE: Chaos Destruction; Bake
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Chaos%20Cache

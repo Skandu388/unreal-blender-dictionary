@@ -1,0 +1,10 @@
+Outer frustum [Unreal, pro, Reference]
+PLAIN: The rest of the LED wall, showing the world at lower quality for lighting and reflections.
+DO: Render the rest of the wall as the outer frustum at lower quality for lighting and reflections.
+NAMES: UE class ADisplayClusterRootActor; UE struct FDisplayClusterConfigurationICVFX_StageSettings
+VERIFY: The wall outside the camera view shows the same world, and actors in front are lit by it.
+AVOID: Never let outer frustum content differ from the inner one in colour.
+NEEDS: Inner frustum; ICVFX
+names checked in: the installed engine
+SEE: Inner frustum; ICVFX; Light card
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Outer%20frustum

@@ -1,0 +1,10 @@
+Anim Instance [Unreal, pro, Reference]
+PLAIN: The object made from an Animation Blueprint that runs on a character's mesh and drives its animation.
+DO: Set the Anim Instance class on the Skeletal Mesh Component and read the instance with GetAnimInstance.
+NAMES: UE class UAnimInstance; UE class USkeletalMeshComponent; UE function GetAnimInstance; UE function SetAnimInstanceClass
+VERIFY: GetAnimInstance returns a valid object whose class is the Animation Blueprint's generated class.
+AVOID: Do not cast it to the wrong Animation Blueprint class; the cast fails.
+NEEDS: AnimGraph
+names checked in: the installed engine
+SEE: Animation Blueprint; Skeletal Mesh; Event Graph (Animation)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Anim%20Instance

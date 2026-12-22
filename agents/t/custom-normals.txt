@@ -1,0 +1,9 @@
+Custom normals [Blender, pro, Useful]
+PLAIN: Shading directions that you set by hand or from data, instead of letting the program work them out from the faces.
+DO: Store custom normals and keep them through export.
+NAMES: Blender operator mesh.customdata_custom_splitnormals_add; Blender modifier Weighted Normal
+VERIFY: A matcap render shows the intended shading; the exported mesh keeps it.
+AVOID: Never apply Merge by Distance after setting custom normals without checking.
+names checked in: the manual
+SEE: Weighted normals; Data transfer; Shade auto smooth
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Custom%20normals

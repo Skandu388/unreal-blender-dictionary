@@ -1,0 +1,10 @@
+Joint loops [General, pro, Useful]
+PLAIN: Extra edge loops around elbows, knees and shoulders so the skin folds properly when they bend.
+DO: Add two or three edge loops across every joint so the bend deforms cleanly.
+NAMES: Blender operator bpy.ops.mesh.loopcut_slide
+VERIFY: Pose the joint: the surface bends without volume collapse; wireframe shows the loops across the bend.
+AVOID: Never use only one loop at an elbow or knee.
+NEEDS: Topology for animation
+names checked in: the manual
+SEE: Topology for animation; Edge loop
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Joint%20loops

@@ -1,0 +1,10 @@
+Mesh Deform modifier [Blender, expert, Reference]
+PLAIN: Deforms a mesh using another cage mesh around it.
+DO: Add a Mesh Deform modifier, set the cage object and press Bind.
+NAMES: Blender modifier type MESH_DEFORM; Blender operator bpy.ops.object.modifier_add
+VERIFY: The modifier shows Unbind after binding; the mesh follows the cage.
+AVOID: Never change the cage topology after binding.
+NEEDS: Modifier stack
+names checked in: both
+SEE: Lattice modifier; Surface Deform modifier; Armature modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20Deform%20modifier

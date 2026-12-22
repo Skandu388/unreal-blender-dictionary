@@ -1,0 +1,10 @@
+stat unitgraph [Unreal, pro, Useful]
+PLAIN: Draws the stat unit times as a live graph over the last seconds.
+DO: Run stat unitgraph to see Game, Draw and GPU times as a graph over time.
+NAMES: UE console command stat unitgraph
+VERIFY: A moving graph shows lines per thread; spikes are visible.
+AVOID: Never rely on it alone for the numbers; use stat unit.
+NEEDS: stat unit
+names checked in: the installed engine
+SEE: stat unit; Hitch; Frame time
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20unitgraph

@@ -1,0 +1,10 @@
+Sound Class [Unreal, pro, Useful]
+PLAIN: A group tag for sounds, such as music or effects, with shared volume.
+DO: Create a Sound Class, set its volume and assign it to sounds that share a role.
+NAMES: UE class USoundClass; UE prop USoundWave.SoundClassObject
+VERIFY: Change the class volume; every sound assigned to it changes level together.
+AVOID: Never assign a sound to a class by its name; use the object reference.
+NEEDS: Sound Mix
+names checked in: the installed engine
+SEE: Sound Mix; Submix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sound%20Class

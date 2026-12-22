@@ -1,0 +1,10 @@
+Material preview (Unreal Material editor) [Unreal, core, Reference]
+PLAIN: The viewport inside Unreal's Material editor that shows the Material you are editing on a preview mesh.
+DO: Set the preview mesh and lighting in the Material Editor to the shape the material will be used on.
+NAMES: UE class FMaterialEditor
+VERIFY: The viewport shows the chosen mesh with the material; changing the preview shape updates it.
+AVOID: Do not judge tiling on a sphere when the material goes on a wall.
+NEEDS: Material editor
+names checked in: the installed engine
+SEE: Material editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20preview%20%28Unreal%20Material%20editor%29

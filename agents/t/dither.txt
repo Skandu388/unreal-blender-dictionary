@@ -1,0 +1,10 @@
+Dither [Unreal, pro, Useful]
+PLAIN: A Material Function that turns a smooth fade value into a noisy pattern of fully solid and fully empty dots, used for fake transparency.
+DO: Call the DitherTemporalAA Material Function to fake transparency with a screen pattern on Opaque materials.
+NAMES: UE asset DitherTemporalAA
+VERIFY: The surface looks semi-transparent with temporal anti-aliasing on.
+AVOID: Do not use it without TAA; the pattern shows as noise.
+NEEDS: Temporal anti-aliasing
+names checked in: the installed engine
+SEE: Dithered opacity; Temporal anti-aliasing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dither

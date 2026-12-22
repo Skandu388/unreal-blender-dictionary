@@ -1,0 +1,11 @@
+Shader complexity view [Unreal, core, Essential]
+PLAIN: A viewport mode that colours the scene by how heavy each pixel's shader is.
+DO: Switch the viewport to Shader Complexity (Alt+8) and read the colours.
+NAMES: UE command viewmode shadercomplexity
+SET: Alt+8 = Shader Complexity
+VERIFY: Green to light green means cheap; red or white means too many instructions on that surface.
+AVOID: Do not read it with many translucent layers stacked; overdraw also shows red.
+NEEDS: Instruction count
+names checked in: the installed engine
+SEE: Instruction count; Overdraw; Quad overdraw
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shader%20complexity%20view

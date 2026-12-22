@@ -1,0 +1,10 @@
+Initialize Face Sets [Blender, pro, Reference]
+PLAIN: A command that makes face sets for the whole mesh at once from a property: loose parts, materials, normals, UV seams, sharp edges, creases or bevel weights.
+DO: Create face sets from mesh data (loose parts, materials, normals, UV seams or sharp edges).
+NAMES: Blender operator bpy.ops.sculpt.face_sets_init
+VERIFY: Run it, then each part appears with its own color in the viewport.
+AVOID: Never initialize over face sets you wanted to keep.
+NEEDS: Face Sets
+names checked in: the manual
+SEE: Face Sets; Mask
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Initialize%20Face%20Sets

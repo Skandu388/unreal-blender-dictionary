@@ -1,0 +1,10 @@
+generated.h [Unreal, core, Reference]
+PLAIN: A header made by Unreal Header Tool that a reflected class's header includes, and it must be the last include in that header.
+DO: Add #include "ClassName.generated.h" as the LAST include of every header with UCLASS, USTRUCT or UENUM and GENERATED_BODY() inside.
+NAMES: UE macro GENERATED_BODY; UE macro UCLASS; UE macro USTRUCT
+VERIFY: Build prints no 'generated.h' include error; UnrealHeaderTool writes Intermediate/Build/.../UHT/ClassName.generated.h.
+AVOID: Do not place any #include after generated.h.
+NEEDS: Unreal Header Tool
+names checked in: the installed engine
+SEE: Unreal Header Tool; UCLASS; Reflection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=generated.h

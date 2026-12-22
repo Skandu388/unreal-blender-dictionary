@@ -1,0 +1,10 @@
+Build modifier [Blender, pro, Reference]
+PLAIN: Makes the faces of a mesh appear or disappear one after another over time.
+DO: Add Build and set the start frame and length; faces appear over time.
+NAMES: Blender modifier Build; Blender prop BuildModifier.frame_start; Blender prop BuildModifier.frame_duration
+VERIFY: Scrub the timeline: face count rises from 0 to the full count between start and start+length.
+AVOID: Do not use it on a mesh whose face order matters; reverse and randomize change order.
+NEEDS: Modifier stack; Timeline (Blender editor)
+names checked in: both
+SEE: Mask modifier; Timeline; Modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Build%20modifier

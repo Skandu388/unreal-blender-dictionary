@@ -1,0 +1,9 @@
+Polycount [General, core, Useful]
+PLAIN: The number of triangles in a model, the usual measure of how heavy it is.
+DO: Read the triangle count and compare it with the budget.
+NAMES: Blender prop View3DOverlay.show_stats
+VERIFY: The Statistics overlay shows Triangles for the object; compare with the budget.
+AVOID: Never compare quad counts with a triangle budget.
+names checked in: the manual
+SEE: Triangle budget; LOD modelling; Decimate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Polycount

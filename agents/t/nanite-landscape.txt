@@ -1,0 +1,10 @@
+Nanite landscape [Unreal, pro, Useful]
+PLAIN: Rendering landscape with Nanite so very detailed terrain can be drawn efficiently.
+DO: Enable Nanite on the Landscape actor in Details > Nanite and rebuild.
+NAMES: UE property bEnableNanite; UE property NaniteLODIndex; UE class ALandscapeProxy
+VERIFY: Read bEnableNanite back: true; Nanite Visualization shows the landscape clusters.
+AVOID: Do not enable it without checking memory and rebuild time.
+NEEDS: Landscape
+names checked in: the installed engine
+SEE: Nanite; Landscape; Terrain LOD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nanite%20landscape

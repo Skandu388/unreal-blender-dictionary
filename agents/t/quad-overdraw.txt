@@ -1,0 +1,10 @@
+Quad overdraw [Unreal, expert, Reference]
+PLAIN: A viewport view mode that shows how many times small blocks of pixels (quads) are drawn.
+DO: Open the quad overdraw view mode and fix thin or tiny triangles where the colour is hot.
+NAMES: UE enum VMI_QuadOverdraw
+VERIFY: The view mode shows heat colours; dense small triangles are brighter than large faces.
+AVOID: Do not read it as a shading cost on its own.
+NEEDS: Overdraw
+names checked in: the installed engine
+SEE: Overdraw; Shader complexity; Nanite
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quad%20overdraw

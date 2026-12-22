@@ -1,0 +1,10 @@
+Smooth skinning [General, pro, Essential]
+PLAIN: The standard method of moving each vertex by blending the movements of the bones that influence it, using weights.
+DO: Bind with weights over several bones so the vertices blend between bones.
+NAMES: Blender modifier Armature; Blender operator bpy.ops.paint.weight_from_bones; Blender operator bpy.ops.object.vertex_group_smooth
+VERIFY: Bend the joint; the surface bends with no break and weights sum to 1.
+AVOID: Do not leave one bone at weight 1 across a joint.
+NEEDS: Weight (animation)
+names checked in: both
+SEE: Dual quaternion skinning; Candy-wrapper artefact; Skin weights
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smooth%20skinning

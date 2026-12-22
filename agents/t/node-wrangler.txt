@@ -1,0 +1,9 @@
+Node Wrangler [Blender, pro, Useful]
+PLAIN: An add-on of shortcuts for node editors, such as merging selected nodes or previewing a node quickly.
+DO: Enable the Node Wrangler add-on in Preferences > Add-ons and use its Merge Selected Nodes shortcuts.
+NAMES: Blender add-on node_wrangler; Blender operator bpy.ops.node.nw_merge_nodes
+VERIFY: A Node Wrangler menu appears in the node editor; merging two selected nodes adds a Mix or Math node.
+AVOID: Never assume it is on; it is off by default.
+names checked in: both
+SEE: Shader Editor; Principled BSDF; Add-on
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Node%20Wrangler

@@ -1,0 +1,10 @@
+Input Action value type [Unreal, pro, Useful]
+PLAIN: The kind of value an Input Action carries: yes/no, one number, two numbers or three numbers.
+DO: Set the value type on each Input Action asset to match the control: Boolean, Axis1D, Axis2D or Axis3D.
+NAMES: UE class UInputAction; UE enum EInputActionValueType; UE class UInputMappingContext; UE class UInputModifierSwizzleAxis
+VERIFY: Open the Input Action asset: Value Type matches; the bound function receives that type.
+AVOID: Do not read a 2D stick through a Boolean action.
+NEEDS: Enhanced Input
+names checked in: the installed engine
+SEE: Input Action; Input Modifier; Enhanced Input
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Input%20Action%20value%20type

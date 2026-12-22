@@ -1,0 +1,9 @@
+Compute shader [General, pro, Reference]
+PLAIN: A shader that does general number-crunching on the graphics card, not only drawing.
+DO: Write the GPU work as a compute shader, declare its parameters in a parameter struct, and dispatch it with a thread-group count.
+NAMES: UE class FGlobalShader; UE macro IMPLEMENT_GLOBAL_SHADER; UE macro SHADER_PARAMETER_UAV; UE class FComputeShaderUtils
+VERIFY: Dispatch once, read the output buffer or texture back and compare a few known cells against a CPU result.
+AVOID: Never size the dispatch from the element count alone; round up to thread groups and bounds-check inside the shader.
+names checked in: the installed engine
+SEE: Shader; Pixel shader
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Compute%20shader

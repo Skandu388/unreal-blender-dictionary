@@ -1,0 +1,10 @@
+Texture asset [Unreal, core, Useful]
+PLAIN: The imported image in Unreal, kept with all its settings.
+DO: Import and keep an image as a Texture asset with its own settings.
+NAMES: UE class UTexture; UE class UTexture2D; UE class UTextureFactory
+VERIFY: Find the asset in the Content Browser; its class is Texture2D and its dimensions are the source size.
+AVOID: Do not edit the source file name without reimporting.
+NEEDS: Texture import
+names checked in: the installed engine
+SEE: Texture import; Texture Editor; Texture Sample
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20asset

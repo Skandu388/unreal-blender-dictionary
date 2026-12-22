@@ -1,0 +1,10 @@
+Control Rig node (AnimGraph) [Unreal, pro, Reference]
+PLAIN: Running a Control Rig inside an Animation Blueprint so the rig adjusts the pose during the game.
+DO: Add a Control Rig node in the AnimGraph, set its Control Rig class, and pass the input pose through it.
+NAMES: UE struct FAnimNode_ControlRig; UE class UAnimGraphNode_ControlRig; UE node Control Rig; UE cvar a.AnimNode.ControlRig.Debug
+VERIFY: In the preview the rig's output changes the pose; Debug draws the rig's controls.
+AVOID: Do not use a Control Rig whose skeleton is not the mesh's.
+NEEDS: Control Rig
+names checked in: the installed engine
+SEE: Control Rig; AnimGraph; Full Body IK
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Control%20Rig%20node%20%28AnimGraph%29

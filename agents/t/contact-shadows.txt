@@ -1,0 +1,10 @@
+Contact shadows [Unreal, pro, Useful]
+PLAIN: Small sharp shadows added where objects touch surfaces, made from the screen's depth.
+DO: Set Contact Shadow Length on the light for small contact shadows.
+NAMES: UE prop ContactShadowLength; UE cvar r.ContactShadows
+VERIFY: Small objects must show a crisp shadow where they meet the surface.
+AVOID: Do not set a long length; artefacts appear.
+NEEDS: Cast shadows
+names checked in: the installed engine
+SEE: Shadow map; Capsule shadows; Peter-panning
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Contact%20shadows

@@ -1,0 +1,10 @@
+PLY [General, pro, Reference]
+PLAIN: A simple mesh format that can store vertex colours and point data, popular for scans and point clouds.
+DO: Use PLY for point data or vertex colours; export and import it with the Blender operators.
+NAMES: Blender operator bpy.ops.wm.ply_export; Blender operator bpy.ops.wm.ply_import
+VERIFY: The re-imported mesh has the same vertex count and colour attribute.
+AVOID: Do not use PLY for textured game assets.
+NEEDS: STL
+names checked in: the manual
+SEE: OBJ; Vertex colour; Photogrammetry
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PLY

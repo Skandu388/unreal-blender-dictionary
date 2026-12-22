@@ -1,0 +1,10 @@
+Motion capture [General, core, Useful]
+PLAIN: Recording a real person's movement into a computer so it can animate a digital character.
+DO: Record or stream a performer's motion onto the character's skeleton and clean the result.
+NAMES: UE class ULiveLinkComponentController; UE class UTakeRecorder
+VERIFY: Playing the recorded take moves the skeleton like the performer without foot sliding.
+AVOID: Never record into a character with a different skeleton without retargeting.
+NEEDS: Live Link
+names checked in: the installed engine
+SEE: Live Link; Facial capture; Take Recorder
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motion%20capture

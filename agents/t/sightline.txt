@@ -1,0 +1,10 @@
+Sightline [General, core, Useful]
+PLAIN: The imaginary line between a viewer's eye and what they are looking at; in a level, what a player or enemy can see from one point.
+DO: Check, from each key point, that the intended target is visible and the unwanted one is hidden.
+NAMES: none needed
+VERIFY: Screenshot from each key point shows or hides the named target as planned.
+AVOID: Do not judge sightlines from the editor fly camera; use the player eye height.
+NEEDS: Focal point; Player metrics
+no names checked
+SEE: Landmark; Focal point; Leading lines
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sightline

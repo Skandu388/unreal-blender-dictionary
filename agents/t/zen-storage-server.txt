@@ -1,0 +1,10 @@
+Zen Storage Server [Unreal, expert, Reference]
+PLAIN: An Epic-made program that runs beside the editor and stores and serves cached data, mainly the local Derived Data Cache.
+DO: Run the Zen server for local and shared data storage and check its status page.
+NAMES: UE tool Zen Storage Server; UE UAT argument -zenstore
+VERIFY: The Zen service answers and shows statistics.
+AVOID: Never share one data store across engine versions.
+NEEDS: Shared DDC
+names checked in: the installed engine
+SEE: Derived Data Cache; Build machine; Shared DDC
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Zen%20Storage%20Server

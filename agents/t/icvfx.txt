@@ -1,0 +1,10 @@
+ICVFX [Unreal, pro, Reference]
+PLAIN: In-Camera Visual Effects: filming actors in front of an LED wall that shows the Unreal world so the final image is recorded live.
+DO: Create an nDisplay root actor with an ICVFX camera, put the camera's view in the inner frustum and the world in the outer frustum.
+NAMES: UE class ADisplayClusterRootActor; UE class UDisplayClusterICVFXCameraComponent; UE struct FDisplayClusterConfigurationICVFX_StageSettings
+VERIFY: Start the stage; the wall shows the inner frustum content moving with the tracked camera and the outer content stays fixed.
+AVOID: Never run ICVFX without tracked camera data and matching timecode.
+NEEDS: nDisplay; Inner frustum; Outer frustum
+names checked in: the installed engine
+SEE: LED volume; Inner frustum; Outer frustum
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ICVFX

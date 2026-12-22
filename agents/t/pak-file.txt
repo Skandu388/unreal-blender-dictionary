@@ -1,0 +1,10 @@
+Pak file [Unreal, pro, Useful]
+PLAIN: One large file that holds many game assets together, the older way Unreal packs content.
+DO: Package assets into a pak file with the pak option for the target and check the pak lists the files.
+NAMES: UE UAT argument -pak; UE UAT argument -compressed
+VERIFY: The staged folder holds a .pak file and the game starts from it.
+AVOID: Never mix old pak files with a new build.
+NEEDS: Stage; IoStore
+names checked in: the installed engine
+SEE: IoStore; Chunk; Package
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pak%20file

@@ -1,0 +1,10 @@
+Spatial samples [Unreal, pro, Useful]
+PLAIN: In Movie Render Queue, how many slightly shifted renders are made at the same moment and averaged for cleaner edges.
+DO: Set spatial sample count in the Movie Render Queue anti-aliasing setting.
+NAMES: UE class UMoviePipelineAntiAliasingSetting; UE property SpatialSampleCount
+VERIFY: Read it back; edge noise in a still falls as the count rises.
+AVOID: Do not use it for motion smoothing; that is temporal.
+NEEDS: Temporal samples
+names checked in: the installed engine
+SEE: Temporal samples; Movie Render Queue; Anti-aliasing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spatial%20samples

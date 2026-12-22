@@ -1,0 +1,10 @@
+Physics prediction [Unreal, expert, Reference]
+PLAIN: A way for online games to guess and correct physics, so objects move smoothly for every player.
+DO: Enable Physics Prediction in Project Settings and add a Network Physics Component to predict bodies.
+NAMES: UE class UNetworkPhysicsComponent; UE enum EPhysicsReplicationMode
+VERIFY: The client body moves smoothly under lag.
+AVOID: Do not combine with other replication modes.
+NEEDS: Async physics
+names checked in: the installed engine
+SEE: Async physics; Rigid body
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physics%20prediction

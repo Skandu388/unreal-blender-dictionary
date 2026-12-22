@@ -1,0 +1,10 @@
+Readability [General, core, Useful]
+PLAIN: How easily you can tell the important shapes and objects apart in an image.
+DO: Check silhouettes and key shapes with a grey-scale screenshot at small size.
+NAMES: none needed
+VERIFY: A screenshot converted to grey and shrunk must still show the main shapes.
+AVOID: Do not rely on colour alone to separate objects.
+NEEDS: Value structure
+no names checked
+SEE: Value structure; Leading the eye; Mood
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Readability

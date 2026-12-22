@@ -1,0 +1,10 @@
+SM_ [Unreal, core, Essential]
+PLAIN: The recommended prefix for a Static Mesh asset, such as SM_Crate_01.
+DO: Name Static Mesh assets SM_<Name>_<NN>.
+NAMES: none needed
+VERIFY: Every asset whose class is Static Mesh starts with SM_.
+AVOID: Do not use SM_ for Skeletal Meshes.
+NEEDS: Naming convention
+no names checked
+SEE: SK_; Static Mesh; Naming convention
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=SM_

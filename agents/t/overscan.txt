@@ -1,0 +1,10 @@
+Overscan [General, pro, Reference]
+PLAIN: Rendering extra picture beyond the visible frame, or on a TV, the edge of the picture being cut off by the screen.
+DO: Render extra pixels around the frame and crop back after compositing or distortion.
+NAMES: UE class UMoviePipelineCameraSetting; UE prop UMoviePipelineCameraSetting.OverscanPercentage
+VERIFY: The render resolution is larger than the delivery size by the set percentage; after the final crop the size matches delivery.
+AVOID: Never forget to crop back to the delivery size.
+NEEDS: Lens distortion
+names checked in: the installed engine
+SEE: Lens distortion; Safe area; Stabilisation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Overscan

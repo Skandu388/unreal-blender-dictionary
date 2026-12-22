@@ -1,0 +1,11 @@
+Particle hair scatter [Blender, expert, Reference]
+USE INSTEAD: Geometry Nodes
+PLAIN: The older method of scattering objects using Blender's hair particle system with a collection as the instance.
+DO: Add a Hair particle system to the surface mesh and set count and length for scattered strands.
+NAMES: Blender operator bpy.ops.object.particle_system_add; Blender prop ParticleSettings.type = HAIR
+VERIFY: obj.particle_systems lists the system and the settings type reads HAIR; strands show in the viewport.
+AVOID: Do not use it for engine export; convert to cards or curves.
+NEEDS: Mesh data
+names checked in: the manual
+SEE: Geometry Nodes; Instance on Points; Collection instance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle%20hair%20scatter

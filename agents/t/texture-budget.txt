@@ -1,0 +1,10 @@
+Texture budget [Unreal, core, Reference]
+PLAIN: The limit on how much texture memory an asset or a scene may use.
+DO: Set a memory limit per asset type and measure with the Size Map and the Texture Streaming pool.
+NAMES: UE cvar r.Streaming.PoolSize; UE menu Size Map; UE cvar r.Streaming.MipBias
+VERIFY: The asset's Size Map total is at or under the budget.
+AVOID: Do not exceed the pool without checking that textures still stream.
+NEEDS: Power of two
+names checked in: the installed engine
+SEE: Triangle budget; Texture streaming; Size Map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20budget

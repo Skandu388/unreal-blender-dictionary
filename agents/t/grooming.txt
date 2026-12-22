@@ -1,0 +1,10 @@
+Grooming [Unreal, pro, Useful]
+PLAIN: Making hair, fur or feathers as many individual strands that can be styled; Unreal calls the asset a groom.
+DO: Enable the Groom plugin and import hair as a Groom asset, then add a Groom component.
+NAMES: UE plugin Groom; UE class UGroomAsset; UE class UGroomComponent
+VERIFY: The Groom asset opens in the Content Browser and the component shows strands in the viewport.
+AVOID: Do not skip the binding for a skeletal mesh.
+NEEDS: Groom binding
+names checked in: the installed engine
+SEE: Hair cards; Strands; Hair strands
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Grooming

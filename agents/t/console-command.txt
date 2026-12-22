@@ -1,0 +1,9 @@
+Console command [Unreal, core, Essential]
+PLAIN: A typed instruction in the in-game console that does something or shows information, such as stat fps, which shows the frame rate.
+DO: Run commands in the editor console (Tilde) or with UKismetSystemLibrary::ExecuteConsoleCommand.
+NAMES: UE function UKismetSystemLibrary::ExecuteConsoleCommand; UE class IConsoleManager
+VERIFY: Output Log prints the command's response.
+AVOID: Do not rely on console commands in shipping builds.
+names checked in: the installed engine
+SEE: Console variable; Niagara Debugger; GPU simulation cost
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Console%20command

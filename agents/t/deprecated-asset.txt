@@ -1,0 +1,10 @@
+Deprecated asset [General, pro, Reference]
+PLAIN: An asset marked as discouraged: it is still in the project for now but should not be used in new work and may be removed later.
+DO: Mark the asset as deprecated, move it to a deprecated folder, and fix every reference before removing it.
+NAMES: UE function GetReferencers; UE function DeleteAsset
+VERIFY: get_referencers for the asset returns an empty list before deletion.
+AVOID: Do not delete an asset that is still referenced.
+NEEDS: Redirector
+names checked in: the installed engine
+SEE: Reference Viewer; Asset audit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Deprecated%20asset

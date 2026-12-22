@@ -1,0 +1,10 @@
+Toon shading [General, pro, Useful]
+PLAIN: Lighting rendered in a few flat bands like a cartoon.
+DO: Quantize the lighting into a few bands, via a color ramp on the shaded result or a toon BSDF.
+NAMES: Blender node ShaderNodeBsdfToon; Blender node ShaderNodeShaderToRGB; UE enum EMaterialShadingModel MSM_Unlit; UE enum EMaterialDomain MD_PostProcess
+VERIFY: A sphere render shows distinct flat bands, not a smooth gradient.
+AVOID: Never feed a smooth ramp with interpolation on when hard bands are wanted.
+NEEDS: Shader to RGB
+names checked in: both
+SEE: Post process material; Shader to RGB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Toon%20shading

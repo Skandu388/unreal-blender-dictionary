@@ -1,0 +1,10 @@
+Actor folder [Unreal, core, Reference]
+PLAIN: A folder in the World Outliner used to group placed objects.
+DO: Group placed actors into named folders in the World Outliner, one folder per area or kind.
+NAMES: UE menu World Outliner right-click > Create Folder; UE property AActor Folder Path (SetFolderPath)
+VERIFY: In the Outliner every actor sits under a folder; read back each actor's Folder Path property and confirm none is empty.
+AVOID: Never leave placed actors loose at the Outliner root.
+NEEDS: World Outliner
+names checked in: the installed engine
+SEE: World Outliner; Data Layers; Actor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Actor%20folder

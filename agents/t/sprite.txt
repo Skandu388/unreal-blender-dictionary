@@ -1,0 +1,10 @@
+Sprite [General, core, Useful]
+PLAIN: A flat picture, usually a square, drawn in 3D space.
+DO: Render a flat camera-facing quad per particle with a Niagara Sprite Renderer and a translucent or additive material.
+NAMES: UE class UNiagaraSpriteRendererProperties; UE enum ENiagaraSpriteFacingMode
+VERIFY: The preview shows quads facing the camera at all view angles.
+AVOID: Never use a sprite for a shape that must be seen from the side.
+NEEDS: Sprite renderer
+names checked in: the installed engine
+SEE: Billboard; Flipbook; Soft particles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sprite

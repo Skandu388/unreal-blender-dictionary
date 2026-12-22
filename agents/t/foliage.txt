@@ -1,0 +1,10 @@
+Foliage [Unreal, core, Useful]
+PLAIN: Plants, grass and trees placed in a level, usually through the foliage tool or a procedural system.
+DO: Paint plants through the Foliage tool so they are instanced, with one foliage type asset per plant.
+NAMES: UE class UFoliageType; UE class AInstancedFoliageActor; UE class UHierarchicalInstancedStaticMeshComponent
+VERIFY: The level contains an InstancedFoliageActor whose instance count matches the painted amount.
+AVOID: Do not place thousands of separate static mesh actors.
+NEEDS: Instanced foliage
+names checked in: the installed engine
+SEE: Instanced foliage; HISM
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Foliage

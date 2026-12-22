@@ -1,0 +1,9 @@
+Select similar [Blender, pro, Reference]
+PLAIN: Selects all elements that share a trait, such as normal direction or area.
+DO: Select elements similar to the current selection.
+NAMES: Blender operator mesh.select_similar
+VERIFY: Selection grew to elements of the same kind.
+AVOID: Never select similar by normal when the mesh is smooth.
+names checked in: the manual
+SEE: Selection modes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Select%20similar

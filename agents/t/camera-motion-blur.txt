@@ -1,0 +1,10 @@
+Camera motion blur [General, pro, Useful]
+PLAIN: Blur from the camera's own movement, applied to the whole picture.
+DO: Enable motion blur and set its strength and length for camera movement.
+NAMES: Blender prop scene.render.use_motion_blur; Blender prop scene.render.motion_blur_shutter; UE struct FPostProcessSettings, properties MotionBlurAmount, MotionBlurMax, MotionBlurTargetFPS; UE cvar r.MotionBlurQuality
+VERIFY: A screenshot of a fast pan shows streaks along the movement; with the setting at 0 the same frame is sharp.
+AVOID: Do not leave it on for stills or turntable captures.
+NEEDS: Per-object motion blur; Motion vectors
+names checked in: both
+SEE: Motion blur; Per-object motion blur
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20motion%20blur

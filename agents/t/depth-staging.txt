@@ -1,0 +1,10 @@
+Depth staging [General, pro, Reference]
+PLAIN: Arranging what is in a shot so that it reads as having depth.
+DO: Arrange subjects in foreground, middle and background planes and overlap them so depth reads.
+NAMES: none needed
+VERIFY: In the render, at least three planes overlap, size falls with distance and atmosphere or blur separates the farthest plane.
+AVOID: Never line subjects up on one plane facing the camera.
+NEEDS: Staging
+no names checked
+SEE: Parallax; Composition; Blocking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Depth%20staging

@@ -1,0 +1,10 @@
+Translucency lighting mode [Unreal, pro, Useful]
+PLAIN: A material setting that decides how a translucent surface is lit: cheap and flat, or volumetric and detailed.
+DO: Set how light reaches see-through surfaces on the material.
+NAMES: UE property TranslucencyLightingMode; UE enum value TLM_Surface
+VERIFY: Read it back; a lit translucent surface changes shading between modes.
+AVOID: Do not choose a volumetric mode for thin glass.
+NEEDS: Separate translucency
+names checked in: the installed engine
+SEE: Translucency; Blend mode; Volumetric fog
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Translucency%20lighting%20mode

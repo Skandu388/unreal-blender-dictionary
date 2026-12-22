@@ -1,0 +1,10 @@
+Exposure and gamma [Blender, core, Essential]
+PLAIN: Two sliders in colour management: exposure brightens in stops, gamma adds an extra brightness curve.
+DO: Set exposure and gamma on the Blender scene view settings for the look of the final picture.
+NAMES: Blender prop scene.view_settings.exposure; Blender prop scene.view_settings.gamma
+VERIFY: Read both back; a render of a grey card changes brightness by the set number of stops.
+AVOID: Do not fix a dark render by raising gamma; use exposure and fix the lights.
+NEEDS: View transform
+names checked in: the manual
+SEE: View transform; Gamma; Exposure
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Exposure%20and%20gamma

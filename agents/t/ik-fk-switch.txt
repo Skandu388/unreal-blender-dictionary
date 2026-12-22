@@ -1,0 +1,10 @@
+IK/FK switch [General, pro, Reference]
+PLAIN: A control that swaps a limb between IK (move the hand, the arm follows) and FK (rotate each bone) so the animator can use whichever suits the moment.
+DO: Add a property that blends the limb between its IK and FK chains and key it; Rigify limbs have the IK_FK slider.
+NAMES: Blender prop IK_FK; Blender prop Constraint.influence; Blender type bpy.types.Driver
+VERIFY: Set the switch to 0 then 1; the limb follows the FK chain at one value and the IK target at the other, with no jump.
+AVOID: Do not switch without snapping the other chain to match.
+NEEDS: Forward kinematics; IK constraint
+names checked in: the manual
+SEE: Forward kinematics; Inverse kinematics; Custom property
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=IK%2FFK%20switch

@@ -1,0 +1,10 @@
+Game Features plugin [Unreal, expert, Reference]
+PLAIN: A plugin that adds a whole feature to a game at runtime (a mode, a season, a weapon pack) without changing the base game.
+DO: Make a Game Feature plugin and add actions such as adding components when it is activated.
+NAMES: UE plugin GameFeatures; UE plugin ModularGameplay; UE class UGameFeatureAction_AddComponents; UE class UGameFeaturesSubsystem; UE class UGameFrameworkComponentManager
+VERIFY: Activate the feature: the Actor gains the component; deactivate: it is removed.
+AVOID: Do not reference feature content from the core game directly.
+NEEDS: Modular gameplay
+names checked in: the installed engine
+SEE: Modular gameplay; Plugin; Component
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Game%20Features%20plugin

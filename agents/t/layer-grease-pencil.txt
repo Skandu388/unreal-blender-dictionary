@@ -1,0 +1,10 @@
+Layer (Grease Pencil) [Blender, pro, Reference]
+PLAIN: A drawing level inside a Grease Pencil object, like a layer in 2D art software.
+DO: Add a layer per role (line, colour, effects) and draw each role on its own layer.
+NAMES: Blender operator bpy.ops.grease_pencil.layer_add; Blender operator bpy.ops.grease_pencil.layer_group_add; Blender operator bpy.ops.grease_pencil.layer_remove; Blender operator bpy.ops.grease_pencil.layer_duplicate
+VERIFY: len(obj.data.layers) grows by one after the operator; the new layer is active in Properties > Object Data > Layers.
+AVOID: Never draw everything on one layer; separate edits and masks need separate layers.
+NEEDS: Grease Pencil object
+names checked in: both
+SEE: Grease Pencil object; Onion skinning; Grease Pencil modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Layer%20%28Grease%20Pencil%29

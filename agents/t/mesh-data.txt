@@ -1,0 +1,10 @@
+Mesh data [Blender, pro, Reference]
+PLAIN: The shape of a Blender object (its points, edges and faces), stored separately from where the object sits in the scene.
+DO: Open the Object Data tab to edit vertex groups, UV maps, attributes and shape keys of the mesh.
+NAMES: Blender panel Properties > Object Data; Blender prop bpy.types.Mesh
+VERIFY: obj.data names the mesh datablock; its users count matches the instances.
+AVOID: Do not confuse the object with its mesh data.
+NEEDS: Linked duplicate
+names checked in: the manual
+SEE: Linked duplicate; Collection instance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20data

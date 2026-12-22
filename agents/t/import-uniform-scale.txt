@@ -1,0 +1,11 @@
+Import uniform scale [Unreal, pro, Reference]
+USE INSTEAD: Interchange
+PLAIN: A setting of the classic FBX importer that scales the whole mesh by one number as it comes in.
+DO: Set Import Uniform Scale on the legacy FBX importer only when the file cannot be fixed at export; measure after import.
+NAMES: UE property ImportUniformScale; UE property ImportTranslation; UE property ImportRotation
+VERIFY: The imported bounds match the intended size in centimetres.
+AVOID: Do not scale in both the exporter and the importer.
+NEEDS: Scale and units
+names checked in: the installed engine
+SEE: Scale and units; Import settings
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Import%20uniform%20scale

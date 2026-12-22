@@ -1,0 +1,10 @@
+Turn a button into a progress bar [General, core, Essential]
+PLAIN: The upload button becomes the progress bar, fills to 100 percent, then becomes a new button such as Open file.
+DO: On click, morph the same button element into a bar by animating width and corner radius, fill it to 100 percent during the task, then morph it into the finished button with a new label.
+NAMES: none needed
+VERIFY: Only one element exists during the task; its width becomes the bar width, the fill reaches 100 percent, the end label differs from the start.
+AVOID: Never add a second bar or spinner elsewhere.
+NEEDS: Easing
+no names checked
+SEE: Widget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Turn%20a%20button%20into%20a%20progress%20bar

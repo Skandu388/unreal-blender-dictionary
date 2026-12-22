@@ -1,0 +1,10 @@
+Usage flags [Unreal, pro, Essential]
+PLAIN: Tick boxes on a Material saying which kinds of object it can be used on, such as skeletal meshes, particles, Nanite meshes or clothing.
+DO: Tick only the usage flags the Material is used with, and let the editor set them automatically if needed.
+NAMES: UE prop UMaterial::bUsedWithSkeletalMesh; UE prop UMaterial::bUsedWithNiagaraSprites; UE prop UMaterial::bUsedWithInstancedStaticMeshes; UE prop UMaterial::bUsedWithNanite
+VERIFY: Read each flag; a Material on a skeletal mesh compiles without a fallback warning.
+AVOID: Never tick every flag; each one multiplies the shaders.
+NEEDS: Shader permutation
+names checked in: the installed engine
+SEE: Shader permutation; Material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Usage%20flags

@@ -1,0 +1,9 @@
+Radiance cache [Unreal, expert, Reference]
+PLAIN: A stored copy of the light travelling through the scene that is reused instead of recalculated every frame.
+DO: Check translucent surfaces for dull light: they use the lower-quality radiance cache, not the surface cache.
+NAMES: none needed
+VERIFY: Compare glass in the Lumen Scene and Surface Cache view modes against the normal lit view.
+AVOID: Do not expect surface-cache quality on translucent surfaces.
+no names checked
+SEE: Lumen; Surface cache; Global illumination
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Radiance%20cache

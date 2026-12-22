@@ -1,0 +1,10 @@
+Zoom lens [General, pro, Reference]
+PLAIN: A lens whose focal length, and so angle of view, can be changed.
+DO: Change the camera focal length within the lens limits.
+NAMES: UE prop UCineCameraComponent.CurrentFocalLength; UE struct FCameraLensSettings
+VERIFY: Read back the focal length; the frame shows the corresponding field of view.
+AVOID: Never set a focal length outside the lens range.
+NEEDS: Prime lens
+names checked in: the installed engine
+SEE: Prime lens; Zoom vs dolly; Focal length
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Zoom%20lens

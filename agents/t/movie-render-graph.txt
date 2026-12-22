@@ -1,0 +1,10 @@
+Movie Render Graph [Unreal, pro, Useful]
+PLAIN: A node-based way of describing a Movie Render Queue job, as an alternative to the older preset-based settings.
+DO: Create a Movie Render Graph asset, add the nodes for the output, render layers and settings, and assign it to the job.
+NAMES: UE class UMovieGraphConfig; UE class UMovieGraphPipeline; UE class UMoviePipelineExecutorJob
+VERIFY: Render the job; files appear in the output folder with the node-set names and resolution.
+AVOID: Never connect a node to the wrong branch; check the output node.
+NEEDS: Movie Render Queue
+names checked in: the installed engine
+SEE: Movie Render Queue; Burn-in; Render pass
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Movie%20Render%20Graph

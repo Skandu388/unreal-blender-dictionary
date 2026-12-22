@@ -1,0 +1,10 @@
+Folder structure [Unreal, core, Reference]
+PLAIN: How a project's files are organised into folders.
+DO: Fix one folder layout (by type or by feature), write it in a document and check paths against it by script.
+NAMES: UE function ListAssets
+VERIFY: unreal.EditorAssetLibrary.list_assets('/Game', recursive=True) returns no path outside the agreed folders.
+AVOID: Do not mix two layouts in one project.
+NEEDS: Naming convention
+names checked in: the installed engine
+SEE: Naming convention; Content Browser
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Folder%20structure

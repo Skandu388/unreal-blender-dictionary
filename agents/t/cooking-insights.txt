@@ -1,0 +1,10 @@
+Cooking Insights [Unreal, expert, Reference]
+PLAIN: The Unreal Insights window for what the cook spends its time on.
+DO: Trace a cook with the cook channel and open Cooking Insights to see which packages take longest to cook.
+NAMES: UE tool Unreal Insights; UE command line -trace=
+VERIFY: The cook view lists packages with their cook time.
+AVOID: Never compare cook traces with different cache states.
+NEEDS: Unreal Insights; Cook
+names checked in: the installed engine
+SEE: Unreal Insights; Cook; Build machine
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cooking%20Insights

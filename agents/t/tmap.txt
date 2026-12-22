@@ -1,0 +1,9 @@
+TMap [Unreal, core, Useful]
+PLAIN: A look-up table that stores key and value pairs, such as an item name with its count.
+DO: Use TMap<Key,Value> and Find to get a pointer; Add to set.
+NAMES: UE class TMap; UE function TMap::Find; UE function TMap::Add
+VERIFY: Find returns null for a missing key and a pointer otherwise.
+AVOID: Do not keep the Find pointer after Add.
+names checked in: the installed engine
+SEE: TArray; TSet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=TMap

@@ -1,0 +1,10 @@
+Pose brush [Blender, pro, Useful]
+PLAIN: A brush that deforms the model like an armature would: it finds a pose origin under the cursor and bends the part around it, without a skeleton.
+DO: Pose the sculpt like a puppet with the Pose brush asset, with the origin at the joint.
+NAMES: Blender brush asset Pose; Blender prop Brush.pose_origin_type; Blender prop Brush.pose_offset
+VERIFY: Dragging rotates the limb part around its joint; volume is preserved.
+AVOID: Never pose a mesh without setting the pose origin on the joint.
+NEEDS: Brush
+names checked in: the manual
+SEE: Grab; Boundary brush; Mask
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pose%20brush

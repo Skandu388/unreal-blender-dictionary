@@ -1,0 +1,10 @@
+Bake from Multires [Blender, pro, Useful]
+PLAIN: A baking mode that bakes Normals, Displacement or Vector Displacement directly from a mesh with a Multires modifier, comparing the Viewport level (low) with the Render level (high).
+DO: Bake the highest Multiresolution level onto the low base mesh as normal or displacement.
+NAMES: Blender operator bpy.ops.object.bake_image; Blender modifier Multiresolution; Blender prop MultiresModifier.total_levels
+VERIFY: Baked image applied to the low-poly shows the sculpted form; read back total_levels is the baked level.
+AVOID: Never bake after applying or changing the base mesh.
+NEEDS: Sculpt level; Unwrap
+names checked in: the manual
+SEE: Multiresolution; Normal map; Vector displacement
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bake%20from%20Multires

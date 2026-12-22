@@ -1,0 +1,9 @@
+Game Instance [Unreal, core, Essential]
+PLAIN: An object that lives from the moment the game starts until it closes, across level changes.
+DO: Subclass UGameInstance and set it in Project Settings > Maps & Modes to hold data across levels.
+NAMES: UE class UGameInstance; UE function UGameInstance::Init; UE function UGameInstance::Shutdown
+VERIFY: Get Game Instance returns the class; values persist after Open Level.
+AVOID: Do not store per-level state there.
+names checked in: the installed engine
+SEE: Game Mode; Subsystem; World
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Game%20Instance

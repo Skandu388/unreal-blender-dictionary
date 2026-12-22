@@ -1,0 +1,10 @@
+Volumetric lighting [Both, core, Reference]
+PLAIN: Light you can see as beams or glowing haze in the air, like sunbeams through a window in dust.
+DO: Enable volumetric fog and give the lights a volumetric scattering intensity above zero.
+NAMES: UE prop VolumetricFog; UE cvar r.VolumetricFog; UE prop VolumetricScatteringIntensity; Blender prop SceneEEVEE.volumetric; Blender prop Light.volume_factor
+VERIFY: A screenshot must show visible beams from the light in the fog.
+AVOID: Do not expect beams without fog or with the light's scattering at zero.
+NEEDS: Volumetric fog
+names checked in: both
+SEE: Volumetric fog; Exponential Height Fog; Volumetrics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volumetric%20lighting

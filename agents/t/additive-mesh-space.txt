@@ -1,0 +1,10 @@
+Additive Mesh Space [Unreal, expert, Reference]
+PLAIN: One of two additive animation types in Unreal: Local Space or Mesh Space.
+DO: Set the Additive Anim Type to Mesh Space and a base pose, so the offset applies in mesh space on top of any pose.
+NAMES: UE enum EAdditiveAnimationType; UE prop AdditiveAnimType; UE struct FAnimNode_ApplyMeshSpaceAdditive; UE enum EAdditiveBasePoseType
+VERIFY: The sequence's additive type reads Mesh Space and the additive node adds it on a base pose.
+AVOID: Do not use mesh space for leaning clips on moving bases; use Local Space.
+NEEDS: Additive animation
+names checked in: the installed engine
+SEE: Additive animation; Aim Offset; Local space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Additive%20Mesh%20Space

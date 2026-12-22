@@ -1,0 +1,10 @@
+EQ [General, core, Useful]
+PLAIN: Equalisation: turning the volume of different pitch ranges (frequency bands) of a sound up or down.
+DO: Add an equaliser on the submix and cut or lift the pitch bands that clash.
+NAMES: UE class USubmixEffectSubmixEQPreset; UE class USoundSubmix
+VERIFY: Play a sweep: the level in the changed band differs by the set amount in the meter.
+AVOID: Never boost every band; cut the clashing one instead.
+NEEDS: Submix
+names checked in: the installed engine
+SEE: Mix; Compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=EQ

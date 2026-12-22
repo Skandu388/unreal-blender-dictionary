@@ -1,0 +1,11 @@
+Forward rendering [General, pro, Useful]
+PLAIN: Lighting each object directly while drawing it.
+DO: Test materials under the forward renderer only when the project enables it.
+NAMES: UE cvar r.ForwardShading
+SET: r.ForwardShading = 1 (forward)
+VERIFY: Run 'r.ForwardShading' in the console; it prints 1 when forward is on.
+AVOID: Do not rely on deferred features such as Screen Space Reflections when forward is on.
+NEEDS: Deferred rendering
+names checked in: the installed engine
+SEE: Deferred rendering; Deferred shading; Clustered forward
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Forward%20rendering

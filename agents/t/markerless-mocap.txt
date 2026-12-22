@@ -1,0 +1,10 @@
+Markerless mocap [General, pro, Reference]
+PLAIN: Motion capture that does not need the performer to wear special equipment or markers; software works out the body movement from camera images.
+DO: Record the performance with a camera and process it into a skeleton motion, then clean it up.
+NAMES: none needed
+VERIFY: The result is a clip on the target skeleton and the first and last pose can be compared to the video frames.
+AVOID: Do not use it without a cleanup pass for fast motion and foot contact.
+NEEDS: Mocap cleanup
+no names checked
+SEE: Motion capture; Mocap cleanup; Solving
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Markerless%20mocap

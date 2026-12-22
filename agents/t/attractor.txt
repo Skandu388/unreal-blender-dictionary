@@ -1,0 +1,10 @@
+Attractor [General, pro, Reference]
+PLAIN: A point or shape that pulls particles toward it.
+DO: Add the module Point Attraction Force to Particle Update and set its position and strength so particles pull toward a point.
+NAMES: UE module PointAttractionForce
+VERIFY: Particles spawned around the point move toward it; their distance to the point shrinks over the lifetime.
+AVOID: Do not leave strength unbounded close to the point; particles orbit at huge speed.
+NEEDS: Particle Update
+names checked in: the installed engine
+SEE: Force; Drag; Vector field
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Attractor

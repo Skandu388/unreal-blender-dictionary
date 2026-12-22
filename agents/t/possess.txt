@@ -1,0 +1,10 @@
+Possess [Unreal, core, Useful]
+PLAIN: The act of a Controller taking control of a Pawn.
+DO: Call Possess on the Controller with the Pawn; handle OnPossess in the Pawn.
+NAMES: UE function AController::Possess; UE function AController::UnPossess; UE function APawn::PossessedBy; UE function AController::OnPossess
+VERIFY: Get Controller on the Pawn returns the controller after the call.
+AVOID: Do not call possess on the client; do it on the server.
+NEEDS: Controller; Pawn
+names checked in: the installed engine
+SEE: Pawn; Controller; Player Controller
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Possess

@@ -1,0 +1,10 @@
+PCG GPU [Unreal, expert, Useful]
+PLAIN: Running PCG calculations on the graphics card so many points are processed quickly.
+DO: Use GPU nodes such as Custom HLSL, Copy Points and Transform Points in a compute graph.
+NAMES: UE node Custom HLSL; UE node Copy Points; UE node Transform Points; UE class UPCGCustomHLSLSettings
+VERIFY: The graph compiles with no shader errors and output point counts match the CPU version.
+AVOID: Do not mix CPU-only nodes into the compute section.
+NEEDS: PCG Graph
+names checked in: the installed engine
+SEE: PCG; Runtime generation; PCG Point
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20GPU

@@ -1,0 +1,10 @@
+DebugGame build [Unreal, pro, Reference]
+PLAIN: A build that leaves the engine optimised but builds only the game's own code without optimisation.
+DO: Use DebugGame to debug game code while the engine stays optimised.
+NAMES: UE build configuration DebugGame
+VERIFY: Breakpoints in game code hit and the engine code runs at normal speed.
+AVOID: Never confuse it with Debug; the engine is not debuggable here.
+NEEDS: Debug build
+names checked in: the installed engine
+SEE: Debug build; Development build; Build configuration
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=DebugGame%20build

@@ -1,0 +1,10 @@
+LOD modelling [General, pro, Essential]
+PLAIN: Making simpler versions of a model that are shown when it is far from the viewer.
+DO: Make each LOD from the previous one with fewer triangles and the same silhouette.
+NAMES: Blender modifier Decimate; UE class UStaticMesh
+VERIFY: Triangle counts fall per LOD; the silhouette matches at the switch distance.
+AVOID: Never reuse the same triangle count for several LODs.
+NEEDS: Triangle budget
+names checked in: both
+SEE: Decimate; Polycount; Nanite
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=LOD%20modelling

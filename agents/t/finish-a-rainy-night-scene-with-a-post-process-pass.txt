@@ -1,0 +1,10 @@
+Finish a rainy night scene with a post-process pass [Unreal, core, Essential]
+PLAIN: After the lamps, wet ground and rain are in place, a last pass over the whole image makes them read as one photographed shot: glow around lights, stronger contrast and light film...
+DO: Add one Post Process Volume with Infinite Extent, then raise Bloom intensity, raise contrast in Color Grading, and add a small Film Grain intensity.
+NAMES: UE class APostProcessVolume; UE property bUnbound; UE property BloomIntensity; UE property ColorContrast; UE property FilmGrainIntensity
+VERIFY: Read back bUnbound = true and the three values changed from default; compare screenshots with the volume's Enabled box on and off.
+AVOID: Keep each value small; heavy grain and bloom smear the scene.
+NEEDS: Post Process Volume
+names checked in: the installed engine
+SEE: Post-processing; Bloom; Film grain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Finish%20a%20rainy%20night%20scene%20with%20a%20post-process%20pass

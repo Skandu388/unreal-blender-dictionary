@@ -1,0 +1,10 @@
+Forward kinematics [General, core, Essential]
+PLAIN: Posing a chain by setting each joint's angle in turn from the top down, such as shoulder, then elbow, then wrist, and seeing where the hand ends up.
+DO: Pose a chain by rotating each bone from the parent downward.
+NAMES: Blender prop PoseBone.rotation_mode; Blender prop PoseBone.rotation_quaternion
+VERIFY: Rotate the parent bone; all child bones move with it and no IK constraint is active.
+AVOID: Do not mix FK keys and IK on the same limb without a switch.
+NEEDS: IK/FK switch
+names checked in: both
+SEE: Inverse kinematics; IK/FK switch; Arcs
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Forward%20kinematics

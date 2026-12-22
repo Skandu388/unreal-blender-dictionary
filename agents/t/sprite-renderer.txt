@@ -1,0 +1,10 @@
+Sprite renderer [Unreal, core, Essential]
+PLAIN: Draws each particle as a flat square picture that always turns to face the camera.
+DO: Set Material, Alignment, Facing Mode and Sort Mode on the Sprite Renderer.
+NAMES: UE class UNiagaraSpriteRendererProperties; UE enum ENiagaraSpriteAlignment; UE enum ENiagaraSpriteFacingMode; UE enum ENiagaraSortMode
+VERIFY: The renderer shows the material and the sprites orient as set when the camera orbits.
+AVOID: Never leave the default material for a final effect.
+NEEDS: Render group
+names checked in: the installed engine
+SEE: Sprite; Billboard; Overdraw
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sprite%20renderer

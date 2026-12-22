@@ -1,0 +1,10 @@
+Spacing (brush) [Blender, pro, Reference]
+PLAIN: For the Space, Line and Curve stroke methods, the distance between brush dabs as a percentage of the brush radius.
+DO: Set stroke Spacing so stamps overlap into a continuous line (smaller value) or stay separate dots (larger value).
+NAMES: Blender prop Brush.spacing; Blender prop Brush.use_space
+VERIFY: Read back Brush.spacing; the test stroke is continuous at low values and shows stamps at high ones.
+AVOID: Never set Spacing so low that strokes lag.
+NEEDS: Stroke
+names checked in: the manual
+SEE: Stroke; Stabilize Stroke
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spacing%20%28brush%29

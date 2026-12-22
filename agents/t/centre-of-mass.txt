@@ -1,0 +1,9 @@
+Centre of mass [General, pro, Reference]
+PLAIN: The balance point of an object, around which it spins when pushed.
+DO: Move the body's centre of mass with Center Of Mass Offset so it tips or stays upright as wanted.
+NAMES: UE struct FBodyInstance; UE property COMNudge
+VERIFY: Drop the body on a slope: a lowered centre makes it stable, a raised one makes it tip; read back the offset value.
+AVOID: Do not move the mesh pivot to change balance; set the offset instead.
+names checked in: the installed engine
+SEE: Mass; Chaos Vehicles; Rigid body
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Centre%20of%20mass

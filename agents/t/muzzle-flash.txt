@@ -1,0 +1,10 @@
+Muzzle flash [General, core, Useful]
+PLAIN: The bright burst at the end of a gun when it fires.
+DO: Spawn a one-frame-to-three-frame Sub-UV sprite burst with a Light Renderer light, attached to the muzzle socket.
+NAMES: UE module SubUVAnimation; UE class UNiagaraLightRendererProperties; UE module SpawnBurst_Instantaneous
+VERIFY: Fire the weapon: the flash appears at the muzzle for a few frames and lights nearby walls.
+AVOID: Never loop the flash effect; spawn it once per shot.
+NEEDS: Burst; Sub-UV
+names checked in: the installed engine
+SEE: Impact; Hit spark; Light renderer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Muzzle%20flash

@@ -1,0 +1,10 @@
+Shadow terminator [Blender, pro, Useful]
+PLAIN: A harsh dark staircase line where light turns to shadow on low polygon curved objects in Cycles.
+DO: Raise the object's shadow terminator offset until the line is gone.
+NAMES: Blender prop Object.shadow_terminator_geometry_offset; Blender prop Object.shadow_terminator_shading_offset; Blender prop Object.shadow_terminator_normal_offset
+VERIFY: The terminator must show no staircase.
+AVOID: Do not use large offsets.
+NEEDS: Peter-panning
+names checked in: the manual
+SEE: Cycles; Smooth shading; Normal
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadow%20terminator

@@ -1,0 +1,10 @@
+Interior mapping [General, expert, Reference]
+PLAIN: A trick showing a fake room behind a building's windows using a Material, without modelling any room.
+DO: Use the Interior Cubemap function to fake rooms behind a window with one cubemap and the view direction.
+NAMES: UE material function InteriorCubemap
+VERIFY: Move the camera: the room behind the window shifts with parallax.
+AVOID: Never use it for windows seen from the inside.
+NEEDS: Parallax occlusion mapping
+names checked in: the installed engine
+SEE: Parallax occlusion mapping; Camera vector
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Interior%20mapping

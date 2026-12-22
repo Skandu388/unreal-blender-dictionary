@@ -1,0 +1,10 @@
+Planar reflection [Unreal, pro, Useful]
+PLAIN: A true mirror: the scene is drawn a second time from the mirrored view for flat shiny surfaces.
+DO: Place a Planar Reflection actor on a flat mirror surface.
+NAMES: UE class APlanarReflection
+VERIFY: The surface must show a true mirror image.
+AVOID: Do not use on curved surfaces.
+NEEDS: Reflection capture
+names checked in: the installed engine
+SEE: Reflection capture; Screen space reflections; Lumen reflections
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Planar%20reflection

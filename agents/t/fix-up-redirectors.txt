@@ -1,0 +1,10 @@
+Fix up redirectors [Unreal, core, Useful]
+PLAIN: The editor command that updates everything pointing at an old location to the new one and removes the redirector files.
+DO: Run Fix Up Redirectors in Folder on the moved folder, with every file checked out, then resave.
+NAMES: UE menu Content Browser > right-click folder > Fix Up Redirectors in Folder; UE commandlet switch -FixupRedirects; UE commandlet UResavePackagesCommandlet
+VERIFY: After the fix-up, no asset of class ObjectRedirector remains in the folder.
+AVOID: Do not delete a redirector before running the fix-up.
+NEEDS: Redirector
+names checked in: the installed engine
+SEE: Redirector; Resave
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fix%20up%20redirectors

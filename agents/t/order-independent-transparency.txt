@@ -1,0 +1,10 @@
+Order-independent transparency [General, expert, Reference]
+PLAIN: A family of methods that draw see-through surfaces correctly without having to sort them from far to near first.
+DO: Use sorted-pixel OIT or fix sorting with translucency sort priority.
+NAMES: UE cvar r.OIT.SortedPixels; UE cvar r.OIT.SortedTriangles; UE prop TranslucencySortPriority; UE enum BLEND_Translucent
+VERIFY: Screenshot intersecting transparent meshes: no popping order or wrong layers.
+AVOID: Do not use exact OIT on mobile budgets.
+NEEDS: Translucency
+names checked in: the installed engine
+SEE: Translucency; Sorting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Order-independent%20transparency

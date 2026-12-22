@@ -1,0 +1,10 @@
+Curve to Mesh [Blender, pro, Useful]
+PLAIN: A node that turns curves into a mesh; with a profile curve it sweeps that cross-section along the curve to make a tube-like surface.
+DO: Feed a curve and a profile curve into Curve to Mesh to sweep a cross-section.
+NAMES: Blender node Curve to Mesh; Blender input Profile Curve; Blender input Fill Caps
+VERIFY: The output mesh has faces along the curve; Spreadsheet shows face count above 0.
+AVOID: Do not omit the profile; a single curve gives a loose edge line.
+NEEDS: Curve nodes
+names checked in: the manual
+SEE: Curve nodes; Mesh; Curve
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curve%20to%20Mesh

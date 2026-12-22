@@ -1,0 +1,9 @@
+Translucency lighting [Unreal, pro, Useful]
+PLAIN: How a see-through or thin material is lit, chosen by its lighting mode.
+DO: Set the translucent material's Translucency Lighting Mode and check it in a screenshot.
+NAMES: UE prop TranslucencyLightingMode; UE enum TLM_VolumetricNonDirectional; UE enum TLM_VolumetricDirectional; UE prop bAffectTranslucentLighting
+VERIFY: Read the mode back; the translucent object must show light matching the mode.
+AVOID: Do not use a volumetric mode where a surface mode fits.
+names checked in: the installed engine
+SEE: Subsurface scattering; Translucent shadows; Rim light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Translucency%20lighting

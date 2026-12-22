@@ -1,0 +1,10 @@
+Dappled light [General, pro, Reference]
+PLAIN: Irregular patches of light and shade, such as sunlight coming through a leafy canopy.
+DO: Cast light through a light function or leaf-shaped mesh onto the ground.
+NAMES: UE prop LightFunctionMaterial; UE prop LightFunctionScale
+VERIFY: The ground must show irregular patches of light.
+AVOID: Do not use a function on lights with no shadow focus.
+NEEDS: Light function
+names checked in: the installed engine
+SEE: Gobo; Light function; Moonlight
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dappled%20light

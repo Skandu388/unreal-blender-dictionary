@@ -1,0 +1,10 @@
+Measure tool [Blender, core, Reference]
+PLAIN: A tool that drags a ruler between two points to show a distance or an angle.
+DO: Measure a distance or angle with the Measure tool, or read the distance from the vertex positions.
+NAMES: Blender tool builtin.measure; Blender API mathutils.Vector
+VERIFY: (v2 - v1).length prints the distance in scene units.
+AVOID: Do not measure before applying scale; units mislead.
+NEEDS: Apply transforms
+names checked in: both
+SEE: Unit system; Snapping; Orthographic view
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Measure%20tool

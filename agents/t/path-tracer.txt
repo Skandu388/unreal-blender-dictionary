@@ -1,0 +1,10 @@
+Path Tracer [Unreal, core, Useful]
+PLAIN: Unreal's physically accurate offline-quality renderer inside the editor, used as a reference or for final stills.
+DO: Switch the viewport or the Movie Render Queue to the Path Tracer for a reference-quality frame and set its samples and bounces.
+NAMES: UE enum value VMI_PathTracing; UE cvar r.PathTracing; UE cvar r.PathTracing.SamplesPerPixel; UE cvar r.PathTracing.MaxBounces
+VERIFY: Console command r.PathTracing prints its value; the viewport shows progressive noise that settles as samples accumulate.
+AVOID: Do not compare path-traced frames with Lumen frames for performance; they answer different needs.
+NEEDS: Offline rendering; Samples per pixel
+names checked in: the installed engine
+SEE: Path tracing; Movie Render Queue; Denoiser
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Path%20Tracer

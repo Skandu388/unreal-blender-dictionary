@@ -1,0 +1,10 @@
+Material Function [Unreal, core, Essential]
+PLAIN: A reusable chunk of material nodes saved as its own asset, like a small tool you can drop into any Material.
+DO: Move a repeated node group into a Material Function and call it with a Material Function Call node.
+NAMES: UE class UMaterialFunction; UE class UMaterialExpressionMaterialFunctionCall
+VERIFY: The Function Call node shows the function's inputs and outputs and the parent compiles.
+AVOID: Do not copy-paste the same nodes across materials; change one function instead.
+NEEDS: Material function call
+names checked in: the installed engine
+SEE: Material Layer; Material function call; Named reroute
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20Function

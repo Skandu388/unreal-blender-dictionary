@@ -1,0 +1,10 @@
+Particle Spawn [Unreal, core, Essential]
+PLAIN: The stack group that runs once for each new particle at its birth.
+DO: Put initial values (lifetime, size, colour, start velocity) into the Particle Spawn group, which runs once per particle.
+NAMES: UE module InitializeParticle; UE enum ParticleSpawnScript
+VERIFY: Newly born particles show the set values on their first frame.
+AVOID: Never put per-frame logic in Particle Spawn.
+NEEDS: Niagara stack
+names checked in: the installed engine
+SEE: Particle Update; Initial velocity; Lifetime
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle%20Spawn

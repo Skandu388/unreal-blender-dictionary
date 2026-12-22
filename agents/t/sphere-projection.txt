@@ -1,0 +1,10 @@
+Sphere projection [General, core, Reference]
+PLAIN: Mapping the texture onto the model as if wrapped around a ball from its centre.
+DO: Run a sphere UV projection on the selected faces.
+NAMES: Blender operator bpy.ops.uv.sphere_project
+VERIFY: A checker map shows equal squares around the sides and stretching only at the poles.
+AVOID: Do not use on non-round parts.
+NEEDS: UV map
+names checked in: the manual
+SEE: Cube projection; Cylinder projection; UV distortion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sphere%20projection

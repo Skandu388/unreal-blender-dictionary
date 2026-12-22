@@ -1,0 +1,10 @@
+Turbulence texture [General, pro, Reference]
+PLAIN: Chaotic, uneven movement in a flow, with swirls at many sizes.
+DO: Add Vector Noise Force or Curl Noise Force to Particle Update for random, swirling motion.
+NAMES: UE module VectorNoiseForce; UE module CurlNoiseForce
+VERIFY: Particles move in uneven curls instead of straight lines.
+AVOID: Do not set strength so high that the motion looks like shaking.
+NEEDS: Curl noise
+names checked in: the installed engine
+SEE: fBm; Noise; Procedural texture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Turbulence%20texture

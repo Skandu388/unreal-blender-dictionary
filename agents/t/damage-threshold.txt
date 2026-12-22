@@ -1,0 +1,10 @@
+Damage threshold [Unreal, expert, Reference]
+PLAIN: The amount of strain a cluster can take before it breaks.
+DO: Set the Damage Model to User Defined Damage Threshold and set the threshold per cluster level.
+NAMES: UE category Chaos Physics > Damage; UE value User Defined Damage Threshold
+VERIFY: Weak hits leave the cluster intact.
+AVOID: Do not set the same threshold for all levels.
+NEEDS: Clusters
+names checked in: the installed engine
+SEE: Strain; Clusters; Chaos Destruction
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Damage%20threshold

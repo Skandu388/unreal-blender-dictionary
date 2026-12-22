@@ -1,0 +1,10 @@
+Bridge edge loops [Blender, core, Useful]
+PLAIN: Connects two selected edge loops with a band of faces.
+DO: Select two edge loops and bridge them with new faces.
+NAMES: Blender operator mesh.bridge_edge_loops
+VERIFY: The gap between the loops is closed; Statistics shows the face count rising by the number of loop edges.
+AVOID: Never bridge loops with different vertex counts without a plan; it creates triangles.
+NEEDS: Edge loop
+names checked in: the manual
+SEE: Grid fill; Fill; Edge loop
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bridge%20edge%20loops

@@ -1,0 +1,10 @@
+Moonlight [General, pro, Reference]
+PLAIN: A dim, cool-looking directional light used to light night scenes.
+DO: Add a cool, dim directional light for the moon.
+NAMES: UE class UDirectionalLightComponent; UE prop Temperature
+VERIFY: A screenshot must show cool low-contrast shapes.
+AVOID: Do not use black shadows.
+NEEDS: Directional light
+names checked in: the installed engine
+SEE: Directional light; Blue hour; Low key
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Moonlight

@@ -1,0 +1,10 @@
+V-HACD [General, expert, Reference]
+PLAIN: A well-known method that breaks a concave shape into several convex pieces, called convex decomposition.
+DO: Decompose a concave mesh into convex parts with the engine's convex decomposition, then check the Collision view.
+NAMES: UE function SetConvexDecompositionCollisions; UE function BulkSetConvexDecompositionCollisions
+VERIFY: GetConvexCollisionCount(mesh) is greater than 0 and the parts cover the shape.
+AVOID: Do not accept a decomposition with hundreds of tiny hulls.
+NEEDS: Auto convex collision
+names checked in: the installed engine
+SEE: Auto convex collision; Convex hull
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=V-HACD

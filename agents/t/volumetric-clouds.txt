@@ -1,0 +1,10 @@
+Volumetric Clouds [Unreal, core, Essential]
+PLAIN: Unreal's real 3D clouds that cast shadows and glow at sunset.
+DO: Add a Volumetric Cloud actor and a cloud material, then set layer altitude.
+NAMES: UE class AVolumetricCloud; UE class UVolumetricCloudComponent; UE prop LayerBottomAltitude; UE prop TracingStartMaxDistance; UE cvar r.VolumetricCloud
+VERIFY: A screenshot must show 3D clouds that cast shadows.
+AVOID: Do not forget the Sky Atmosphere.
+NEEDS: Sky Atmosphere
+names checked in: the installed engine
+SEE: Sky Atmosphere; Exponential Height Fog; Sky Light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volumetric%20Clouds

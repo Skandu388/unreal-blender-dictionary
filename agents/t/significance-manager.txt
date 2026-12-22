@@ -1,0 +1,10 @@
+Significance Manager [Unreal, expert, Reference]
+PLAIN: Unreal's tool that ranks objects such as effects by importance and lets the game lower the quality of the least important.
+DO: Enable the Significance Manager plugin and use USignificanceManager to rank objects.
+NAMES: UE plugin Significance Manager; UE class USignificanceManager
+VERIFY: Objects get significance values in play.
+AVOID: Do not forget the plugin is off by default.
+NEEDS: Significance
+names checked in: the installed engine
+SEE: Significance; Scalability; Tick groups
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Significance%20Manager

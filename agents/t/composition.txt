@@ -1,0 +1,10 @@
+Composition [General, core, Essential]
+PLAIN: How the visual elements are arranged inside the picture.
+DO: Arrange the main elements inside the frame using guides, then check the result in the camera view.
+NAMES: Blender prop Camera.show_composition; Blender prop Camera.show_passepartout
+VERIFY: With composition guides on, the main subject sits on a guide line or crossing.
+AVOID: Never centre every subject by default.
+NEEDS: Rule of thirds; Framing
+names checked in: the manual
+SEE: Rule of thirds; Leading lines; Framing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Composition

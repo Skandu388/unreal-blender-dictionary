@@ -1,0 +1,10 @@
+Convert Level [Unreal, pro, Useful]
+PLAIN: A tool that converts an old level into a World Partition level.
+DO: Run Tools > Convert Level... on a copy of the map to turn it into a World Partition level.
+NAMES: UE menu Convert Level...; UE class UWorldPartitionConvertCommandlet; UE dialog Convert Settings
+VERIFY: The converted map opens with a World Partition Editor tab and no persistent-level content errors in the log.
+AVOID: Do not convert the only copy of a map.
+NEEDS: World Partition Editor; Persistent Level
+names checked in: the installed engine
+SEE: World Partition; World Composition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Convert%20Level

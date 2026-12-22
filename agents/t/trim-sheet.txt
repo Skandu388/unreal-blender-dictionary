@@ -1,0 +1,10 @@
+Trim sheet [General, pro, Essential]
+PLAIN: One texture holding a library of surface strips (edges, panels, pipes) that many models reuse by lining their UVs up with the strips.
+DO: Place UV islands over the strips of a shared texture sheet.
+NAMES: Blender operator bpy.ops.uv.pack_islands
+VERIFY: A checker map shows the strip pattern aligned to the surface features.
+AVOID: Do not rotate strips off their axis.
+NEEDS: Packing
+names checked in: the manual
+SEE: Texture atlas; Texel density; Modular kit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Trim%20sheet

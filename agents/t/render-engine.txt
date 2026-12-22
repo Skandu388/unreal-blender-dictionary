@@ -1,0 +1,10 @@
+Render engine [Blender, core, Useful]
+PLAIN: The program part that turns your scene into a picture.
+DO: Set scene.render.engine to the engine the shaders were built for, EEVEE, Cycles or Workbench.
+NAMES: Blender prop RenderSettings.engine; Blender enum CYCLES; Blender enum BLENDER_EEVEE; Blender enum BLENDER_WORKBENCH
+VERIFY: Print scene.render.engine; it must equal the intended enum string.
+AVOID: Do not assume EEVEE settings carry over; material and light options differ per engine.
+NEEDS: Output properties
+names checked in: the installed engine
+SEE: EEVEE; Cycles; Workbench
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Render%20engine

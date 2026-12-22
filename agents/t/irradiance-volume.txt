@@ -1,0 +1,10 @@
+Irradiance volume [General, pro, Reference]
+USE INSTEAD: Lumen unit
+PLAIN: A box of evenly spaced points that remember how much light reaches each spot, so moving things inside it can be lit to match.
+DO: Place an irradiance volume over a static room and bake it so moving characters are lit by their position inside.
+NAMES: none needed
+VERIFY: Move a character through the volume: its colour follows the room's bounced light.
+AVOID: Use for static scenes; it does not update when the room changes.
+no names checked
+SEE: DDGI; Global illumination; Light probe
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Irradiance%20volume

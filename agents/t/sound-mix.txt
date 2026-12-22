@@ -1,0 +1,11 @@
+Sound Mix [Unreal, pro, Reference]
+USE INSTEAD: Audio modulation
+PLAIN: A set of changes applied to sound classes when activated.
+DO: Create a Sound Mix with class adjusters and push it with Push Sound Mix Modifier, and pop it after.
+NAMES: UE class USoundMix; UE func UGameplayStatics::PushSoundMixModifier; UE func UGameplayStatics::PopSoundMixModifier
+VERIFY: While pushed, the listed classes change volume or pitch; after pop they return to normal.
+AVOID: Never push a mix without popping it.
+NEEDS: Sound Class
+names checked in: the installed engine
+SEE: Sound Class; Ducking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sound%20Mix

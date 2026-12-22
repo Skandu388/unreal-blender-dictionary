@@ -1,0 +1,10 @@
+Niagara in Sequencer [Unreal, pro, Useful]
+PLAIN: Playing a Niagara effect inside a Sequencer shot so it can be scrubbed, replayed and rendered along with the film.
+DO: Add a Niagara System to Sequencer and set Age Update Mode to Desired Age so scrubbing is exact.
+NAMES: UE enum ENiagaraAgeUpdateMode; UE value Desired Age
+VERIFY: Scrubbing to the same time twice shows the same frame of the effect.
+AVOID: Do not use Tick Delta Time for scrubbing; it varies.
+NEEDS: Determinism
+names checked in: the installed engine
+SEE: Warm-up; Determinism
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Niagara%20in%20Sequencer

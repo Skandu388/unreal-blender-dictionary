@@ -1,0 +1,10 @@
+Unit system [Both, core, Useful]
+PLAIN: The measuring unit the numbers in a scene mean, such as metres or centimetres.
+DO: Choose the unit system None, Metric or Imperial and the length unit before modelling to scale.
+NAMES: Blender prop UnitSettings.system; Blender prop UnitSettings.length_unit
+VERIFY: Print scene.unit_settings.system and length_unit; dimensions display in that unit.
+AVOID: Do not model in None units when the target needs real-world size.
+NEEDS: Unit scale
+names checked in: both
+SEE: Unit scale; Apply transforms; FBX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unit%20system

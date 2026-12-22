@@ -1,0 +1,10 @@
+Parameter [Unreal, core, Essential]
+PLAIN: A named value in a Material that is left open so an instance can change it.
+DO: Replace a fixed value by a named parameter node so a Material Instance can change it.
+NAMES: UE class UMaterialExpressionScalarParameter; UE class UMaterialExpressionVectorParameter; UE class UMaterialExpressionTextureSampleParameter2D
+VERIFY: A Material Instance of the material lists the parameter by name.
+AVOID: Do not give two parameters the same name and different types.
+NEEDS: Material Instance
+names checked in: the installed engine
+SEE: Scalar parameter; Vector parameter; Texture parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Parameter

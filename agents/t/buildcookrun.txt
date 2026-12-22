@@ -1,0 +1,10 @@
+BuildCookRun [Unreal, pro, Useful]
+PLAIN: The main UAT command that compiles, cooks, stages, packages and runs a game in one go.
+DO: Call RunUAT BuildCookRun with -project, -platform, -clientconfig and the stages needed.
+NAMES: UE tool RunUAT BuildCookRun; UE UAT argument -project; UE UAT argument -platform; UE UAT argument -clientconfig; UE UAT argument -build; UE UAT argument -cook; UE UAT argument -stage; UE UAT argument -pak; UE UAT argument -package; UE UAT argument -archive; UE UAT argument -archivedirectory; UE UAT argument -unattended
+VERIFY: The log ends with BUILD SUCCESSFUL and exit code 0; the archive folder holds the game.
+AVOID: Never mix -skipcook with new content.
+NEEDS: Unreal Automation Tool; Cook; Package
+names checked in: the installed engine
+SEE: Unreal Automation Tool; Package; Build configuration
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BuildCookRun

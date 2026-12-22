@@ -1,0 +1,10 @@
+Optical mocap [General, expert, Reference]
+PLAIN: Motion capture in which cameras track markers on the performer; passive systems use markers coated with retroreflective material.
+DO: Record markers with cameras, solve them to the skeleton, and clean the gaps.
+NAMES: none needed
+VERIFY: The solved skeleton follows the markers, and gaps in tracking are listed by frame.
+AVOID: Do not use before the camera volume is calibrated.
+NEEDS: Mocap cleanup
+no names checked
+SEE: Motion capture; Solving; Inertial mocap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Optical%20mocap

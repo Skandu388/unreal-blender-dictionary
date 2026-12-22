@@ -1,0 +1,10 @@
+BC3 [General, pro, Useful]
+PLAIN: A block compression format for colour plus a smooth alpha channel, 8 bits per pixel.
+DO: Use BC3 when a colour texture needs a smooth alpha channel.
+NAMES: UE value TC_Default; UE property UTexture::CompressionNoAlpha
+VERIFY: Texture details show BC3 or DXT5 as format.
+AVOID: Do not use BC3 where no alpha exists; it wastes memory.
+NEEDS: Compression Settings
+names checked in: the installed engine
+SEE: BC1; BC7; Texture compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BC3

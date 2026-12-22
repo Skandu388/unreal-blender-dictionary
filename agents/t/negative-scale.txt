@@ -1,0 +1,10 @@
+Negative scale [Blender, pro, Useful]
+PLAIN: A scale value below zero, which mirrors an object on that axis.
+DO: Apply negative scale and recalculate normals.
+NAMES: Blender operator object.transform_apply; Blender operator mesh.normals_make_consistent
+VERIFY: obj.scale has only positive values; Face Orientation shows blue.
+AVOID: Never leave negative scale on exported meshes.
+NEEDS: Apply scale
+names checked in: the manual
+SEE: Flipped normals; Apply scale
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Negative%20scale

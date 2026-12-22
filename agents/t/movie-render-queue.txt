@@ -1,0 +1,10 @@
+Movie Render Queue [Unreal, core, Essential]
+PLAIN: Unreal's tool for rendering sequences to high-quality image files or video, far better than the editor's quick render.
+DO: Add the sequence to the queue as a job, set the output and the render settings, and run the render.
+NAMES: UE class UMoviePipelineQueue; UE class UMoviePipelineExecutorJob; UE class UMoviePipelinePrimaryConfig; UE class UMoviePipelineOutputSetting
+VERIFY: The job completes and the output folder holds the expected frame count at the set resolution.
+AVOID: Never render with a viewport lower in quality than the preset; use the queue's own settings.
+NEEDS: Movie Render Graph
+names checked in: the installed engine
+SEE: Movie Render Graph; Burn-in; Sequencer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Movie%20Render%20Queue

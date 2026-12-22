@@ -1,0 +1,10 @@
+ACEScg [Both, expert, Reference]
+PLAIN: A colour space from the ACES system meant for CG work: linear values with wide primaries.
+DO: Choose ACEScg as the working space for ACES pipelines.
+NAMES: Blender working space ACEScg; Blender prop BlendFileColorspace.working_space
+VERIFY: Read working_space: it returns ACEScg; textures set to other spaces are converted on load.
+AVOID: Do not mix colour spaces without an input transform.
+NEEDS: Working colour space
+names checked in: the manual
+SEE: ACES; Working colour space; OpenColorIO
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ACEScg

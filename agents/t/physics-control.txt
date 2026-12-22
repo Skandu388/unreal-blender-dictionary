@@ -1,0 +1,10 @@
+Physics Control [Unreal, pro, Reference]
+PLAIN: A plugin that lets you physically control static and skeletal meshes with the Physics Control Component and the Rigid Body With Control animation graph node, so animated characters react to hits.
+DO: Enable the Physics Control plugin and add a Physics Control Component, or use the Rigid Body With Control anim node.
+NAMES: UE plugin Physics Control; UE node Rigid Body With Control
+VERIFY: The controlled body follows its target pose by controls.
+AVOID: Do not mix it with other full-body simulation on the same bones.
+NEEDS: Physical Animation
+names checked in: the installed engine
+SEE: Ragdoll; Physics Asset; Constraint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physics%20Control

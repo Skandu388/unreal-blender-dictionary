@@ -1,0 +1,10 @@
+Forward axis [General, core, Useful]
+PLAIN: The direction an object counts as facing when you say it looks ahead.
+DO: Fix the direction a model faces, and name it the same in every exported asset.
+NAMES: UE func GetForwardVector; UE func GetRightVector; UE func GetUpVector; Blender operator bpy.ops.export_scene.fbx
+VERIFY: Spawn the asset with zero rotation: its front points along the program's forward vector, printed via GetForwardVector.
+AVOID: Never fix a wrong facing by rotating the object in the scene; fix it in the asset.
+NEEDS: Up axis; Axis
+names checked in: both
+SEE: Up axis; Handedness; Axis conversion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Forward%20axis

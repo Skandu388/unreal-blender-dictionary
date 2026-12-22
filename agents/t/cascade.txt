@@ -1,0 +1,11 @@
+Cascade [Unreal, core, Reference]
+USE INSTEAD: Niagara
+PLAIN: The older Unreal particle tool, now legacy.
+DO: Build new effects as Niagara Systems; convert an old Cascade ParticleSystem instead of extending it.
+NAMES: UE class UParticleSystem; UE class UNiagaraSystem; UE plugin CascadeToNiagaraConverter
+VERIFY: The converted asset opens as a UNiagaraSystem in the Content Browser and plays in the preview with the old look.
+AVOID: Never start new work in the legacy Cascade editor.
+NEEDS: Niagara
+names checked in: the installed engine
+SEE: Niagara; Niagara System
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cascade

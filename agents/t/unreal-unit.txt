@@ -1,0 +1,11 @@
+Unreal unit [Unreal, core, Essential]
+PLAIN: Unreal's basic length: one unit is one centimetre.
+DO: Convert to Unreal units: 1 unit is 1 cm, so 1 m is 100 and a 1.8 m person is 180 units.
+NAMES: UE struct FVector; UE prop WorldToMeters
+SET: 1 unit = 1 cm
+VERIFY: Imported mesh bounds in the editor read 100 for a 1 m object.
+AVOID: Never assume metres in Unreal values.
+NEEDS: Units
+names checked in: the installed engine
+SEE: Units; Real-world scale
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unreal%20unit

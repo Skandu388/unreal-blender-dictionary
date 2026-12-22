@@ -1,0 +1,10 @@
+ISO [General, core, Reference]
+PLAIN: A number for how sensitive the film or sensor is to light.
+DO: Set the sensor sensitivity value in the camera's exposure settings.
+NAMES: UE prop FPostProcessSettings.CameraISO
+VERIFY: Read the value back: a higher ISO makes the image brighter with the other settings unchanged.
+AVOID: Never raise ISO to fix brightness when aperture or shutter can carry it.
+NEEDS: Exposure triangle
+names checked in: the installed engine
+SEE: Exposure triangle; Dynamic range; Aperture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ISO

@@ -1,0 +1,10 @@
+Detail Lighting view [Unreal, core, Useful]
+PLAIN: A view that shows only the light, with flat gray surfaces and normal detail.
+DO: Switch the viewport to Detail Lighting to judge light on grey surfaces with normal maps.
+NAMES: UE view mode VMI_Lit_DetailLighting
+VERIFY: The screenshot must show grey surfaces with normal detail and no base colour.
+AVOID: Do not judge colour from this view; it ignores base colour.
+NEEDS: Lighting Only view
+names checked in: the installed engine
+SEE: Lighting Only view; Clay render; Lookdev
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Detail%20Lighting%20view

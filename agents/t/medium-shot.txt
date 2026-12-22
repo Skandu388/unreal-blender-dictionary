@@ -1,0 +1,10 @@
+Medium shot [General, core, Useful]
+PLAIN: A shot of a person framed from about the waist up.
+DO: Frame the person from about the waist up with the lens and distance.
+NAMES: Blender prop Camera.lens; UE prop UCineCameraComponent.CurrentFocalLength
+VERIFY: In a screenshot the person's frame bottom edge crosses about the waist.
+AVOID: Never crop the frame at a joint such as the knee or elbow.
+NEEDS: Shot size
+names checked in: both
+SEE: Close-up; Wide shot; Over the shoulder
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Medium%20shot

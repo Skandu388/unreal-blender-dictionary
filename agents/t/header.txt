@@ -1,0 +1,10 @@
+Header [Blender, core, Reference]
+PLAIN: The strip of menus and buttons along the top (or bottom) of every editor.
+DO: Toggle the area header through the area properties or the context menu.
+NAMES: none needed
+VERIFY: Screenshot shows the header strip at the intended edge.
+AVOID: Do not hide the header without knowing how to bring it back.
+NEEDS: Area
+no names checked
+SEE: Region; Editor; Status bar
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Header

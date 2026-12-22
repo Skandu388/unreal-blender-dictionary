@@ -1,0 +1,9 @@
+EEVEE material settings [Blender, pro, Reference]
+PLAIN: The options on a Blender Material for the realtime renderer EEVEE: how transparency is drawn (Render Method), whether backs are hidden, how displacement is applied, and how thick the object is treated.
+DO: Open the Material Settings panel and set Render Method, Backface Culling and Displacement for the realtime renderer.
+NAMES: Blender prop Material.surface_render_method; Blender prop Material.use_backface_culling; Blender prop Material.displacement_method; Blender prop Material.use_transparent_shadow
+VERIFY: Read back each property in bpy; the viewport in EEVEE matches the chosen method.
+AVOID: Never use Blended render method where Dithered suffices; sorting problems appear.
+names checked in: the manual
+SEE: Backface culling; Blend mode; Displacement
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=EEVEE%20material%20settings

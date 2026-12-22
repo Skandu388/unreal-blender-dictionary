@@ -1,0 +1,10 @@
+Quads only [General, pro, Reference]
+SAME AS: Clean topology
+PLAIN: A habit of building a 3D model only from four-sided faces, with no triangles or faces of five or more sides.
+DO: Build with quads only on deforming surfaces.
+NAMES: Blender operator mesh.tris_convert_to_quads; Blender operator mesh.select_face_by_sides
+VERIFY: Selecting faces by sides not 4 returns none.
+AVOID: Never convert to quads blindly; check the flow after.
+names checked in: the manual
+SEE: Quad; N-gon; Clean topology
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quads%20only

@@ -1,0 +1,10 @@
+Scatter on Surface modifier [Blender, pro, Useful]
+PLAIN: A Blender modifier that spreads points or copies of objects across the surface of a mesh, with density and random controls.
+DO: Add the Scatter on Surface modifier from Add Modifier > Generate, pick the surface object and set density and seed.
+NAMES: Blender modifier Scatter on Surface
+VERIFY: Points or copies appear on the surface; changing the seed rearranges them and density changes the count in the Spreadsheet.
+AVOID: Never apply it on a very large surface with high density; the count grows with area.
+NEEDS: Modifier stack
+names checked in: the manual
+SEE: Instance; Modifier; Geometry Nodes (modifier)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scatter%20on%20Surface%20modifier

@@ -1,0 +1,10 @@
+Sphere mask [Unreal, pro, Reference]
+PLAIN: A node giving a soft round mask based on distance to a point, for reveals and local effects.
+DO: Add a Sphere Mask node with A, B, Radius and Hardness to build a round falloff.
+NAMES: UE class UMaterialExpressionSphereMask
+VERIFY: The preview shows a white sphere that fades by Hardness.
+AVOID: Do not leave Radius at 0.
+NEEDS: World position
+names checked in: the installed engine
+SEE: World position; Lerp
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sphere%20mask

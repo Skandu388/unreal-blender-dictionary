@@ -1,0 +1,10 @@
+Shadow Map Method [Unreal, pro, Essential]
+PLAIN: The project setting that chooses Virtual Shadow Maps or the older Shadow Maps for the whole game.
+DO: Set Shadow Map Method in project settings.
+NAMES: UE prop ShadowMapMethod; UE cvar r.Shadow.Virtual.Enable
+VERIFY: Read the cvar back.
+AVOID: Do not change it mid-project without testing.
+NEEDS: Virtual Shadow Maps
+names checked in: the installed engine
+SEE: Virtual Shadow Maps; Cascaded shadow maps; Shadow map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadow%20Map%20Method

@@ -1,0 +1,10 @@
+Wave modifier [Blender, expert, Reference]
+PLAIN: Adds a moving wave across a mesh.
+DO: Add a Wave modifier and set the height, width and speed.
+NAMES: Blender modifier type WAVE; Blender operator bpy.ops.object.modifier_add
+VERIFY: The mesh ripples when playing.
+AVOID: Never use it on a mesh with too few vertices.
+NEEDS: Modifier stack
+names checked in: both
+SEE: Displace modifier; Ocean modifier; Timeline
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wave%20modifier

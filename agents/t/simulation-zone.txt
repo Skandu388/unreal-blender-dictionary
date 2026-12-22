@@ -1,0 +1,10 @@
+Simulation zone [Blender, pro, Useful]
+PLAIN: A section in Geometry Nodes that remembers its result from one frame and uses it on the next, so you can build custom simulations.
+DO: Add a Simulation Zone and put the per-frame logic between its Input and Output; bake it when finished.
+NAMES: Blender node Simulation Zone; Blender node id GeometryNodeSimulationInput; Blender node id GeometryNodeSimulationOutput; Blender operator bpy.ops.object.simulation_nodes_cache_bake
+VERIFY: Stepping frames from the start changes the result frame by frame; after baking, scrubbing needs no recalculation.
+AVOID: Never jump frames without a bake; the state needs earlier frames.
+NEEDS: Repeat zone
+names checked in: both
+SEE: Bake node; Repeat zone; Geometry Nodes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Simulation%20zone

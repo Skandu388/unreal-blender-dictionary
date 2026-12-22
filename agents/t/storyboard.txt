@@ -1,0 +1,10 @@
+Storyboard [General, core, Useful]
+PLAIN: A series of drawings, shown in order, that plan each shot of a film or animation.
+DO: Draw one panel per planned shot in order, with notes for movement and sound.
+NAMES: Blender operator bpy.ops.object.grease_pencil_add
+VERIFY: The panel count equals the shot-list row count.
+AVOID: Never draw panels without the camera frame ratio.
+NEEDS: Shot list; Aspect ratio
+names checked in: the manual
+SEE: Animatic; Shot list; Previs
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Storyboard

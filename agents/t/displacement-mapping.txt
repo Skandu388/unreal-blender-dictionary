@@ -1,0 +1,10 @@
+Displacement mapping [Unreal, core, Reference]
+PLAIN: Using a height picture to really move the surface in and out, so the outline changes.
+DO: Drive vertex height from a height texture and feed it to the displacement output, then raise mesh density where it is applied.
+NAMES: UE material input MP_Displacement; UE cvar r.Nanite.Tessellation; Blender node ShaderNodeDisplacement; Blender prop Material.displacement_method
+VERIFY: Render side-on: the silhouette changes, not just the shading.
+AVOID: Never expect displacement on a low-poly, non-tessellated mesh; use bump for shading-only relief.
+NEEDS: Height map
+names checked in: both
+SEE: Bump map; Vector displacement; Nanite and Materials
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Displacement%20mapping

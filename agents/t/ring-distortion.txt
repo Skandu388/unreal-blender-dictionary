@@ -1,0 +1,10 @@
+Ring distortion [Unreal, pro, Reference]
+PLAIN: A circular ripple in the picture, made by bending what is behind it.
+DO: Use a ring-shaped normal texture with the Refraction input of the translucent material.
+NAMES: UE material input Refraction
+VERIFY: The background looks bent around the ring in the screenshot.
+AVOID: Do not scale it past the ring edges.
+NEEDS: Distortion
+names checked in: the installed engine
+SEE: Shockwave; Distortion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ring%20distortion

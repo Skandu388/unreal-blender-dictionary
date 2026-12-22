@@ -1,0 +1,10 @@
+Matcap [Blender, core, Reference]
+PLAIN: A viewport display that shades a model with a painted sphere picture, helping to read form while sculpting.
+DO: Set the viewport light to MatCap and choose a material capture.
+NAMES: Blender prop space_data.shading.light = 'MATCAP'; Blender prop space_data.shading.studio_light
+VERIFY: shading.light reads 'MATCAP'; shading appears the same from every angle.
+AVOID: Do not read colour from it.
+NEEDS: Solid mode
+names checked in: the manual
+SEE: Solid mode; Workbench; Sculpting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Matcap

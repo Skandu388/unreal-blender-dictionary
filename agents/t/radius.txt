@@ -1,0 +1,10 @@
+Radius [General, core, Useful]
+PLAIN: How wide the brush is.
+DO: Set brush Radius to match the feature size: large for forms, small for detail.
+NAMES: Blender prop Brush.size; Blender prop UnifiedPaintSettings.size; Blender prop UnifiedPaintSettings.use_unified_size
+VERIFY: Read back Brush.size; the brush circle in screenshot spans about the feature being edited.
+AVOID: Never work with a radius much smaller than the form.
+NEEDS: Strength
+names checked in: the manual
+SEE: Brush; Strength
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Radius

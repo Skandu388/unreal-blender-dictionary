@@ -1,0 +1,10 @@
+Auto weights [Blender, core, Essential]
+PLAIN: A command that makes first-guess vertex groups for each bone by how near it is to each part of the mesh.
+DO: Parent the mesh to the armature with automatic weights, then clean the weights.
+NAMES: Blender operator bpy.ops.object.parent_set
+VERIFY: obj.vertex_groups has one group per deform bone name and an Armature modifier exists.
+AVOID: Do not trust the result; check the weight paint around joints.
+NEEDS: Armature; Bone
+names checked in: both
+SEE: Weight paint mode; Armature modifier; Vertex group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Auto%20weights

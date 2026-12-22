@@ -1,0 +1,10 @@
+Equirectangular [General, pro, Reference]
+PLAIN: A way of flattening a full sphere view into one rectangular picture.
+DO: Make the camera panoramic and set the panorama type to equirectangular for a 360 degree picture.
+NAMES: Blender prop camera.type = 'PANO'; Blender prop camera.panorama_type = 'EQUIRECTANGULAR'
+VERIFY: The render is a 2:1 image showing the full sphere; the horizon is a horizontal line across the middle.
+AVOID: Do not use any other aspect than 2:1.
+NEEDS: Output resolution
+names checked in: the manual
+SEE: HDRI; Cubemap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Equirectangular

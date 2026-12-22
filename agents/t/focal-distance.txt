@@ -1,0 +1,10 @@
+Focal distance [Both, core, Useful]
+PLAIN: The distance from the camera to the plane that is perfectly sharp.
+DO: Set the manual focus distance to the subject's distance from the camera.
+NAMES: UE struct FCameraFocusSettings, property ManualFocusDistance; UE class UCineCameraComponent; Blender prop camera.dof.focus_distance; Blender prop camera.dof.use_dof
+VERIFY: Screenshot: the subject's eyes are sharp and objects well behind are blurred.
+AVOID: Do not leave depth of field on with focus at its default; the subject goes soft.
+NEEDS: Circle of confusion
+names checked in: both
+SEE: Depth of field; Aperture; Cine Camera Actor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Focal%20distance

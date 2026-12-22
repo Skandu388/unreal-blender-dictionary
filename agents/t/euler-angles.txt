@@ -1,0 +1,10 @@
+Euler angles [General, core, Useful]
+PLAIN: Three turn amounts, one around each axis, applied one after another.
+DO: Store rotations as three angles with a stated order, and switch to quaternions when blending or when gimbal lock appears.
+NAMES: Blender prop Object.rotation_euler; Blender prop Object.rotation_mode; Blender prop Object.rotation_quaternion; UE struct FRotator; UE struct FQuat
+VERIFY: Read back rotation_mode and the three values; at pitch of 90 degrees two of the axes collapse onto one when gimbal lock is present.
+AVOID: Never interpolate Euler angles for long rotations; use quaternions.
+NEEDS: Rotation order; Quaternion
+names checked in: both
+SEE: Gimbal lock; Quaternion; Rotation order
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Euler%20angles

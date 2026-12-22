@@ -1,0 +1,10 @@
+Padding [General, core, Useful]
+PLAIN: The empty gap left between islands in the UV map.
+DO: Leave an island margin in the UV pack and extend colour beyond island edges when baking.
+NAMES: Blender operator bpy.ops.uv.pack_islands; Blender prop margin
+VERIFY: Islands show no touching edges and no colour from neighbours at mip level 4.
+AVOID: Do not pack islands with zero margin.
+NEEDS: UV seam
+names checked in: the manual
+SEE: Texture bleeding; UV seam; Bleed
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Padding

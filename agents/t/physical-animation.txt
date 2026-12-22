@@ -1,0 +1,10 @@
+Physical Animation [Unreal, pro, Useful]
+PLAIN: A component that makes parts of an animated character follow the animation through physics, so a hit makes him stagger and then recover.
+DO: Add a Physical Animation component and apply a profile to bones so they follow animation by springs.
+NAMES: UE class UPhysicalAnimationComponent
+VERIFY: The bones follow the animation but react to hits.
+AVOID: Do not set strength too high; there is then no reaction.
+NEEDS: Kinematic to simulated blend
+names checked in: the installed engine
+SEE: Physics Control; Ragdoll; Physics Asset
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physical%20Animation

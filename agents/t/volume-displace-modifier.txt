@@ -1,0 +1,10 @@
+Volume Displace modifier [Blender, expert, Reference]
+PLAIN: Pushes the cells of a 3D volume (smoke, cloud) in different directions, using the colours of a 3D texture to decide how far and which way.
+DO: Add the modifier to a Volume object and give it a colour 3D texture.
+NAMES: Blender modifier type VOLUME_DISPLACE; Blender operator bpy.ops.object.modifier_add
+VERIFY: The volume looks pushed in a screenshot.
+AVOID: Never use a grey texture; it moves along one axis.
+NEEDS: Volume object
+names checked in: both
+SEE: Volume object; Displace modifier; Volume to Mesh modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volume%20Displace%20modifier

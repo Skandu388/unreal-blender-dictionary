@@ -1,0 +1,9 @@
+Convert to mesh [Blender, core, Reference]
+PLAIN: Turns a curve, text or metaball into a normal mesh.
+DO: Convert the curve, text or metaball object to a mesh object.
+NAMES: Blender operator object.convert
+VERIFY: obj.type reads 'MESH' after conversion.
+AVOID: Never convert before the curve settings are final; the conversion is destructive.
+names checked in: the manual
+SEE: Curve; Text object
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Convert%20to%20mesh

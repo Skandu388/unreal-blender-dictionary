@@ -1,0 +1,11 @@
+Soft Object Path [Unreal, pro, Useful]
+SAME AS: Soft reference
+PLAIN: The text address of an asset, used to point at it without loading it.
+DO: Store a soft reference to an asset and load it asynchronously when it is needed.
+NAMES: UE struct FSoftObjectPath; UE class TSoftObjectPtr; UE class FStreamableManager; UE func RequestAsyncLoad
+VERIFY: The referencing asset loads without the target; after the request the target is valid.
+AVOID: Do not rename the asset without fixing redirectors.
+NEEDS: Streamable Manager
+names checked in: the installed engine
+SEE: Soft reference; Async loading; Streamable Manager
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Soft%20Object%20Path

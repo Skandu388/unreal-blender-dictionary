@@ -1,0 +1,10 @@
+GBuffer [General, pro, Useful]
+PLAIN: A set of hidden images that store, for every pixel, surface data such as colour and direction of the surface (normal), which lighting is calculated from later.
+DO: Inspect the GBuffer through the Buffer Visualization view mode instead of reading it in code.
+NAMES: UE cvar r.GBufferFormat; UE console command viewmode BufferVisualization
+VERIFY: The view shows base colour, normal and roughness images one by one.
+AVOID: Do not change the format to save memory without checking normals for banding.
+NEEDS: Buffer visualization; Deferred shading
+names checked in: the installed engine
+SEE: Deferred shading; Buffer visualization; Render target
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=GBuffer

@@ -1,0 +1,10 @@
+Build engineer [General, pro, Reference]
+PLAIN: A person who looks after the compiling, assembling and delivering of the product: build scripts, build machines and releases.
+DO: Hand the build engineer the build command, the target platform and the expected output list, and require a log path back.
+NAMES: none needed
+VERIFY: The reply has a log path, an exit code and the output list.
+AVOID: Never give a build job without the expected outputs.
+NEEDS: Build machine
+no names checked
+SEE: Build machine; CI/CD; Tools programmer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Build%20engineer

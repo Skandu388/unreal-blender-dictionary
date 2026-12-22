@@ -1,0 +1,10 @@
+Cross-cut [General, pro, Reference]
+PLAIN: Cutting back and forth between actions that happen at the same time.
+DO: Edit alternating shots of two simultaneous actions so each returns before the other finishes.
+NAMES: none needed
+VERIFY: The timeline alternates strips A, B, A, B; both actions advance in story time across the cuts and neither repeats.
+AVOID: Never cut back to a line of action that has not moved on since the last cut.
+NEEDS: Parallel action
+no names checked
+SEE: Cut; Cutaway
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cross-cut

@@ -1,0 +1,10 @@
+Data Layers [Unreal, pro, Essential]
+PLAIN: Labels you attach to actors so whole groups can be switched on or off, in the editor or while playing.
+DO: Create Data Layer assets and assign actors to them to switch groups on or off.
+NAMES: UE class UDataLayerAsset; UE class UDataLayerInstance; UE menu Window > World Partition > Data Layers Outliner
+VERIFY: Toggling a layer in the Data Layers Outliner hides or shows exactly its actors.
+AVOID: Do not use Data Layers for streaming by distance.
+NEEDS: Data Layers Outliner
+names checked in: the installed engine
+SEE: World Partition; Level Instance; Actor folder
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Data%20Layers

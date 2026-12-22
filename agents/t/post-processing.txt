@@ -1,0 +1,10 @@
+Post-processing [General, core, Essential]
+PLAIN: Effects applied to the picture after the 3D scene is drawn, such as bloom, colour grading and blur.
+DO: Place a post process volume, or use a camera's post process settings, and override only the properties that change.
+NAMES: UE class APostProcessVolume; UE struct FPostProcessSettings
+VERIFY: In the volume's details, only the ticked override properties differ from the default; a screenshot inside and outside the volume shows the change.
+AVOID: Do not tick every override; unticked values keep the shared look.
+NEEDS: Unbound; Blend weight
+names checked in: the installed engine
+SEE: Post Process Volume; Bloom; Tone mapper
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Post-processing

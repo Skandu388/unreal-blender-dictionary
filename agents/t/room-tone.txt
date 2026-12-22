@@ -1,0 +1,10 @@
+Room tone [General, pro, Reference]
+PLAIN: The sound of a quiet space with nobody speaking.
+DO: Record about thirty seconds of the quiet room and keep it for filling gaps in dialogue.
+NAMES: none needed
+VERIFY: A clean room-tone file exists for each location and fills a dialogue gap without audible change.
+AVOID: Never loop a short room tone; the loop point becomes audible.
+NEEDS: Ambience
+no names checked
+SEE: Ambience; Foley
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Room%20tone

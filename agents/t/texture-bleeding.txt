@@ -1,0 +1,10 @@
+Texture bleeding [General, core, Useful]
+PLAIN: Spreading the colours at the edge of each island outward into empty space so nothing leaks when the texture is shrunk or filtered.
+DO: Add padding beyond island edges and check the lowest mip level for foreign colour.
+NAMES: none needed
+VERIFY: At mip level 4, no colour from a neighbouring island is visible in a zoomed screenshot.
+AVOID: Do not pack islands tightly with a small margin.
+NEEDS: Padding
+no names checked
+SEE: UV seam; Mipmaps; Texture atlas
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20bleeding

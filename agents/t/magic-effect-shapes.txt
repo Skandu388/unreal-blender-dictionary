@@ -1,0 +1,9 @@
+Magic effect shapes [General, pro, Reference]
+PLAIN: The outlines chosen for spell effects, picked so the player instantly understands what is happening.
+DO: Choose a simple readable shape (ring, spiral, rune circle) and build the effect around it with colour per element.
+NAMES: none needed
+VERIFY: At small size in a screenshot the shape is still recognisable by silhouette.
+AVOID: Do not fill the shape with fine detail that is lost at gameplay distance.
+no names checked
+SEE: Shape language for effects; Readability; Beam
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Magic%20effect%20shapes

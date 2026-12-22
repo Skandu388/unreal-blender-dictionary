@@ -1,0 +1,10 @@
+Box modelling [General, core, Useful]
+PLAIN: Starting from a simple box and building the form by splitting it into more pieces and pulling faces outward.
+DO: Start from a primitive and shape it by extruding faces and adding loop cuts.
+NAMES: Blender operator mesh.extrude_region_move; Blender operator mesh.loopcut_slide; Blender operator mesh.primitive_cube_add
+VERIFY: Statistics overlay shows a low face count; a wireframe screenshot shows only quads.
+AVOID: Never subdivide first; add loops only where the shape needs them.
+NEEDS: Quad
+names checked in: the manual
+SEE: Poly modelling; Extrude; Blockout
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Box%20modelling

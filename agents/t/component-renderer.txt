@@ -1,0 +1,9 @@
+Component renderer [Unreal, expert, Reference]
+PLAIN: Makes each particle drive a real Unreal component, such as a light or sound, instead of drawing it.
+DO: Add a Component renderer so each particle spawns a component, like a light.
+NAMES: UE class UNiagaraComponentRendererProperties
+VERIFY: A component follows each particle in the viewport.
+AVOID: Do not use it for large counts; components are heavy.
+names checked in: the installed engine
+SEE: Renderer; Light renderer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Component%20renderer

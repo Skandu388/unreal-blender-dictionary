@@ -1,0 +1,10 @@
+Warm-up frames [Unreal, pro, Useful]
+PLAIN: Extra frames rendered and thrown away before the first real one so effects have time to settle.
+DO: Set engine and render warm-up counts so the first output frame is settled.
+NAMES: UE class UMoviePipelineAntiAliasingSetting; UE property EngineWarmUpCount; UE property RenderWarmUpCount; UE property bUseCameraCutForWarmUp
+VERIFY: The first output frame matches later frames in exposure and temporal quality.
+AVOID: Do not set both to 0 for a render with temporal effects.
+NEEDS: Temporal samples
+names checked in: the installed engine
+SEE: Auto exposure; TAA; Movie Render Queue
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Warm-up%20frames

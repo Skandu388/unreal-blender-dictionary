@@ -1,0 +1,11 @@
+Bump offset [Unreal, pro, Reference]
+USE INSTEAD: Parallax occlusion mapping
+PLAIN: A cheap parallax node that shifts UVs by a height texture to fake depth.
+DO: Add a Bump Offset node with a height texture and feed its output as the UV of other texture samples.
+NAMES: UE class UMaterialExpressionBumpOffset
+VERIFY: The texture shifts with the view angle and gives a fake depth.
+AVOID: Do not use it for deep relief; use Parallax Occlusion Mapping.
+NEEDS: Height map
+names checked in: the installed engine
+SEE: Parallax occlusion mapping; Camera vector
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bump%20offset

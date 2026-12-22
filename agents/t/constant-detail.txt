@@ -1,0 +1,11 @@
+Constant Detail [Blender, pro, Useful]
+PLAIN: A Dyntopo detailing mode that keeps the detail uniform across the object; the value is a divisor of a Blender unit, so higher means finer.
+DO: Switch Dyntopo detailing to Constant Detail so triangles keep one size while sculpting.
+NAMES: Blender operator bpy.ops.sculpt.dynamic_topology_toggle; Blender prop Sculpt.detail_type_method; Blender prop Sculpt.constant_detail_resolution
+SET: detail_type_method = CONSTANT
+VERIFY: Read back detail_type_method; wireframe shows uniform triangle size.
+AVOID: Never use constant detail on a mesh that needs low density on flat areas.
+NEEDS: Detail size
+names checked in: the manual
+SEE: Dyntopo; Detail size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Constant%20Detail

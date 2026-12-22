@@ -1,0 +1,10 @@
+Texture generator [General, pro, Reference]
+PLAIN: A tool that creates new images or masks, often using extra baked textures, such as masks for wear and dirt.
+DO: Use a generator to create masks or noise rather than painting them.
+NAMES: Blender node ShaderNodeTexNoise; Blender node ShaderNodeTexMagic
+VERIFY: The output image is non-flat and varies across the surface.
+AVOID: Do not bake generator output into resolutions higher than needed.
+NEEDS: Texture variation
+names checked in: the manual
+SEE: Smart material; Curvature map; Mask
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20generator

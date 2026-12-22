@@ -1,0 +1,10 @@
+Runtime Grid [Unreal, pro, Useful]
+PLAIN: The grid laid over the world that decides how it is split into streaming cells.
+DO: Create runtime partitions and set the grid's cell size and loading range for each.
+NAMES: UE property RuntimeGrid; UE property CellSize; UE property LoadingRange; UE menu World Settings > World Partition Setup > Runtime Settings > Runtime Partitions
+VERIFY: World Partition Editor shows cells of each grid; actors reference the grid name by RuntimeGrid.
+AVOID: Do not put every actor in the default grid.
+NEEDS: Cell; Loading Range
+names checked in: the installed engine
+SEE: World Partition; Cell; Loading Range
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Runtime%20Grid

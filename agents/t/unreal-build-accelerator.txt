@@ -1,0 +1,10 @@
+Unreal Build Accelerator [Unreal, expert, Reference]
+PLAIN: A tool included with Horde that lets a build run C++ compiler work on other computers, so the build finishes sooner.
+DO: Enable UBA in the build configuration, connect helper agents, and compare total build time against a local one.
+NAMES: UE tool Unreal Build Accelerator
+VERIFY: The build log shows work done on remote agents and a shorter time.
+AVOID: Never run helper agents on the machines that also run builds.
+NEEDS: Distributed build
+names checked in: the installed engine
+SEE: Distributed build; Incremental build; Build machine
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unreal%20Build%20Accelerator

@@ -1,0 +1,9 @@
+Symmetry [General, core, Essential]
+PLAIN: A setting that copies each stroke across an axis so both sides of a character match.
+DO: Mirror edits across an axis with a Mirror modifier or mesh symmetry.
+NAMES: Blender modifier Mirror; Blender operator mesh.symmetrize; Blender prop Mesh.use_mirror_x
+VERIFY: Vertex x and -x positions match; a mirrored-axis check finds no differences.
+AVOID: Never mirror with the origin off-centre.
+names checked in: the manual
+SEE: Mirror modifier; Modeling Mode; Sculpting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Symmetry

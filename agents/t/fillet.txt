@@ -1,0 +1,10 @@
+Fillet [General, pro, Reference]
+PLAIN: A rounded inside or outside corner on a part, as in engineering drawing.
+DO: Round an edge with several bevel segments to read as a fillet.
+NAMES: Blender operator mesh.bevel; Blender prop BevelModifier.segments
+VERIFY: A close-up shows a smooth round with multiple strips.
+AVOID: Never use a fillet where a chamfer is cheaper and reads the same.
+NEEDS: Bevel
+names checked in: the manual
+SEE: Bevel; CAD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fillet

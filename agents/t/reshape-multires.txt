@@ -1,0 +1,10 @@
+Reshape (Multires) [Blender, expert, Reference]
+PLAIN: A Multires command that copies the shape of another object with matching topology onto the Multires levels.
+DO: Copy the sculpt from a source mesh onto the Multiresolution levels with Reshape.
+NAMES: Blender operator bpy.ops.object.multires_reshape; Blender modifier Multiresolution
+VERIFY: Multires levels adopt the shape of the selected source in viewport.
+AVOID: Never reshape from a source with different topology and no UVs.
+NEEDS: Reprojection
+names checked in: the manual
+SEE: Multiresolution; Shrinkwrap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reshape%20%28Multires%29

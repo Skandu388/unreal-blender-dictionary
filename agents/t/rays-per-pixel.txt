@@ -1,0 +1,10 @@
+Rays per pixel [General, pro, Reference]
+PLAIN: How many light paths are traced for each pixel of the picture; each one is a random guess at what light reaches that pixel.
+DO: Raise samples per pixel to reduce noise at a cost per frame.
+NAMES: UE cvar r.PathTracing.SamplesPerPixel; UE cvar r.RayTracing.Shadows.SamplesPerPixel
+VERIFY: Console command prints the value; the same still shows less noise at a higher value.
+AVOID: Do not raise it in the live viewport.
+NEEDS: Path Tracer
+names checked in: the installed engine
+SEE: Samples per pixel; Denoiser; Noise
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rays%20per%20pixel

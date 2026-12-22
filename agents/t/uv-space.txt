@@ -1,0 +1,10 @@
+UV space [General, core, Essential]
+PLAIN: A flat two-axis map (U across, V up) laid over a 3D surface, telling each point which spot of a picture it shows.
+DO: Unwrap the mesh into UV space with no overlap, keep islands inside 0 to 1, and set equal texel density.
+NAMES: Blender operator bpy.ops.uv.smart_project; Blender prop Mesh.uv_layers; Blender prop MeshUVLoopLayer.data
+VERIFY: Every UV loop lies in 0 to 1 on both axes; a checker texture shows square, equal-sized squares.
+AVOID: Never stretch islands to fill the space; keep proportions.
+NEEDS: Texel
+names checked in: the manual
+SEE: Texel; Vertex attributes; UDIM
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UV%20space

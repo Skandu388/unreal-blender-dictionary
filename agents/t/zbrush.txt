@@ -1,0 +1,10 @@
+ZBrush [General, core, Useful]
+PLAIN: A digital sculpting program, now made by Maxon, that combines 3D and 2.5D modelling, texturing and painting.
+DO: Use ZBrush to sculpt, then export the high and low meshes plus maps for the bake.
+NAMES: none needed
+VERIFY: Exported files contain the low mesh with UVs and the high mesh at a matched position.
+AVOID: Never export the high and low in different scales.
+NEEDS: High to low
+no names checked
+SEE: Sculpting; ZRemesher; Dyntopo
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ZBrush

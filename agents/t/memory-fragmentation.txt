@@ -1,0 +1,10 @@
+Memory fragmentation [General, expert, Reference]
+PLAIN: Free memory broken into many small gaps, so a big request fails even though the total free amount is large.
+DO: Reduce many small short-lived allocations, pool them, and compare the peak and the largest free block in memreport.
+NAMES: none needed
+VERIFY: Large allocations succeed late in the session and the report shows a bigger free block.
+AVOID: Never restart the game to hide it.
+NEEDS: Pooling
+no names checked
+SEE: Memory leak; Pooling; RAM
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Memory%20fragmentation

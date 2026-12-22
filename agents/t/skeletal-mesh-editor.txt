@@ -1,0 +1,10 @@
+Skeletal Mesh Editor [Unreal, pro, Useful]
+PLAIN: The Unreal editor window in which you inspect and edit a skeletal mesh's bones, sockets, morph targets, skin weights and LODs.
+DO: Open the Skeletal Mesh to edit the LODs, materials and morph targets, and to paint the skin weights.
+NAMES: UE class USkeletalMesh; UE class UMorphTarget
+VERIFY: The asset's LOD list and the material slots show in the Asset Details.
+AVOID: Do not change the skeleton in it; use the Skeleton Editor.
+NEEDS: Skeleton Tree
+names checked in: the installed engine
+SEE: Skeletal Mesh; Skeleton; Socket
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skeletal%20Mesh%20Editor

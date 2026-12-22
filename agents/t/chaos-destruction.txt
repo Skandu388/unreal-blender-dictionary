@@ -1,0 +1,10 @@
+Chaos Destruction [Unreal, pro, Useful]
+PLAIN: Unreal's system to break objects into pieces in a believable way, using physics.
+DO: Enable the Geometry and Fracture plugins, fracture a mesh into a Geometry Collection and simulate it with the Chaos solver.
+NAMES: UE plugin Chaos Solver; UE plugin Geometry; UE plugin Fracture; UE class UGeometryCollection
+VERIFY: In play, a hit breaks the object into several pieces that fall under physics; the Geometry Collection asset lists multiple bones.
+AVOID: Do not forget the plugins are off by default; the Fracture Mode tab is missing until they are enabled.
+NEEDS: Geometry Collection; Fracture
+names checked in: the installed engine
+SEE: Geometry Collection; Fracture; Clusters
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Chaos%20Destruction

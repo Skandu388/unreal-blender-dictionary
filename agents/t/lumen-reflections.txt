@@ -1,0 +1,10 @@
+Lumen reflections [Unreal, core, Essential]
+PLAIN: Lumen's reflections that show the whole scene in shiny surfaces, including parts outside the screen.
+DO: Set ReflectionMethod to Lumen and limit roughness traced for cost.
+NAMES: UE prop ReflectionMethod; UE cvar r.ReflectionMethod; UE cvar r.Lumen.Reflections.Allow; UE cvar r.Lumen.Reflections.MaxRoughnessToTrace
+VERIFY: A mirror floor must show off-screen objects; read the cvar back.
+AVOID: Do not trace very rough surfaces; they cost time with little gain.
+NEEDS: Lumen
+names checked in: the installed engine
+SEE: Screen space reflections; Reflection capture; Lumen
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lumen%20reflections

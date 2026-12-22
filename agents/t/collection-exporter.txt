@@ -1,0 +1,10 @@
+Collection exporter [Blender, pro, Useful]
+PLAIN: An export setting stored on a collection, so you can re-export that group of objects again and again with the same options.
+DO: Add a collection exporter on the collection and press export to re-export to the same path.
+NAMES: Blender operator bpy.ops.collection.exporter_add
+VERIFY: The target file's timestamp updates on re-export.
+AVOID: Do not set the export path before the collection is final.
+NEEDS: Operator
+names checked in: both
+SEE: FBX; glTF; Collection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collection%20exporter

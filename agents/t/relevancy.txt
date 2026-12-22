@@ -1,0 +1,10 @@
+Relevancy [Unreal, pro, Useful]
+PLAIN: The engine's decision about which Actors each player needs to be told about, by distance and other rules.
+DO: Limit who is told about an Actor by setting its relevancy flags and overriding IsNetRelevantFor when needed.
+NAMES: UE prop AActor::bAlwaysRelevant; UE prop AActor::bOnlyRelevantToOwner; UE func AActor::IsNetRelevantFor
+VERIFY: Join with a second client far away: the Actor does not appear there, and appears when close.
+AVOID: Do not mark many Actors always relevant.
+NEEDS: Net update frequency
+names checked in: the installed engine
+SEE: Replication; Net update frequency; Dormancy
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Relevancy

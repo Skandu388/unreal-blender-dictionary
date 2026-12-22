@@ -1,0 +1,10 @@
+Exponential Height Fog [Unreal, core, Essential]
+PLAIN: Fog that is thick near the ground and thinner with height, giving natural haze and depth.
+DO: Place one Exponential Height Fog actor and set its density, height falloff and colour.
+NAMES: UE class AExponentialHeightFog; UE class UExponentialHeightFogComponent; UE prop FogDensity; UE prop FogHeightFalloff; UE prop FogMaxOpacity; UE prop StartDistance
+VERIFY: A screenshot must show distant objects fading into the fog; read FogDensity back.
+AVOID: Do not add a second height fog actor; one per level.
+NEEDS: Volumetric fog
+names checked in: the installed engine
+SEE: Volumetric fog; Aerial perspective; Local fog volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Exponential%20Height%20Fog

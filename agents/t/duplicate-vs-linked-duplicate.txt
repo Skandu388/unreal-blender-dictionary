@@ -1,0 +1,9 @@
+Duplicate vs linked duplicate [Blender, core, Reference]
+PLAIN: Duplicate (Shift+D) copies the object and its data.
+DO: Use a linked duplicate for shared meshes and make single user before editing one copy.
+NAMES: Blender operator bpy.ops.object.duplicate_move; Blender operator bpy.ops.object.duplicate_move_linked; Blender operator bpy.ops.object.make_single_user
+VERIFY: a.data is b.data prints True for linked copies and False after make single user.
+AVOID: Do not edit a linked copy expecting only that copy to change.
+names checked in: both
+SEE: Instance; Object (vs object data); Make single user
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Duplicate%20vs%20linked%20duplicate

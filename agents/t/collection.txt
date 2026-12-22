@@ -1,0 +1,9 @@
+Collection [Blender, core, Essential]
+PLAIN: A named group of objects, like a folder, that can be nested, colour-tagged, hidden or switched off for rendering, or turned into an instance.
+DO: Create a collection, link it to the scene collection and move the objects into it.
+NAMES: Blender API bpy.data.collections.new; Blender prop Collection.children; Blender operator bpy.ops.object.move_to_collection
+VERIFY: obj.users_collection[0].name prints the intended collection.
+AVOID: Do not leave objects in the scene collection when a layout by role is meant.
+names checked in: both
+SEE: Collection instance; View layer; Outliner
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collection

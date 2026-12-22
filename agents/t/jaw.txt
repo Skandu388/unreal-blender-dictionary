@@ -1,0 +1,10 @@
+Jaw [General, pro, Reference]
+PLAIN: The lower jaw of the face.
+DO: Add a jaw bone as child of the head, rotate it for the mouth opening, and weight the lower teeth and lip to it.
+NAMES: Blender prop PoseBone.rotation_mode; Blender prop Bone.use_deform
+VERIFY: Rotate the jaw bone; the lower jaw opens and the lips follow with no tear.
+AVOID: Do not skip a shape key for the lips; the jaw bone alone pinches them.
+NEEDS: Facial rig
+names checked in: the manual
+SEE: Viseme; Facial rig
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Jaw

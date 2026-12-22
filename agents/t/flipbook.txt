@@ -1,0 +1,10 @@
+Flipbook [Unreal, core, Useful]
+PLAIN: Playing an animation by stepping through the small pictures laid out on one image, in a particle's material.
+DO: Call the FlipBook Material Function with rows, columns and a frame number to play a sprite sheet.
+NAMES: UE asset FlipBook
+VERIFY: The texture steps through frames as the input changes.
+AVOID: Pass whole numbers for rows and columns, or frames bleed into each other.
+NEEDS: Texture sample
+names checked in: the installed engine
+SEE: Time; Texture sample; Dynamic parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Flipbook

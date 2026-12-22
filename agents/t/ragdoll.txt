@@ -1,0 +1,10 @@
+Ragdoll [General, core, Useful]
+PLAIN: A character's body made of rigid parts linked by joints and driven by physics, so it collapses naturally, for example when knocked out.
+DO: Give the skeletal mesh a Physics Asset with a body per bone and a constraint per joint, then switch it to simulate.
+NAMES: UE class UPhysicsAsset; UE function SetSimulatePhysics; UE prop bBlendPhysics
+VERIFY: Call SetSimulatePhysics(true) on the mesh; the bodies fall and the joints hold within their limits.
+AVOID: Do not leave default body sizes; check they fit the limbs.
+NEEDS: Skeletal animation
+names checked in: the installed engine
+SEE: Physics Asset; Rigid body; Blend time
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ragdoll

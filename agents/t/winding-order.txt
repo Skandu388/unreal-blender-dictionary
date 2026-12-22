@@ -1,0 +1,10 @@
+Winding order [General, pro, Reference]
+PLAIN: The order in which a triangle's corners are listed, clockwise or anticlockwise, which decides which side is the front.
+DO: Keep winding order consistent and make normals face outward; check with face orientation.
+NAMES: Blender operator bpy.ops.mesh.normals_make_consistent; Blender operator bpy.ops.mesh.flip_normals; Blender prop View3DOverlay.show_face_orientation
+VERIFY: Face orientation overlay shows only blue (front) from the outside.
+AVOID: Never flip faces by scale -1 without applying.
+NEEDS: Backface culling
+names checked in: the manual
+SEE: Backface; Face normal; Handedness
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Winding%20order

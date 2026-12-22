@@ -1,0 +1,10 @@
+HRTF [General, expert, Reference]
+PLAIN: Head-Related Transfer Function: a description of how the head and ears change a sound coming from a point in space.
+DO: Enable the HRTF spatialiser for headphone output and use mono sources.
+NAMES: UE struct FSoundAttenuationSettings; UE prop FSoundAttenuationSettings.SpatializationAlgorithm
+VERIFY: Move a source around the listener on headphones; direction and elevation are heard.
+AVOID: Never use HRTF for speaker playback.
+NEEDS: Binaural
+names checked in: the installed engine
+SEE: Binaural; Spatialisation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HRTF

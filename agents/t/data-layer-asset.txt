@@ -1,0 +1,10 @@
+Data Layer Asset [Unreal, expert, Useful]
+PLAIN: A project-level asset that defines a Data Layer, so several levels can use the same layer.
+DO: Create a Data Layer Asset in the Content Browser or Data Layers Outliner and assign it as an actor's layer.
+NAMES: UE class UDataLayerAsset; UE class UDataLayerInstance
+VERIFY: The Data Layers Outliner lists the asset; assigned actors move under it.
+AVOID: Do not rename the asset file without fixing references.
+NEEDS: Data Layers
+names checked in: the installed engine
+SEE: Data Layers; World Partition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Data%20Layer%20Asset

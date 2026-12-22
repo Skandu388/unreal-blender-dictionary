@@ -1,0 +1,9 @@
+Aspect ratio [General, core, Useful]
+PLAIN: The width of a picture compared with its height, written as width:height.
+DO: Set render width and height to the wanted ratio and constrain the camera to it.
+NAMES: Blender prop RenderSettings.resolution_x; Blender prop RenderSettings.resolution_y; UE prop UCameraComponent.bConstrainAspectRatio; UE prop UCameraComponent.AspectRatio
+VERIFY: resolution_x divided by resolution_y equals the wanted ratio; the camera view shows the whole frame.
+AVOID: Never fix the ratio by cropping the final image.
+names checked in: both
+SEE: Letterbox; Safe area; Anamorphic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Aspect%20ratio

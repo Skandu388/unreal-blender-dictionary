@@ -1,0 +1,10 @@
+Age rating [General, core, Reference]
+PLAIN: A label that says who a game is suitable for, such as PEGI in Europe or ESRB in North America.
+DO: Write the rating submission: list content descriptors (violence, language, purchases, online chat) and map them to the target systems, PEGI and ESRB.
+NAMES: none needed
+VERIFY: The file lists every descriptor with a yes/no and a rating per system (PEGI 3/7/12/16/18, ESRB E/E10+/T/M/AO).
+AVOID: Never guess the rating; answer each questionnaire item from what the build really contains.
+NEEDS: Platform; Store
+no names checked
+SEE: Certification; Store; Gold master
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Age%20rating

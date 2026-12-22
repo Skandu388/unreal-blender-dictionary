@@ -1,0 +1,10 @@
+L-cut [General, pro, Reference]
+PLAIN: An edit where the sound of the current shot carries on over the picture of the next shot.
+DO: Keep the first shot's audio running under the next shot's picture by trimming the picture strip but not the sound strip.
+NAMES: Blender operator bpy.ops.sequencer.split; Blender operator bpy.ops.sequencer.sound_strip_add
+VERIFY: On the timeline the sound strip of shot A ends later than its picture strip; the next picture plays over it.
+AVOID: Never let the sound run on past the point where it no longer relates.
+NEEDS: J-cut
+names checked in: the manual
+SEE: J-cut; Cut
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=L-cut

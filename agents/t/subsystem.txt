@@ -1,0 +1,10 @@
+Subsystem [Unreal, core, Essential]
+PLAIN: A ready-made singleton service the engine creates and destroys for you at a chosen lifetime.
+DO: Subclass the matching USubsystem type and fetch it with the Get Subsystem node.
+NAMES: UE class USubsystem; UE class UEngineSubsystem; UE class UGameInstanceSubsystem; UE class UWorldSubsystem; UE class ULocalPlayerSubsystem
+VERIFY: Get Subsystem returns a valid object; Initialize runs once at its owner's start.
+AVOID: Do not construct subsystems with NewObject.
+NEEDS: Game Instance Subsystem
+names checked in: the installed engine
+SEE: Engine Subsystem; Game Instance Subsystem; World Subsystem
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subsystem

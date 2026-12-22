@@ -1,0 +1,10 @@
+World aligned texture [Unreal, pro, Useful]
+PLAIN: An Unreal material function that maps textures by world position so they line up across several objects and need no UVs.
+DO: Use the World Aligned Texture function to project the texture from the world axes, with a tiling size.
+NAMES: UE material function WorldAlignedTexture; UE material function WorldAlignedTexture_MipBias
+VERIFY: Move or scale the object: the texture stays fixed in the world, with no stretching.
+AVOID: Never use it on moving objects; the texture slides.
+NEEDS: Triplanar
+names checked in: the installed engine
+SEE: Triplanar; Texture coordinate; World position
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20aligned%20texture

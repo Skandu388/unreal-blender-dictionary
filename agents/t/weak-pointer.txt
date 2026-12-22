@@ -1,0 +1,10 @@
+Weak pointer [Unreal, pro, Useful]
+PLAIN: A pointer that does not keep its target alive and safely becomes empty if the target is destroyed.
+DO: Use TWeakObjectPtr for non-owning references and check IsValid.
+NAMES: UE class TWeakObjectPtr; UE function TWeakObjectPtr::IsValid; UE function TWeakObjectPtr::Get
+VERIFY: Get returns null after the object is destroyed.
+AVOID: Do not use a raw pointer for non-owning references.
+NEEDS: Garbage collection
+names checked in: the installed engine
+SEE: TObjectPtr; Soft reference; Garbage collection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weak%20pointer

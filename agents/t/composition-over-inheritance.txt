@@ -1,0 +1,10 @@
+Composition over inheritance [General, core, Useful]
+PLAIN: A design habit: build things by putting together small parts that each do one job, instead of long chains of parent and child classes.
+DO: Build behaviour by adding Components to Actors instead of deep parent chains.
+NAMES: UE class UActorComponent
+VERIFY: Count the parent chain depth; behaviours exist as Components attachable to unrelated Actors.
+AVOID: Do not subclass to add one feature that other classes also need.
+NEEDS: Component
+names checked in: the installed engine
+SEE: Component; Child Blueprint; Interface
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Composition%20over%20inheritance

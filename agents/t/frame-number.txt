@@ -1,0 +1,10 @@
+Frame number [General, core, Reference]
+PLAIN: The count label of one picture in a sequence of frames.
+DO: Use the frame number token or property when naming output files or reading the current frame.
+NAMES: Blender prop scene.frame_current; Blender prop scene.render.use_stamp_frame; UE Movie Render Queue token {frame_number}; UE Movie Render Queue token {frame_number_rel}
+VERIFY: Rendered file names carry a zero-padded number in order, with no gaps or duplicates.
+AVOID: Do not mix absolute and relative frame tokens in one output name.
+NEEDS: FFmpeg
+names checked in: both
+SEE: Frame; Burn-in; Frame range
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame%20number

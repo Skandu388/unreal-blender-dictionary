@@ -1,0 +1,9 @@
+Build configuration [Unreal, core, Useful]
+PLAIN: The kind of build: Debug, DebugGame, Development, Test or Shipping.
+DO: Pick Development Editor for editing, DebugGame for debugging game code, Shipping for release.
+NAMES: UE enum EBuildConfiguration; UE file Build.cs
+VERIFY: Build with UnrealBuildTool -Configuration; the output folder under Binaries contains the matching binary.
+AVOID: Do not test performance in Debug or Development Editor.
+names checked in: the installed engine
+SEE: Packaging; check; Console command
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Build%20configuration

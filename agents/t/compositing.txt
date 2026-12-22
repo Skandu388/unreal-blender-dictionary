@@ -1,0 +1,10 @@
+Compositing [General, core, Useful]
+PLAIN: Combining visual elements from separate sources into a single image so they seem to belong to one scene.
+DO: Combine separate render layers and footage in a node graph, with alpha-over for stacking.
+NAMES: Blender prop Scene.compositing_node_group; Blender node CompositorNodeAlphaOver; Blender node CompositorNodeRLayers
+VERIFY: The viewer shows the stacked result; muting a layer node removes only that element.
+AVOID: Never merge layers early; keep each element separate until the last node.
+NEEDS: Alpha
+names checked in: the manual
+SEE: Plate; Matte; Final comp
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Compositing

@@ -1,0 +1,10 @@
+Frustum culling [General, core, Essential]
+PLAIN: Not drawing objects that are outside the camera's view.
+DO: Keep bounds correct so objects outside the view are skipped; check that no large bounds hold everything visible.
+NAMES: UE property UPrimitiveComponent::bNeverDistanceCull; UE console command show Bounds
+VERIFY: Turn the camera away: draw calls and triangle counts in stat scenerendering fall.
+AVOID: Never scale bounds up to hide pop-in; it defeats culling.
+NEEDS: Occlusion culling
+names checked in: the installed engine
+SEE: Occlusion culling; Distance culling; Draw call
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frustum%20culling

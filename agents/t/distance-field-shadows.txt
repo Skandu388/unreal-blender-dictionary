@@ -1,0 +1,11 @@
+Distance field shadows [Unreal, pro, Reference]
+USE INSTEAD: Virtual Shadow Maps
+PLAIN: Shadows made from distance fields, giving long soft shadows cheaply, mostly for far distances.
+DO: Enable distance field shadows on the light and ensure meshes have fields.
+NAMES: UE prop bUseRayTracedDistanceFieldShadows; UE cvar r.DistanceFieldShadowing; UE prop bAffectDistanceFieldLighting
+VERIFY: The shadow must be long and soft in the distance.
+AVOID: Do not use on a project without distance fields.
+NEEDS: Distance field
+names checked in: the installed engine
+SEE: Distance field; Far shadows; Virtual Shadow Maps
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distance%20field%20shadows

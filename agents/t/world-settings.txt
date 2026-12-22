@@ -1,0 +1,10 @@
+World Settings [Unreal, core, Useful]
+PLAIN: A panel with settings that apply to the whole level, such as the default game mode, kill height and World Partition setup.
+DO: Open Window > World Settings and set game mode, kill height and world gravity for this level.
+NAMES: UE menu Window > World Settings; UE class AWorldSettings; UE property DefaultGameMode; UE property KillZ; UE property WorldGravityZ
+VERIFY: Reopen the tab: the values persist; the level runs with the chosen game mode.
+AVOID: Do not set gameplay values on actors when World Settings holds them.
+NEEDS: Kill Z
+names checked in: the installed engine
+SEE: Level; Kill Z; World Partition
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20Settings

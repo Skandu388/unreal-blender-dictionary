@@ -1,0 +1,10 @@
+Audio voices [General, pro, Reference]
+PLAIN: The number of sounds playing at the same moment.
+DO: Cap the simultaneous voices and give each sound a priority and a max concurrency so extra sounds are dropped quietly.
+NAMES: UE class UAudioSettings; UE property UAudioSettings::MaxChannels
+SET: MaxChannels default 32
+VERIFY: Spam the sound: the active voice count stays at or below MaxChannels.
+AVOID: Never leave looping sounds without a distance limit.
+names checked in: the installed engine
+SEE: Memory budget; Game thread; Performance budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Audio%20voices

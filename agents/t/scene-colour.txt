@@ -1,0 +1,10 @@
+Scene colour [Unreal, pro, Useful]
+PLAIN: A node that reads the picture drawn so far, used for glass, distortion and heat haze.
+DO: Add a Scene Color node on a Translucent material to read what is behind it.
+NAMES: UE class UMaterialExpressionSceneColor
+VERIFY: The behind scene is visible through the surface (refraction when UV offset).
+AVOID: Do not use on Opaque; there is no scene behind it yet.
+NEEDS: Translucent
+names checked in: the installed engine
+SEE: Scene depth; Refraction; Translucent
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scene%20colour

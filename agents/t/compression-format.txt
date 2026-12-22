@@ -1,0 +1,10 @@
+Compression format [Unreal, pro, Reference]
+PLAIN: The method used to make audio files small.
+DO: Pick the compression for each sound wave: a lossy codec and quality for long sounds, no loss for short critical ones.
+NAMES: UE class USoundWave; UE prop USoundWave.CompressionQuality; UE prop USoundWave.bStreaming; UE prop USoundWave.LoadingBehavior
+VERIFY: Open the sound asset and read CompressionQuality and LoadingBehavior; compare the cooked size with the source size.
+AVOID: Never compress a sound that will be compressed again later; re-encoding stacks artefacts.
+NEEDS: Stream caching
+names checked in: the installed engine
+SEE: Sound Wave; Sample rate; Stream caching
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Compression%20format

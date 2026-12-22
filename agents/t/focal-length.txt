@@ -1,0 +1,10 @@
+Focal length [General, core, Essential]
+PLAIN: The lens number in millimetres: small is wide, large is zoomed in.
+DO: Choose the lens focal length in millimetres: short for wide views, long for narrow views.
+NAMES: Blender prop Camera.lens; Blender prop Camera.lens_unit; UE prop UCineCameraComponent.CurrentFocalLength; UE prop FCameraLensSettings.MinFocalLength; UE prop FCameraLensSettings.MaxFocalLength
+VERIFY: Read the value back; the frame width matches the intended field of view.
+AVOID: Never compare focal lengths between cameras with different sensor sizes.
+NEEDS: Sensor size
+names checked in: both
+SEE: Field of view; Prime lens; Zoom lens
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Focal%20length

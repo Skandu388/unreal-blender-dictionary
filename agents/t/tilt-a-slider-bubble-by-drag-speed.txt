@@ -1,0 +1,10 @@
+Tilt a slider bubble by drag speed [General, core, Essential]
+PLAIN: The value bubble of a slider swings with how fast you drag: faster means a stronger tilt.
+DO: Measure the pointer's horizontal speed while dragging, rotate the value bubble about its pivot by that speed, damp it back upright with a spring, and cap the angle so the number stays readable.
+NAMES: none needed
+VERIFY: Drag fast: the bubble tilts in the travel direction under the angle cap; stopping returns it to 0 degrees.
+AVOID: Always cap the angle.
+NEEDS: Spring animation
+no names checked
+SEE: Squash and stretch; Widget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tilt%20a%20slider%20bubble%20by%20drag%20speed

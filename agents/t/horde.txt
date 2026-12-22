@@ -1,0 +1,10 @@
+Horde [Unreal, expert, Reference]
+PLAIN: A set of services Epic uses to develop Fortnite, Unreal Engine and other projects, which you can also run: remote execution, build automation, test automation, studio analytics, device management and more.
+DO: Use Horde to schedule builds and tests on agents and read the job results in its dashboard.
+NAMES: UE tool Horde
+VERIFY: A job shows steps, logs and exit state on the dashboard.
+AVOID: Never share agents with other loads during measurement.
+NEEDS: CI/CD; Unreal Build Accelerator
+names checked in: the installed engine
+SEE: BuildGraph; Build machine; CI/CD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Horde

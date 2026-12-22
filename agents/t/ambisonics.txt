@@ -1,0 +1,10 @@
+Ambisonics [General, expert, Reference]
+PLAIN: A way to store sound from all directions around a listening point, including above and below.
+DO: Record or render in ambisonics and decode to the listener's speakers or headphones.
+NAMES: UE class UAmbisonicsEncodingSettings; UE class USoundSubmix
+VERIFY: Rotating the listener rotates the sound field, and the sound stays at the same direction in the world.
+AVOID: Never mix ambisonic and stereo layers without decoding.
+NEEDS: Binaural; Surround
+names checked in: the installed engine
+SEE: Spatialisation; Binaural
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ambisonics

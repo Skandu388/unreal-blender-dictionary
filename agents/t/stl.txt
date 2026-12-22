@@ -1,0 +1,10 @@
+STL [General, core, Reference]
+PLAIN: A simple mesh format of triangles only, with no colour, UVs or units; mainly used for 3D printing.
+DO: Use STL for triangle-only shapes such as 3D printing; expect no UVs, colour or units.
+NAMES: Blender operator bpy.ops.wm.stl_export; Blender operator bpy.ops.wm.stl_import
+VERIFY: The re-imported mesh has the same triangle count and no UV layer.
+AVOID: Do not use STL for textured game assets.
+NEEDS: Scale and units
+names checked in: the manual
+SEE: OBJ; PLY; Watertight
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=STL

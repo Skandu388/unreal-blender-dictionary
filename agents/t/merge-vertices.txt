@@ -1,0 +1,10 @@
+Merge (vertices) [Blender, core, Essential]
+PLAIN: A command that joins selected vertices into one.
+DO: Merge the selected vertices at the centre, or by distance for doubles.
+NAMES: Blender operator bpy.ops.mesh.merge; Blender operator bpy.ops.mesh.remove_doubles
+VERIFY: len(mesh.vertices) falls by the merged count.
+AVOID: Do not merge by distance with a large threshold; detail collapses.
+NEEDS: Edit mode
+names checked in: both
+SEE: Merge by Distance; Weld modifier; Edit mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Merge%20%28vertices%29

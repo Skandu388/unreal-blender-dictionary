@@ -1,0 +1,10 @@
+Rule of thirds [General, core, Essential]
+PLAIN: A guideline: imagine the frame cut into nine equal parts by two horizontal and two vertical lines, and put key elements on those lines or where they cross.
+DO: Turn on the thirds guide and place the main subject or eyes on a guide line or crossing.
+NAMES: Blender prop Camera.show_composition_thirds
+VERIFY: In the camera view the subject's centre sits within a few percent of a thirds line.
+AVOID: Never apply it to a symmetrical shot that needs centring.
+NEEDS: Composition
+names checked in: the manual
+SEE: Composition; Headroom; Lead room
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rule%20of%20thirds

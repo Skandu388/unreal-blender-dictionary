@@ -1,0 +1,10 @@
+Multicam [Blender, pro, Reference]
+PLAIN: An editing mode where several camera angle strips are cut between like a live switcher.
+DO: Add the camera angle strips, add a multicam strip with its source, and switch angles while playing.
+NAMES: Blender operator bpy.ops.sequencer.split_multicam; Blender prop MulticamStrip.multicam_source
+VERIFY: Playback switches between angles at the recorded cuts and the result stays in sync.
+AVOID: Never use angles with different frame rates.
+NEEDS: Sequencer Scene
+names checked in: the manual
+SEE: Video Sequencer; Camera markers
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Multicam

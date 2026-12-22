@@ -1,0 +1,10 @@
+Detail texturing [General, pro, Useful]
+PLAIN: Adding a small, tiling texture on top of a larger one so close-up views have fine grain.
+DO: Layer a small tiling detail texture over the base texture through the engine detail function, with a separate tiling scale.
+NAMES: UE material function DetailTexturing; UE node TextureCoordinate; UE node Multiply
+VERIFY: Screenshot close up and far away: fine grain visible near, no visible repeat pattern far.
+AVOID: Never tile the detail at the same scale as the base map; the repeat shows.
+NEEDS: Tiling breakup
+names checked in: the installed engine
+SEE: Tiling breakup; Macro variation; Texture sample
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Detail%20texturing

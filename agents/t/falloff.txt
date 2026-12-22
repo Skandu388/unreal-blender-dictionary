@@ -1,0 +1,10 @@
+Falloff [General, core, Useful]
+PLAIN: A curve that sets how the brush effect fades from its centre to its edge.
+DO: Choose how light or an effect fades with distance and set its reach explicitly.
+NAMES: UE prop ULightComponent::AttenuationRadius; UE prop ULightComponent::bUseInverseSquaredFalloff; UE prop ULightComponent::LightFalloffExponent; Blender node ShaderNodeLightFalloff (Quadratic, Linear, Constant)
+VERIFY: Sample brightness at 1, 2 and 4 units: inverse-square falloff gives 1, one quarter and one sixteenth.
+AVOID: Never set a huge attenuation radius to light everything; cost grows with reach.
+NEEDS: Inverse-square law
+names checked in: both
+SEE: Brush; Alpha; Stroke
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Falloff

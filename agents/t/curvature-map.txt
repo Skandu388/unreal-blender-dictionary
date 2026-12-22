@@ -1,0 +1,10 @@
+Curvature map [General, pro, Useful]
+PLAIN: A baked greyscale map showing where the surface is curved outward (convex) and inward (concave).
+DO: Bake a curvature map from the high-poly to drive edge wear and masks.
+NAMES: Blender operator bpy.ops.object.bake
+VERIFY: Baked map is mid-gray on flat surfaces, brighter on convex edges, darker in concave crevices.
+AVOID: Never bake curvature from a low-density mesh; edges band.
+NEEDS: High to low
+names checked in: the manual
+SEE: Bake; Ambient occlusion map; Edge wear
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curvature%20map

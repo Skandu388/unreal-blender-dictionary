@@ -1,0 +1,10 @@
+Gamut [General, core, Reference]
+PLAIN: The range of colours a colour space or a device can reproduce.
+DO: Keep colours inside the target gamut and check conversion between spaces.
+NAMES: Blender prop ColorManagedDisplaySettings.display_device
+VERIFY: Convert and convert back: values return within tolerance; no channel is clipped.
+AVOID: Never save wide-gamut colours as sRGB without conversion.
+NEEDS: Colour space
+names checked in: the manual
+SEE: Colour space; sRGB; Rec.2020
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gamut

@@ -1,0 +1,10 @@
+Hue [General, core, Useful]
+PLAIN: What is usually called the colour itself: red, orange, yellow, green, blue and on around the colour wheel.
+DO: Shift the colour angle without changing brightness by using the hue input of a hue adjust node.
+NAMES: Blender node ShaderNodeHueSaturation; UE node RGBToHSV; UE node HSVToRGB
+VERIFY: After the shift, saturation and value read back unchanged and only the hue angle moved.
+AVOID: Never shift hue on grey pixels and expect any change; they have no hue.
+NEEDS: HSV; Colour wheel
+names checked in: both
+SEE: Saturation; Value; Colour wheel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hue

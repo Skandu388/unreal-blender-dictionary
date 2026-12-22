@@ -1,0 +1,10 @@
+Material layering for characters [Unreal, pro, Useful]
+PLAIN: Building a character's surface from stacked layers, such as skin, dirt, wetness and cloth wear, mixed with masks.
+DO: Stack skin, cloth and metal as Material Layers, each with its own masks, in one character Material.
+NAMES: UE class UMaterialExpressionMaterialAttributeLayers; UE class UMaterialFunctionMaterialLayer; UE class UMaterialFunctionMaterialLayerBlend
+VERIFY: Each body zone shows its own surface; the instance exposes separate layer parameters.
+AVOID: Never paint zones into the base color alone; roughness and normal can't follow.
+NEEDS: Material Layer
+names checked in: the installed engine
+SEE: Material Layer; Material attributes; Material Instance Dynamic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20layering%20for%20characters

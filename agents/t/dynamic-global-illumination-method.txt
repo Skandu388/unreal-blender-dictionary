@@ -1,0 +1,10 @@
+Dynamic Global Illumination Method [Unreal, core, Essential]
+PLAIN: The project setting that picks how bounced light is done (None, Lumen, Screen Space or a plugin).
+DO: Set the project's Dynamic Global Illumination Method to Lumen, or None when baked.
+NAMES: UE prop DynamicGlobalIlluminationMethod; UE cvar r.DynamicGlobalIlluminationMethod
+VERIFY: Read the console variable value with r.DynamicGlobalIlluminationMethod; the Lumen view modes work only when Lumen is on.
+AVOID: Do not change it without restarting the editor for shaders to rebuild.
+NEEDS: Lumen
+names checked in: the installed engine
+SEE: Lumen; Global illumination; Lumen reflections
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dynamic%20Global%20Illumination%20Method

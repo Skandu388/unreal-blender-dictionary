@@ -1,0 +1,10 @@
+Sharp vs smooth normals on bevels [Blender, pro, Useful]
+PLAIN: On a bevelled hard-surface model, the narrow bevel strips are shaded smooth and the large faces stay flat-looking.
+DO: Smooth the bevel and keep the face normals flat with Harden Normals or Weighted Normal.
+NAMES: Blender modifier Bevel; Blender modifier Weighted Normal
+VERIFY: Matcap shows flat faces and smooth bevels with no gradient across panels.
+AVOID: Never smooth shade without handling the normals.
+NEEDS: Bevel
+names checked in: the manual
+SEE: Weighted normals; Bevels for highlights
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sharp%20vs%20smooth%20normals%20on%20bevels

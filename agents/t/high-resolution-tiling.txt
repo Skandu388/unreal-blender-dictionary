@@ -1,0 +1,10 @@
+High resolution tiling [Unreal, pro, Useful]
+PLAIN: Rendering a huge picture in several smaller tiles and stitching them.
+DO: Render a very large image in tiles in the Movie Render Queue and set tile count and overlap.
+NAMES: UE class UMoviePipelineHighResSetting; UE property TileCount; UE property OverlapRatio
+VERIFY: The output image has the full requested size and shows no seams along tile borders.
+AVOID: Do not use tiling with screen-space effects without overlap; seams appear.
+NEEDS: Offline rendering
+names checked in: the installed engine
+SEE: Movie Render Queue; Resolution; VRAM
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=High%20resolution%20tiling

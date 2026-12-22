@@ -1,0 +1,11 @@
+Deferred rendering [General, core, Useful]
+PLAIN: Unreal's default method: first record surface facts for every pixel, then compute the lighting in a second step.
+DO: Author materials for the deferred path: write surface data to the base pins and avoid per-light math in the material.
+NAMES: UE cvar r.ForwardShading
+SET: r.ForwardShading = 0 (deferred)
+VERIFY: Run 'r.ForwardShading' in the console; it prints 0 for deferred, and shading-model pins on the material take effect.
+AVOID: Do not assume forward-only features, such as MSAA, are available in deferred.
+NEEDS: Forward rendering
+names checked in: the installed engine
+SEE: DBuffer decal; Forward rendering; GBuffer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Deferred%20rendering

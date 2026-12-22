@@ -1,0 +1,10 @@
+stat game [Unreal, pro, Useful]
+PLAIN: Shows how long the various gameplay ticks take.
+DO: Run stat game and read the biggest tick groups.
+NAMES: UE console command stat game
+VERIFY: Lines for tick groups and actor ticks show times in ms.
+AVOID: Never confuse game time with render time.
+NEEDS: stat unit
+names checked in: the installed engine
+SEE: Game thread; Tick; stat unit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20game

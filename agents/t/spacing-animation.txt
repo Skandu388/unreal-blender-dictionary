@@ -1,0 +1,10 @@
+Spacing (animation) [General, core, Reference]
+PLAIN: In animation, the gaps between an object's positions on successive frames.
+DO: Set the distance between positions on successive frames: small gaps near the ease, larger in the fast part.
+NAMES: Blender operator bpy.ops.pose.paths_calculate
+VERIFY: In the motion path, the frame dots are close at the slow ends and far apart in the fast part.
+AVOID: Do not use equal spacing for a move with ease.
+NEEDS: Timing; Arcs
+names checked in: the manual
+SEE: Timing; Ease in and ease out; Arcs
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spacing%20%28animation%29

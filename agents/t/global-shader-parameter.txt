@@ -1,0 +1,10 @@
+Global shader parameter [Unreal, expert, Reference]
+PLAIN: A value kept once for the whole scene that any shader can read.
+DO: Declare a global shader parameter struct with the shader parameter macros and bind it from C++.
+NAMES: UE macro BEGIN_GLOBAL_SHADER_PARAMETER_STRUCT; UE macro IMPLEMENT_GLOBAL_SHADER_PARAMETER_STRUCT; UE class FGlobalShader
+VERIFY: The module compiles and the parameter is readable in the shader.
+AVOID: Never change the struct layout without recompiling the shaders.
+NEEDS: Compute shader
+names checked in: the installed engine
+SEE: Material Parameter Collection; Parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Global%20shader%20parameter

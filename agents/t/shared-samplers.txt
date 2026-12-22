@@ -1,0 +1,10 @@
+Shared samplers [Unreal, pro, Useful]
+PLAIN: A setting that lets many textures use the same reading rules (wrap, filter), avoiding the sampler limit.
+DO: Set the texture sample node's sampler source to a shared sampler, so many textures use one slot.
+NAMES: UE prop UMaterialExpressionTextureBase::SamplerSource; UE enum SSM_Wrap_WorldGroupSettings; UE enum SSM_Clamp_WorldGroupSettings
+VERIFY: The sampler count in Platform Stats drops, and the textures still look right.
+AVOID: Never share samplers on textures that need different wrap modes.
+NEEDS: Texture sampler limit
+names checked in: the installed engine
+SEE: Texture sampler limit; Texture sample
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shared%20samplers

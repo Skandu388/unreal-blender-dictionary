@@ -1,0 +1,10 @@
+Automation [General, pro, Reference]
+PLAIN: Letting a script do repetitive asset work, such as exporting, importing, renaming and checking, instead of doing it by hand.
+DO: Script repeated asset work with the editor's Python or the Blender background mode, and return a non-zero exit code on failure.
+NAMES: UE command-line argument -ExecutePythonScript; UE class UEditorAssetLibrary; Blender argument --background; Blender argument --python
+VERIFY: The script run exits 0 and writes its log file.
+AVOID: Do not script steps that have no check.
+NEEDS: Python scripting for pipelines
+names checked in: both
+SEE: Python scripting for pipelines; Headless mode; Commandlet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Automation

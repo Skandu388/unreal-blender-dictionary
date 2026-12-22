@@ -1,0 +1,10 @@
+Material layering for environments [Unreal, pro, Useful]
+PLAIN: Building level surfaces from stacked layers like stone, moss and snow, mixed with masks from vertex paint or world position.
+DO: Stack ground, moss and dirt layers with height-based blends; expose per-layer tiling and tint on the instance.
+NAMES: UE class UMaterialExpressionMaterialAttributeLayers; UE material function HeightLerp; UE material function WorldAlignedBlend
+VERIFY: A fly-over screenshot shows layers meeting at height edges, not smooth mush.
+AVOID: Never share one tiling scale for all layers.
+NEEDS: Material Layer Blend; Top-facing mask
+names checked in: the installed engine
+SEE: Material Layer Blend; Vertex painting; World aligned texture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20layering%20for%20environments

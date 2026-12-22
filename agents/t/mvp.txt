@@ -1,0 +1,10 @@
+MVP [General, core, Reference]
+PLAIN: Minimum viable product: the version with only the features needed for early users to try it and give feedback.
+DO: Build only the smallest playable core loop and test it with a person before extending.
+NAMES: none needed
+VERIFY: A person plays the core loop start to end with the build alone.
+AVOID: Do not call it MVP while required features are missing.
+NEEDS: Core loop
+no names checked
+SEE: Prototype; Vertical slice; Core loop
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=MVP

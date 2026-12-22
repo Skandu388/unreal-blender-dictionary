@@ -1,0 +1,10 @@
+Corrective shape [General, pro, Useful]
+PLAIN: A small sculpted fix stored as a shape that is added in when a joint reaches a pose, to repair places where the skin looks bad, such as a bent elbow.
+DO: Sculpt a shape key at the extreme pose and drive its value from the joint's rotation with a driver.
+NAMES: Blender operator bpy.ops.object.shape_key_add; Blender prop ShapeKey.value; Blender type bpy.types.Driver; Blender type bpy.types.DriverVariable; UE struct FAnimNode_PoseDriver
+VERIFY: At the extreme angle the driven value is 1 and the joint's volume looks right; at rest it is 0.
+AVOID: Do not sculpt the fix on a posed mesh without storing it relative to the rest shape.
+NEEDS: Shape key driver; Pose Driver
+names checked in: both
+SEE: Driver; Shape key; Pose Driver
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Corrective%20shape

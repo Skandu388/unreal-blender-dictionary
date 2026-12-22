@@ -1,0 +1,10 @@
+Non-diegetic [General, core, Useful]
+PLAIN: Sound that belongs to the audience only, not to the story world, so the characters cannot hear it.
+DO: Play score and interface sounds as flat 2D sounds, with no spatialisation.
+NAMES: UE prop FSoundAttenuationSettings.bSpatialize; UE class USoundWave
+VERIFY: Moving the listener does not change the sound's pan or level.
+AVOID: Never attach the score to a world actor.
+NEEDS: Diegetic
+names checked in: the installed engine
+SEE: Diegetic; Dynamic music
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Non-diegetic

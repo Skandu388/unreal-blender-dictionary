@@ -1,0 +1,10 @@
+Anticipation [General, core, Essential]
+PLAIN: A small movement in the opposite direction before the main action, such as bending the knees before a jump.
+DO: Key a small pose that moves opposite to the main action before the action starts.
+NAMES: none needed
+VERIFY: In the Graph Editor or Curve Editor the channel moves against the main direction first, then reverses.
+AVOID: Do not start the main move from the rest pose; it reads as sudden.
+NEEDS: Timing
+no names checked
+SEE: Follow-through; Squash and stretch; Timing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Anticipation

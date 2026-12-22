@@ -1,0 +1,10 @@
+Bloom [General, core, Essential]
+PLAIN: A glow around very bright things, like how a bright lamp seems to bleed light into the air.
+DO: Set bloom intensity in a post process so only very bright pixels glow.
+NAMES: UE struct FPostProcessSettings BloomIntensity; UE cvar r.DefaultFeature.Bloom; UE cvar r.BloomQuality
+VERIFY: Compare screenshots with BloomIntensity 0 and the chosen value; glow must appear only around the brightest sources.
+AVOID: Do not use bloom to fake brightness on mid-tone surfaces.
+NEEDS: Post Process Volume
+names checked in: the installed engine
+SEE: Lens flare; Tone mapping; Exposure
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bloom

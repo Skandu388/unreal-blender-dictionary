@@ -1,0 +1,9 @@
+Surfel GI [General, expert, Reference]
+PLAIN: Lighting worked out by covering surfaces with many tiny flat discs and storing the light that lands on each disc.
+DO: Name the technique when asked: lighting stored on tiny surface discs; Unreal does not use this name.
+NAMES: none needed
+VERIFY: State in the answer which method the project uses, read from its lighting settings.
+AVOID: Do not claim Unreal uses surfels.
+no names checked
+SEE: Global illumination; DDGI; VXGI
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Surfel%20GI

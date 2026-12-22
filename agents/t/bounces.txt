@@ -1,0 +1,10 @@
+Bounces [General, core, Useful]
+PLAIN: The number of times a ray of light may reflect off surfaces before it stops.
+DO: Set the Cycles light-path bounce limits per type instead of one high global number.
+NAMES: Blender prop scene.cycles.max_bounces; Blender prop scene.cycles.diffuse_bounces; Blender prop scene.cycles.glossy_bounces; Blender prop scene.cycles.transmission_bounces; Blender prop scene.cycles.volume_bounces; Blender prop scene.cycles.transparent_max_bounces
+VERIFY: Read the properties back; render a glass-heavy shot and compare: black glass means transmission_bounces is too low.
+AVOID: Do not raise every bounce limit together; time grows, noise barely changes.
+NEEDS: Samples per pixel
+names checked in: the manual
+SEE: Light paths; Global illumination; Path tracing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bounces

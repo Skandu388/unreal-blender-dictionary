@@ -1,0 +1,10 @@
+Rotation order [Blender, pro, Reference]
+PLAIN: The order in which the three Euler turns are applied.
+DO: Pick the Euler order that matches the target and write it with the angles.
+NAMES: Blender prop Object.rotation_mode; Blender prop Object.rotation_euler; UE struct FRotator
+VERIFY: Same three angles in two orders give different orientations; the target tool shows the same result.
+AVOID: Never apply angles from one order in another.
+NEEDS: Euler angles
+names checked in: both
+SEE: Euler angles; Gimbal lock; Quaternion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rotation%20order

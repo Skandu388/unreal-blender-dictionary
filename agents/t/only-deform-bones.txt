@@ -1,0 +1,11 @@
+Only deform bones [Blender, pro, Useful]
+PLAIN: An export option that writes only bones that deform the mesh, plus non-deforming ones that have deforming children.
+DO: Enable Only Deform Bones on export so helper bones are left out.
+NAMES: Blender prop use_armature_deform_only; Blender prop use_deform
+SET: use_armature_deform_only = true
+VERIFY: The imported skeleton lists only bones that carry weights, plus their parents.
+AVOID: Do not leave out a bone that animation needs.
+NEEDS: Leaf bones
+names checked in: the manual
+SEE: Leaf bones; Skeleton; FBX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Only%20deform%20bones

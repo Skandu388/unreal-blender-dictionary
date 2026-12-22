@@ -1,0 +1,10 @@
+HDRI [Blender, core, Essential]
+PLAIN: A 360 degree photo that stores real light brightness, used to light a scene and show in reflections.
+DO: Load an HDRI as environment light and background, with its exposure checked.
+NAMES: Blender node Environment Texture; Blender node Background; UE class UTextureCube; UE class USkyLightComponent
+VERIFY: Render a chrome ball; it must reflect the HDRI with no seam, and the lighting direction must match the sun in the picture.
+AVOID: Do not use an 8-bit sky picture as light; the sun clips.
+NEEDS: Environment light
+names checked in: both
+SEE: Environment light; World shader; Cubemap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HDRI

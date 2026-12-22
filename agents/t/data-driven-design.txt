@@ -1,0 +1,10 @@
+Data-driven design [General, core, Useful]
+PLAIN: Keeping the rules and numbers of a game in data files or assets instead of writing them into the code, so they can change without recompiling.
+DO: Move numbers and content into Data Assets or Data Tables; code reads them by id.
+NAMES: UE class UDataAsset; UE class UDataTable; UE class UPrimaryDataAsset
+VERIFY: Change a value in the asset; behaviour changes in PIE with no recompile.
+AVOID: Do not hardcode tuning values.
+NEEDS: Data Asset; Data Table
+names checked in: the installed engine
+SEE: Data Asset; Data Table; Single source of truth
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Data-driven%20design

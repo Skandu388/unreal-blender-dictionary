@@ -1,0 +1,10 @@
+Lens settings [Unreal, pro, Useful]
+PLAIN: The Cine Camera's lens group: focal-length and f-stop limits, closest focus distance, anamorphic squeeze and blade count; the current focal length and aperture are set on the camera.
+DO: Set the Cine Camera lens limits and focus distance range to the real lens.
+NAMES: UE struct FCameraLensSettings; UE prop FCameraLensSettings.MinFocalLength; UE prop FCameraLensSettings.MaxFocalLength; UE prop FCameraLensSettings.MinFStop; UE prop FCameraLensSettings.MinimumFocusDistance; UE prop FCameraLensSettings.SqueezeFactor
+VERIFY: Read back the fields; the camera's focal length and aperture are clamped to the lens range and the desqueezed picture has the intended width.
+AVOID: Never type a squeeze factor on a spherical lens.
+NEEDS: Filmback; Prime lens
+names checked in: the installed engine
+SEE: Cine Camera Actor; Focal length; Aperture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lens%20settings

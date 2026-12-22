@@ -1,0 +1,10 @@
+Emitter Spawn [Unreal, pro, Useful]
+PLAIN: The stack group that runs once when the emitter starts.
+DO: Put one-time emitter setup modules in the Emitter Spawn group.
+NAMES: UE script usage EmitterSpawnScript
+VERIFY: The modules appear under Emitter Spawn in the stack and run once at emitter start.
+AVOID: Do not place per-frame logic here; it runs only once.
+NEEDS: Emitter Update
+names checked in: the installed engine
+SEE: Emitter Update; Niagara stack; Particle Spawn
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Emitter%20Spawn

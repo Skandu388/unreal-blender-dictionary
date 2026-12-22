@@ -1,0 +1,10 @@
+Sculpt level [Blender, pro, Useful]
+PLAIN: The Multires level you are currently sculpting on, separate from the viewport and render levels.
+DO: Set the Multires Sculpt level for the form scale you are working at.
+NAMES: Blender prop MultiresModifier.sculpt_levels; Blender prop MultiresModifier.levels; Blender prop MultiresModifier.total_levels
+VERIFY: Read back sculpt_levels; strokes affect only that and higher resolutions.
+AVOID: Never sculpt big forms on the highest level.
+NEEDS: Base mesh
+names checked in: the manual
+SEE: Multiresolution; Subdivision level
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sculpt%20level

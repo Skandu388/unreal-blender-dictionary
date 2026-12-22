@@ -1,0 +1,10 @@
+Close-up [General, core, Useful]
+PLAIN: A shot that fills the frame with a face or an object.
+DO: Frame the face or object so it fills most of the frame, using a longer lens or a nearer camera.
+NAMES: Blender prop Camera.lens; UE prop UCineCameraComponent.CurrentFocalLength
+VERIFY: In a screenshot the subject's head or object spans most of the frame height.
+AVOID: Never fix a loose frame by cropping afterwards.
+NEEDS: Shot size; Focal length
+names checked in: both
+SEE: Extreme close-up; Medium shot; Insert
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Close-up

@@ -1,0 +1,10 @@
+Topology for animation [General, pro, Useful]
+PLAIN: Mesh layout built so a model bends cleanly, with edges following important features.
+DO: Place edge loops so they follow the muscles and the deformation of joints and mouth.
+NAMES: Blender operator bpy.ops.mesh.loopcut_slide; Blender prop ShapeKey.value
+VERIFY: Pose or shape-key test screenshot: deformed areas keep smooth shapes without collapsed faces.
+AVOID: Never choose loops only for a static look.
+NEEDS: Facial edge loops; Joint loops
+names checked in: the manual
+SEE: Joint loops; Edge flow; Skinning
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Topology%20for%20animation

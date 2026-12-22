@@ -1,0 +1,10 @@
+Object dimensions [Blender, core, Reference]
+PLAIN: The size of an object's bounding box in the current units.
+DO: Read or set the object size in the sidebar or by property.
+NAMES: Blender prop Object.dimensions
+VERIFY: obj.dimensions prints the intended metre values.
+AVOID: Never set dimensions on a scaled-and-unapplied object when scale should stay 1.
+NEEDS: Apply scale
+names checked in: the manual
+SEE: Real-world scale; Apply scale
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Object%20dimensions

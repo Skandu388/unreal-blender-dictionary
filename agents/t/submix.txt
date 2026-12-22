@@ -1,0 +1,10 @@
+Submix [Unreal, core, Useful]
+PLAIN: A channel inside Unreal's audio engine that sounds are sent to, like a mixer bus, where effects such as reverb and EQ can be added.
+DO: Send related sounds into one shared submix and set level and effects once on it.
+NAMES: UE class USoundSubmix; UE class UAudioBus; UE class USoundClass
+VERIFY: Changing the submix output volume changes all sounds routed to it and no others.
+AVOID: Never route one sound to two submixes without meaning to double it.
+NEEDS: Submix
+names checked in: the installed engine
+SEE: Mix; Reverb
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Submix

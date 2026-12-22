@@ -1,0 +1,10 @@
+Instruction count [Unreal, pro, Essential]
+PLAIN: The number of steps a shader performs, shown in the Material editor's stats.
+DO: Read the instruction count in the Material Editor Stats panel and keep it under the project budget.
+NAMES: UE class FMaterialEditor
+VERIFY: The Stats panel prints Base pass instruction counts; compare them with the budget.
+AVOID: Do not compare counts across platforms; check the Platform Stats.
+NEEDS: Material stats
+names checked in: the installed engine
+SEE: Shader complexity view; Texture sample; Pixel shader
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Instruction%20count

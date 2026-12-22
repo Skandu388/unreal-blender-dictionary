@@ -1,0 +1,11 @@
+World Machine [General, expert, Reference]
+PLAIN: A standalone program that builds terrain from a node graph and simulates erosion.
+DO: Export heightmap and masks from World Machine at an allowed landscape size and import them.
+NAMES: UE menu Modes > Landscape > Manage > New > Import from File
+SET: sizes 127, 253, 505, 1009, 2017, 4033, 8129 pixels square
+VERIFY: Imported Overall Resolution equals the export size.
+AVOID: Do not resize in the editor; resampling blurs detail.
+NEEDS: Heightmap; Landscape resolution rules
+names checked in: the installed engine
+SEE: Gaea; Houdini heightfield; Heightmap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20Machine

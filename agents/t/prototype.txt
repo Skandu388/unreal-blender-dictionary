@@ -1,0 +1,10 @@
+Prototype [General, core, Reference]
+SAME AS: MVP
+PLAIN: A rough, quickly built version made to test whether an idea works or is fun.
+DO: Build the riskiest mechanic in grey boxes with placeholder art in the shortest time.
+NAMES: none needed
+VERIFY: One build runs the mechanic end to end.
+AVOID: Do not polish prototype assets.
+no names checked
+SEE: MVP; Vertical slice; Tech debt
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Prototype

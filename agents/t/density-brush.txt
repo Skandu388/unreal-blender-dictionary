@@ -1,0 +1,10 @@
+Density brush [Blender, pro, Reference]
+PLAIN: A Dyntopo-only brush that adds or removes mesh detail by collapsing short edges, for polishing and simplifying the mesh while you sculpt.
+DO: Even out polygon density locally with the Density brush asset (Simplify type).
+NAMES: Blender brush asset Density
+VERIFY: Wireframe screenshot: density in the stroked area is more uniform afterwards.
+AVOID: Never use Density on a Multires mesh.
+NEEDS: Brush
+names checked in: the manual
+SEE: Dyntopo; Detail size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Density%20brush

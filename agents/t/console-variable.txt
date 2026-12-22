@@ -1,0 +1,9 @@
+Console variable [Unreal, core, Essential]
+PLAIN: A named setting you can change while the game or editor runs by typing its name and a value into the console.
+DO: Declare with TAutoConsoleVariable or FAutoConsoleVariableRef and set with the console or in an ini under [SystemSettings].
+NAMES: UE class TAutoConsoleVariable; UE class FAutoConsoleVariableRef; UE function IConsoleManager::FindConsoleVariable
+VERIFY: Typing the variable name alone in the console prints its value.
+AVOID: Do not read a cvar value on a hot path without caching its reference.
+names checked in: the installed engine
+SEE: Console command; Config file; Scalability
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Console%20variable

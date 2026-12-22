@@ -1,0 +1,10 @@
+Curve Editor [Unreal, core, Essential]
+PLAIN: A graph view of keyframes where you shape how values change over time.
+DO: Open the curve editor and shape keyframe curves by adjusting tangents and keys.
+NAMES: Blender operator bpy.ops.graph.interpolation_type
+VERIFY: Select a key: its curve segment shows the new interpolation and the motion eases accordingly.
+AVOID: Never edit curves with a mixed selection of unrelated channels.
+NEEDS: Interpolation
+names checked in: the manual
+SEE: Keyframe; Interpolation; Sequencer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curve%20Editor

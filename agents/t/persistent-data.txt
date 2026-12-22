@@ -1,0 +1,10 @@
+Persistent data [Blender, pro, Reference]
+PLAIN: A Cycles option that keeps the scene loaded between frames of an animation.
+DO: Keep scene data between frames for an animation render.
+NAMES: Blender prop scene.render.use_persistent_data
+VERIFY: Read it back as True; render time per frame after the first drops.
+AVOID: Do not use it for a scene whose geometry changes a lot between frames.
+NEEDS: Offline rendering
+names checked in: the manual
+SEE: Cycles; Render farm
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Persistent%20data

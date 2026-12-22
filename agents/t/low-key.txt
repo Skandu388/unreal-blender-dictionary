@@ -1,0 +1,10 @@
+Low key [General, pro, Reference]
+PLAIN: A dark, high-contrast look where much of the picture sits in shadow.
+DO: Lower fill and exposure and use a single hard key for a dark, contrasty look.
+NAMES: UE prop AutoExposureBias; UE prop Intensity
+VERIFY: The histogram must lean left with a few bright highlights.
+AVOID: Do not crush all detail.
+NEEDS: Key light
+names checked in: the installed engine
+SEE: High key; Contrast ratio; Mood
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Low%20key

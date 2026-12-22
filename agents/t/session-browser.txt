@@ -1,0 +1,10 @@
+Session Browser [Unreal, pro, Useful]
+PLAIN: The Unreal Insights window that lists running games and saved traces so you can connect to one or open it.
+DO: Open Unreal Insights, pick the running session or saved trace in the browser and open it.
+NAMES: UE tool Unreal Insights
+VERIFY: The session appears in the list and opens a Timing view.
+AVOID: Never open a trace from another build id without its symbols.
+NEEDS: Unreal Insights
+names checked in: the installed engine
+SEE: Unreal Insights; utrace file; Trace channel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Session%20Browser

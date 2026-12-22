@@ -1,0 +1,10 @@
+Recompute Normals [Unreal, pro, Reference]
+PLAIN: The legacy FBX importer's option for whether normals come from the file or are recomputed.
+DO: Choose Import Normals or Compute Normals on the legacy FBX importer, and check shading after import.
+NAMES: UE property NormalImportMethod
+VERIFY: Shading of the imported mesh matches the source in a lit screenshot.
+AVOID: Do not recompute normals on a mesh with hand-edited normals.
+NEEDS: Import tangents
+names checked in: the installed engine
+SEE: Normal map; Custom normals; Import tangents
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Recompute%20Normals

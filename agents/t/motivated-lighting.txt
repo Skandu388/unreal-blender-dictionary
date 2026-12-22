@@ -1,0 +1,10 @@
+Motivated lighting [General, pro, Useful]
+PLAIN: Lighting that looks like it comes from a source in the scene, such as a window or lamp.
+DO: Place every light at a visible source or a plausible window.
+NAMES: none needed
+VERIFY: Each lit area must trace back to a source in the screenshot.
+AVOID: Do not add an unexplained light.
+NEEDS: Practical light
+no names checked
+SEE: Practical light; Key light; Mood
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motivated%20lighting

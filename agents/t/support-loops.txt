@@ -1,0 +1,9 @@
+Support loops [Blender, pro, Reference]
+PLAIN: An extra ring of edges placed close to an edge you want to stay sharp, so smoothing does not round it off.
+DO: Add loops next to edges to keep them crisp under subdivision.
+NAMES: Blender operator mesh.loopcut_slide
+VERIFY: The edge holds at level 2 in a matcap render.
+AVOID: Never add support loops in places not subdivided.
+names checked in: the manual
+SEE: Holding edges; Subdivision surface; Crease
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Support%20loops

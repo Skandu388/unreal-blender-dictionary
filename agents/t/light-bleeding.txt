@@ -1,0 +1,11 @@
+Light bleeding [General, pro, Reference]
+SAME AS: Light leak
+PLAIN: Light showing in an area that should be fully in shadow.
+DO: Increase the wall thickness or lower shadow bias to stop light showing through.
+NAMES: UE prop ShadowBias; UE prop ShadowSlopeBias; UE prop bUseRayTracedDistanceFieldShadows
+VERIFY: A screenshot of the corner must show no bright seam.
+AVOID: Do not raise bias to the point the shadow detaches.
+NEEDS: Shadow bias
+names checked in: the installed engine
+SEE: Light leak; Shadow bias; Color bleeding
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20bleeding

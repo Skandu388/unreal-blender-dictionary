@@ -1,0 +1,10 @@
+Depth of field [General, core, Essential]
+PLAIN: The range of distance that looks sharp, with the rest blurred.
+DO: Enable depth of field on the camera and set the focus distance or focus object.
+NAMES: Blender prop CameraDOFSettings.use_dof; Blender prop CameraDOFSettings.focus_distance; Blender prop CameraDOFSettings.focus_object; UE prop UCineCameraComponent.CurrentFocusDistance; UE struct FCameraFocusSettings
+VERIFY: In a render the subject is sharp and things before and behind it are blurred.
+AVOID: Never set focus distance by eye; read it from the subject distance.
+NEEDS: Aperture; Focal length
+names checked in: both
+SEE: Aperture; Bokeh; Hyperfocal distance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Depth%20of%20field

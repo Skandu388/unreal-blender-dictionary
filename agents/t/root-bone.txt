@@ -1,0 +1,10 @@
+Root bone [General, core, Essential]
+PLAIN: A bone with no parent, at the top of a skeleton's hierarchy, that everything else hangs from.
+DO: Give each skeleton a single root bone with no parent and parent everything under it.
+NAMES: UE struct FReferenceSkeleton; Blender prop EditBone.parent
+VERIFY: Count bones whose parent is None; the result is exactly one.
+AVOID: Do not add a second top-level bone; the engine gets two roots.
+NEEDS: Parent bone
+names checked in: both
+SEE: Root motion; Hierarchy; Pelvis
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Root%20bone

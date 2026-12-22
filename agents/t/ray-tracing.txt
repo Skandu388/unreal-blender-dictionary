@@ -1,0 +1,9 @@
+Ray tracing [General, core, Essential]
+PLAIN: Calculating light by shooting imaginary rays through the scene and seeing what they hit.
+DO: Enable ray tracing in project settings and restart so shaders compile.
+NAMES: UE cvar r.RayTracing; UE cvar r.Lumen.HardwareRayTracing; UE prop bEnableRayTracing
+VERIFY: Read r.RayTracing back; the editor must show Hardware Ray Tracing options.
+AVOID: Do not enable on unsupported hardware.
+names checked in: the installed engine
+SEE: Path tracing; Hardware ray tracing; Denoising
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ray%20tracing

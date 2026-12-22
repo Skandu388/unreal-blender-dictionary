@@ -1,0 +1,10 @@
+Skin modifier [Blender, pro, Reference]
+PLAIN: Builds a mesh around the edges and vertices of a stick skeleton.
+DO: Add a Skin modifier to an edge skeleton, mark a root vertex and size the radius, then add Subdivision Surface.
+NAMES: Blender modifier type SKIN; Blender operator bpy.ops.mesh.customdata_skin_add; Blender operator bpy.ops.transform.skin_resize
+VERIFY: The evaluated mesh has faces around every edge of the skeleton.
+AVOID: Never skip the root vertex; the modifier needs one root per connected piece.
+NEEDS: Modifier stack
+names checked in: both
+SEE: Subdivision Surface modifier; Armature; Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skin%20modifier

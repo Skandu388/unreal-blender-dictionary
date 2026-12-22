@@ -1,0 +1,10 @@
+Simulate Physics [Unreal, core, Essential]
+PLAIN: A setting that hands an object to the physics engine so it falls, rolls and reacts instead of staying put.
+DO: Set Simulate Physics on the component whose collision is enabled, then read back the flag.
+NAMES: UE prop bSimulatePhysics; UE func SetSimulatePhysics; UE func SetCollisionEnabled
+VERIFY: IsSimulatingPhysics returns true and the body falls under gravity in Play In Editor.
+AVOID: Never enable it on a component with no collision; it falls through the floor.
+NEEDS: Chaos Physics
+names checked in: the installed engine
+SEE: Kinematic; Rigid body; Mass
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Simulate%20Physics

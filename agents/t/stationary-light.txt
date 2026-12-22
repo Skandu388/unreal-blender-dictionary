@@ -1,0 +1,10 @@
+Stationary light [Unreal, pro, Useful]
+PLAIN: A light whose position is fixed but whose brightness and colour may change; part of its work is baked.
+DO: Set Mobility to Stationary for baked indirect and live direct.
+NAMES: UE prop Mobility; UE enum EComponentMobility
+VERIFY: Read Mobility back; colour can change at runtime.
+AVOID: Do not exceed four overlaps.
+NEEDS: Light mobility
+names checked in: the installed engine
+SEE: Static light; Movable light; Overlapping light complexity
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stationary%20light

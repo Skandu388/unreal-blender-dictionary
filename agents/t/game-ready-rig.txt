@@ -1,0 +1,10 @@
+Game-ready rig [Blender, pro, Reference]
+PLAIN: A simplified skeleton of only the deforming bones, without helper or control bones, which is what gets sent to a game engine.
+DO: Export only deform bones: turn on deform-only and leave out controls, helpers and constraints.
+NAMES: Blender prop use_armature_deform_only; Blender operator bpy.ops.export_scene.fbx; Blender prop Bone.use_deform
+VERIFY: Import to Unreal; the Skeleton Tree lists only deform bones and the mesh deforms.
+AVOID: Do not export a Rigify-generated rig whole.
+NEEDS: Deform bone; Bone count
+names checked in: both
+SEE: Deform bone; Rigify; FBX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Game-ready%20rig

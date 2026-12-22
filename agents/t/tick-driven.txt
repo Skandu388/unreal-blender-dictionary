@@ -1,0 +1,10 @@
+Tick-driven [General, core, Reference]
+PLAIN: Code that checks the state every frame to see if anything changed.
+DO: Use Tick only for per-frame work; turn it off with SetActorTickEnabled(false) otherwise.
+NAMES: UE function AActor::SetActorTickEnabled; UE property AActor::PrimaryActorTick; UE function AActor::SetActorTickInterval
+VERIFY: stat game shows the Actor's tick time at 0 when disabled.
+AVOID: Do not leave Tick enabled by default on every Actor.
+NEEDS: Event-driven
+names checked in: the installed engine
+SEE: Event-driven; Tick; Timer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tick-driven

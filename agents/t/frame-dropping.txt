@@ -1,0 +1,10 @@
+Frame dropping [Blender, pro, Reference]
+PLAIN: Skipping frames during playback to keep time when the computer is too slow.
+DO: Turn frame dropping on for real-time playback and off when checking every frame.
+NAMES: Blender prop Scene.sync_mode; Blender prop Scene.use_audio_scrub
+VERIFY: Play at the scene frame rate; with frame dropping the displayed frame number stays in time with audio, without it playback slows but no frame is skipped.
+AVOID: Never judge motion quality on dropped frames; switch to no sync and step.
+NEEDS: Playback sync
+names checked in: the manual
+SEE: Playback sync; Proxy
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame%20dropping

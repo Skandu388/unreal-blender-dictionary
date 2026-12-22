@@ -1,0 +1,10 @@
+Mobile renderer [Unreal, pro, Useful]
+PLAIN: The lighter rendering path used for phones and standalone VR.
+DO: Preview the mobile renderer feature level and check mobile anti-aliasing.
+NAMES: UE cvar r.Mobile.AntiAliasing
+VERIFY: Console command r.Mobile.AntiAliasing prints a value; the viewport shows the reduced-feature look.
+AVOID: Do not judge mobile quality on the desktop renderer.
+NEEDS: Preview rendering level
+names checked in: the installed engine
+SEE: Forward shading; Feature level; Deferred shading
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mobile%20renderer

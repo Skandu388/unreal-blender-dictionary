@@ -1,0 +1,10 @@
+CPU simulation [Unreal, pro, Useful]
+PLAIN: Particles calculated by the main processor.
+DO: Set the emitter Sim Target to CPUSim when particles need gameplay readback, events or low counts.
+NAMES: UE enum ENiagaraSimTarget; UE value CPUSim
+SET: Sim Target = CPUSim
+VERIFY: Read back Sim Target on the emitter: it prints CPUSim; Niagara stat shows the cost on the CPU side.
+AVOID: Do not choose CPU for tens of thousands of particles.
+names checked in: the installed engine
+SEE: GPU simulation; Fixed bounds; Particle count budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=CPU%20simulation

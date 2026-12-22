@@ -1,0 +1,10 @@
+Subsequence [Unreal, pro, Useful]
+PLAIN: A sequence placed inside another sequence, so a big timeline is built from smaller ones.
+DO: Add a Subsequence track, add a section and choose the shot sequence.
+NAMES: UE class UMovieSceneSubTrack; UE class UMovieSceneSubSection
+VERIFY: The shot plays inside the master sequence at the section start.
+AVOID: Never edit the same shot in two places.
+NEEDS: Subsequence Track
+names checked in: the installed engine
+SEE: Subsequence Track; Master Sequence; Shot Track
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subsequence

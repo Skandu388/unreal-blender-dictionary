@@ -1,0 +1,10 @@
+Repro steps [General, core, Reference]
+PLAIN: The exact steps that make a bug happen again.
+DO: Number the steps from a fresh start: build, level, input, then the wrong result and the expected result.
+NAMES: none needed
+VERIFY: A second agent follows the steps and gets the same wrong result.
+AVOID: Never write steps that rely on a hidden state.
+NEEDS: Bug
+no names checked
+SEE: Bug; QA; Ticket
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Repro%20steps

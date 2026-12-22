@@ -1,0 +1,10 @@
+Proportions [General, core, Essential]
+PLAIN: The sizes of parts in relation to each other and to the whole.
+DO: Check part-to-part ratios against the reference with a measuring grid or orthographic overlay.
+NAMES: Blender prop SpaceView3D.region_3d
+VERIFY: Orthographic front screenshot: part heights relative to total height match the reference ratios.
+AVOID: Never judge proportions in perspective view.
+NEEDS: Reference; Landmarks
+names checked in: the manual
+SEE: Silhouette; Turnaround
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Proportions

@@ -1,0 +1,9 @@
+Function (Blueprint) [Unreal, core, Essential]
+PLAIN: A named, reusable group of Blueprint nodes with inputs and outputs.
+DO: Create a Function in My Blueprint with inputs and outputs and call it from the graph.
+NAMES: UE class UK2Node_FunctionEntry; UE class UK2Node_FunctionResult
+VERIFY: Compile shows no errors; calling the function in PIE returns the expected output.
+AVOID: Do not use a function for latent logic; use an event or macro.
+names checked in: the installed engine
+SEE: Macro (Blueprint); Pure function; Event Graph
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Function%20%28Blueprint%29

@@ -1,0 +1,10 @@
+Reflection (light) [General, core, Useful]
+PLAIN: Light bouncing off a surface.
+DO: Set how much a surface mirrors its surroundings and give the reflections something to show.
+NAMES: UE cvar r.ReflectionMethod; UE cvar r.Lumen.Reflections.Allow; UE node Reflection Vector; UE class USkyLightComponent; Blender node ShaderNodeVectorMath operation Reflect
+VERIFY: A smooth sphere shows the surrounding scene mirrored on its surface; the reflection of a bright lamp lines up with the lamp.
+AVOID: Never raise smoothness on a surface in an empty scene and expect visible reflections.
+NEEDS: Specular reflection; Roughness
+names checked in: both
+SEE: Specular reflection; Diffuse reflection; Refraction
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reflection%20%28light%29

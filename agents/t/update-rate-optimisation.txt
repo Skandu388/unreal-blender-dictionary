@@ -1,0 +1,10 @@
+Update rate optimisation [Unreal, expert, Useful]
+PLAIN: Updating a character's animation less often than every frame.
+DO: Turn on update rate optimisation and let animation update less often at distance, with interpolation between updates.
+NAMES: UE property USkinnedMeshComponent::bEnableUpdateRateOptimizations; UE console variable a.URO.Enable
+VERIFY: Distant characters animate smoothly while stat game animation time falls.
+AVOID: Never use it on characters close to the camera.
+NEEDS: Animation LOD
+names checked in: the installed engine
+SEE: Animation budget; Animation LOD; Tick
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Update%20rate%20optimisation

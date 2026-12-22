@@ -1,0 +1,10 @@
+FACS [General, pro, Reference]
+PLAIN: A system that describes every visible face movement as numbered pieces called action units, such as inner brow raiser.
+DO: Break each expression into FACS action units and create one shape per unit, named by unit.
+NAMES: none needed
+VERIFY: Each shape moves only the region of its unit; combined shapes add up without a collision.
+AVOID: Do not sculpt a shape that moves two unrelated regions.
+NEEDS: Facial rig
+no names checked
+SEE: Facial rig; ARKit blendshapes; Blend shape
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FACS

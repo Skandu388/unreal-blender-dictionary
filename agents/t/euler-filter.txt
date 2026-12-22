@@ -1,0 +1,10 @@
+Euler filter [Blender, expert, Reference]
+PLAIN: A tool that fixes sudden 360-degree flips in rotation curves so they interpolate the short way.
+DO: Run the Euler filter on the rotation curves to remove 360 degree flips.
+NAMES: Blender operator bpy.ops.graph.euler_filter
+VERIFY: No two neighbouring keys of a rotation channel differ by about 180 degrees or more because of a wrap.
+AVOID: Do not run it on quaternion channels; it does nothing.
+NEEDS: Mocap cleanup
+names checked in: both
+SEE: Gimbal lock; Quaternion; Graph editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Euler%20filter

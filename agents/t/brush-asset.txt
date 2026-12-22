@@ -1,0 +1,10 @@
+Brush asset [Blender, core, Reference]
+PLAIN: A virtual tool that changes the surface where you drag on the model.
+DO: Pick a brush from the asset shelf or the Brush Asset list, then set its strength and size.
+NAMES: Blender prop Brush.strength; Blender prop Brush.size; Blender operator bpy.ops.brush.asset_activate
+VERIFY: Read the active brush name and its strength and size.
+AVOID: Do not edit a brush without saving; changes are lost on reload.
+NEEDS: Sculpt mode
+names checked in: both
+SEE: Sculpt mode; Texture paint mode; Essentials
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Brush%20asset

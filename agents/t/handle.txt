@@ -1,0 +1,10 @@
+Handle [Blender, core, Reference]
+PLAIN: The arms drawn at a key on an animation curve in Blender's Graph Editor; they shape the curve around the key.
+DO: Set handle types on the keys, such as Auto Clamped or Vector, in the Graph Editor.
+NAMES: Blender prop Keyframe.handle_left_type; Blender prop Keyframe.handle_right_type; Blender operator bpy.ops.graph.handle_type
+VERIFY: Read key.handle_left_type and handle_right_type; they match the chosen type and the curve shape follows.
+AVOID: Do not use Auto on a key that must hold; it overshoots.
+NEEDS: Anim curve; Overshoot
+names checked in: both
+SEE: Bezier curve; Tangent; F-curve
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Handle

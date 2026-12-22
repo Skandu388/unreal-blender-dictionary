@@ -1,0 +1,10 @@
+Locomotion [Unreal, core, Essential]
+PLAIN: Everything that moves a character around: its walk, run, turn and stop animations plus the systems that match them to movement.
+DO: Build locomotion with a state machine or Blend Space for idle, walk and run, driven by speed and direction.
+NAMES: UE class UBlendSpace; UE struct FAnimNode_StateMachine; UE class UCharacterMovementComponent; UE class UAnimInstance
+VERIFY: In play, change the input speed; the AnimGraph shows idle, walk and run in turn, and no foot slides.
+AVOID: Do not drive locomotion from input; drive it from the velocity of the character.
+NEEDS: Blend Space; Foot sliding
+names checked in: the installed engine
+SEE: Walk cycle; Blend Space; Motion Matching
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Locomotion

@@ -1,0 +1,10 @@
+World position offset [Unreal, core, Essential]
+PLAIN: A Material output that moves the vertices of a mesh in world space, often for subtle ambient animation.
+DO: Link a vector to World Position Offset to move vertices by that amount in world space.
+NAMES: UE prop UMaterial::WorldPositionOffset
+VERIFY: The vertices move by the vector in the viewport; collision stays unmoved.
+AVOID: Do not expect the shadow, bounds or collision to follow without enabling the extra options.
+NEEDS: Vertex shader
+names checked in: the installed engine
+SEE: Vertex shader; Nanite; Vertex animation texture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20position%20offset

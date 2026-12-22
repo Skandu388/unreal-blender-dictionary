@@ -1,0 +1,10 @@
+Delay [Unreal, core, Useful]
+PLAIN: A latent node that waits a given number of seconds, then continues.
+DO: Use the Delay node for a one-shot wait; it is latent and cannot be restarted.
+NAMES: UE function UKismetSystemLibrary::Delay; UE function UKismetSystemLibrary::RetriggerableDelay
+VERIFY: Print String after Delay shows the configured time in the log.
+AVOID: Do not use Delay in loops; use a Timer.
+NEEDS: Latent node
+names checked in: the installed engine
+SEE: Latent node; Timer; Sequence
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Delay

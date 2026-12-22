@@ -1,0 +1,10 @@
+Specifier [Unreal, core, Reference]
+PLAIN: A keyword inside a reflection macro such as UPROPERTY that sets how the engine and editor treat it, for example EditAnywhere (editable in property windows) or BlueprintReadOnly (Blueprints can read it, not...
+DO: Add specifiers inside UPROPERTY(...) or UFUNCTION(...) to control Blueprint and editor exposure.
+NAMES: UE specifier BlueprintReadWrite; UE specifier EditAnywhere; UE specifier VisibleAnywhere; UE specifier BlueprintCallable; UE specifier Category
+VERIFY: The member shows in Details or the Blueprint palette with the chosen access.
+AVOID: Do not combine contradictory specifiers.
+NEEDS: UPROPERTY; UFUNCTION
+names checked in: the installed engine
+SEE: UPROPERTY; UFUNCTION; UCLASS
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Specifier

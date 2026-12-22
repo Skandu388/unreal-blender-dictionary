@@ -1,0 +1,10 @@
+Unreal Insights [Unreal, pro, Essential]
+PLAIN: Unreal's own profiling tool.
+DO: Record with trace channels, open the .utrace in Unreal Insights and read Timing, Memory or Networking views.
+NAMES: UE console command Trace.Start; UE console command Trace.Stop; UE command line -trace=; UE file *.utrace
+VERIFY: A .utrace file exists and opens with frames visible.
+AVOID: Never trace with every channel on for long runs.
+NEEDS: Trace channel; utrace file
+names checked in: the installed engine
+SEE: Trace channel; utrace file; Session Frontend
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unreal%20Insights

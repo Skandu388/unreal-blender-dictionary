@@ -1,0 +1,10 @@
+Restitution [Both, core, Useful]
+PLAIN: How much speed an object keeps when it bounces.
+DO: Set Restitution on the Physical Material (0 to 1) or the rigid body bounciness.
+NAMES: UE class UPhysicalMaterial; UE prop Restitution; UE prop RestitutionCombineMode; Blender prop RigidBodyObject.restitution
+VERIFY: Drop a body from a set height; a restitution near 0 stays down, near 1 bounces back close to the start height.
+AVOID: Never use restitution 1 on both bodies; the bounce never decays.
+NEEDS: Friction
+names checked in: both
+SEE: Friction; Physical Material; Collision
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Restitution

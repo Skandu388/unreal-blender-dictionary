@@ -1,0 +1,10 @@
+Physics asset [Unreal, core, Essential]
+PLAIN: An asset that defines the physics and collision of one skeletal mesh: a set of simple collision bodies on the bones and constraints (joints) between them.
+DO: Create the Physics Asset from the skeletal mesh and tune its bodies and constraints.
+NAMES: UE class UPhysicsAsset; UE property bCreatePhysicsAsset
+VERIFY: Simulating the mesh in the Physics Asset Editor keeps the body together without explosions.
+AVOID: Do not use one big body for the whole character.
+NEEDS: Skeleton
+names checked in: the installed engine
+SEE: Skeletal Mesh; Collision; Socket
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physics%20asset

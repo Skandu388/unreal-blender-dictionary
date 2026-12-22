@@ -1,0 +1,10 @@
+Smooth Laplacian modifier [Blender, expert, Reference]
+PLAIN: A smoothing that removes noise from a surface while changing the shape as little as possible.
+DO: Add a Smooth Laplacian modifier for noisy scans and set the factor and repeat.
+NAMES: Blender modifier type LAPLACIANSMOOTH; Blender operator bpy.ops.object.modifier_add
+VERIFY: Noise is reduced with the shape kept.
+AVOID: Never use a negative factor unless exaggeration is wanted.
+NEEDS: Modifier stack
+names checked in: both
+SEE: Smooth modifier; Smooth Corrective modifier; Decimate modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smooth%20Laplacian%20modifier

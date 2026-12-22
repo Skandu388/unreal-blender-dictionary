@@ -1,0 +1,10 @@
+Find the slowest step of a slow request [General, core, Reference]
+PLAIN: Before changing anything, record one slow request as a chart of timed steps.
+DO: Record one slow action as an OpenTelemetry trace, find the longest span, fix that one (index the searched column, cache or parallelise the outside call), and record again.
+NAMES: none needed
+VERIFY: The new trace shows the previously longest span shorter; repeat with the new longest span until the target time is met.
+AVOID: Fix only the longest span, then measure again.
+NEEDS: OpenTelemetry
+no names checked
+SEE: Make a web page load fast
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Find%20the%20slowest%20step%20of%20a%20slow%20request

@@ -1,0 +1,11 @@
+FBX exporter options [Blender, pro, Essential]
+PLAIN: The settings in Blender's FBX export dialog that matter: selected objects only, scale, apply scalings, forward and up axes, apply modifiers, mesh smoothing, add leaf bones, bake animation.
+DO: Export with export_scene.fbx and set selection, scale, axes, smoothing, modifiers, triangulation and leaf bones explicitly.
+NAMES: Blender operator bpy.ops.export_scene.fbx; Blender prop use_selection; Blender prop mesh_smooth_type; Blender prop use_triangles; Blender prop add_leaf_bones; Blender prop use_armature_deform_only; Blender prop axis_forward; Blender prop axis_up
+SET: use_selection = true; add_leaf_bones = false
+VERIFY: The export finishes with FINISHED and the engine imports the right mesh count.
+AVOID: Do not leave Selected Objects off when exporting one asset.
+NEEDS: Z-up
+names checked in: the manual
+SEE: FBX; Leaf bones; Axis conversion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FBX%20exporter%20options

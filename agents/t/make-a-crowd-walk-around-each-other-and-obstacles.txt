@@ -1,0 +1,10 @@
+Make a crowd walk around each other and obstacles [General, core, Essential]
+PLAIN: Many characters walk to a goal across the level without piling up on walls, doors or one another.
+DO: Place a NavMeshBoundsVolume over the walkable area, check the green mesh with P, give agents a move-to node, turn on RVO or crowd avoidance, and spawn many toward one goal.
+NAMES: UE class ANavMeshBoundsVolume; UE class ARecastNavMesh; UE function UAIBlueprintHelperLibrary::SimpleMoveToLocation; UE property bUseRVOAvoidance; UE class UCrowdFollowingComponent
+VERIFY: Press P in the viewport: green mesh covers floors; in play many agents reach the goal without overlapping or stalling.
+AVOID: Widen narrow gaps that stop the flow.
+NEEDS: Navigation mesh
+names checked in: the installed engine
+SEE: NavMesh; Crowd avoidance; AI Controller
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Make%20a%20crowd%20walk%20around%20each%20other%20and%20obstacles

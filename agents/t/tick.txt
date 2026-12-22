@@ -1,0 +1,10 @@
+Tick [Unreal, core, Essential]
+PLAIN: One update of the game, run every frame or at set steps.
+DO: Put per-frame logic on a tick with a time step value, and lower the tick rate for things that need little.
+NAMES: UE prop PrimaryActorTick; UE prop bCanEverTick; UE prop TickInterval; UE cvar t.MaxFPS
+VERIFY: Log the delta time inside the tick: it equals the frame time; actor with tick off prints nothing.
+AVOID: Never run heavy work in tick that can be event driven.
+NEEDS: Frame time
+names checked in: the installed engine
+SEE: Delta time; Simulation step; Tick group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tick

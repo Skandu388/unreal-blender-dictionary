@@ -1,0 +1,10 @@
+Light paths [Blender, pro, Useful]
+PLAIN: Cycles settings that limit how many times light may bounce for diffuse, glossy, transmission and volume.
+DO: Set maximum bounces per kind.
+NAMES: Blender prop CyclesRenderSettings.max_bounces; Blender prop CyclesRenderSettings.diffuse_bounces; Blender prop CyclesRenderSettings.glossy_bounces; Blender prop CyclesRenderSettings.transmission_bounces; Blender prop CyclesRenderSettings.volume_bounces
+VERIFY: Read the properties back; a closed room must not turn dark when bounces rise.
+AVOID: Do not set bounces to zero for interiors.
+NEEDS: Indirect lighting
+names checked in: the manual
+SEE: Path tracing; Clamping; Caustics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20paths

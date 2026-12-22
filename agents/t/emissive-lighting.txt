@@ -1,0 +1,9 @@
+Emissive lighting [Unreal, pro, Useful]
+PLAIN: Using a glowing Material to light up the surroundings, like a screen or neon sign.
+DO: Plug a bright color into Emissive Color and enable the engine's emissive contribution to lighting so the surface lights its surroundings.
+NAMES: UE material input MP_EmissiveColor; UE prop UMaterial::bAllowNegativeEmissiveColor; Blender prop CyclesMaterialSettings.emission_sampling
+VERIFY: Place a dark room beside the surface: nearby walls pick up its color in a lit screenshot.
+AVOID: Never rely on a tiny emissive surface for lighting; add a real light.
+names checked in: both
+SEE: Emissive; Lumen; Light function material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Emissive%20lighting

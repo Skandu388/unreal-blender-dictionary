@@ -1,0 +1,10 @@
+Hair particles [Blender, pro, Reference]
+USE INSTEAD: Hair for games (strand hair route)
+PLAIN: Blender's older hair method made with a particle system of type Hair.
+DO: Use the Hair particle system on a mesh for strands in older workflows.
+NAMES: Blender panel Properties > Particles
+VERIFY: The Particles tab shows a Hair system and strands show in the viewport.
+AVOID: Do not export it to Unreal as is; convert to curves first.
+names checked in: the manual
+SEE: Hair curves; Particle system (Blender)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hair%20particles

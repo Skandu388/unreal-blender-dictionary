@@ -1,0 +1,9 @@
+Overlapping geometry [General, pro, Useful]
+PLAIN: Parts of a model that pass through each other instead of being joined.
+DO: Remove or merge overlapping duplicate faces.
+NAMES: Blender operator mesh.remove_doubles; Blender operator mesh.select_interior_faces
+VERIFY: Statistics shows the face count dropped and Z-fighting is gone.
+AVOID: Never stack coplanar faces.
+names checked in: the manual
+SEE: Boolean; Z-fighting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Overlapping%20geometry

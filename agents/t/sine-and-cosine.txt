@@ -1,0 +1,9 @@
+Sine and cosine [General, core, Reference]
+PLAIN: Smooth waves that swing between -1 and 1 forever.
+DO: Drive a value with sin or cos of time to get a smooth back-and-forth; scale by amplitude and frequency.
+NAMES: UE node Sine; UE node Cosine; UE node Time; Blender prop ShaderNodeMath.operation
+VERIFY: Sample over time: values stay inside -amplitude to +amplitude and repeat every 2 pi over frequency; at t=0 sin is 0 and cos is 1.
+AVOID: Mind units: Blender and Unreal node sine take radians.
+names checked in: both
+SEE: Delta time; Remap; Lerp
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sine%20and%20cosine

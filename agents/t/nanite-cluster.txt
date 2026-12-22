@@ -1,0 +1,10 @@
+Nanite cluster [Unreal, pro, Useful]
+PLAIN: Groups of fracture pieces simulated as one body until damage breaks the group apart.
+DO: Group pieces into clusters in the Geometry Collection so they break away only after damage passes the threshold.
+NAMES: UE class UGeometryCollectionComponent; UE category Chaos Physics > Clustering; UE category Chaos Physics > Damage
+VERIFY: A hit below the threshold leaves the cluster whole; above it, it separates into its children.
+AVOID: Do not set the threshold so low that the whole object breaks at the first touch.
+NEEDS: Geometry Collection
+names checked in: the installed engine
+SEE: Nanite; Virtualised geometry; Geometry Collection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nanite%20cluster

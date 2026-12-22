@@ -1,0 +1,10 @@
+RPC [Unreal, core, Useful]
+PLAIN: A function call sent over the network to run on another machine: Server (client to server), Client (server to one owner), Multicast (server to everyone).
+DO: Declare UFUNCTION(Server|Client|NetMulticast, Reliable|Unreliable) with the _Implementation function.
+NAMES: UE specifier Server; UE specifier Client; UE specifier NetMulticast; UE specifier Reliable; UE specifier Unreliable
+VERIFY: The function called on a client runs on the server; Print String shows which machine ran it.
+AVOID: Do not call a Server RPC from an Actor the client does not own.
+NEEDS: Ownership (networking)
+names checked in: the installed engine
+SEE: Reliable and unreliable; Replicated property; Server authority
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=RPC

@@ -1,0 +1,10 @@
+stat unit [Unreal, core, Essential]
+PLAIN: A console command that shows the overall frame time plus the game thread, render thread and GPU times.
+DO: Run the console command stat unit and read the Game, Draw, GPU and Frame lines in ms.
+NAMES: UE console command stat unit; UE console command stat unitgraph
+VERIFY: Four lines appear; the largest of Game, Draw and GPU is the limit of the frame.
+AVOID: Never read stat unit in the editor with the viewport hidden.
+NEEDS: Frame budget
+names checked in: the installed engine
+SEE: CPU-bound; GPU-bound; stat unitgraph
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20unit

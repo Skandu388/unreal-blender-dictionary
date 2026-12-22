@@ -1,0 +1,10 @@
+Pose Asset (Unreal) [Unreal, pro, Reference]
+PLAIN: An Unreal asset that stores poses which can be blended by the weight of named curves, often used for facial expressions.
+DO: Create a Pose Asset from an Animation Sequence and use it with a Pose By Name or Pose Driver node.
+NAMES: UE class UPoseAsset; UE struct FAnimNode_PoseByName; UE struct FAnimNode_PoseDriver
+VERIFY: The asset lists named poses and the node blends one of them by name.
+AVOID: Do not rename poses after the graph uses them.
+NEEDS: Pose Driver
+names checked in: the installed engine
+SEE: Facial rig; Animation Curve; Live Link
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pose%20Asset%20%28Unreal%29

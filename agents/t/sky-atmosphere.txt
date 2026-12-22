@@ -1,0 +1,10 @@
+Sky Atmosphere [Unreal, core, Essential]
+PLAIN: Unreal's component that makes a physically based blue sky, sunsets and a haze toward the horizon from a sun light.
+DO: Add Sky Atmosphere with one directional light flagged as atmosphere sun.
+NAMES: UE class ASkyAtmosphere; UE class USkyAtmosphereComponent; UE cvar r.SkyAtmosphere; UE prop bAtmosphereSunLight
+VERIFY: The sky must turn orange at a low sun and blue at noon.
+AVOID: Do not add a second sky sphere.
+NEEDS: Atmosphere Sun Light
+names checked in: the installed engine
+SEE: Aerial perspective; Directional light; Volumetric Clouds
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sky%20Atmosphere

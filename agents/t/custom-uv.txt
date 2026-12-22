@@ -1,0 +1,10 @@
+Custom UV [Unreal, expert, Reference]
+PLAIN: Extra texture-coordinate maths that you place in the Material's Customized UV inputs, so a texture can be scaled or moved by your own rule.
+DO: Move texture coordinates into the Material's Customized UV inputs so the math runs per vertex, not per pixel.
+NAMES: UE material input MP_CustomizedUVs0; UE class UMaterialExpressionTextureCoordinate
+VERIFY: The Material compiles; the texture lookup uses the custom channel and the instruction count drops.
+AVOID: Never put per-pixel dependent math there; it only interpolates.
+NEEDS: Vertex interpolator
+names checked in: the installed engine
+SEE: Vertex interpolator; Texture coordinate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Custom%20UV

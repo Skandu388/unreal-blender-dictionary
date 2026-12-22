@@ -1,0 +1,10 @@
+Node [Blender, core, Useful]
+PLAIN: One box in a node editor that does a single job, with inputs on the left and outputs on the right.
+DO: Add a node in the editor, wire its outputs to the next node's inputs, and keep each node to one job.
+NAMES: Blender operator bpy.ops.node.add_node; Blender operator bpy.ops.node.select_all
+VERIFY: Read tree.nodes[name] back in Python and confirm node.inputs[i].is_linked is True for wired inputs.
+AVOID: Never leave a required input unconnected and assume a default; set its default_value explicitly.
+NEEDS: Node tree
+names checked in: both
+SEE: Node tree; Node group; Geometry Nodes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Node

@@ -1,0 +1,10 @@
+Foliage painting brush [Unreal, core, Reference]
+PLAIN: The brush in Foliage mode that adds plants where you click and drag.
+DO: Set brush radius and paint density in Foliage mode, then drag over the surface.
+NAMES: UE menu Modes > Foliage > Paint; UE class AInstancedFoliageActor
+VERIFY: Instance count in the Foliage mode list rises after the stroke and instances lie on the surface.
+AVOID: Do not paint over surfaces the foliage type's Ground Slope forbids.
+NEEDS: Foliage mode
+names checked in: the installed engine
+SEE: Foliage mode; Foliage type
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Foliage%20painting%20brush

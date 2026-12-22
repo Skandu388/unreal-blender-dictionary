@@ -1,0 +1,10 @@
+Local Player Subsystem [Unreal, pro, Useful]
+PLAIN: A Subsystem tied to one human on this machine, which matters for split-screen play.
+DO: Subclass ULocalPlayerSubsystem for per-player client services.
+NAMES: UE class ULocalPlayerSubsystem; UE function ULocalPlayer::GetSubsystem
+VERIFY: Get Local Player Subsystem returns the instance.
+AVOID: Do not use on a dedicated server.
+NEEDS: Subsystem
+names checked in: the installed engine
+SEE: Subsystem; Enhanced Input; Player Controller
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Local%20Player%20Subsystem

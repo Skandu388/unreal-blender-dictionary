@@ -1,0 +1,10 @@
+Trilinear filtering [General, pro, Reference]
+PLAIN: Bilinear plus blending between two mip levels, to hide the jump between them.
+DO: Use trilinear filtering to blend between mip levels; add anisotropic filtering for slanted surfaces.
+NAMES: UE cvar r.MaxAnisotropy; UE enum MipGenSettings
+VERIFY: A checker plane receding to the horizon shows no sharp line where mip levels change.
+AVOID: Never turn off mipmaps to avoid the blend.
+NEEDS: Mipmap
+names checked in: the installed engine
+SEE: Bilinear filtering; Mipmap; Anisotropic filtering
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Trilinear%20filtering

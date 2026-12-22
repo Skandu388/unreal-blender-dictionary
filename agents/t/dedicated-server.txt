@@ -1,0 +1,10 @@
+Dedicated server [Unreal, core, Useful]
+PLAIN: A program that runs the game world for several players with no screen of its own.
+DO: Build a Server target and start it with -server or the Net Mode Play As Client option.
+NAMES: UE enum ENetMode; UE enum value NM_DedicatedServer; UE variable TargetType.Server
+VERIFY: GetNetMode returns NM_DedicatedServer on the process; no window renders.
+AVOID: Do not call UI or local-player code on the server.
+NEEDS: Network mode
+names checked in: the installed engine
+SEE: Listen server; Client; Server authority
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dedicated%20server

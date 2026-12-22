@@ -1,0 +1,10 @@
+Translucency sorting [Unreal, pro, Useful]
+PLAIN: The problem of deciding which see-through objects draw first so they layer correctly.
+DO: Set the sort priority on the primitive and keep the translucent objects few and separate; check order from several views.
+NAMES: UE prop UPrimitiveComponent::TranslucencySortPriority; UE prop UMaterial::TranslucencyPass
+VERIFY: Orbit the camera: the overlapping translucent objects keep the same order.
+AVOID: Never solve it with translucent everywhere; use masked or dithered.
+NEEDS: Overdraw
+names checked in: the installed engine
+SEE: Translucent; Dithered opacity; Overdraw
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Translucency%20sorting

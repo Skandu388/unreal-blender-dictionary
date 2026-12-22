@@ -1,0 +1,10 @@
+Beam [General, pro, Useful]
+PLAIN: A straight or curved line of energy between two points, such as a laser or lightning.
+DO: Make a beam emitter with the Beam modules between a start and an end position.
+NAMES: UE module BeamEmitterSetup; UE module SpawnBeam; UE module UpdateBeam; UE module BeamWidth
+VERIFY: The preview shows a continuous line from the start point to the end point; moving the end user parameter moves the line end.
+AVOID: Do not use a sprite stretched by hand; width then breaks at distance.
+NEEDS: Ribbon renderer
+names checked in: the installed engine
+SEE: Ribbon renderer; Trail
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Beam

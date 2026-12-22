@@ -1,0 +1,10 @@
+Lightmap resolution [Unreal, pro, Useful]
+PLAIN: The size of the texture area given to one object for baked lighting.
+DO: Set per-mesh lightmap resolution where shadows look blurry.
+NAMES: UE prop bOverrideLightMapRes; UE prop OverriddenLightMapRes; UE prop LightMapResolution
+VERIFY: The Lightmap Density view must show green; read values back.
+AVOID: Do not use a high resolution on small hidden meshes.
+NEEDS: Lightmap
+names checked in: the installed engine
+SEE: Lightmap; Lightmass; Texel density
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lightmap%20resolution

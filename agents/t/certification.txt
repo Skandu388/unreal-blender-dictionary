@@ -1,0 +1,10 @@
+Certification [General, pro, Useful]
+PLAIN: The check a console maker puts a game through before it may be released on that console.
+DO: Run the platform holder's checklist on the final candidate and file each failure as a ticket before submission.
+NAMES: none needed
+VERIFY: Each checklist item has a pass or a ticket id.
+AVOID: Never submit before the full checklist ran on a release build.
+NEEDS: Platform SDK; Release candidate
+no names checked
+SEE: Platform SDK; Release candidate; Age rating
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Certification

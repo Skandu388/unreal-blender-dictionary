@@ -1,0 +1,10 @@
+Lightmap UV [Unreal, core, Useful]
+PLAIN: A second UV map used only to store baked lighting.
+DO: Create a second, non-overlapping UV channel for the lightmap and set the coordinate index.
+NAMES: UE prop LightMapCoordinateIndex; Blender operator bpy.ops.uv.lightmap_pack
+VERIFY: Check that the UV channel has no overlap in the UV editor and read the index back.
+AVOID: Do not reuse a tiling UV.
+NEEDS: Lightmap
+names checked in: both
+SEE: UV channel; Lightmap; Lightmap seams
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lightmap%20UV

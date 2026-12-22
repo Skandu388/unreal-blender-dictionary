@@ -1,0 +1,10 @@
+Colour temperature [Both, core, Essential]
+PLAIN: The warm or cool tint of white light, measured in kelvin: low numbers are orange like a candle, high numbers are blue like the sky.
+DO: Set light colour as a temperature in kelvin and keep the scene to one dominant temperature.
+NAMES: UE prop ULightComponent::bUseTemperature; UE prop ULightComponent::Temperature; UE prop FPostProcessSettings::WhiteTemp; Blender prop Light.use_temperature; Blender prop Light.temperature
+VERIFY: Read back the temperature property: warm lights have the lower kelvin value, cool lights the higher, and white points in the render look neutral.
+AVOID: Never mix lights of random temperatures without a story.
+NEEDS: White balance; Warm vs cool
+names checked in: both
+SEE: White balance; Warm vs cool; Warm and cool contrast
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Colour%20temperature

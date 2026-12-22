@@ -1,0 +1,10 @@
+Add Shader [Blender, pro, Reference]
+PLAIN: A Blender node that adds two shaders' light together.
+DO: Add an Add Shader node and link two shaders into it to sum their light.
+NAMES: Blender node ShaderNodeAddShader
+VERIFY: The viewport shows both shaders contributing, brighter than either alone.
+AVOID: Do not add two opaque BSDFs expecting a mix; use Mix Shader.
+NEEDS: Mix Shader
+names checked in: the manual
+SEE: Mix Shader; Additive
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Add%20Shader

@@ -1,0 +1,10 @@
+Geometry [General, core, Reference]
+PLAIN: The actual shape: where the points of a mesh sit in space.
+DO: Check vertex and triangle counts and clean stray geometry before shading or exporting.
+NAMES: Blender prop View3DOverlay.show_stats; Blender operator bpy.ops.mesh.remove_doubles; UE viewmode wireframe (VMI_Wireframe)
+VERIFY: Read the statistics overlay: counts match the budget, and after Merge by Distance the vertex count drops by the number of duplicates.
+AVOID: Never leave loose vertices or duplicate faces in an exported mesh.
+NEEDS: Vertex; Triangle
+names checked in: both
+SEE: Topology; Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Geometry

@@ -1,0 +1,10 @@
+Beat [General, core, Useful]
+PLAIN: A small moment of story or action within a scene, such as a short pause filled with a gesture.
+DO: Split a scene's script into its smallest moments, one per shot or action line.
+NAMES: none needed
+VERIFY: The shot list has at least one entry per beat, in script order.
+AVOID: Never merge two story changes into one shot.
+NEEDS: Shot list
+no names checked
+SEE: Pacing; Animatic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Beat

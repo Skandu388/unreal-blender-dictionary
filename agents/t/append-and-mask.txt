@@ -1,0 +1,9 @@
+Append and mask [Unreal, core, Reference]
+PLAIN: Nodes that join numbers into a colour or direction (append) and pull out single channels (mask).
+DO: Combine channels with an Append node and split them with a Component Mask node instead of rebuilding vectors by hand.
+NAMES: UE class UMaterialExpressionAppendVector; UE class UMaterialExpressionComponentMask; Blender node ShaderNodeCombineColor; Blender node ShaderNodeSeparateColor
+VERIFY: Compile the material; the node preview of the mask output shows only the chosen channels (R, G, B, A ticked).
+AVOID: Do not append a vector wider than 4 components; the result is clipped.
+names checked in: both
+SEE: Channel packing; Vector parameter; Texture sample
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Append%20and%20mask

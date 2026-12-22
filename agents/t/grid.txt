@@ -1,0 +1,10 @@
+Grid [Both, core, Reference]
+PLAIN: A regular pattern of equal cells that divides a space.
+DO: Set the editor grid size to the module of the kit and keep every piece on grid multiples.
+NAMES: Blender menu 3D Viewport header > Snapping
+VERIFY: Read back each piece's location: each axis is an integer multiple of the grid size.
+AVOID: Do not mix grid sizes inside one kit.
+NEEDS: Snapping modes
+names checked in: the manual
+SEE: Grid snapping; Runtime Grid; Metrics sheet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Grid

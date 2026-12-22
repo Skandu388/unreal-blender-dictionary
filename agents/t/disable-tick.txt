@@ -1,0 +1,10 @@
+Disable tick [Unreal, core, Useful]
+PLAIN: Turning off per-frame updates for an actor that does not need them.
+DO: Turn tick off on each actor and component that does not need per-frame work, or raise its tick interval.
+NAMES: UE property PrimaryActorTick.bCanEverTick; UE property PrimaryActorTick.bStartWithTickEnabled; UE function AActor::SetActorTickEnabled; UE function AActor::SetActorTickInterval
+VERIFY: stat game: the total of Tick time drops and the actor is absent from the tick list.
+AVOID: Never disable tick on an actor that still moves or reacts every frame.
+NEEDS: stat game
+names checked in: the installed engine
+SEE: Tick; Tick interval; Timer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Disable%20tick

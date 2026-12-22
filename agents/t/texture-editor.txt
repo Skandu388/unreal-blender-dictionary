@@ -1,0 +1,10 @@
+Texture Editor [Unreal, core, Useful]
+PLAIN: The Unreal window that opens when you double-click a texture, where you see its channels and change its settings.
+DO: Open the Texture asset in the Texture Editor to inspect its settings and channels.
+NAMES: UE editor Texture Editor; UE class UTexture
+VERIFY: The Texture Editor window opens with the texture and its Details panel.
+AVOID: Do not change settings on the wrong asset; check the title.
+NEEDS: Texture asset
+names checked in: the installed engine
+SEE: Compression Settings; sRGB; Mip Gen Settings
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20Editor

@@ -1,0 +1,10 @@
+ACES 2.0 [Blender, pro, Useful]
+PLAIN: The newer version of the ACES view transform with a more neutral look.
+DO: Set the view transform to ACES 2.0 for the newer ACES rendering.
+NAMES: Blender prop scene.view_settings.view_transform = 'ACES 2.0'
+VERIFY: Read it back; compare with 'ACES 1.3': saturated bright colours hold their hue better.
+AVOID: Do not compare frames across ACES versions as if equal.
+NEEDS: ACES 1.3; View transform
+names checked in: the manual
+SEE: ACES; ACES 1.3; View transform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ACES%202.0

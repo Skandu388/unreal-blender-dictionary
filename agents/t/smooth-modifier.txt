@@ -1,0 +1,10 @@
+Smooth modifier [Blender, expert, Reference]
+PLAIN: Smooths a mesh by averaging vertex positions.
+DO: Add a Smooth modifier and set Factor and Repeat.
+NAMES: Blender modifier type SMOOTH; Blender operator bpy.ops.object.modifier_add
+VERIFY: Vertices move toward their neighbours' average.
+AVOID: Never use a factor outside 0 to 1 by accident.
+NEEDS: Modifier stack
+names checked in: both
+SEE: Smooth Corrective modifier; Smooth Laplacian modifier; Subdivision Surface modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smooth%20modifier

@@ -1,0 +1,9 @@
+Data Interface [Unreal, pro, Useful]
+PLAIN: A plug-in that lets Niagara read data from outside, such as a mesh surface, a texture, a curve or a physics scene.
+DO: Add a Data Interface parameter to read outside data (mesh, texture, curve, grid) in a Niagara module.
+NAMES: UE class UNiagaraDataInterface; UE class UNiagaraDataInterfaceTexture; UE class UNiagaraDataInterfaceCurve; UE class UNiagaraDataInterfaceSkeletalMesh
+VERIFY: The parameter appears in the system's User or Emitter parameters, and the module reading it compiles without errors.
+AVOID: Do not sample an interface in a stage that does not support it; the compile fails.
+names checked in: the installed engine
+SEE: Scratch Pad; GPU simulation; Skeletal mesh sampling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Data%20Interface

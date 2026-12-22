@@ -1,0 +1,10 @@
+Mono [General, core, Useful]
+PLAIN: Sound on a single channel, as if it came from one place.
+DO: Import single-channel sound for sources placed in the world and attenuated.
+NAMES: UE prop USoundWave.NumChannels; Blender prop Sound.use_mono
+VERIFY: NumChannels reads 1 on the asset.
+AVOID: Never use stereo files for a source meant to be positioned in 3D.
+NEEDS: Stereo
+names checked in: both
+SEE: Stereo; Surround
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mono

@@ -1,0 +1,10 @@
+Control Rig in Sequencer [Unreal, pro, Reference]
+PLAIN: Animating a Control Rig character directly on Sequencer's timeline.
+DO: Add the Control Rig to the sequence for the character and key its controls on the timeline.
+NAMES: UE class UMovieSceneControlRigParameterTrack; UE class UControlRig
+VERIFY: The sequence shows a Control Rig track under the character binding; scrubbing moves the character and the control keys appear on the track.
+AVOID: Never key the skeleton bones directly when a Control Rig track is also active on the same character.
+NEEDS: Section; Skeletal Mesh binding
+names checked in: the installed engine
+SEE: Animation Track; Keyframe; Sequencer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Control%20Rig%20in%20Sequencer

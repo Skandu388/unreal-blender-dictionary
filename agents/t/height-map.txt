@@ -1,0 +1,10 @@
+Height map [General, core, Useful]
+PLAIN: A grayscale picture where brightness means height: dark is low, bright is high.
+DO: Author height as a single-channel grayscale texture imported as linear data, with white for high and black for low.
+NAMES: UE enum TC_Grayscale; UE enum TC_Masks; Blender node ShaderNodeBump; Blender node ShaderNodeDisplacement
+VERIFY: Open the texture's channel: one channel, no color cast; sRGB is off.
+AVOID: Never import height as sRGB color; the curve changes the heights.
+NEEDS: Displacement
+names checked in: both
+SEE: Parallax occlusion mapping; Height lerp; Displacement
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Height%20map

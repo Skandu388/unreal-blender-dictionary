@@ -1,0 +1,9 @@
+Datasmith [Unreal, pro, Reference]
+PLAIN: A set of tools that brings whole scenes from CAD and design programs such as Revit, 3ds Max or SketchUp into Unreal, with hierarchy and materials.
+DO: Enable the Datasmith Importer plugin and import scene files as Datasmith scenes.
+NAMES: UE plugin DatasmithImporter; UE plugin DatasmithCADImporter
+VERIFY: A Datasmith Scene asset appears in the Content Browser after import.
+AVOID: Never import without checking the unit scale.
+names checked in: the installed engine
+SEE: CAD; Static mesh; Interchange
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Datasmith

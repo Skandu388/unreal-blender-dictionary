@@ -1,0 +1,10 @@
+PIX [General, expert, Reference]
+PLAIN: Microsoft's tool for tuning and debugging DirectX 12 games on Windows.
+DO: Capture a frame with PIX on Windows for DirectX 12, then read the GPU timings per event.
+NAMES: none needed
+VERIFY: The capture opens and lists events with GPU time.
+AVOID: Never capture in the editor when the packaged game shows the problem.
+NEEDS: GPU time
+no names checked
+SEE: RenderDoc; Vendor GPU profiler; GPU time
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PIX

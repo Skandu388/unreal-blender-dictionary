@@ -1,0 +1,10 @@
+Image-based lighting [General, pro, Useful]
+PLAIN: Lighting a scene with a captured 360-degree picture of a real place.
+DO: Light the scene from a panoramic environment image.
+NAMES: Blender node Environment Texture (ShaderNodeTexEnvironment); UE class ASkyLight; UE class USkyLightComponent
+VERIFY: A chrome sphere in the scene reflects the environment image and lights fall from its bright areas.
+AVOID: Do not use a low-dynamic-range image for strong sun light.
+NEEDS: Skylight; Equirectangular
+names checked in: both
+SEE: HDRI; Skylight; Cubemap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Image-based%20lighting

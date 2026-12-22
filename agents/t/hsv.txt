@@ -1,0 +1,10 @@
+HSV [General, core, Reference]
+PLAIN: Describing a colour by hue, saturation and value instead of red, green and blue amounts.
+DO: Edit colour as hue, saturation and value when a change should affect only one of them.
+NAMES: UE node RGBToHSV; UE node HSVToRGB; UE func FLinearColor::LinearRGBToHSV; UE func FLinearColor::HSVToLinearRGB; Blender node ShaderNodeHueSaturation; Blender node ShaderNodeSeparateColor
+VERIFY: Round-trip a colour RGB to HSV and back: the result equals the start within rounding.
+AVOID: Never read HSV values from an sRGB colour and use them as linear without conversion.
+NEEDS: Hue; Saturation; Value
+names checked in: both
+SEE: RGB; Hue; Saturation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HSV

@@ -1,0 +1,10 @@
+glTF exporter [Blender, pro, Useful]
+PLAIN: Blender's built-in exporter for glTF 2.0, which writes .glb or .gltf with PBR materials.
+DO: Export with export_scene.gltf, choose GLB or separate files, and decide on modifiers, tangents and Y-up explicitly.
+NAMES: Blender operator bpy.ops.export_scene.gltf; Blender prop export_format; Blender prop export_apply; Blender prop export_tangents; Blender prop export_yup; Blender prop export_materials; Blender prop export_image_format
+VERIFY: The output file re-imports with bpy.ops.import_scene.gltf and the mesh count matches.
+AVOID: Do not leave export_apply off when modifiers shape the result.
+NEEDS: GLB
+names checked in: the manual
+SEE: glTF; Principled BSDF; GLB
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=glTF%20exporter

@@ -1,0 +1,9 @@
+Decal [Unreal, core, Useful]
+PLAIN: A picture projected onto surfaces to add marks such as bullet holes, scorches and blood.
+DO: Place a decal actor to project a material onto surfaces.
+NAMES: UE class ADecalActor
+VERIFY: The decal appears on the surface in the viewport.
+AVOID: Never place a decal with its box too thin to reach the surface.
+names checked in: the installed engine
+SEE: Z-fighting; Plane; Mask
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Decal

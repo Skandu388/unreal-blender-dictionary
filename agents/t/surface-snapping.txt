@@ -1,0 +1,10 @@
+Surface snapping [Unreal, pro, Useful]
+PLAIN: Snapping that makes an object you drag stick to the surface under the cursor.
+DO: Toggle Surface Snapping in the viewport toolbar to drop actors onto surfaces while moving.
+NAMES: UE toggle Surface Snapping (viewport toolbar)
+VERIFY: After a drag the actor's pivot sits on the surface; read its Z.
+AVOID: Do not leave it on when placing in mid-air.
+NEEDS: Snapping modes
+names checked in: the installed engine
+SEE: Snapping; Transform; Set dressing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Surface%20snapping

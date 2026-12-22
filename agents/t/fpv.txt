@@ -1,0 +1,10 @@
+FPV [General, core, Reference]
+PLAIN: A camera view as if the viewer sits inside a remote-controlled craft, steering it while watching the live picture from its front camera.
+DO: Fly the camera path fast and low with a wide field of view, close to obstacles, as a drone pilot's view.
+NAMES: UE class UCameraComponent; UE property FieldOfView
+VERIFY: Capture the fly-through: wide lens, quick swoops, obstacles passing close to the camera.
+AVOID: Not the first-person shot of a walking character.
+NEEDS: Field of view
+names checked in: the installed engine
+SEE: Point of view shot; Wide lens
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FPV

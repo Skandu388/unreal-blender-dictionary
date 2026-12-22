@@ -1,0 +1,10 @@
+Front Faces Only [Blender, pro, Reference]
+PLAIN: A brush setting that makes the brush affect only the vertices facing the viewer, so it does not reach through to the back of thin parts.
+DO: Enable Front Faces Only so strokes do not affect the back of thin shapes.
+NAMES: Blender prop Brush.use_frontface
+VERIFY: Read back Brush.use_frontface is True; a stroke on one side leaves the opposite side unchanged.
+AVOID: Never leave it off when sculpting thin surfaces such as ears or cloth.
+NEEDS: Brush
+names checked in: the manual
+SEE: Auto-Masking; Brush
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Front%20Faces%20Only

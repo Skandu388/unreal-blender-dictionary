@@ -1,0 +1,9 @@
+Pole [General, core, Essential]
+PLAIN: A vertex where three, five or more edges meet instead of four (a vertex with one, two or four edges is not a pole).
+DO: Move poles off curved focal areas to flat or low-curvature areas.
+NAMES: Blender operator mesh.dissolve_verts
+VERIFY: A wireframe screenshot shows vertices with 3 or 5 edges away from curved focal areas.
+AVOID: Never put a 5-pole on a deforming area.
+names checked in: the manual
+SEE: Edge flow; Pinching; Clean topology
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pole

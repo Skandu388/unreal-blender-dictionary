@@ -1,0 +1,10 @@
+T-stop [General, expert, Reference]
+PLAIN: Like an f-stop, but corrected for the light the lens actually lets through.
+DO: Use T-stop values when setting exposure and light.
+NAMES: UE prop UCineCameraComponent.CurrentAperture
+VERIFY: Read back the value; the exposure matches the real lens at that stop.
+AVOID: Never swap f-stop and T-stop when matching exposure.
+NEEDS: Lens settings
+names checked in: the installed engine
+SEE: F-stop; Aperture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=T-stop

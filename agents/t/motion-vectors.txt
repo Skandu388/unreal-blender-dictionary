@@ -1,0 +1,10 @@
+Motion vectors [General, pro, Useful]
+PLAIN: An image that tells, for every pixel, how far it moved since the last frame.
+DO: Write motion vectors when temporal methods or motion blur need them.
+NAMES: Blender prop view_layer.use_pass_vector; UE cvar r.VelocityOutputPass; UE cvar r.BasePassOutputsVelocity
+VERIFY: The vector pass shows colour on moving objects only; static objects are neutral.
+AVOID: Do not denoise or anti-alias the vector pass.
+NEEDS: TAA; Camera motion blur
+names checked in: both
+SEE: Motion blur; TAA; Ghosting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motion%20vectors

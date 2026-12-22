@@ -1,0 +1,10 @@
+User parameter [Unreal, core, Essential]
+PLAIN: A named value you expose on a system so Blueprints, C++ or the level can change it, such as colour or size.
+DO: Expose a value as a User parameter and set it from Blueprint or C++ on the Niagara component.
+NAMES: UE class UNiagaraComponent; UE func SetVariableFloat; UE func SetVariableVec3; UE func SetVariableLinearColor
+VERIFY: Set the value at runtime and the effect changes accordingly in the editor viewport.
+AVOID: Never misspell the parameter name; it is silently ignored.
+NEEDS: Parameter namespace
+names checked in: the installed engine
+SEE: Parameter namespace; Niagara System; Blueprint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=User%20parameter

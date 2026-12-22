@@ -1,0 +1,10 @@
+Inertial mocap [General, expert, Reference]
+PLAIN: Motion capture using inertial sensors, with no external cameras or markers needed.
+DO: Record the performer with inertial sensors in a suit, then clean up the drift and the foot contact.
+NAMES: none needed
+VERIFY: The clip has bone rotations for the full skeleton, and the root drift is checked on a return to the start point.
+AVOID: Do not trust the root position without a check.
+NEEDS: Mocap cleanup
+no names checked
+SEE: Motion capture; Optical mocap; Mocap cleanup
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Inertial%20mocap

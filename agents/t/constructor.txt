@@ -1,0 +1,10 @@
+Constructor [Unreal, pro, Reference]
+PLAIN: In C++, the function that runs when an object of a class is made.
+DO: Create components with CreateDefaultSubobject in the constructor only.
+NAMES: UE function UObject::CreateDefaultSubobject; UE macro GENERATED_BODY
+VERIFY: The component shows in the Blueprint Components panel.
+AVOID: Do not call gameplay functions in constructors.
+NEEDS: Class Default Object
+names checked in: the installed engine
+SEE: Class Default Object; Construction Script; BeginPlay
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Constructor

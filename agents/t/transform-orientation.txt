@@ -1,0 +1,10 @@
+Transform orientation [Blender, core, Reference]
+PLAIN: Which set of axes move, rotate and scale follow: Global, Local, Normal, Gimbal, View, Cursor or Parent.
+DO: Set the transform orientation before moving or rotating along axes: Global, Local, Normal, Gimbal, View, Cursor.
+NAMES: Blender prop TransformOrientationSlot.type; Blender enum GLOBAL; Blender enum NORMAL
+VERIFY: Read scene.transform_orientation_slots[0].type; the gizmo axes align as intended.
+AVOID: Do not rotate along Local axes when the origin is rotated unevenly.
+NEEDS: Pivot point
+names checked in: both
+SEE: Pivot point; Snapping; Gizmo
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Transform%20orientation

@@ -1,0 +1,10 @@
+Latent node [Unreal, core, Reference]
+PLAIN: A node whose work finishes later: it starts, the rest of the graph carries on, and its output fires when it is done.
+DO: Use latent nodes (clock icon) only in Event Graphs, not Functions, and let them finish.
+NAMES: UE specifier Latent; UE class FLatentActionManager; UE function UKismetSystemLibrary::MoveComponentTo
+VERIFY: The node shows a clock icon; execution resumes on its out pin after the task.
+AVOID: Do not call a latent node inside a function or construction script.
+NEEDS: Delay
+names checked in: the installed engine
+SEE: Timer; Timeline; Event Graph
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Latent%20node

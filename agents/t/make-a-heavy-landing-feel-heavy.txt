@@ -1,0 +1,11 @@
+Make a heavy landing feel heavy [General, pro, Essential]
+PLAIN: The same model looks far heavier when the landing is directed in exact beats: shadow, fall, impact, dust, ripple and a slow recovery.
+DO: On the landing hit frame only, squash the body, freeze and shake the screen, then roll a dust ring and hold the crouch.
+NAMES: UE event OnLanded; UE function UGameplayStatics::SetGlobalTimeDilation; UE class UCameraShakeBase
+SET: squash about 15 percent; freeze about 7 frames; shake about 20 px; crouch about 1 second
+VERIFY: Step the landing: squash and shake appear only on the hit frame, dust ring follows.
+AVOID: Apply squash, freeze and shake on the hit frame only, never during the fall.
+NEEDS: Squash and stretch; Hit stop
+names checked in: the installed engine
+SEE: Hit stop; Camera Shake; Squash and stretch
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Make%20a%20heavy%20landing%20feel%20heavy

@@ -1,0 +1,9 @@
+Marker [Blender, core, Reference]
+PLAIN: A small box Blender follows across frames to record a feature's motion.
+DO: Add a marker at the wanted frame with Marker > Add Marker (M), name it and bind a camera if cuts are needed.
+NAMES: Blender operator bpy.ops.marker.add; Blender operator bpy.ops.marker.camera_bind; Blender prop Scene.timeline_markers
+VERIFY: len(bpy.context.scene.timeline_markers) grows by one and the marker frame equals the current frame.
+AVOID: Never place markers between whole frames; they snap to frame numbers.
+names checked in: both
+SEE: Camera object; Timeline; Frame range
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Marker

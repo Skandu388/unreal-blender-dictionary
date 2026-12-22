@@ -1,0 +1,10 @@
+Physical material [Unreal, core, Reference]
+PLAIN: An asset that says how a surface behaves in physics: how grippy and bouncy it is and how dense, plus a Surface Type label.
+DO: Create a Physical Material asset, set friction, restitution and density, and assign it to the mesh or its material.
+NAMES: UE class UPhysicalMaterial; UE property Friction; UE property Restitution; UE property Density; UE property SurfaceType
+VERIFY: A trace hit reports the physical material and the object slides or bounces as set.
+AVOID: Do not set friction to 0 on a walkable surface.
+NEEDS: Collision
+names checked in: the installed engine
+SEE: Collision; Material slots; Friction
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physical%20material

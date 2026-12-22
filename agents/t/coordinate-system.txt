@@ -1,0 +1,10 @@
+Coordinate system [General, core, Reference]
+PLAIN: An agreed way to describe where things are: which point is zero and which directions count as forward, right and up.
+DO: Convert positions between programs with one stated rule for handedness and axes, and verify with a test marker.
+NAMES: UE struct FTransform; Blender prop Object.matrix_world; Blender operator bpy.ops.object.transform_apply
+VERIFY: Place a marker at (1, 2, 3) in the source, export and import: the marker sits at the mirrored or converted point predicted by the rule.
+AVOID: Never skip the handedness flip; models import mirrored.
+NEEDS: Handedness; Up axis
+names checked in: both
+SEE: World space; Local space; Origin
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Coordinate%20system

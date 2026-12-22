@@ -1,0 +1,10 @@
+Damage system [Unreal, core, Useful]
+PLAIN: The engine's built-in way to send damage to an Actor and let it react: Apply Damage, Apply Point Damage and Apply Radial Damage, which reach the Actor's Take Damage.
+DO: Call Apply Damage on the target; handle OnTakeAnyDamage or the overridden TakeDamage.
+NAMES: UE function UGameplayStatics::ApplyDamage; UE function UGameplayStatics::ApplyRadialDamage; UE function UGameplayStatics::ApplyPointDamage; UE function AActor::TakeDamage
+VERIFY: A Print String bound to Event AnyDamage prints the damage amount in PIE.
+AVOID: Do not apply damage on clients.
+NEEDS: Authority check
+names checked in: the installed engine
+SEE: Gameplay Effect; Hitbox; Game Mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Damage%20system

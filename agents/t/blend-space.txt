@@ -1,0 +1,10 @@
+Blend Space [Unreal, core, Essential]
+PLAIN: An asset that mixes several animations by one or two numbers, such as speed and direction, into one smooth result.
+DO: Create a Blend Space, set its axis ranges, and place the clips on the grid.
+NAMES: UE class UBlendSpace; UE class UBlendSpace1D; UE struct FAnimNode_BlendSpacePlayer; UE node Blend Space Player
+VERIFY: Drag the preview point; the character blends smoothly between clips and Draw bounds equal the axis ranges.
+AVOID: Do not set axis ranges that differ from the values the game sends.
+NEEDS: Animation Sequence; Locomotion
+names checked in: the installed engine
+SEE: Aim Offset; State machine; Foot sliding
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blend%20Space

@@ -1,0 +1,10 @@
+Local fog volume [Unreal, pro, Useful]
+PLAIN: A fog shape you can place in a limited area for local mist, like a valley or a room.
+DO: Place a Local Fog Volume actor where the mist is needed.
+NAMES: UE class ALocalFogVolume
+VERIFY: A screenshot must show mist only inside the shape.
+AVOID: Do not use it for the whole level fog.
+NEEDS: Exponential Height Fog
+names checked in: the installed engine
+SEE: Exponential Height Fog; Volumetric fog; Heterogeneous volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Local%20fog%20volume

@@ -1,0 +1,10 @@
+Horizontal re-sequencing [General, pro, Reference]
+PLAIN: Moving from one piece of music to another when something happens in the game.
+DO: Split the music into sections and switch to the next section at a bar line when the game state changes.
+NAMES: UE class UQuartzSubsystem; UE class UQuartzClockHandle; UE struct FQuartzQuantizationBoundary
+VERIFY: Trigger the state change mid-bar; the next section begins at the following bar line with no gap.
+AVOID: Never cut sections where the tail of the old section is silent; write overlapping tails.
+NEEDS: Dynamic music; Stinger
+names checked in: the installed engine
+SEE: Dynamic music; Vertical layering; Quartz
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Horizontal%20re-sequencing

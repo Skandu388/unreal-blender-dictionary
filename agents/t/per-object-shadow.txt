@@ -1,0 +1,10 @@
+Per-object shadow [Unreal, expert, Reference]
+PLAIN: A shadow map just for one object, often a character, giving it finer detail than the world shadows.
+DO: Enable inset shadows on the important mesh.
+NAMES: UE prop bCastInsetShadow
+VERIFY: The mesh must show a sharper shadow.
+AVOID: Do not use on many meshes.
+NEEDS: Shadow resolution
+names checked in: the installed engine
+SEE: Cascaded shadow maps; Shadow resolution; Shadow map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Per-object%20shadow

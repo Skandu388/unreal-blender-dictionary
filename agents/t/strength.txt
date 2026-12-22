@@ -1,0 +1,10 @@
+Strength [General, core, Useful]
+PLAIN: How strongly each step of a brush stroke changes the surface; for sculpting brushes it sets how fast the effect builds up.
+DO: Set brush Strength low (about 0.1 to 0.3) for build-up and higher for blocking strokes.
+NAMES: Blender prop Brush.strength
+VERIFY: Read back Brush.strength; repeated strokes build up gradually instead of one hard step.
+AVOID: Never use full strength for fine detail.
+NEEDS: Radius
+names checked in: the manual
+SEE: Brush; Radius
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Strength

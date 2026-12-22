@@ -1,0 +1,10 @@
+Hardware benchmark [Unreal, pro, Useful]
+PLAIN: A short test the game runs to rate the machine and pick starting quality settings.
+DO: Run the hardware benchmark on first start and apply the result as the starting quality.
+NAMES: UE function UGameUserSettings::RunHardwareBenchmark; UE function UGameUserSettings::ApplyHardwareBenchmarkResults
+VERIFY: After the call the scalability levels are set and stored for the machine.
+AVOID: Never rerun it every start; keep the player's choice.
+NEEDS: Scalability settings
+names checked in: the installed engine
+SEE: Quality preset; Scalability settings; Dynamic resolution
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hardware%20benchmark

@@ -1,0 +1,10 @@
+Virtual bone [Unreal, expert, Reference]
+PLAIN: A helper bone in Unreal that follows another bone with an offset (you pick a source and a target bone), made without changing the original model file; used as an IK or...
+DO: Add a virtual bone in the Skeleton Tree from a source bone to a target bone, for an IK target.
+NAMES: UE struct FVirtualBone; UE menu Add Virtual Bone
+VERIFY: The tree lists a bone named VB source_target that follows the source bone.
+AVOID: Do not add one between bones of different chains without need.
+NEEDS: IK Rig
+names checked in: the installed engine
+SEE: Socket; IK Rig; Skeleton
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Virtual%20bone

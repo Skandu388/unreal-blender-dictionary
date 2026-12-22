@@ -1,0 +1,9 @@
+Duplicate [Blender, core, Reference]
+PLAIN: Makes a copy of the selected object so you can move the copy away.
+DO: Duplicate objects, or duplicate linked to share the mesh data.
+NAMES: Blender operator object.duplicate_move; Blender operator object.duplicate_move_linked
+VERIFY: For a linked duplicate, obj.data.users is 2 or more.
+AVOID: Never edit a linked duplicate expecting a single object to change.
+names checked in: the manual
+SEE: Instance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Duplicate

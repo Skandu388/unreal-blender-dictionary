@@ -1,0 +1,10 @@
+APIC [General, expert, Reference]
+PLAIN: A newer particle-and-grid liquid method that keeps swirls better than FLIP.
+DO: Choose APIC as the Liquid Simulation Method to keep fine motion.
+NAMES: Blender panel Physics > Fluid > Liquid > Simulation Method > APIC
+VERIFY: The liquid keeps swirls longer than with FLIP.
+AVOID: Do not mix APIC and FLIP settings.
+NEEDS: FLIP
+names checked in: the manual
+SEE: FLIP; Particles vs grids
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=APIC

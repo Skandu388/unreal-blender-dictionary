@@ -1,0 +1,10 @@
+Multiplane Scrape [Blender, expert, Reference]
+PLAIN: A brush that scrapes with two angled planes at once, giving a sharp edge between them.
+DO: Cut a ridge between two scrape planes with the Scrape Multiplane brush asset.
+NAMES: Blender brush asset Scrape Multiplane
+VERIFY: Test stroke leaves a sharp central edge between two flat planes.
+AVOID: Never use it on a smooth organic surface.
+NEEDS: Scrape
+names checked in: the manual
+SEE: Scrape; Hard-surface sculpting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Multiplane%20Scrape

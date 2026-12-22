@@ -1,0 +1,10 @@
+Extrapolation [General, pro, Reference]
+PLAIN: Guessing values beyond the known ones, by continuing the trend.
+DO: Clamp or hold values outside the known range, or extrapolate on purpose and test the ends.
+NAMES: UE struct FInterpCurve; Blender node ShaderNodeMapRange
+VERIFY: Sample just past each end: the value matches the chosen mode (hold, linear).
+AVOID: Never extrapolate far; errors grow.
+NEEDS: Interpolation
+names checked in: both
+SEE: Interpolation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Extrapolation

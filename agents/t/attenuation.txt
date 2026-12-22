@@ -1,0 +1,10 @@
+Attenuation [Unreal, core, Essential]
+PLAIN: How a sound changes with distance and angle from the listener: volume falloff, filtering, panning, reverb send.
+DO: Assign a Sound Attenuation asset to the sound and set its shape and falloff so loudness drops with distance.
+NAMES: UE class USoundAttenuation; UE struct FSoundAttenuationSettings; UE prop FSoundAttenuationSettings.bAttenuate; UE prop FSoundAttenuationSettings.AttenuationShape; UE prop FSoundAttenuationSettings.FalloffDistance; UE cvar au.3dVisualize.Enabled
+VERIFY: Set au.3dVisualize.Enabled 1: the attenuation shape is drawn around the source; walking away lowers the level.
+AVOID: Never leave bAttenuate off on a sound meant to sit in the world.
+NEEDS: Spatialisation
+names checked in: the installed engine
+SEE: Spatialisation; Occlusion; Concurrency
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Attenuation

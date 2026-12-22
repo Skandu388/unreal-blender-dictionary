@@ -1,0 +1,10 @@
+Capture Attribute [Blender, pro, Useful]
+PLAIN: A node that stores a field on a shape at that moment and gives it back later, so you can still use the original values after the shape changed.
+DO: Add Capture Attribute before the geometry changes, and read its output after.
+NAMES: Blender node Capture Attribute
+VERIFY: Spreadsheet: the captured value is the original value after the geometry changed.
+AVOID: Do not capture after moving points; the field is evaluated at that point.
+NEEDS: Fields
+names checked in: the manual
+SEE: Fields; Attribute; Domain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Capture%20Attribute

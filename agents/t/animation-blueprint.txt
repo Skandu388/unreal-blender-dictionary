@@ -1,0 +1,9 @@
+Animation Blueprint [Unreal, core, Essential]
+PLAIN: The Unreal asset that decides which animation a character plays each moment, using game data such as speed and whether it is in the air.
+DO: Create an Animation Blueprint for the skeleton, drive its AnimGraph with variables from the Event Graph, and set it on the Skeletal Mesh Component.
+NAMES: UE class UAnimBlueprint; UE class UAnimInstance; UE function UAnimInstance::NativeUpdateAnimation
+VERIFY: In PIE the character pose follows the variables; the Debug Object dropdown shows live values.
+AVOID: Do not read gameplay state with heavy Casts every frame; cache it on initialize.
+names checked in: the installed engine
+SEE: State machine; Character; Anim Notify
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20Blueprint

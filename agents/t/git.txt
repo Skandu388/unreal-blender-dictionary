@@ -1,0 +1,10 @@
+Git [General, core, Essential]
+PLAIN: A free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
+DO: Use git for all versioning: init once, commit by path, branch per task, never rewrite shared history.
+NAMES: git status; git log --oneline; git diff
+VERIFY: git status prints a clean tree after the commit.
+AVOID: Never force-push or reset shared branches.
+NEEDS: Commit
+names checked in: the manual
+SEE: Git LFS; Branch; Commit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Git

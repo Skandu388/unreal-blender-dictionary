@@ -1,0 +1,10 @@
+Orthographic view [Blender, core, Reference]
+PLAIN: A view without perspective, in which parallel lines stay parallel and sizes can be compared exactly.
+DO: Switch the viewport to orthographic with the numpad 5 toggle or set the camera type to ORTHO for flat comparison renders.
+NAMES: Blender operator bpy.ops.view3d.view_persportho; Blender prop Camera.type = ORTHO; Blender prop Camera.ortho_scale
+VERIFY: Read region_3d.is_perspective; it must be False.
+AVOID: Do not judge depth or perspective foreshortening from an orthographic view.
+NEEDS: 3D Viewport
+names checked in: both
+SEE: Quad view; Camera view; Reference image
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Orthographic%20view

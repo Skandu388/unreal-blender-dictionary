@@ -1,0 +1,9 @@
+Tech debt [General, core, Reference]
+PLAIN: The extra cost of future work caused by choosing a quick, messy solution now.
+DO: Record shortcuts in a list with the cost of each and clear them before they multiply.
+NAMES: none needed
+VERIFY: The list exists; each item has an owner and a trigger date.
+AVOID: Do not leave debt undocumented.
+no names checked
+SEE: Prototype; Hard coding; Blueprint vs C++ split
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tech%20debt

@@ -1,0 +1,10 @@
+Tiles [Blender, pro, Useful]
+PLAIN: Splitting a high-resolution render into tiles of a set size to save memory.
+DO: Set the Cycles tile size or use auto tiling.
+NAMES: Blender prop scene.cycles.tile_size; Blender prop scene.cycles.use_auto_tile
+VERIFY: Read both back; the render log shows tiles of the set size.
+AVOID: Do not use very small tiles on a GPU.
+NEEDS: High resolution tiling
+names checked in: the manual
+SEE: Persistent data; Cycles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tiles

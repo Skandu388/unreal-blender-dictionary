@@ -1,0 +1,10 @@
+Startup file [Blender, core, Reference]
+PLAIN: The file Blender opens when it starts, holding your default scene and workspaces.
+DO: Save a startup file once the default scene and workspaces are set the way they should open.
+NAMES: Blender operator bpy.ops.wm.save_homefile; Blender operator bpy.ops.wm.read_factory_settings; Blender menu File > Defaults > Save Startup File
+VERIFY: Start Blender with no file: the saved default scene must load.
+AVOID: Do not save the startup file with test data in the scene.
+NEEDS: Preferences
+names checked in: both
+SEE: Application template; Workspace; Preferences
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Startup%20file

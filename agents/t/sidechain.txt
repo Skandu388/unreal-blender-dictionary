@@ -1,0 +1,10 @@
+Sidechain [General, pro, Reference]
+PLAIN: Using the level of one sound to control the processing of another sound.
+DO: Set the key input of the compressor to the other sound and set threshold and ratio so it ducks.
+NAMES: UE class USubmixEffectDynamicsProcessorPreset; UE enum ESubmixEffectDynamicsKeySource
+VERIFY: Play both sounds; the target lowers when the key sound plays and recovers after.
+AVOID: Never use a release so fast that the level pumps.
+NEEDS: Limiter
+names checked in: the installed engine
+SEE: Ducking; Compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sidechain

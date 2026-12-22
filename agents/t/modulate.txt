@@ -1,0 +1,10 @@
+Modulate [Unreal, expert, Reference]
+PLAIN: A blend mode that multiplies the Material with the background, so it only darkens or tints.
+DO: Set the blend mode to Modulate so the surface multiplies the color behind it.
+NAMES: UE enum EBlendMode BLEND_Modulate
+VERIFY: A white surface shows the background unchanged; a gray one darkens it.
+AVOID: Never use it where lit shading is wanted; it is unlit.
+NEEDS: Alpha composite
+names checked in: the installed engine
+SEE: Blend mode; Additive; Translucent
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Modulate

@@ -1,0 +1,10 @@
+Scale [Blender, core, Essential]
+PLAIN: Making something bigger or smaller by multiplying its size.
+DO: Change the size of an object by multiplying it, and apply the scale before export.
+NAMES: Blender operator bpy.ops.transform.resize; Blender operator bpy.ops.object.transform_apply; Blender prop Object.scale; UE struct FTransform
+VERIFY: Read Object.scale: (1, 1, 1) after transform_apply, and Object.dimensions shows the wanted size.
+AVOID: Never leave unapplied scale on an object that gets modifiers, physics or export.
+NEEDS: Transform
+names checked in: both
+SEE: Uniform scale; Non-uniform scale; Transform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scale

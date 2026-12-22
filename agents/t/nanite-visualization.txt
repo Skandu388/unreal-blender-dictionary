@@ -1,0 +1,10 @@
+Nanite visualization [Unreal, pro, Useful]
+PLAIN: View modes showing how Nanite handles the scene: clusters, triangles, overdraw and more.
+DO: Open the Nanite visualization mode to see clusters, triangles or overdraw.
+NAMES: UE cvar r.Nanite.Visualize; UE console command viewmode VisualizeNanite; UE cvar r.Nanite.VisualizeOverview
+VERIFY: The viewport shows coloured clusters or the chosen mode, not the final picture.
+AVOID: Do not judge look in it.
+NEEDS: View mode; Nanite cluster
+names checked in: the installed engine
+SEE: Nanite; Overdraw; Nanite cluster
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nanite%20visualization

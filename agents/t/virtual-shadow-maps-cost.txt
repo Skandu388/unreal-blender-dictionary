@@ -1,0 +1,10 @@
+Virtual Shadow Maps cost [Unreal, pro, Essential]
+PLAIN: Virtual Shadow Maps give very detailed shadows, but they cost GPU time.
+DO: Check VSM cost in ProfileGPU, lower shadow quality with sg.ShadowQuality, and avoid constant invalidation by moving objects.
+NAMES: UE console variable r.Shadow.Virtual.Enable; UE console variable sg.ShadowQuality; UE console command ProfileGPU
+VERIFY: ProfileGPU shows the shadow passes; their time falls after the change.
+AVOID: Never put many moving shadow casters in one area.
+NEEDS: GPU time
+names checked in: the installed engine
+SEE: Light budget; Nanite cost; Scalability groups
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Virtual%20Shadow%20Maps%20cost

@@ -1,0 +1,10 @@
+From blockout to a finished level [Unreal, core, Essential]
+PLAIN: A level is built in passes: rough shapes first, then a reusable kit of finished pieces, then dressing, light, the look and speed.
+DO: Fix numbers, block out on one grid, playtest, cut a modular kit, trim-sheet texture it, dress, light in layers, then measure and cut.
+NAMES: UE class APlayerStart; UE class ALevelInstance; UE class APackedLevelActor; UE class ADirectionalLight; UE class ASkyAtmosphere; UE console stat unit
+VERIFY: The blockout is playable end to end, and stat unit shows the target frame time on the target hardware.
+AVOID: Keep the walkable numbers unchanged when swapping blockout for kit pieces.
+NEEDS: Blockout; Trim sheet
+names checked in: the installed engine
+SEE: Blockout; Greybox; Modular kit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=From%20blockout%20to%20a%20finished%20level

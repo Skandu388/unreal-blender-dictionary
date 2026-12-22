@@ -1,0 +1,10 @@
+Make a sword swipe trail [Unreal, core, Essential]
+PLAIN: A curved glowing streak that follows the blade makes a swing read as fast and sharp.
+DO: Make a Niagara ribbon system spawning at a tip socket each frame of the swing, with a faded tail and a panned slash material, played by a timed Niagara notify on the attack montage.
+NAMES: UE class USkeletalMeshSocket; UE class UNiagaraRibbonRendererProperties; UE class UAnimNotifyState_TimedNiagaraEffect; UE class UMaterialExpressionPanner; UE class UMaterialExpressionParticleColor
+VERIFY: Play the attack: a ribbon follows the blade tip only during the swing, fades toward the tail, and disappears after.
+AVOID: Keep the particle lifetime short or the ribbon lingers.
+NEEDS: Niagara; Anim Notify
+names checked in: the installed engine
+SEE: Trail; Ribbon renderer; Socket
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Make%20a%20sword%20swipe%20trail

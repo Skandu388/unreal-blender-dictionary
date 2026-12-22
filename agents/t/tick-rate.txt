@@ -1,0 +1,11 @@
+Tick rate [General, pro, Reference]
+SAME AS: Tick interval
+PLAIN: How many times per second the server updates and sends the game state.
+DO: Set the server tick rate for the game and balance it against CPU and bandwidth.
+NAMES: UE ini key NetServerMaxTickRate
+VERIFY: The server log or stat net shows the update rate; it holds near the setting.
+AVOID: Do not go above what the server can hold.
+NEEDS: Net update frequency
+names checked in: the installed engine
+SEE: Net update frequency; Lag compensation; Game loop
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tick%20rate

@@ -1,0 +1,10 @@
+Shader Editor [Blender, core, Essential]
+PLAIN: The node editor where you build materials by connecting nodes.
+DO: Open the Shader Editor on the object's material and build the node tree there.
+NAMES: Blender editor Shader Editor; Blender prop Material.node_tree; Blender prop Material.use_nodes
+VERIFY: Print mat.use_nodes and the node names in mat.node_tree.nodes.
+AVOID: Do not edit a material that other objects share unless the change is meant for all.
+NEEDS: Principled BSDF
+names checked in: both
+SEE: Material; Principled BSDF; Node
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shader%20Editor

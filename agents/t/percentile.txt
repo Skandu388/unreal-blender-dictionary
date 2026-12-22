@@ -1,0 +1,9 @@
+Percentile [General, pro, Reference]
+PLAIN: A way to describe spread: the 99th percentile is the value that 99 percent of the measurements stay under.
+DO: Sort all frame times and read the value at the given rank: the 99th percentile is the value 99 percent of frames stay under.
+NAMES: none needed
+VERIFY: The reported value is from the sorted list and equals the number at position 0.99 times N.
+AVOID: Never average percentiles of separate runs.
+no names checked
+SEE: 1% lows; Frame time; Benchmark scene
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Percentile

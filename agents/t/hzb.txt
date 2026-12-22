@@ -1,0 +1,10 @@
+HZB [Unreal, expert, Reference]
+PLAIN: Short for Hierarchical Z-buffer: a depth image stored with a chain of smaller versions, used to answer quickly whether something is hidden behind other things.
+DO: Keep HZB occlusion on so hidden objects are skipped.
+NAMES: UE cvar r.HZBOcclusion; UE cvar r.Forward.LightGridHZBCull
+VERIFY: The draw call count drops in a view with large occluders.
+AVOID: Do not turn it off for a test and forget it.
+NEEDS: Occlusion culling; Depth buffer
+names checked in: the installed engine
+SEE: Depth buffer; Occlusion culling; Mipmap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HZB

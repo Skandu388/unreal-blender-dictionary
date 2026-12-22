@@ -1,0 +1,10 @@
+Auto convex collision [Unreal, pro, Reference]
+PLAIN: A tool in the Static Mesh Editor that splits a mesh into several convex hulls automatically, in the way of V-HACD.
+DO: Open Auto Convex Collision in the Static Mesh Editor Collision menu and set hull count and vertices per hull.
+NAMES: UE menu Collision > Auto Convex Collision; UE function SetConvexDecompositionCollisions
+VERIFY: GetConvexCollisionCount(mesh) is greater than 0 and the hulls cover the shape in the Collision view.
+AVOID: Do not accept hulls with gaps or hulls inside the mesh.
+NEEDS: Simple collision
+names checked in: the installed engine
+SEE: V-HACD; Convex hull; Simple collision
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Auto%20convex%20collision

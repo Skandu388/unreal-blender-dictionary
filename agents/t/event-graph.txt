@@ -1,0 +1,9 @@
+Event Graph [Unreal, core, Essential]
+PLAIN: The canvas inside a Blueprint where events, such as BeginPlay or a hit, start chains of nodes that do things.
+DO: Place events and wiring in the Event Graph; split complex logic into Functions.
+NAMES: UE class UEdGraph; UE function AActor::ReceiveTick
+VERIFY: The graph compiles; the Event Tick node runs once per frame in PIE.
+AVOID: Do not build one giant graph; use functions and collapsed graphs.
+names checked in: the installed engine
+SEE: Blueprint class; Execution pin; Function (Blueprint)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Event%20Graph

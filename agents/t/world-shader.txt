@@ -1,0 +1,10 @@
+World shader [Blender, core, Essential]
+PLAIN: The material that makes the background and sky in Blender and also lights the scene with it.
+DO: Edit the World node tree: connect a Background node, texture or Sky Texture to the World Output.
+NAMES: Blender type World; Blender node Background; Blender node Sky Texture; Blender node Environment Texture
+VERIFY: The World tab must show the Surface input linked; the render background and ambient light must change with it.
+AVOID: Do not leave the World colour at default when a sky is wanted.
+NEEDS: HDRI
+names checked in: the manual
+SEE: Environment light; Sky Texture; HDRI
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20shader

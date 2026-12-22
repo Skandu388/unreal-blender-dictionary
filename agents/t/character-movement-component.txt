@@ -1,0 +1,10 @@
+Character Movement Component [Unreal, core, Essential]
+PLAIN: The Component that makes a Character walk, run, jump, fall, swim and fly, handling slopes and steps.
+DO: Set speed and jump values on UCharacterMovementComponent, never move the Actor manually.
+NAMES: UE class UCharacterMovementComponent; UE property UCharacterMovementComponent::MaxWalkSpeed; UE property UCharacterMovementComponent::JumpZVelocity; UE function UCharacterMovementComponent::SetMovementMode
+VERIFY: Console command showdebug in PIE; Max Walk Speed changes the measured velocity.
+AVOID: Do not call SetActorLocation each tick on a replicated Character.
+NEEDS: Character
+names checked in: the installed engine
+SEE: Character; Mover; Prediction and reconciliation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Character%20Movement%20Component

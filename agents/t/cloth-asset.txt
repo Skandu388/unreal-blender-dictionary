@@ -1,0 +1,10 @@
+Cloth asset [Unreal, pro, Useful]
+PLAIN: The asset that stores cloth settings for a mesh in Unreal, set up in the Cloth editor.
+DO: Enable the Chaos Cloth Asset plugin and author cloth in its editor with Dataflow nodes.
+NAMES: UE plugin Chaos Cloth Asset
+VERIFY: The Cloth editor opens, and the Dataflow graph produces a simulatable cloth that moves in the preview.
+AVOID: Do not mix it up with the older painted clothing data route.
+NEEDS: Chaos Cloth
+names checked in: the installed engine
+SEE: Constraint; Chaos Cloth
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cloth%20asset

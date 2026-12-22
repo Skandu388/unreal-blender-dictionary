@@ -1,0 +1,10 @@
+Build machine [General, pro, Reference]
+PLAIN: A computer (a build server) whose job is to compile the project and run tests on the combined code.
+DO: Run builds on a dedicated machine, from a clean checkout, with the same command every time.
+NAMES: none needed
+VERIFY: The log shows the commit id built and an exit code.
+AVOID: Never use the working machine of a person as build machine.
+NEEDS: Nightly build
+no names checked
+SEE: CI/CD; Nightly build; Horde
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Build%20machine

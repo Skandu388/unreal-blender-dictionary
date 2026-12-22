@@ -1,0 +1,10 @@
+Curve table [Unreal, pro, Useful]
+PLAIN: A table of curves keyed by name, often used with levels, such as health at level 1 to 50.
+DO: Create a Curve Table from CSV and read with FindCurve.
+NAMES: UE class UCurveTable; UE function UCurveTable::FindCurve; UE struct FRealCurve
+VERIFY: FindCurve returns the curve and Eval gives the CSV value.
+AVOID: Do not reorder CSV columns after import.
+NEEDS: Data Table
+names checked in: the installed engine
+SEE: Curve; Data Table; Gameplay Effect
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curve%20table

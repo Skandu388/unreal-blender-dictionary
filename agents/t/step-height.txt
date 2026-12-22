@@ -1,0 +1,9 @@
+Step height [General, pro, Useful]
+PLAIN: The height of one stair step; matters for character movement.
+DO: Set Max Step Height on the Character Movement component to match stair size.
+NAMES: UE class UCharacterMovementComponent; UE prop MaxStepHeight
+VERIFY: The character walks up a step of that height and is blocked by a higher one.
+AVOID: Never make stairs taller than Max Step Height.
+names checked in: the installed engine
+SEE: Greybox; Real-world scale
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Step%20height

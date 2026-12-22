@@ -1,0 +1,10 @@
+Material stats [Unreal, pro, Useful]
+PLAIN: Numbers the Material editor shows about how costly a Material is.
+DO: Open the Platform Stats tab in the Material editor and read instruction counts, samplers and shader counts for the target platform.
+NAMES: UE tab Platform Stats; UE class UMaterialExpressionTextureSample; UE console viewmode ShaderComplexity
+VERIFY: The tab lists instruction and sampler numbers for the chosen platform; compare them with the budget.
+AVOID: Never judge cost on the editor's default platform alone.
+NEEDS: Material complexity budget
+names checked in: the installed engine
+SEE: Instruction count; Texture sampler limit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20stats

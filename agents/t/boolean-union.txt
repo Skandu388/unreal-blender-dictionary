@@ -1,0 +1,11 @@
+Boolean union [Blender, core, Reference]
+PLAIN: Merges two shapes into one, with the faces inside the joined shape removed.
+DO: Set the Boolean modifier operation to Union to merge two volumes into one shell.
+NAMES: Blender modifier Boolean; Blender prop BooleanModifier.operation
+SET: operation = UNION
+VERIFY: modifier.operation reads 'UNION'; no interior faces remain where the shapes overlapped.
+AVOID: Never union overlapping meshes that are not closed.
+NEEDS: Boolean
+names checked in: the manual
+SEE: Boolean; Boolean difference
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Boolean%20union

@@ -1,0 +1,10 @@
+Raycast [Unreal, core, Useful]
+PLAIN: Shooting an invisible ray and asking what it hits first.
+DO: Call Line Trace By Channel with start, end and channel, then use the Hit Result.
+NAMES: UE function UWorld::LineTraceSingleByChannel; UE function UKismetSystemLibrary::LineTraceSingle; UE struct FHitResult; UE struct FCollisionQueryParams
+VERIFY: With Draw Debug Type For One Frame the line is visible; Return Value is true when a hit occurs.
+AVOID: Do not forget to add the instigator to the ignored Actors.
+NEEDS: Collision channel
+names checked in: the installed engine
+SEE: Ray; Collision; Sweep
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Raycast

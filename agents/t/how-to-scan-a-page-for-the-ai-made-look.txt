@@ -1,0 +1,10 @@
+How to scan a page for the AI-made look [General, core, Reference]
+PLAIN: A pre-release scan of a page or screen for the habits that make a design look machine-made, since the pile-up of them gives it away and not any one alone.
+DO: Scan a page for common defaults (arrows on every button, sparkle icons, everything in cards, three icon cards in a row, glows, coloured left borders, tiny labels, numbered sections, fake stats), count them, and replace unchosen ones.
+NAMES: none needed
+VERIFY: Write down the count found; after the pass each remaining default has a stated reason.
+AVOID: A few are fine; keep only deliberate ones.
+NEEDS: Design tokens
+no names checked
+SEE: Dithering; Contrast
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=How%20to%20scan%20a%20page%20for%20the%20AI-made%20look

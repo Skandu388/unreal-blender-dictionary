@@ -1,0 +1,10 @@
+Animation budget [Unreal, pro, Useful]
+PLAIN: An Unreal plugin that gives all skeletal meshes a shared time budget per frame and lowers the update rate, or stops the update, of the ones that matter least.
+DO: Enable the animation budget plugin, use budgeted skeletal mesh components and set a total millisecond budget.
+NAMES: UE plugin AnimationBudgetAllocator; UE class USkeletalMeshComponentBudgeted; UE console variable a.Budget.BudgetMs
+VERIFY: stat game shows animation time stay under a.Budget.BudgetMs when many characters are on screen.
+AVOID: Never use budgeted components for the hero character.
+NEEDS: Animation LOD
+names checked in: the installed engine
+SEE: Update rate optimisation; Animation LOD; Game thread
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20budget

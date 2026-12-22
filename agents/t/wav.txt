@@ -1,0 +1,9 @@
+WAV [General, core, Reference]
+PLAIN: An audio file format whose most common content is uncompressed audio.
+DO: Use WAV as uncompressed source audio; import it and let the engine compress.
+NAMES: none needed
+VERIFY: The imported sound plays with the same length as the source.
+AVOID: Do not re-encode lossy audio to WAV and call it source.
+no names checked
+SEE: OGG; Sample rate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=WAV

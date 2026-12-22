@@ -1,0 +1,10 @@
+DI [General, pro, Reference]
+PLAIN: Digital Intermediate: the finishing stage where a film is turned into digital files and its colour and other image qualities are worked on.
+DO: Hand the conformed edit to the finishing stage as full-quality files and grade, then export masters in the delivery formats.
+NAMES: none needed
+VERIFY: The master files open at the delivery resolution, bit depth and colour space listed in the delivery sheet.
+AVOID: Never grade on a display whose colour space differs from the delivery spec.
+NEEDS: Conform; Colour calibration
+no names checked
+SEE: Colour grade; Conform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=DI

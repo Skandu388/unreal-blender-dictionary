@@ -1,0 +1,11 @@
+Particle edit mode [Blender, expert, Reference]
+USE INSTEAD: Hair curves
+PLAIN: The mode to comb and style particle hair by hand.
+DO: Enter Particle Edit mode on an object with an editable particle system and comb the hair.
+NAMES: Blender mode PARTICLE_EDIT; Blender operator bpy.ops.object.mode_set
+VERIFY: bpy.context.object.mode prints 'PARTICLE_EDIT'.
+AVOID: Never use it without an editable (hair) particle system.
+NEEDS: Particle System modifier
+names checked in: both
+SEE: Hair curves; Particle System modifier; Force field
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle%20edit%20mode

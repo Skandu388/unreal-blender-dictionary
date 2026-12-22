@@ -1,0 +1,10 @@
+Patch [General, core, Useful]
+PLAIN: Data that modifies an existing piece of software, usually to fix bugs; also an update applied to an already installed game.
+DO: Ship only the changed files as a patch against a named base version, and test the update from that base.
+NAMES: UE UAT argument -createreleaseversion
+VERIFY: A clean install of the base plus the patch matches the new build's version string.
+AVOID: Never patch from an unrecorded base.
+NEEDS: Hotfix
+names checked in: the installed engine
+SEE: Chunk; Day-one patch; Hotfix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Patch

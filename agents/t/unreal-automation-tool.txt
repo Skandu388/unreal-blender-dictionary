@@ -1,0 +1,10 @@
+Unreal Automation Tool [Unreal, pro, Useful]
+PLAIN: Unreal's command-line tool that automates building, cooking, packaging and testing.
+DO: Run builds through RunUAT with a named command and arguments, and read its exit code.
+NAMES: UE tool RunUAT.bat; UE UAT command BuildCookRun; UE UAT command BuildGraph; UE UAT argument -unattended
+VERIFY: The exit code is 0 and the log ends with success.
+AVOID: Never launch it from the editor's own build folder with an open editor holding the files.
+NEEDS: BuildCookRun
+names checked in: the installed engine
+SEE: BuildCookRun; BuildGraph; CI/CD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unreal%20Automation%20Tool

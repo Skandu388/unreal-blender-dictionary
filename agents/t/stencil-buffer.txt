@@ -1,0 +1,10 @@
+Stencil buffer [General, pro, Useful]
+PLAIN: A flat picture floating over the view that a brush paints through: the effect only lands inside the picture.
+DO: Render the objects to be masked into the custom depth stencil and read the stencil value in a post process material.
+NAMES: UE prop bRenderCustomDepth; UE prop CustomDepthStencilValue; UE cvar r.CustomDepth; UE node SceneTexture; UE enum PPI_CustomStencil
+VERIFY: A post process material shows only pixels whose stencil equals the chosen value.
+AVOID: Do not forget to enable the custom depth project setting.
+NEEDS: Depth buffer
+names checked in: the installed engine
+SEE: Custom depth and stencil; Outline; Depth buffer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stencil%20buffer

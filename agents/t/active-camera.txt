@@ -1,0 +1,9 @@
+Active camera [Blender, core, Reference]
+PLAIN: The camera used for the render and shown in camera view.
+DO: Make the wanted camera the scene's active camera before rendering or opening camera view.
+NAMES: Blender prop Scene.camera; Blender operator bpy.ops.view3d.object_as_camera; Blender operator bpy.ops.marker.camera_bind
+VERIFY: Read bpy.context.scene.camera.name: it equals the wanted camera.
+AVOID: Never assume the first camera added is the active one.
+names checked in: both
+SEE: Camera markers; Camera object
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Active%20camera

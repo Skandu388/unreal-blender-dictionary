@@ -1,0 +1,11 @@
+Conductor [General, pro, Useful]
+PLAIN: The physics word for a metal.
+DO: Set Metallic to 1 and use a tinted Base Color for metals.
+NAMES: Blender node ShaderNodeBsdfPrincipled input Metallic; UE material property Metallic
+SET: Metallic = 1
+VERIFY: Read Metallic back: 1; the reflection takes on the base colour.
+AVOID: Do not mix metal and dirt on the same value; mask them.
+NEEDS: Dielectric
+names checked in: the manual
+SEE: F0; Dielectric; Metallic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Conductor

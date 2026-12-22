@@ -1,0 +1,10 @@
+Gesture [General, core, Useful]
+PLAIN: A quick, flowing drawing of the action and pose of a figure that ignores small detail.
+DO: Block the pose silhouette first with a few large strokes before any form work.
+NAMES: none needed
+VERIFY: Silhouette screenshot of the blockout reads as the intended pose at thumbnail size.
+AVOID: Never start with detail before the gesture reads.
+NEEDS: Primary forms
+no names checked
+SEE: Blocking; Silhouette
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gesture

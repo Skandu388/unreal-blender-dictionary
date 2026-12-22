@@ -1,0 +1,10 @@
+Element [Unreal, pro, Reference]
+PLAIN: The 'Element 0, Element 1...' labels Unreal shows for the entries of a mesh's material list; each one is a material slot.
+DO: Read Element N in a material or slot list as index N, and refer to entries by index and name in scripts.
+NAMES: UE property StaticMaterials
+VERIFY: The script reads StaticMaterials[N] and gets the slot with the expected name.
+AVOID: Do not rely on the slot order after reimport; check the names.
+NEEDS: Material slots
+names checked in: the installed engine
+SEE: Draw call; Material slots
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Element

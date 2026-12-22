@@ -1,0 +1,11 @@
+Add [Unreal, core, Useful]
+PLAIN: Adding colours together so it only gets brighter.
+DO: Combine layers by summing their values, and set the material to additive blending for fire, sparks and beams.
+NAMES: UE node Add; UE enum BLEND_Additive; Blender node ShaderNodeMix; Blender node ShaderNodeAddShader
+SET: UE Material Blend Mode = Additive
+VERIFY: Black texels are invisible and overlapping layers get brighter, never darker.
+AVOID: Never use additive on anything that must occlude or darken; use Translucent or Masked.
+NEEDS: Blend modes
+names checked in: both
+SEE: Screen; Blend modes; Blend mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Add

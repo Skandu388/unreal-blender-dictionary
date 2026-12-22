@@ -1,0 +1,10 @@
+Poisson disk sampling [General, pro, Reference]
+PLAIN: A way to scatter points at random but never closer than a set distance, so they look natural and evenly spread, not clumped or in a grid.
+DO: Scatter points with a minimum distance between them and test the smallest gap.
+NAMES: Blender node GeometryNodeDistributePointsOnFaces
+VERIFY: Smallest distance between any two points is at least the set distance.
+AVOID: Never use plain random points where overlap is a problem.
+NEEDS: Seed
+names checked in: the manual
+SEE: Distribute Points on Faces; Procedural Foliage Spawner; Scatter on Surface modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Poisson%20disk%20sampling

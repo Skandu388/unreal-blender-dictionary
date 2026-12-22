@@ -1,0 +1,10 @@
+Spline IK [Blender, expert, Reference]
+PLAIN: An IK type where a chain of bones follows a curve, used for tails, tentacles, spines and ropes.
+DO: Add a Spline IK constraint with a curve and the chain length, to make a bone chain follow it.
+NAMES: Blender constraint Spline IK; Blender type bpy.types.SplineIKConstraint; Blender prop SplineIKConstraint.chain_count
+VERIFY: Edit the curve; the chain bends along it.
+AVOID: Do not use fewer bones than the curve needs for its shape.
+NEEDS: IK constraint
+names checked in: both
+SEE: Inverse kinematics; Stretch; Curve
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spline%20IK

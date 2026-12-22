@@ -1,0 +1,9 @@
+Timer [Unreal, core, Essential]
+PLAIN: A request to run a function after a delay, or repeatedly every so often, without checking every frame.
+DO: Call Set Timer by Event with Time and Looping; keep the handle and clear it.
+NAMES: UE class FTimerManager; UE struct FTimerHandle; UE function UKismetSystemLibrary::K2_SetTimer; UE function UKismetSystemLibrary::K2_ClearTimerHandle
+VERIFY: Print String repeats at the interval; Is Timer Active returns false after clear.
+AVOID: Do not create a new timer each tick.
+names checked in: the installed engine
+SEE: Tick; Delay; Latent node
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Timer

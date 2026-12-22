@@ -1,0 +1,10 @@
+Garbage matte [General, pro, Reference]
+PLAIN: A rough, quickly drawn mask that throws away parts of the picture that a keying process would not remove.
+DO: Draw a rough mask around the wanted area and combine it with the key so everything outside is removed.
+NAMES: Blender node CompositorNodeMask; Blender node CompositorNodeKeying; Blender class bpy.types.Mask
+VERIFY: The key output alpha is zero outside the mask shape; the subject edge is untouched.
+AVOID: Never let the mask edge cut into the subject; keep it loose.
+NEEDS: Roto; Masking
+names checked in: the manual
+SEE: Matte; Chroma key
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Garbage%20matte

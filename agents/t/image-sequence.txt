@@ -1,0 +1,10 @@
+Image sequence [Blender, core, Reference]
+PLAIN: Rendering an animation as many numbered image files instead of one video file.
+DO: Render to numbered image files and set the output path and format.
+NAMES: Blender prop RenderSettings.filepath; Blender prop ImageFormatSettings.file_format; Blender operator bpy.ops.render.render
+VERIFY: The folder holds one file per frame: count equals frame_end - frame_start + 1.
+AVOID: Do not render long animations to a video file; a crash loses the lot.
+NEEDS: Frame range
+names checked in: both
+SEE: Output properties; Video Sequencer; Frame range
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Image%20sequence

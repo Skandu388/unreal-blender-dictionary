@@ -1,0 +1,10 @@
+Content Browser collection [Unreal, pro, Reference]
+PLAIN: A saved list of assets from anywhere in the project, shown together without moving them.
+DO: Add assets to a collection to keep one saved list across folders.
+NAMES: UE panel Collections; UE menu Add Collection
+VERIFY: The collection lists the added assets from any folder.
+AVOID: Do not treat a collection as a folder; it holds references.
+NEEDS: Content Browser
+names checked in: the installed engine
+SEE: Content Browser; Review
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Content%20Browser%20collection

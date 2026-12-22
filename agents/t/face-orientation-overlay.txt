@@ -1,0 +1,9 @@
+Face orientation overlay [Blender, core, Reference]
+PLAIN: An overlay that colours faces blue for front and red for back.
+DO: Turn on the Face Orientation overlay to see normal direction.
+NAMES: Blender prop View3DOverlay.show_face_orientation
+VERIFY: Screenshot shows front faces blue and back faces red; read the overlay property back as True.
+AVOID: Never judge normals from shading alone.
+names checked in: the manual
+SEE: Flipped normals; Backface culling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Face%20orientation%20overlay

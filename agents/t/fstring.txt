@@ -1,0 +1,10 @@
+FString [Unreal, core, Useful]
+PLAIN: Unreal's general text type that you can search, change and compare.
+DO: Use FString for mutable text processing; convert to FText for display.
+NAMES: UE class FString; UE function FString::Printf; UE function FString::ToLower
+VERIFY: Printed value matches expectation in the Output Log.
+AVOID: Do not show FString to players if localisation is needed.
+NEEDS: FText
+names checked in: the installed engine
+SEE: FName; FText; String table
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FString

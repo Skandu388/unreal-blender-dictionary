@@ -1,0 +1,10 @@
+Virtual Shadow Maps [Unreal, core, Essential]
+PLAIN: Unreal 5's very high detail shadow maps, split into small tiles that are only made for what you can see.
+DO: Set the project's Shadow Map Method to Virtual Shadow Maps, then check the view.
+NAMES: UE cvar r.Shadow.Virtual.Enable; UE prop ShadowMapMethod; UE cvar r.Shadow.Virtual.MaxPhysicalPages; UE cvar r.Shadow.Virtual.Cache
+VERIFY: Read r.Shadow.Virtual.Enable back as 1; shadows must be sharp up close.
+AVOID: Do not raise max physical pages without checking memory.
+NEEDS: Shadow map
+names checked in: the installed engine
+SEE: Shadow map; VSM pages; Clipmap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Virtual%20Shadow%20Maps

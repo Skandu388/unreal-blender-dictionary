@@ -1,0 +1,9 @@
+Icosphere [Blender, pro, Reference]
+PLAIN: A ball built from triangles of even size.
+DO: Add an Ico Sphere for an even triangle spread.
+NAMES: Blender operator mesh.primitive_ico_sphere_add
+VERIFY: The new sphere has evenly sized triangles.
+AVOID: Never use an ico sphere where a UV sphere's UV layout is needed.
+names checked in: the manual
+SEE: Pole; Primitives
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Icosphere

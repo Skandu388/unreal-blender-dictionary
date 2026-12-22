@@ -1,0 +1,10 @@
+DDS [General, pro, Reference]
+PLAIN: DirectDraw Surface: a Microsoft texture container that can hold GPU block-compressed data and cube maps.
+DO: Use DDS for a pre-compressed GPU texture only when a tool requires it; import PNG or TGA otherwise.
+NAMES: UE property CompressionSettings
+VERIFY: The imported texture's compression setting matches the format.
+AVOID: Do not re-compress a DDS twice.
+NEEDS: PNG
+names checked in: the installed engine
+SEE: Texture compression
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=DDS

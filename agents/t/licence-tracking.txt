@@ -1,0 +1,10 @@
+Licence tracking [General, pro, Reference]
+PLAIN: Keeping a list of the third-party components you use and the licence of each.
+DO: Keep a list of every third-party component with name, version, licence and where it is used, and update it in the same change that adds a component.
+NAMES: none needed
+VERIFY: Each component in the project appears once in the list with a licence.
+AVOID: Never add a component without a line in the list.
+NEEDS: Open-source licence
+no names checked
+SEE: Open-source licence; Copyleft; EULA
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Licence%20tracking

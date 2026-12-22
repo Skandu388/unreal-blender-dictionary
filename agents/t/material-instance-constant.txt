@@ -1,0 +1,11 @@
+Material Instance Constant [Unreal, pro, Reference]
+SAME AS: Material Instance
+PLAIN: A saved Material Instance whose values are worked out once, before the game runs, so they cannot change during play.
+DO: Create an instance of the parent Material in the editor, then override parameters and static switches once.
+NAMES: UE class UMaterialInstanceConstant; UE class UMaterialInstanceConstantFactoryNew; UE class UMaterialExpressionStaticSwitchParameter
+VERIFY: Open the instance: overridden parameters are checked, and it renders the changed look without a shader wait.
+AVOID: Never change values at runtime on a constant instance; use a dynamic instance.
+NEEDS: Static switch parameter
+names checked in: the installed engine
+SEE: Material Instance; Material Instance Dynamic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20Instance%20Constant

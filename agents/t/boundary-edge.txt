@@ -1,0 +1,9 @@
+Boundary edge [General, pro, Reference]
+PLAIN: An edge that belongs to only one face, found on the rim of a hole or the edge of an open sheet.
+DO: Select boundary edges to find holes.
+NAMES: Blender operator mesh.region_to_loop; Blender operator mesh.select_non_manifold
+VERIFY: Selection is empty on a closed mesh.
+AVOID: Never treat boundary edges as errors on intentional open surfaces.
+names checked in: the manual
+SEE: Non-manifold; Manifold
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Boundary%20edge

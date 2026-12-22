@@ -1,0 +1,9 @@
+Chaos Vehicles [Unreal, pro, Useful]
+PLAIN: Unreal's vehicle system for cars and other wheeled things, with engine, gears and suspension.
+DO: Enable the ChaosVehiclesPlugin and drive a vehicle with the wheeled movement component on a skeletal mesh with wheel bones.
+NAMES: UE plugin ChaosVehiclesPlugin; UE class UChaosWheeledVehicleMovementComponent
+VERIFY: In play, throttle input moves the vehicle and wheels rotate; the movement component is present on the vehicle pawn.
+AVOID: Do not expect it ready by default; the plugin is Experimental and off.
+names checked in: the installed engine
+SEE: Centre of mass; Friction; Chaos Physics
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Chaos%20Vehicles

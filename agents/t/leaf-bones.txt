@@ -1,0 +1,11 @@
+Leaf bones [Blender, pro, Useful]
+PLAIN: Extra end bones at the tip of each bone chain, which only mark the length of the bone before them.
+DO: Turn off Add Leaf Bones in the FBX export so no extra end bones are written.
+NAMES: Blender prop add_leaf_bones
+SET: add_leaf_bones = false
+VERIFY: The imported skeleton's bone list has no *_end bones.
+AVOID: Do not leave it on when the skeleton must match an existing one.
+NEEDS: FBX exporter options
+names checked in: the manual
+SEE: FBX; Skeleton; Armature
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Leaf%20bones

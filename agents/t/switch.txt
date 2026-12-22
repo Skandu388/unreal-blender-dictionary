@@ -1,0 +1,10 @@
+Switch [Unreal, pro, Useful]
+PLAIN: A node that picks between inputs based on a condition.
+DO: Use a Switch node with an integer input to choose among several inputs; give it a default.
+NAMES: UE class UMaterialExpressionSwitch; UE class UMaterialExpressionStaticSwitch
+VERIFY: Set the integer to each value in turn; the output follows, and the default shows for unknown values.
+AVOID: Never use a dynamic Switch where a Static Switch would remove the cost.
+NEEDS: Static switch parameter
+names checked in: the installed engine
+SEE: Static switch parameter; Quality switch
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Switch

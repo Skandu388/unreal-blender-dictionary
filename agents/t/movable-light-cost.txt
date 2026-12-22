@@ -1,0 +1,10 @@
+Movable light cost [Unreal, pro, Reference]
+PLAIN: A light that can move costs more to draw than a fixed one, because everything about it is worked out live.
+DO: Make lights stationary or static where they do not move, and keep moving lights few and small.
+NAMES: UE property USceneComponent::Mobility; UE enum EComponentMobility
+VERIFY: ProfileGPU shows shadow pass time fall after lights go from Movable to Stationary.
+AVOID: Never make a light Movable only to be able to change it in Blueprint.
+NEEDS: Light budget
+names checked in: the installed engine
+SEE: Light budget; Virtual Shadow Maps cost; Lumen cost
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Movable%20light%20cost

@@ -1,0 +1,10 @@
+Vertex Weight Mix modifier [Blender, expert, Reference]
+PLAIN: Mixes a second vertex group (or a plain value) into the first with a chosen operation.
+DO: Add the modifier with two vertex groups and pick the mix mode and operation.
+NAMES: Blender modifier type VERTEX_WEIGHT_MIX; Blender operator bpy.ops.object.modifier_add
+VERIFY: Group A shows the mixed weights.
+AVOID: Never expect values outside 0 to 1.
+NEEDS: Modifier stack
+names checked in: both
+SEE: Vertex Weight Edit modifier; Vertex group; Mask modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20Weight%20Mix%20modifier

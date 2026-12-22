@@ -1,0 +1,10 @@
+Asset Browser [Blender, core, Useful]
+PLAIN: A Blender editor that shows saved assets such as objects, materials, poses and node groups, which you can drag into a scene.
+DO: Switch an area to the Asset Browser and pick the library to browse.
+NAMES: Blender API bpy.types.SpaceFileBrowser
+VERIFY: Screenshot shows thumbnails of the selected library.
+AVOID: Do not expect assets to be listed until the library is registered.
+NEEDS: Asset library
+names checked in: both
+SEE: Asset library; Asset catalog; Link
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20Browser

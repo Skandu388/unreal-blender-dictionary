@@ -1,0 +1,10 @@
+Camera Cut Track [Unreal, core, Essential]
+PLAIN: A track that decides which camera the viewer sees at each moment.
+DO: Add a Camera Cut track and make one section per shot, each bound to its camera.
+NAMES: UE class UMovieSceneCameraCutTrack; UE class UMovieSceneCameraCutSection
+VERIFY: Scrub across a section boundary: the viewed camera changes exactly at that frame.
+AVOID: Never leave a gap between sections; the view falls back to the player camera.
+NEEDS: Level Sequence; Cine Camera Actor
+names checked in: the installed engine
+SEE: Cine Camera Actor; Shot Track; Cut
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20Cut%20Track

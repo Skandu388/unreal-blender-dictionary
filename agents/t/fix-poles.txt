@@ -1,0 +1,10 @@
+Fix Poles [Blender, expert, Useful]
+PLAIN: A Voxel Remesh option that tries to reduce the number of poles, at the cost of speed, for better edge flow.
+DO: Enable Fix Poles in Quadriflow or Remesh to reduce vertices with irregular valence.
+NAMES: Blender prop use_remesh_fix_poles; Blender operator bpy.ops.object.quadriflow_remesh
+VERIFY: Wireframe: fewer 3-valence or 5-valence poles than without the option.
+AVOID: Never expect Fix Poles to remove all poles.
+NEEDS: Poles; Auto-retopology
+names checked in: the manual
+SEE: Poles; Voxel remesh; Adaptivity
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fix%20Poles

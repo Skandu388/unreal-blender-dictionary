@@ -1,0 +1,10 @@
+BuildGraph [Unreal, expert, Reference]
+PLAIN: An Unreal scripting system, written in XML, that describes a build pipeline as steps and dependencies.
+DO: Describe the pipeline as a BuildGraph script and run it through RunUAT with a script and a target node.
+NAMES: UE tool RunUAT BuildGraph; UE UAT argument -Script=; UE UAT argument -Target=
+VERIFY: The run lists the nodes executed and ends with exit code 0.
+AVOID: Never skip declaring a node's inputs; the graph cannot order it.
+NEEDS: Unreal Automation Tool
+names checked in: the installed engine
+SEE: Unreal Automation Tool; Horde; Build machine
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BuildGraph

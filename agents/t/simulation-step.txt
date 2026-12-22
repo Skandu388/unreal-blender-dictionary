@@ -1,0 +1,11 @@
+Simulation step [General, pro, Reference]
+SAME AS: Fixed time step
+PLAIN: One slice of time that a physics or other simulation advances by.
+DO: Advance simulations in constant steps and run several steps per frame if needed.
+NAMES: UE prop TickInterval
+VERIFY: Step count per second equals the rate; the same results after repeated runs.
+AVOID: Never vary the step with frame rate.
+NEEDS: Fixed time step
+names checked in: the installed engine
+SEE: Fixed time step; Tick
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Simulation%20step

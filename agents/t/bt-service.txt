@@ -1,0 +1,10 @@
+BT Service [Unreal, pro, Useful]
+PLAIN: A routine attached to a node that runs every so often while that branch is active, such as updating the nearest enemy.
+DO: Subclass UBTService and implement TickNode; attach it to a Composite node.
+NAMES: UE class UBTService; UE function UBTService::TickNode; UE property UBTService::Interval
+VERIFY: The service ticks at the Interval while its branch is active.
+AVOID: Do not set a tiny interval on many nodes.
+NEEDS: Behavior Tree
+names checked in: the installed engine
+SEE: Behavior Tree; Blackboard; BT Task
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BT%20Service

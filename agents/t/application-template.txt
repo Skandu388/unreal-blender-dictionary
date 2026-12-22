@@ -1,0 +1,10 @@
+Application template [Blender, pro, Reference]
+PLAIN: A packaged starting configuration for Blender such as General, 2D Animation, Sculpting, VFX or Video Editing.
+DO: Start from the Application template that fits the job: General, 2D Animation, Sculpting, VFX or Video Editing.
+NAMES: Blender operator bpy.ops.wm.read_homefile; Blender path scripts/startup/bl_app_templates_system
+VERIFY: The new file opens with the template's workspaces; the workspace tab names confirm it.
+AVOID: Do not mistake a template for a startup file; the template changes defaults and workspaces.
+NEEDS: Startup file
+names checked in: both
+SEE: Startup file; Workspace; Preferences
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Application%20template

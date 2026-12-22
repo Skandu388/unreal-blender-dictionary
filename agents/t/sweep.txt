@@ -1,0 +1,10 @@
+Sweep [Unreal, core, Useful]
+PLAIN: Moving a shape along a line and finding what it hits, rather than testing one point.
+DO: Use SweepSingleByChannel or Sphere Trace By Channel for traces with volume.
+NAMES: UE function UWorld::SweepSingleByChannel; UE function UKismetSystemLibrary::SphereTraceSingle; UE struct FCollisionShape
+VERIFY: Debug draw shows the swept shape; the hit result has an impact point.
+AVOID: Do not use a line trace for wide hit detection.
+NEEDS: Line trace
+names checked in: the installed engine
+SEE: Line trace; Overlap; Character Movement Component
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sweep

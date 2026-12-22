@@ -1,0 +1,9 @@
+Blackboard [Unreal, core, Essential]
+PLAIN: A shared notepad for an AI holding facts such as target, last-known position or alert level.
+DO: Create a Blackboard asset, define keys, and assign it in the Behavior Tree.
+NAMES: UE class UBlackboardData; UE class UBlackboardComponent; UE function UBlackboardComponent::SetValueAsObject
+VERIFY: In PIE the Blackboard debug panel lists key values updating for the selected AI.
+AVOID: Do not rename a key after use without updating every task that reads it.
+names checked in: the installed engine
+SEE: Behavior Tree; AI Controller; AI Perception
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blackboard

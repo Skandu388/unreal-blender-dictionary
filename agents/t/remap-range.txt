@@ -1,0 +1,9 @@
+Remap range [General, pro, Reference]
+PLAIN: Converting a number from one range into another, such as -1 to 1 into 0 to 1.
+DO: Convert a value from one range to another with the engine function or Map Range node, with clamping chosen on purpose.
+NAMES: UE material function RemapValueRange; UE material function RemapValueRangeNormalized; Blender node ShaderNodeMapRange
+VERIFY: Feed the min and max of the old range: the output hits exactly the new min and max.
+AVOID: Never forget to clamp when the input can leave the range.
+names checked in: both
+SEE: Sine; Lerp
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Remap%20range

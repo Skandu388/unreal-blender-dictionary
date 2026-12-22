@@ -1,0 +1,10 @@
+Ray traced reflections [General, pro, Useful]
+PLAIN: Reflections found by sending rays from a surface to see what it mirrors.
+DO: Turn on hardware ray tracing and ray traced reflections where reflections off screen matter.
+NAMES: UE cvar r.RayTracing.Enable; UE cvar r.Lumen.Reflections.HardwareRayTracing; UE cvar r.Lumen.HardwareRayTracing
+VERIFY: Put an object behind the camera next to a mirror surface: it appears in the reflection.
+AVOID: Do not enable on hardware without ray tracing support.
+NEEDS: Hardware ray tracing; Screen space reflections
+names checked in: the installed engine
+SEE: Hardware ray tracing; Screen space reflections
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ray%20traced%20reflections

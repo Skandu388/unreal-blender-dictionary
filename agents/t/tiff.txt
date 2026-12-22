@@ -1,0 +1,10 @@
+TIFF [General, pro, Reference]
+PLAIN: A flexible image format used by photographers, publishers and scanners, able to hold more than 8 bits per channel and several compression types.
+DO: Keep TIFF as a source image and export PNG or TGA to the engine.
+NAMES: none needed
+VERIFY: No .tif file is in the engine Content folder.
+AVOID: Do not import a TIFF with layers or an odd bit depth.
+NEEDS: PNG
+no names checked
+SEE: PNG; EXR; PSD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=TIFF

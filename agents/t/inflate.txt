@@ -1,0 +1,10 @@
+Inflate [General, core, Useful]
+PLAIN: A brush that inflates or shrinks surfaces and volumes, making them puffier or thinner.
+DO: Push surface along its normals with the Inflate/Deflate brush asset to add a rounded volume.
+NAMES: Blender brush asset Inflate/Deflate
+VERIFY: Test stroke swells the area outward; Ctrl stroke shrinks it.
+AVOID: Never inflate hard-surface edges.
+NEEDS: Brush
+names checked in: the manual
+SEE: Draw brush; Smooth brush
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Inflate

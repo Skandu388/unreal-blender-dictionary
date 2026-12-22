@@ -1,0 +1,10 @@
+Viscosity [General, core, Reference]
+PLAIN: How thick and sticky a fluid is: honey has a high viscosity, water a low one.
+DO: Raise viscosity_base and viscosity_exponent for thick liquids, lower for water.
+NAMES: Blender prop FluidDomainSettings.viscosity_base; Blender prop FluidDomainSettings.viscosity_exponent; Blender prop FluidDomainSettings.use_viscosity
+VERIFY: In the bake a viscous liquid spreads slowly and keeps its shape.
+AVOID: Never raise it so far that the liquid is a solid.
+NEEDS: Liquid
+names checked in: the manual
+SEE: Vorticity; Liquid; Fluid simulation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Viscosity

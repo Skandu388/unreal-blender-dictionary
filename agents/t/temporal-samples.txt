@@ -1,0 +1,10 @@
+Temporal samples [Unreal, pro, Useful]
+PLAIN: In Movie Render Queue, how many sub-frames within the shutter time are rendered and blended, giving smooth motion blur and edges.
+DO: Set temporal sample count in the Movie Render Queue anti-aliasing setting.
+NAMES: UE class UMoviePipelineAntiAliasingSetting; UE property TemporalSampleCount; UE property bOverrideAntiAliasing
+VERIFY: Read it back; moving objects show smooth motion blur and edges in the output.
+AVOID: Do not raise it without raising warm-up frames.
+NEEDS: Spatial samples; Warm-up frames
+names checked in: the installed engine
+SEE: Spatial samples; Motion blur; Movie Render Queue
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Temporal%20samples

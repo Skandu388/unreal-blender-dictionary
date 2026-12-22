@@ -1,0 +1,10 @@
+Doppler effect [General, pro, Reference]
+PLAIN: The change in pitch of a sound when its source moves toward or away from you.
+DO: Add a Doppler node to the sound cue of fast-moving sources and set its scale.
+NAMES: UE class USoundNodeDoppler; UE class USoundCue
+VERIFY: Play a moving source past the listener; pitch is higher while approaching and lower while receding, and the node shows in the cue graph.
+AVOID: Never apply Doppler to slow sources or music; the pitch shift sounds wrong.
+NEEDS: Attenuation
+names checked in: the installed engine
+SEE: Attenuation; Spatialisation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Doppler%20effect

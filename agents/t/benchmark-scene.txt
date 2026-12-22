@@ -1,0 +1,10 @@
+Benchmark scene [General, pro, Reference]
+PLAIN: A fixed level and camera path used only to measure speed.
+DO: Build one fixed level with a fixed camera path that contains the heaviest typical content, and use only it for measurements.
+NAMES: none needed
+VERIFY: Two runs on one machine give frame times within a few percent of each other.
+AVOID: Never change the scene between compared runs.
+NEEDS: Profile first
+no names checked
+SEE: A/B measurement; Test bench; Automated performance test
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Benchmark%20scene

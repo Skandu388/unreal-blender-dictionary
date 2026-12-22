@@ -1,0 +1,9 @@
+Save game [Unreal, core, Essential]
+PLAIN: An object holding data you write to disk in a slot, to load later.
+DO: Subclass USaveGame, create with Create Save Game Object, store with Save Game to Slot.
+NAMES: UE class USaveGame; UE function UGameplayStatics::SaveGameToSlot; UE function UGameplayStatics::LoadGameFromSlot; UE function UGameplayStatics::DoesSaveGameExist
+VERIFY: Saved/SaveGames contains SlotName.sav; Load Game from Slot returns the saved values.
+AVOID: Do not save UObject references; save ids or paths.
+names checked in: the installed engine
+SEE: Save state; Game Instance; Data-driven design
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Save%20game

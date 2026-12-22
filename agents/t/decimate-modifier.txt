@@ -1,0 +1,11 @@
+Decimate modifier [Blender, core, Useful]
+PLAIN: Reducing the number of faces of a mesh automatically with little change to its shape.
+DO: Add Decimate with Collapse and a ratio to reduce face count.
+NAMES: Blender modifier Decimate; Blender prop DecimateModifier.ratio
+SET: ratio 0 to 1
+VERIFY: Print the evaluated face count; it must be ratio times the original.
+AVOID: Do not decimate meshes that deform; edge flow breaks.
+NEEDS: Retopology
+names checked in: both
+SEE: Remesh modifier; Triangulate modifier; Retopology
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Decimate%20modifier

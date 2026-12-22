@@ -1,0 +1,10 @@
+Skin weights [General, core, Essential]
+PLAIN: Numbers on each vertex saying how strongly each bone pulls on it.
+DO: Limit bone influences per vertex, normalise weights and check that they sum to 1.
+NAMES: Blender operator bpy.ops.object.vertex_group_normalize_all; Blender operator bpy.ops.object.vertex_group_limit_total; Blender prop VertexGroupElement.weight; UE struct FSkinWeightInfo
+VERIFY: For every vertex weights sum to 1 within 0.001; at most 4 influences (or the target limit).
+AVOID: Never leave vertices with no weights.
+NEEDS: Bone
+names checked in: both
+SEE: Vertex attributes; Mesh; Skinning
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skin%20weights

@@ -1,0 +1,10 @@
+Material Layer [Unreal, pro, Useful]
+PLAIN: A saved Material asset of its own kind that holds one surface type (such as rust, paint or dirt) as a bundle of Material Attributes, so layers can be stacked on a...
+DO: Create a Material Layer asset for one surface type and stack it in a Material Attributes Layers node.
+NAMES: UE class UMaterialFunctionMaterialLayer; UE class UMaterialExpressionMaterialAttributeLayers; UE class UMaterialExpressionMaterialLayerOutput
+VERIFY: The layer appears in the Layers node list and its parameters show on the instance.
+AVOID: Never build a layer without an output attributes node; the stack stays empty.
+NEEDS: Material Layer Blend
+names checked in: the installed engine
+SEE: Material Layer Blend; Material Function; Substrate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20Layer

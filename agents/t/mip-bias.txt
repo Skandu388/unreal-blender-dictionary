@@ -1,0 +1,10 @@
+Mip bias [Unreal, pro, Reference]
+PLAIN: A setting that makes Unreal drop that many of the largest mip levels, so the texture uses less memory at the cost of sharpness.
+DO: Set a mip bias on the sampler to keep sharp or soften, and check the texture at its viewing distance.
+NAMES: UE enum TMVM_MipBias; UE cvar r.MipMapLODBias; UE material function WorldAlignedTexture_MipBias
+VERIFY: A grazing-angle screenshot compares sharpness before and after.
+AVOID: Never use a negative bias widely; it makes shimmering.
+NEEDS: Texture streaming
+names checked in: the installed engine
+SEE: Mipmaps; Texture sample; Texture streaming pool
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mip%20bias

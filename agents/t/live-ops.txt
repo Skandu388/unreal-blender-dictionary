@@ -1,0 +1,10 @@
+Live ops [General, pro, Reference]
+PLAIN: Running a game as a continuing service after release, with a steady stream of new content and updates.
+DO: Plan each live event as data (start, end, rewards) that a config change switches without a new build.
+NAMES: none needed
+VERIFY: Changing the config changes the event with the same build.
+AVOID: Never hard-code event dates in the build.
+NEEDS: Telemetry
+no names checked
+SEE: Telemetry; Patch; DLC
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Live%20ops

@@ -1,0 +1,10 @@
+Bandwidth [General, pro, Useful]
+PLAIN: How much data can be read from or written to memory per second.
+DO: Reduce memory traffic by smaller formats and fewer reads, and measure with a GPU profiler.
+NAMES: UE enum TC_Masks; UE cvar r.SceneColorFormat
+VERIFY: GPU profiler shows lower memory throughput or lower pass time after the change.
+AVOID: Never optimise bandwidth before measuring which pass is limited.
+NEEDS: VRAM
+names checked in: the installed engine
+SEE: Fill rate; Bottleneck
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bandwidth

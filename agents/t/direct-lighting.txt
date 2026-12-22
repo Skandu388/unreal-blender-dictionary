@@ -1,0 +1,10 @@
+Direct lighting [General, core, Essential]
+PLAIN: Light that travels straight from a lamp to a surface, with no bounce in between.
+DO: Judge direct light alone by turning indirect and bounce off.
+NAMES: UE prop IndirectLightingIntensity; Blender prop ViewLayer.use_pass_diffuse_direct; Blender prop CyclesRenderSettings.diffuse_bounces
+VERIFY: With indirect off, surfaces outside the light's reach must be black; the direct pass shows only lit faces.
+AVOID: Do not mistake the dark shadow side for a bug; it needs fill or bounce.
+NEEDS: Indirect lighting
+names checked in: both
+SEE: Indirect lighting; Global illumination; Bounce light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Direct%20lighting

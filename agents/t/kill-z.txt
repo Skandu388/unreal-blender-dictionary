@@ -1,0 +1,10 @@
+Kill Z [Unreal, pro, Reference]
+PLAIN: A height below which objects are destroyed, to stop them falling forever.
+DO: Set Kill Z in World Settings below the lowest playable floor so falling actors are destroyed.
+NAMES: UE property KillZ; UE property bEnableWorldBoundsChecks; UE class AWorldSettings
+VERIFY: Drop a test actor below the Kill Z height in play: it is destroyed or respawned.
+AVOID: Do not set Kill Z above reachable ground.
+NEEDS: World Settings; Playable area
+names checked in: the installed engine
+SEE: World Settings; Physics volume; Pain-causing volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Kill%20Z

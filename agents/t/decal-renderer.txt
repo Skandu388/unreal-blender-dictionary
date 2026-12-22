@@ -1,0 +1,9 @@
+Decal renderer [Unreal, pro, Useful]
+PLAIN: Paints each particle as a decal, a picture projected onto surfaces, for example blood splats or scorch marks.
+DO: Add a Decal renderer to the emitter so particles project a decal material onto surfaces.
+NAMES: UE class UNiagaraDecalRendererProperties
+VERIFY: Particles show as projected decals on the floor in the viewport; the Render group lists a Decal renderer.
+AVOID: Do not use sprites for ground marks; they float and cut through.
+names checked in: the installed engine
+SEE: Decal; Impact; Overdraw
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Decal%20renderer

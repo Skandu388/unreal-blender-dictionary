@@ -1,0 +1,10 @@
+Bind pose [Unreal, core, Essential]
+PLAIN: The neutral pose of the bones (rest or bind pose) stored with the Skeleton and with each Skeletal Mesh; animation values are applied relative to it.
+DO: Keep the mesh and skeleton in the same pose (T or A) at the moment of binding, and export that pose as the reference.
+NAMES: UE struct FReferenceSkeleton; UE prop RefSkeleton; Blender prop Armature.pose_position
+VERIFY: Set the armature to Rest Position; the mesh matches the modelled pose, and bones of the posed skeleton return to it.
+AVOID: Do not bind while the armature is posed.
+NEEDS: Skeletal animation
+names checked in: both
+SEE: Rest pose; Skinning; T-pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bind%20pose

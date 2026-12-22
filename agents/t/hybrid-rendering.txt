@@ -1,0 +1,10 @@
+Hybrid rendering [General, pro, Useful]
+PLAIN: Drawing most of the picture with fast rasterisation and using ray tracing only for selected effects such as reflections.
+DO: Treat hybrid as raster plus ray tracing; check which parts are traced in the view mode before judging cost.
+NAMES: none needed
+VERIFY: A reflection test shows traced, not screen-space, results (off-screen objects appear in the reflection).
+AVOID: Do not assume hardware ray tracing is active; check the hardware setting.
+NEEDS: Ray traced reflections
+no names checked
+SEE: Rasterisation; Ray tracing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hybrid%20rendering

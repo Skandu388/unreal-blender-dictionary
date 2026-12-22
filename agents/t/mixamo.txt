@@ -1,0 +1,10 @@
+Mixamo [General, pro, Useful]
+PLAIN: A web service, owned by Adobe since 2015, that uses machine learning to auto-rig a character and offers a store of ready animations.
+DO: Upload the character, pick the clips, download as FBX and retarget the clips with an IK Retargeter if the skeleton differs.
+NAMES: UE class UIKRetargeter; UE class USkeleton
+VERIFY: The clips play on the target skeleton after the retarget, without sliding feet.
+AVOID: Do not skip the T-pose on upload.
+NEEDS: Auto-rig; Animation retargeting
+names checked in: the installed engine
+SEE: Automatic weights; Animation retargeting; FBX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mixamo

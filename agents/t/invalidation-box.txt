@@ -1,0 +1,10 @@
+Invalidation Box [Unreal, expert, Reference]
+PLAIN: A UI system that reuses a cached drawing of a menu and repaints only when something in it changes.
+DO: Wrap static but busy UI in an Invalidation Box and use a Retainer Box for a cached render.
+NAMES: UE class UInvalidationBox; UE class URetainerBox; UE class SInvalidationPanel
+VERIFY: stat slate shows fewer widgets painted per frame after wrapping.
+AVOID: Do not wrap content that changes every frame.
+NEEDS: Slate (Unreal UI framework)
+names checked in: the installed engine
+SEE: UMG; Slate; Property binding
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Invalidation%20Box

@@ -1,0 +1,10 @@
+Mass AI [Unreal, expert, Reference]
+PLAIN: The behaviour side of the Mass framework: crowd and traffic agents that move and choose in huge groups.
+DO: Enable the MassAI and MassGameplay plugins and process crowd agents in bulk with Mass processors.
+NAMES: UE plugin MassAI; UE plugin MassGameplay; UE plugin MassCrowd; UE class UMassProcessor
+VERIFY: A Mass spawner fills the level with agents and they move in the viewport.
+AVOID: Do not use it for the few main characters.
+NEEDS: Mass entity framework
+names checked in: the installed engine
+SEE: Mass entity framework; State Tree; Smart Object
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mass%20AI

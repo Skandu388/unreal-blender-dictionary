@@ -1,0 +1,10 @@
+Burn-in [Unreal, pro, Reference]
+PLAIN: Text written onto the picture itself, such as shot name, frame number or timecode, so reviewers can point at exact frames.
+DO: Turn on text overlays of shot name, frame number and date for review movies.
+NAMES: Blender prop RenderSettings.use_stamp; Blender prop RenderSettings.use_stamp_frame; Blender prop RenderSettings.use_stamp_note; UE class UMoviePipelineBurnInSetting
+VERIFY: A frame of the rendered review shows the text in the corner.
+AVOID: Never leave burn-in on in the final delivery.
+NEEDS: Dailies
+names checked in: both
+SEE: Movie Render Queue; Timecode; Dailies
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Burn-in

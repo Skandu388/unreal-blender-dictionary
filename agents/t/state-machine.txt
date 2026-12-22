@@ -1,0 +1,9 @@
+State machine [Unreal, core, Essential]
+PLAIN: A graph of states such as Idle, Walk and Jump where the character is in exactly one state, moving between them by rules.
+DO: Define an enum of states and a transition table; change state in one function.
+NAMES: UE macro UENUM; UE class UStateTree
+VERIFY: Each transition prints once and the enum value is read back correctly.
+AVOID: Do not set the state flag in many places.
+names checked in: the installed engine
+SEE: State Tree; Behavior Tree; Animation Blueprint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=State%20machine

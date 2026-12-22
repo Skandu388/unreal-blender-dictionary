@@ -1,0 +1,10 @@
+Tertiary forms [General, core, Useful]
+PLAIN: The smallest details of a model, added last.
+DO: Add the finest forms (pores, wrinkles, scratches) last, on the highest level.
+NAMES: Blender prop MultiresModifier.sculpt_levels
+VERIFY: Closeup screenshot shows fine detail; lower-level silhouette is unchanged.
+AVOID: Never put tertiary detail where the texture bake will carry it anyway.
+NEEDS: Secondary forms; Detail pass
+names checked in: the manual
+SEE: Secondary forms; Micro detail
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tertiary%20forms

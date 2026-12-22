@@ -1,0 +1,10 @@
+UV Editor [Blender, core, Essential]
+PLAIN: The editor that shows a flattened version of a mesh's surface, so you can lay it out for painting and textures.
+DO: Open the UV Editor with the mesh in Edit mode and the faces selected to see and edit the UV layout.
+NAMES: Blender editor UV Editor; Blender collection Mesh.uv_layers; Blender operator bpy.ops.uv.pack_islands
+VERIFY: Print [l.name for l in obj.data.uv_layers]; the UV islands lie in the 0 to 1 square.
+AVOID: Do not scale islands unevenly; texel density changes.
+NEEDS: UV unwrap; Seam
+names checked in: both
+SEE: Seam; UV unwrap; UV map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UV%20Editor

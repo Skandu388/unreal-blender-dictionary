@@ -1,0 +1,10 @@
+Dissolve [General, pro, Reference]
+PLAIN: Making a shape burn or fade away by cutting its edges with a noise pattern: each pixel is dropped once a rising cut-off value passes its noise value.
+DO: Overlap the end of one shot with the start of the next and fade between them over a set frame count.
+NAMES: Blender operator bpy.ops.sequencer.effect_strip_add; Blender prop Strip.blend_alpha
+VERIFY: In the overlap region the frame is a blend of both shots; the first frame after is only the second shot.
+AVOID: Never use a dissolve between continuous action; use a cut.
+NEEDS: Cross-cut
+names checked in: the manual
+SEE: Transition; Cut; Distortion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dissolve

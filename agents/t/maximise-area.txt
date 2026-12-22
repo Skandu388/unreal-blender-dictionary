@@ -1,0 +1,10 @@
+Maximise area [Blender, core, Reference]
+PLAIN: Makes the area under the mouse fill the window, and again to go back.
+DO: Toggle the area to fill the window and back.
+NAMES: Blender operator bpy.ops.screen.screen_full_area
+VERIFY: Screenshot shows a single editor filling the window.
+AVOID: Do not leave it maximised in a scripted layout; later commands need the other areas.
+NEEDS: Area
+names checked in: both
+SEE: Area; Editor; Workspace
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Maximise%20area

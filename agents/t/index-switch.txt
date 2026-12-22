@@ -1,0 +1,10 @@
+Index Switch [Blender, pro, Reference]
+PLAIN: A node that outputs one of its inputs chosen by a whole-number index; only the chosen input is evaluated.
+DO: Add an Index Switch node, connect one value per item and drive its Index input.
+NAMES: Blender node Index Switch; Blender node id GeometryNodeIndexSwitch
+VERIFY: Change the Index value: a Viewer/Spreadsheet shows the output matching that input only.
+AVOID: Never feed an index outside the number of items.
+NEEDS: Index
+names checked in: both
+SEE: Menu Switch; Index; Geometry Nodes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Index%20Switch

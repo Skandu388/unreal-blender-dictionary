@@ -1,0 +1,10 @@
+World Partition [Unreal, core, Essential]
+PLAIN: Unreal's system for very large worlds.
+DO: Enable World Partition for a big level, set the cell size and runtime grid, and place content in data layers.
+NAMES: UE class UWorldPartition; UE class UWorldPartitionRuntimeHash; UE class UWorldPartitionSubsystem
+VERIFY: In play only cells near the player load and stat streaming memory stays flat.
+AVOID: Never convert a large level without a copy.
+NEEDS: Streaming
+names checked in: the installed engine
+SEE: Level streaming; HLOD; Memory budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20Partition

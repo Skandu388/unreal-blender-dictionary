@@ -1,0 +1,9 @@
+Spin [Blender, pro, Reference]
+PLAIN: Rotates a profile around an axis to make a round shape.
+DO: Spin an outline around an axis to build a lathe shape.
+NAMES: Blender operator mesh.spin
+VERIFY: The profile revolves around the axis with the planned step count.
+AVOID: Never spin with a 3D cursor off the axis.
+names checked in: the manual
+SEE: Screw modifier; Merge by distance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spin

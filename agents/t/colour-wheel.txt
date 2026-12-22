@@ -1,0 +1,10 @@
+Colour wheel [General, core, Reference]
+PLAIN: Colours arranged in a circle by hue, so you can see how they relate.
+DO: Choose hues by angle on the wheel and edit them as HSV, not as RGB triples.
+NAMES: Blender node ShaderNodeHueSaturation; UE node RGBToHSV; UE node HSVToRGB
+VERIFY: Convert the colours to HSV and read the hue angles: they match the planned relation (neighbour, opposite, triangle).
+AVOID: Never tune hue by editing red, green and blue separately.
+NEEDS: Hue; HSV
+names checked in: both
+SEE: Complementary colours; Analogous colours; Triadic harmony
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Colour%20wheel

@@ -1,0 +1,10 @@
+Tilt [General, core, Useful]
+PLAIN: Turning the camera up or down while it stays in one place.
+DO: Rotate the camera up or down about its horizontal axis, with fixed position.
+NAMES: UE class UMovieScene3DTransformTrack
+VERIFY: Over the move only the camera's pitch changes; location stays constant.
+AVOID: Never tilt to follow a subject without keeping the horizon level.
+NEEDS: Pan
+names checked in: the installed engine
+SEE: Pan; Pedestal; Camera move
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tilt

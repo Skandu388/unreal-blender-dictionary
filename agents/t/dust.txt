@@ -1,0 +1,10 @@
+Dust [General, core, Useful]
+PLAIN: Fine soft particles kicked up by footsteps, landings and impacts.
+DO: Emit soft translucent sprites with low opacity, slow rise, strong drag and an alpha fade over life.
+NAMES: UE module DragForce; UE module ScaleColor; UE module ScaleSpriteSize
+VERIFY: Over a white background the puffs grow, thin out and vanish; no hard sprite edges are visible.
+AVOID: Never use Additive blending for dust; it cannot look dark on a bright background.
+NEEDS: Alpha blended; Drag
+names checked in: the installed engine
+SEE: Impact; Soft particles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dust

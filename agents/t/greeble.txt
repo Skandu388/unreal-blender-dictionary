@@ -1,0 +1,10 @@
+Greeble [General, pro, Reference]
+PLAIN: Small surface details added to a model to make it look more complex.
+DO: Add small surface detail pieces by instancing; keep them off silhouette-critical edges.
+NAMES: Blender operator bpy.ops.object.duplicate_move_linked
+VERIFY: Pieces share one mesh datablock; detail triangles stay inside the asset budget.
+AVOID: Do not add unique greeble geometry to distant assets.
+NEEDS: Linked duplicate
+names checked in: the manual
+SEE: Kitbash; Trim sheet; Set dressing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Greeble

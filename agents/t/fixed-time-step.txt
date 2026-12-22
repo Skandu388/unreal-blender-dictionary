@@ -1,0 +1,10 @@
+Fixed time step [General, pro, Useful]
+PLAIN: Running a simulation in equal slices of time (such as every 1/60 s) regardless of how fast frames are drawn.
+DO: Run the simulation at a fixed step and accumulate frame time to decide how many steps run.
+NAMES: UE prop TickInterval; Blender prop RenderSettings.fps
+VERIFY: Log delta per simulation step: constant within 1e-6 whatever the frame rate.
+AVOID: Never feed the frame delta directly into physics.
+NEEDS: Simulation step
+names checked in: both
+SEE: Simulation step; Delta time; Deterministic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fixed%20time%20step

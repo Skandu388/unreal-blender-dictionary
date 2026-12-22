@@ -1,0 +1,10 @@
+Colour correction [General, core, Useful]
+PLAIN: Adjusting the colour and brightness of footage; the word is often used as a synonym for colour grading.
+DO: Fix exposure, white balance and contrast of footage so shots match before any style is applied.
+NAMES: Blender node CompositorNodeColorBalance; Blender prop ColorManagedViewSettings.exposure; Blender prop ColorManagedViewSettings.gamma
+VERIFY: Neutral grey in each shot reads equal R, G and B, and neighbouring shots show equal brightness.
+AVOID: Never mix correction and style in one step.
+NEEDS: Colour grade
+names checked in: the manual
+SEE: Colour grade; LUT
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Colour%20correction

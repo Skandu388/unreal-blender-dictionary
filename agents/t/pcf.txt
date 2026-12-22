@@ -1,0 +1,9 @@
+PCF [General, pro, Useful]
+PLAIN: A way to soften the edge of a shadow by checking several nearby points in the shadow map instead of one, so the edge is not a hard staircase.
+DO: Enable percentage-closer filtering so the shadow edge samples several nearby depths instead of one.
+NAMES: none needed
+VERIFY: Zoom on a shadow edge: stepped pixels are replaced by a smooth gradient; compare the cost before and after.
+AVOID: More samples look smoother and cost more; the softness stays fixed.
+no names checked
+SEE: PCSS; Shadow map; Soft shadows
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCF

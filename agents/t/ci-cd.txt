@@ -1,0 +1,10 @@
+CI/CD [General, pro, Useful]
+PLAIN: Continuous integration: developers merge their changes often and an automated system builds and tests the combined code.
+DO: Run build, test and package automatically on every merge and publish the result with the commit id.
+NAMES: none needed
+VERIFY: Each merge has a pass or fail record with a log.
+AVOID: Never merge when the pipeline is red.
+NEEDS: Build machine; Automated test
+no names checked
+SEE: Build machine; Nightly build; Smoke test
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=CI%2FCD

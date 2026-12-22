@@ -1,0 +1,10 @@
+Up axis [General, core, Useful]
+PLAIN: A convention where the vertical direction is the Z axis.
+DO: Know the up axis of each tool, Blender Z-up and Unreal Z-up, and set it explicitly on export and import.
+NAMES: Blender operator bpy.ops.export_scene.fbx; UE class UFbxImportUI
+VERIFY: Import a test arrow modelled pointing up: it points up in the viewport with no extra rotation.
+AVOID: Never fix a wrong up axis by rotating the object by 90 degrees.
+NEEDS: Axis conversion
+names checked in: both
+SEE: X, Y and Z; Handedness; Forward axis
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Up%20axis

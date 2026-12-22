@@ -1,0 +1,10 @@
+Render thread [Unreal, pro, Useful]
+PLAIN: A second worker that prepares the list of things to draw and hands it to the graphics card.
+DO: Read the stat unit result to see whether Draw is the slowest thread and reduce draw calls or scene complexity if so.
+NAMES: UE console command stat unit; UE macro ENQUEUE_RENDER_COMMAND; UE func IsInRenderingThread
+VERIFY: stat unit prints Frame, Game, Draw and GPU times in ms; the largest one is the limit.
+AVOID: Never touch game objects from render thread code.
+NEEDS: Draw call
+names checked in: the installed engine
+SEE: Game thread; Draw call; RHI thread
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Render%20thread

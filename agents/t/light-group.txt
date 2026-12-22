@@ -1,0 +1,10 @@
+Light group [Blender, pro, Useful]
+PLAIN: A Cycles feature that renders chosen lights into their own image passes.
+DO: Add a light group per light set and assign lights to it for separate passes.
+NAMES: Blender operator bpy.ops.scene.view_layer_add_lightgroup; Blender operator bpy.ops.scene.view_layer_add_used_lightgroups; Blender prop Object.lightgroup; Blender prop World.lightgroup
+VERIFY: The render's passes must list one Combined pass per group.
+AVOID: Do not forget to assign lights to the group.
+NEEDS: Light pass
+names checked in: the manual
+SEE: Light pass; Relighting; Light linking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20group

@@ -1,0 +1,10 @@
+Thermal throttling [General, pro, Useful]
+PLAIN: A chip lowers its own speed to stay cool, so the game gets slower.
+DO: Run a 15 minute sustained test on the device and compare the last minutes to the first.
+NAMES: none needed
+VERIFY: The frame times of minute 15 stay within a set percent of minute 1.
+AVOID: Never rely on a short test.
+NEEDS: Target hardware
+no names checked
+SEE: Target hardware; Frame rate; Platform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Thermal%20throttling

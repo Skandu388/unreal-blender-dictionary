@@ -1,0 +1,9 @@
+Workbench [Blender, core, Reference]
+PLAIN: A fast engine for plain shaded views, used for working in the viewport and previews.
+DO: Set the render engine to Workbench for blocking and viewport work.
+NAMES: Blender prop RenderSettings.engine value BLENDER_WORKBENCH
+VERIFY: scene.render.engine prints 'BLENDER_WORKBENCH'.
+AVOID: Never use it for the final image.
+names checked in: both
+SEE: Render engine; Viewport shading; Camera view
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Workbench

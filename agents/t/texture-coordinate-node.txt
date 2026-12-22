@@ -1,0 +1,10 @@
+Texture Coordinate node [Blender, core, Reference]
+PLAIN: A Blender node that gives a texture its coordinates from the UV map, the object, the camera or other sources.
+DO: Add a Texture Coordinate node and take its UV output into the Mapping node or an image's Vector input.
+NAMES: Blender node ShaderNodeTexCoord; Blender node ShaderNodeMapping
+VERIFY: The viewport shows the image following the UV map when UV is linked.
+AVOID: Do not leave Generated coordinates on a mesh that has a unwrapped UV map.
+NEEDS: Mapping node
+names checked in: the manual
+SEE: Texture coordinate; Mapping node; Triplanar mapping
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20Coordinate%20node

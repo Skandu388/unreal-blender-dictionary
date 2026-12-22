@@ -1,0 +1,10 @@
+Landscape Spline [Unreal, pro, Useful]
+PLAIN: A curve tool on the landscape.
+DO: Use Manage > Spline, Ctrl+click to place control points, then set raise or lower terrain, a layer name and meshes on the segments.
+NAMES: UE class ULandscapeSplinesComponent; UE class ULandscapeSplineSegment; UE class ULandscapeSplineControlPoint; UE property bRaiseTerrain; UE property bLowerTerrain; UE property LayerName; UE property SplineMeshes
+VERIFY: The terrain rises or falls along the spline, the named layer paints along it and spline meshes appear.
+AVOID: Do not expect terrain change without a Spline edit layer.
+NEEDS: Edit Layers; Paint layer
+names checked in: the installed engine
+SEE: Spline; Landscape; Edit Layers
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Landscape%20Spline

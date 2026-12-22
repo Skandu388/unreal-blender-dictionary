@@ -1,0 +1,10 @@
+Spreadsheet [Blender, core, Reference]
+PLAIN: An editor that shows the actual numbers of geometry, row by row, such as vertex positions and attributes.
+DO: Open the Spreadsheet to read geometry attributes row by row, per domain.
+NAMES: Blender editor Spreadsheet; Blender domain Point, Edge, Face, Face Corner; Blender domain Instances
+VERIFY: The row count of the selected domain equals the element count shown in the statistics.
+AVOID: Do not read evaluated values from the original object; use the Evaluated state.
+NEEDS: Fields
+names checked in: both
+SEE: Attribute; Domain; Geometry Nodes
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spreadsheet

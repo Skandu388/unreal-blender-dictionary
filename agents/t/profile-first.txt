@@ -1,0 +1,10 @@
+Profile first [General, core, Essential]
+PLAIN: Rule: use a measuring tool to find where the time goes before changing anything.
+DO: Capture a measurement before any optimisation and name the cost it shows; change only what the capture points at.
+NAMES: UE console command stat unit; UE console command ProfileGPU; UE tool Unreal Insights
+VERIFY: The change note quotes the capture line and a second capture after the change.
+AVOID: Never optimise by guess.
+NEEDS: stat unit
+names checked in: the installed engine
+SEE: Bottleneck; A/B measurement; Capture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Profile%20first

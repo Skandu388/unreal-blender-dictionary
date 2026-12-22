@@ -1,0 +1,10 @@
+Clay [Blender, core, Useful]
+PLAIN: A brush like Draw but with a flattening effect and subtle smoothing, so it builds volume more evenly.
+DO: Sculpt broad volume with the Clay brush asset.
+NAMES: Blender brush asset Clay; Blender brush asset Clay Thumb; Blender operator bpy.ops.object.mode_set
+VERIFY: Sculpt Mode active; test stroke builds up volume with a soft, slightly flattened surface, no sharp cuts.
+AVOID: Never use Clay for fine wrinkles.
+NEEDS: Primary forms
+names checked in: the manual
+SEE: Clay Strips; Flatten
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Clay

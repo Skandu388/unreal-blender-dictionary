@@ -1,0 +1,10 @@
+Proxy mesh (HLOD) [Unreal, pro, Useful]
+PLAIN: One simplified mesh with one Material that stands in for a group of Static Mesh actors at long view distances (Hierarchical Level of Detail).
+DO: Assign an HLOD Layer so distant actors are replaced by one merged proxy mesh.
+NAMES: UE class UHLODLayer; UE menu Build > World Partition > Build HLODs
+VERIFY: At distance the proxy shows with far fewer draw calls (stat unit, stat rhi).
+AVOID: Do not build HLODs before the layout is stable.
+NEEDS: World Partition HLOD
+names checked in: the installed engine
+SEE: HLOD; Impostor; LOD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Proxy%20mesh%20%28HLOD%29

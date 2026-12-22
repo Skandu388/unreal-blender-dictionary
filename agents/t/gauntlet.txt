@@ -1,0 +1,10 @@
+Gauntlet [Unreal, expert, Reference]
+PLAIN: Unreal's framework for running sessions of a project that perform tests and check the results, across platforms.
+DO: Run sessions of the project by Gauntlet with a test controller class and read its pass or fail report.
+NAMES: UE tool Gauntlet; UE class UGauntletTestController
+VERIFY: The Gauntlet run ends with a pass or fail per test and a log path.
+AVOID: Never run it on a machine that is not dedicated.
+NEEDS: Automated test
+names checked in: the installed engine
+SEE: Automated performance test; CI/CD; Unreal Automation Tool
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gauntlet

@@ -1,0 +1,10 @@
+Bevel modifier [Blender, core, Essential]
+PLAIN: A modifier that bevels edges automatically and stays editable, limited by angle, weight or vertex group.
+DO: Add a Bevel modifier with width and segments, limited by angle or weight.
+NAMES: Blender modifier Bevel; Blender prop BevelModifier.width; Blender prop BevelModifier.segments
+VERIFY: mod.limit_method prints 'ANGLE' or 'WEIGHT' and the edge count on the evaluated mesh grows.
+AVOID: Apply scale first, or the bevel width differs per axis.
+NEEDS: Apply transforms
+names checked in: both
+SEE: Weighted Normal modifier; Subdivision Surface modifier; Edge Split modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bevel%20modifier

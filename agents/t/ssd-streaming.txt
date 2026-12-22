@@ -1,0 +1,10 @@
+SSD streaming [General, core, Useful]
+PLAIN: Loading parts of the world or textures while the game runs, instead of everything at the start.
+DO: Stream assets in by priority and test with a cold start on the slowest target storage.
+NAMES: UE cvar r.Streaming.PoolSize; UE cvar r.Streaming.Boost
+VERIFY: No visible pop-in of textures or meshes while moving at top speed.
+AVOID: Never test only with a warm cache.
+NEEDS: Streaming
+names checked in: the installed engine
+SEE: VRAM; RAM; Texture streaming pool
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=SSD%20streaming

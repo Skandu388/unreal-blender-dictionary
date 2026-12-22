@@ -1,0 +1,10 @@
+HLOD [Unreal, pro, Essential]
+PLAIN: Hierarchical Level of Detail: groups of objects replaced by one simplified object when far away.
+DO: Generate a simplified stand-in for far groups through an HLOD layer and check it replaces the group at distance.
+NAMES: UE class UHLODLayer; UE class AWorldPartitionHLOD
+VERIFY: Far away the HLOD actor shows and the individual actors do not.
+AVOID: Never build HLOD before the layout is final.
+NEEDS: World Partition
+names checked in: the installed engine
+SEE: LOD; World Partition; Draw call
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HLOD

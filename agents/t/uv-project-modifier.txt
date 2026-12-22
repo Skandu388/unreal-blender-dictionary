@@ -1,0 +1,10 @@
+UV Project modifier [Blender, expert, Reference]
+PLAIN: Throws a UV map onto a mesh like a slide projector, from one or more controller objects (an empty or a camera).
+DO: Add a UV Project modifier, pick the UV map and set projector objects.
+NAMES: Blender modifier type UV_PROJECT; Blender operator bpy.ops.object.modifier_add
+VERIFY: The UVs follow the projector.
+AVOID: Never use more than ten projectors.
+NEEDS: Modifier stack
+names checked in: both
+SEE: UV Warp modifier; UV Editor; Empty
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UV%20Project%20modifier

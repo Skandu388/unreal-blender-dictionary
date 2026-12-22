@@ -1,0 +1,10 @@
+Kinematic [General, pro, Useful]
+PLAIN: A body moved by animation or code, not by physics.
+DO: Set a body to Kinematic so it moves by animation and pushes other bodies, but is not pushed back.
+NAMES: UE enum Physics Type: Default, Kinematic, Simulated; Blender option Rigid Body > Animated
+VERIFY: The kinematic body follows its animation while dynamic bodies are pushed away.
+AVOID: Do not set Simulated when the body must follow animation exactly.
+NEEDS: Kinematic to simulated blend
+names checked in: both
+SEE: Simulate Physics; Rigid body; Constraint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Kinematic

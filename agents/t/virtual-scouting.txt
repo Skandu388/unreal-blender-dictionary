@@ -1,0 +1,10 @@
+Virtual scouting [Unreal, pro, Reference]
+PLAIN: Walking through a virtual set in VR to choose camera positions and plan shots.
+DO: Enable the Virtual Scouting plugin, enter VR mode and place cameras in the world.
+NAMES: UE plugin VirtualScouting
+VERIFY: In VR you can walk the set, and cameras placed there show in the level.
+AVOID: Never skip saving the camera positions.
+NEEDS: Techvis
+names checked in: the installed engine
+SEE: Virtual Camera; Previs; Multi-user editing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Virtual%20scouting

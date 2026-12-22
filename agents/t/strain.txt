@@ -1,0 +1,10 @@
+Strain [Unreal, expert, Reference]
+PLAIN: The stress a destruction piece takes from force; when it passes a limit, the connection breaks.
+DO: Use External Cluster Strain or Internal Cluster Strain field types to break clusters.
+NAMES: UE enum EFieldPhysicsType
+VERIFY: Clusters break where the strain is applied.
+AVOID: Do not set strain below the damage threshold.
+NEEDS: Field system
+names checked in: the installed engine
+SEE: Damage threshold; Field system; Clusters
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Strain

@@ -1,0 +1,10 @@
+ASTC [General, pro, Useful]
+PLAIN: A flexible compression format used on mobile phones and tablets where the size per pixel can be chosen.
+DO: Pick an ASTC compressed format for mobile targets.
+NAMES: UE enum TextureCompressionSettings; UE value TC_Default
+VERIFY: Check the platform texture format in the cooked output for the mobile target.
+AVOID: Do not use BCn formats for phone builds.
+NEEDS: Compression Settings
+names checked in: the installed engine
+SEE: Texture compression; BC7; Texture budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ASTC

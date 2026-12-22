@@ -1,0 +1,10 @@
+One file per actor [Unreal, pro, Reference]
+PLAIN: Each object in the world is saved as its own small file instead of one big level file.
+DO: Enable One File Per Actor on the level so each actor saves in its own file.
+NAMES: UE property bUseExternalActors
+VERIFY: Editing one actor changes one small file in version control.
+AVOID: Do not turn it off after teams have started editing.
+NEEDS: .umap
+names checked in: the installed engine
+SEE: Perforce; Level Instance; .umap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=One%20file%20per%20actor

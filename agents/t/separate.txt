@@ -1,0 +1,9 @@
+Separate [Blender, core, Reference]
+PLAIN: Splits selected geometry into a new object.
+DO: Separate the selection into a new object, by selection, material or loose parts.
+NAMES: Blender operator mesh.separate
+VERIFY: A second object exists with the selected faces.
+AVOID: Never separate by loose parts when parts are meant to stay together.
+names checked in: the manual
+SEE: Join
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Separate

@@ -1,0 +1,9 @@
+Light units [Both, pro, Useful]
+PLAIN: The choice of unit in which a light's brightness is typed in, such as lumens, candelas, lux or watts.
+DO: Choose one set of units for the project and use it everywhere.
+NAMES: UE enum ELightUnits; UE prop IntensityUnits
+VERIFY: Read IntensityUnits on every light; all values must use the same unit.
+AVOID: Do not mix units.
+names checked in: the installed engine
+SEE: Lumen unit; Candela; Lux
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20units

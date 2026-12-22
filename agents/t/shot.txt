@@ -1,0 +1,10 @@
+Shot [General, core, Essential]
+PLAIN: One uninterrupted run of picture: in filming, from the moment the camera starts rolling until it stops; in editing, the footage between two cuts.
+DO: Define one shot as one camera plus a start and end frame, and name it in the shot list.
+NAMES: UE class UMovieSceneCinematicShotSection; Blender operator bpy.ops.marker.camera_bind
+VERIFY: The shot has a name, a camera, and an end frame greater than its start frame.
+AVOID: Never let two shots share one unnamed frame range.
+NEEDS: Cut
+names checked in: both
+SEE: Shot Track; Shot list; Coverage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shot

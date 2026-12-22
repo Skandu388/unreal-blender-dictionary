@@ -1,0 +1,11 @@
+Pivot point [Both, core, Reference]
+PLAIN: A setting that decides what scaling and rotating happen around: median point, active element, individual origins, 3D cursor or bounding box centre.
+DO: Set the pivot point mode before rotating or scaling several objects or elements.
+NAMES: Blender prop ToolSettings.transform_pivot_point; Blender enum INDIVIDUAL_ORIGINS; Blender enum BOUNDING_BOX_CENTER
+SET: transform_pivot_point = MEDIAN_POINT | INDIVIDUAL_ORIGINS | BOUNDING_BOX_CENTER | CURSOR | ACTIVE_ELEMENT
+VERIFY: Read scene.tool_settings.transform_pivot_point; after the rotate the group must pivot as intended.
+AVOID: Do not rotate several objects with Individual Origins when they must move as one group.
+NEEDS: Object origin
+names checked in: both
+SEE: 3D cursor; Transform orientation; Origin
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pivot%20point

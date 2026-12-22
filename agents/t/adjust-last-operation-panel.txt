@@ -1,0 +1,9 @@
+Adjust Last Operation panel [Blender, core, Useful]
+PLAIN: A small panel at the bottom-left of the viewport that shows the settings of the last command you did and lets you change them.
+DO: Change the numbers of the last command in this panel instead of undoing and repeating it.
+NAMES: Blender menu Edit > Adjust Last Operation
+VERIFY: Screenshot shows the panel bottom-left with the operator's name and its changed values.
+AVOID: Do not run another command first; the panel then vanishes.
+names checked in: both
+SEE: Operator; Undo history; Mesh primitives
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Adjust%20Last%20Operation%20panel

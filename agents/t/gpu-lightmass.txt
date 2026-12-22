@@ -1,0 +1,10 @@
+GPU Lightmass [Unreal, pro, Useful]
+PLAIN: A Beta plugin that bakes lighting using the graphics card's ray tracing (DXR), much faster than the old CPU Lightmass.
+DO: Enable the GPU Lightmass plugin and bake with it.
+NAMES: UE plugin GPULightmass; UE menu Build > Build Lighting Only
+VERIFY: After the build, the lightmaps must exist and the log must name GPU Lightmass.
+AVOID: Do not use it for a final result before checking the Beta limits.
+NEEDS: Lightmass
+names checked in: the installed engine
+SEE: Lightmass; Lightmap; Hardware ray tracing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=GPU%20Lightmass

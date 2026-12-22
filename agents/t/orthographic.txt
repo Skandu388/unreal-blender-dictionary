@@ -1,0 +1,10 @@
+Orthographic [Both, core, Useful]
+PLAIN: A view where size does not shrink with distance and parallel lines stay parallel, like a blueprint.
+DO: Use an orthographic camera for plans, icons and technical views, and set its width instead of the lens.
+NAMES: Blender prop Camera.type (ORTHO); Blender prop Camera.ortho_scale; UE enum ECameraProjectionMode::Orthographic; UE prop FMinimalViewInfo::OrthoWidth
+VERIFY: Move an object closer along the view axis: its size on screen stays the same, and parallel edges stay parallel.
+AVOID: Never judge depth in an orthographic view; there is no size change with distance.
+NEEDS: Perspective; Projection
+names checked in: both
+SEE: Perspective; Projection
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Orthographic

@@ -1,0 +1,10 @@
+Asset thumbnail [Unreal, core, Reference]
+PLAIN: The small preview picture shown for an asset in the Content Browser.
+DO: Regenerate or inspect an asset's Content Browser thumbnail after changing the asset, before judging it from a name.
+NAMES: UE panel Content Browser
+VERIFY: The Content Browser tile shows the current mesh or material picture, not a blank placeholder.
+AVOID: Do not trust a stale thumbnail; open the asset.
+NEEDS: Content Browser
+names checked in: the installed engine
+SEE: Content Browser
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20thumbnail

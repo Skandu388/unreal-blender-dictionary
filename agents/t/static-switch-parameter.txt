@@ -1,0 +1,10 @@
+Static switch parameter [Unreal, pro, Useful]
+PLAIN: An on/off switch in a Material that is decided before the game runs, so the unused part is cut out completely.
+DO: Add a Static Switch Parameter to turn a branch on or off at compile time per instance.
+NAMES: UE class UMaterialExpressionStaticSwitchParameter
+VERIFY: A Material Instance lists a checkbox for it; the unused branch costs nothing.
+AVOID: Do not make too many; each creates shader permutations.
+NEEDS: Shader permutation
+names checked in: the installed engine
+SEE: Shader permutation; Master material; Material Instance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Static%20switch%20parameter

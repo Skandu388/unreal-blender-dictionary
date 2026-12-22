@@ -1,0 +1,10 @@
+Fracture [Unreal, pro, Useful]
+PLAIN: Cutting a solid mesh into pieces ahead of time, in patterns such as cracks or shards.
+DO: Open Fracture Mode, select a mesh and cut it into pieces with a pattern tool.
+NAMES: UE plugin Fracture; UE mode Fracture Mode
+VERIFY: The Geometry Collection lists many bones after the cut.
+AVOID: Do not expect it without the plugin; it is off by default.
+NEEDS: Geometry Collection
+names checked in: the installed engine
+SEE: Geometry Collection; Clusters; Chaos Destruction
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fracture

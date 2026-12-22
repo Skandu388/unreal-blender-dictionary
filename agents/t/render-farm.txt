@@ -1,0 +1,9 @@
+Render farm [General, pro, Reference]
+PLAIN: Many computers that share the work of rendering a long animation.
+DO: Render headless with the command line and split frames per machine with explicit start and end frames.
+NAMES: Blender CLI --background; Blender CLI --render-anim
+VERIFY: Each machine writes its image files; the combined sequence has no missing frame number.
+AVOID: Never use absolute local paths; use relative paths on every machine.
+names checked in: the manual
+SEE: Image sequence; Background mode; Command-line arguments
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Render%20farm

@@ -1,0 +1,10 @@
+Envelope weights [Blender, expert, Reference]
+PLAIN: Skin weights worked out from each bone's envelope, a capsule-shaped zone of influence.
+DO: Parent with Armature Deform With Envelope Weights to give the weights from bone envelopes, or use the envelope on the modifier.
+NAMES: Blender operator bpy.ops.object.parent_set; Blender prop ArmatureModifier.use_bone_envelopes; Blender prop ArmatureModifier.use_vertex_groups
+VERIFY: The mesh has deform vertex groups after parenting, or follows the envelopes.
+AVOID: Do not use it where the weights are painted; it adds groups.
+NEEDS: Smooth skinning
+names checked in: both
+SEE: Automatic weights; Skin weights; Armature
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Envelope%20weights

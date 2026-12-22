@@ -1,0 +1,9 @@
+Absorption [General, core, Reference]
+PLAIN: A material taking in certain colours of light, so the rest is reflected or passed through and the material gets its colour.
+DO: Tint transparent material by adding Volume Absorption inside a closed mesh, so thicker parts get darker.
+NAMES: Blender node ShaderNodeVolumeAbsorption; Blender node ShaderNodeOutputMaterial
+VERIFY: Render with Cycles: thick regions are darker and more saturated than thin regions of the same object.
+AVOID: Never fake depth tint with Base Color alone; it cannot change with thickness.
+names checked in: the manual
+SEE: Scattering; Transmission
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Absorption

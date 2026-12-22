@@ -1,0 +1,11 @@
+Import tangents [Unreal, pro, Reference]
+USE INSTEAD: Interchange
+PLAIN: How tangents are treated on import: read from the file or recomputed.
+DO: Choose whether tangents come from the file or are recomputed, and use the same tangent basis as the baking tool.
+NAMES: UE property bRecomputeTangents; UE property bUseMikkTSpace; Blender prop use_tspace
+VERIFY: Normal-mapped lighting looks the same on a test sphere in the baker and in the engine.
+AVOID: Do not bake in one tangent basis and import with another.
+NEEDS: Green channel flip
+names checked in: both
+SEE: MikkTSpace; Tangent space; Smoothing groups
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Import%20tangents

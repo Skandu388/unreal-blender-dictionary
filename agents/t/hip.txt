@@ -1,0 +1,10 @@
+HIP [Blender, pro, Reference]
+PLAIN: AMD's GPU compute interface used by Cycles on Radeon cards.
+DO: Set the Cycles compute type to HIP on an AMD card.
+NAMES: Blender prop preferences.addons['cycles'].preferences.compute_device_type = 'HIP'; Blender prop scene.cycles.device = 'GPU'
+VERIFY: Read compute_device_type back; the render log names the HIP device.
+AVOID: Do not select HIP on a card without driver support.
+NEEDS: OptiX; CUDA
+names checked in: the manual
+SEE: CUDA; OptiX; oneAPI
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HIP

@@ -1,0 +1,11 @@
+Gaea [General, expert, Reference]
+PLAIN: A standalone terrain-design program by QuadSpinner with node workflows, erosion and simulation tools.
+DO: Export the heightmap and masks from Gaea at an allowed landscape size and import them.
+NAMES: UE menu Modes > Landscape > Manage > New > Import from File
+SET: sizes 127, 253, 505, 1009, 2017, 4033, 8129 pixels square
+VERIFY: The imported landscape's Overall Resolution matches the exported image.
+AVOID: Do not export 8-bit heightmaps.
+NEEDS: Heightmap; Landscape resolution rules
+names checked in: the installed engine
+SEE: World Machine; Heightmap; Erosion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gaea

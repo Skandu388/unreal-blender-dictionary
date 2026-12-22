@@ -1,0 +1,9 @@
+Print String [Unreal, core, Reference]
+PLAIN: A node that writes a message to the screen and/or the log: the Blueprint debug print.
+DO: Use Print String for quick debug text; it prints on screen and the log.
+NAMES: UE function UKismetSystemLibrary::PrintString; UE function UKismetSystemLibrary::PrintText
+VERIFY: The string appears top-left in PIE and in the Output Log as LogBlueprintUserMessages.
+AVOID: Do not leave Print String calls in shipped logic.
+names checked in: the installed engine
+SEE: Watch value; UE_LOG; Blueprint breakpoint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Print%20String

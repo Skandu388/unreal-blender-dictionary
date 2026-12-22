@@ -1,0 +1,10 @@
+XPBD [General, expert, Reference]
+PLAIN: An improved PBD whose stiffness no longer changes with the number of solver steps or the time step.
+DO: Use extended position based dynamics: constraints with compliance so the stiffness does not depend on iterations.
+NAMES: none needed
+VERIFY: Stiffness stays the same when iterations change.
+AVOID: Do not set compliance to zero without need.
+NEEDS: PBD
+no names checked
+SEE: PBD; Stiffness; Chaos Cloth
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=XPBD

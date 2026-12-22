@@ -1,0 +1,10 @@
+Final comp [General, core, Reference]
+PLAIN: The finished composite of a shot, in which all the picture elements are combined into one final image.
+DO: Output the finished composite to a file with an Output File node, after all elements are stacked.
+NAMES: Blender node CompositorNodeOutputFile; Blender node CompositorNodeAlphaOver
+VERIFY: The output file exists with the planned frame count and resolution.
+AVOID: Never render the final comp from a muted or unfinished node tree.
+NEEDS: Compositing
+names checked in: the manual
+SEE: Compositing; Slap comp; Dailies
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Final%20comp

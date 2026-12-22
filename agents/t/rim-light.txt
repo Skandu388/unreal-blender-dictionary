@@ -1,0 +1,10 @@
+Rim light [General, core, Essential]
+PLAIN: A light from behind a subject that outlines it with a bright edge to separate it from the background.
+DO: Add a light behind the subject, aimed at its edge, to draw a bright outline.
+NAMES: UE class ASpotLight; UE class ARectLight; Blender type AreaLight
+VERIFY: A screenshot must show a thin bright edge on the subject's side away from the camera.
+AVOID: Do not make the rim brighter than the key.
+NEEDS: Key light
+names checked in: both
+SEE: Key light; Three-point lighting; Lighting channels
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rim%20light

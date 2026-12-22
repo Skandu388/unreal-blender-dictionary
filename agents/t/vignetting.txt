@@ -1,0 +1,10 @@
+Vignetting [General, core, Reference]
+PLAIN: Darkening at the edges of the picture to draw eyes toward the centre.
+DO: Darken or desaturate the edges with a mask, and keep the effect subtle.
+NAMES: UE prop VignetteIntensity; Blender node CompositorNodeEllipseMask
+VERIFY: Compare corner luminance with centre: corners lower, the change smooth with no visible ring.
+AVOID: Never add vignette on top of a lens already adding it.
+NEEDS: Post-processing
+names checked in: both
+SEE: Lens distortion; Leading the eye; Lens flare
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vignetting

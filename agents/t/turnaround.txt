@@ -1,0 +1,10 @@
+Turnaround [General, core, Useful]
+PLAIN: Drawings of a character from several angles (front, side, back) at the same scale.
+DO: Render the model from front, side, 3/4 and back at fixed camera angles to check it matches the reference.
+NAMES: Blender operator bpy.ops.render.render; Blender prop Object.rotation_euler
+VERIFY: Four image files exist, one per angle, with identical camera distance.
+AVOID: Never judge a model from one angle.
+NEEDS: Reference
+names checked in: the manual
+SEE: Concept art; Reference; T-pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Turnaround

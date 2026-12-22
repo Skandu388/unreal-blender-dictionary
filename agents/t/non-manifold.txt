@@ -1,0 +1,9 @@
+Non-manifold [Blender, core, Useful]
+PLAIN: A mesh with structure that could not exist as a real solid, such as holes, loose edges or edges shared by three faces.
+DO: Select non-manifold geometry in Edit Mode and fix holes and loose edges before Boolean or export.
+NAMES: Blender operator bpy.ops.mesh.select_non_manifold; Blender operator bpy.ops.mesh.fill_holes; Blender module bmesh
+VERIFY: After the operator, count selected vertices with bmesh: 0 means a clean closed mesh.
+AVOID: Never run Boolean on a non-manifold mesh.
+names checked in: both
+SEE: Topology; Normals; Manifold
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Non-manifold

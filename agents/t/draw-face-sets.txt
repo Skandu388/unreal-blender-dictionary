@@ -1,0 +1,10 @@
+Draw Face Sets [Blender, pro, Reference]
+PLAIN: A brush that paints new face sets or extends existing ones; Ctrl continues the set under the cursor and Shift relaxes the borders.
+DO: Paint face-set regions with the Draw Face Sets brush asset to group the model for masking and extraction.
+NAMES: Blender brush asset Draw Face Sets
+VERIFY: Face set colors appear on the model; each region is a separate color.
+AVOID: Never forget that face sets are lost after remeshing.
+NEEDS: Face Sets
+names checked in: the manual
+SEE: Face Sets; Expand
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Draw%20Face%20Sets

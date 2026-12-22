@@ -1,0 +1,10 @@
+UObject [Unreal, core, Useful]
+PLAIN: The base building block of almost everything in Unreal's code.
+DO: Create with NewObject<T>(Outer) and keep references in UPROPERTY.
+NAMES: UE class UObject; UE function NewObject; UE function UObject::GetOuter
+VERIFY: IsValid(obj) true; the object is listed with obj list.
+AVOID: Do not use new/delete on UObjects.
+NEEDS: Garbage collection
+names checked in: the installed engine
+SEE: Reflection; Garbage collection; Actor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UObject

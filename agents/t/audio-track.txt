@@ -1,0 +1,10 @@
+Audio Track [Unreal, core, Essential]
+PLAIN: A Sequencer track that plays a sound at a set time.
+DO: Add an Audio track to the sequence and set the sound asset on a section at the wanted start frame.
+NAMES: UE class UMovieSceneAudioTrack; UE class UMovieSceneAudioSection
+VERIFY: Play the sequence: the sound starts at the section's first frame; read the section's sound reference back.
+AVOID: Never place the section on a track bound to a muted actor.
+NEEDS: Level Sequence; Sound Wave
+names checked in: the installed engine
+SEE: Sound Wave; Sequencer; Mix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Audio%20Track

@@ -1,0 +1,9 @@
+Convex hull [General, core, Useful]
+PLAIN: The tightest shape with no dents that wraps around a set of points, like cling film stretched around an object.
+DO: Generate a convex hull as simple collision.
+NAMES: UE class UBodySetup
+VERIFY: The Static Mesh Editor shows a green convex hull around the mesh.
+AVOID: Never use a single hull for a hollow concave mesh.
+names checked in: the installed engine
+SEE: Collision mesh; UCX_; Auto convex collision
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Convex%20hull

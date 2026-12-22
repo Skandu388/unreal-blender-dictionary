@@ -1,0 +1,10 @@
+Production [General, core, Reference]
+PLAIN: The main stage of development, in which the assets and source code of the game are produced.
+DO: Work from the backlog in priority order, build every day and keep a playable build at all times.
+NAMES: none needed
+VERIFY: The latest daily build starts and runs the smoke test.
+AVOID: Never leave the main line unbuildable.
+NEEDS: Backlog; Nightly build
+no names checked
+SEE: Pre-production; Alpha; Beta
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Production

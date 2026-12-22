@@ -1,0 +1,10 @@
+Screen [General, core, Useful]
+PLAIN: A blend that lightens: it flips both layers, multiplies them and flips the result, the opposite of multiply.
+DO: Use Screen blend to lighten: output = 1 - (1 - a)(1 - b), on a pair of layers or colours.
+NAMES: Blender node ShaderNodeMix
+VERIFY: Screen of a pixel with black returns the pixel unchanged; with white returns white.
+AVOID: Do not use Screen on values above 1 (HDR); it assumes 0 to 1.
+NEEDS: Blend modes
+names checked in: the manual
+SEE: Multiply; Add
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Screen

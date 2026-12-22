@@ -1,0 +1,10 @@
+Device profile [Unreal, pro, Essential]
+PLAIN: A set of settings tied to a specific device or class of devices, applied automatically.
+DO: Edit the device profile of the platform and put its settings there instead of in the game's code.
+NAMES: UE class UDeviceProfile; UE class UDeviceProfileManager; UE file DeviceProfiles.ini
+VERIFY: On that device the console variables show the profile's values.
+AVOID: Never edit the base profile of every device for one device.
+NEEDS: Scalability settings
+names checked in: the installed engine
+SEE: Scalability settings; Target hardware; Platform
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Device%20profile

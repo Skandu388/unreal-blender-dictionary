@@ -1,0 +1,10 @@
+Input lag [General, core, Useful]
+PLAIN: The delay between pressing a button and seeing the result on screen.
+DO: Cut the time from input to picture by removing queued frames and the vertical-sync wait.
+NAMES: UE cvar r.VSync; UE cvar r.OneFrameThreadLag; UE cvar r.GTSyncType; UE cvar t.MaxFPS
+VERIFY: Print the cvars and measure with a high-speed capture or an in-game timestamp: input to first changed frame gets shorter.
+AVOID: Never raise the frame cap to hide lag that comes from the sync wait.
+NEEDS: Latency; Vsync
+names checked in: the installed engine
+SEE: Latency; Vsync
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Input%20lag

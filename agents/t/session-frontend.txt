@@ -1,0 +1,9 @@
+Session Frontend [Unreal, expert, Reference]
+PLAIN: A group of Unreal Editor windows for working with running game sessions, for example on another device.
+DO: Open Session Frontend, connect to the running session and use its console and automation tabs.
+NAMES: UE tool Session Frontend
+VERIFY: The session shows in the list and its log lines stream in.
+AVOID: Never mix sessions of different builds.
+names checked in: the installed engine
+SEE: Unreal Insights; Device profile; Log
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Session%20Frontend

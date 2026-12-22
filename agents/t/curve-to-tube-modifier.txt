@@ -1,0 +1,10 @@
+Curve to Tube modifier [Blender, pro, Useful]
+PLAIN: A modifier that builds a tube mesh along a curve, with control over radius, resampling, caps and UVs.
+DO: Add Curve to Tube and set the radius to turn a curve into a mesh tube.
+NAMES: Blender node Curve to Tube; Blender input Radius
+VERIFY: The tube appears around the curve; Spreadsheet shows face count above 0 and bounding box width equal to the radius times two.
+AVOID: Do not expect a modifier named Curve to Tube on mesh objects; it works on curves.
+NEEDS: Curve to Mesh
+names checked in: both
+SEE: Curve; Modifier; Geometry Nodes (modifier)
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Curve%20to%20Tube%20modifier

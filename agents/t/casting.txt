@@ -1,0 +1,10 @@
+Casting [Unreal, core, Essential]
+PLAIN: Asking 'is this object really of type X?' so you can use X's own functions.
+DO: Use Cast To <Class> only where a specific class is needed and handle the failed pin.
+NAMES: UE node Cast To; UE class UK2Node_DynamicCast
+VERIFY: A failed cast takes the Cast Failed pin; the Reference Viewer shows the class as a hard reference.
+AVOID: Do not Cast to a heavy Blueprint just to read one variable.
+NEEDS: Hard reference; Blueprint Interface
+names checked in: the installed engine
+SEE: Interface; Hard reference; Blueprint Interface
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Casting

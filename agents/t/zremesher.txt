@@ -1,0 +1,11 @@
+ZRemesher [General, pro, Useful]
+SAME AS: Quad Remesher
+PLAIN: ZBrush's automatic retopology tool; it builds new topology for an existing mesh and can be steered with PolyGroups, creased edges and Detect Edge.
+DO: Run an external quad remesher with a target polygon count and optional guides.
+NAMES: none needed
+VERIFY: Output has the target polygon count and quad-only topology.
+AVOID: Never run it before the form is approved.
+NEEDS: Auto-retopology
+no names checked
+SEE: Auto-retopology; Quad Remesher; ZBrush
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ZRemesher

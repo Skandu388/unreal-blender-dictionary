@@ -1,0 +1,10 @@
+Non-uniform scale [General, pro, Useful]
+PLAIN: Resizing by different amounts along different axes, which stretches or squashes the shape.
+DO: Avoid non-uniform scale on objects with children, rotation or normals; apply it into the mesh.
+NAMES: Blender operator bpy.ops.object.transform_apply; Blender prop Object.scale
+VERIFY: Scale x, y and z differ before apply and equal 1 after; shading looks the same.
+AVOID: Never rotate a child of a non-uniformly scaled parent; it shears.
+NEEDS: Uniform scale
+names checked in: the manual
+SEE: Uniform scale; Scale; Parenting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Non-uniform%20scale

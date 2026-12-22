@@ -1,0 +1,10 @@
+Wide shot [General, core, Useful]
+PLAIN: A shot that shows the environment around the subjects, usually the whole person and much of the surroundings.
+DO: Show the place around the subjects with the lens and camera distance, with people head to toe.
+NAMES: Blender prop Camera.lens; UE prop UCineCameraComponent.CurrentFocalLength
+VERIFY: A screenshot shows full bodies with space around them.
+AVOID: Never use only close shots without a wide one in the scene.
+NEEDS: Shot size
+names checked in: both
+SEE: Medium shot; Establishing shot; Shot size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wide%20shot

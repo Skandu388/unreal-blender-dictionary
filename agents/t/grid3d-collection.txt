@@ -1,0 +1,10 @@
+Grid3D collection [Unreal, expert, Reference]
+PLAIN: A 3D block of cells holding values such as smoke density and speed.
+DO: Add the Grid3D Collection data interface to store 3D grid data for sim.
+NAMES: UE class UNiagaraDataInterfaceGrid3DCollection
+VERIFY: The grid attributes appear and the sim runs on GPU.
+AVOID: Do not use a grid too large; memory grows by cube.
+NEEDS: Data Interface
+names checked in: the installed engine
+SEE: Grid2D collection; Voxel; Niagara Fluids
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Grid3D%20collection

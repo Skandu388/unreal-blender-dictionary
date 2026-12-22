@@ -1,0 +1,10 @@
+Rendering [General, core, Useful]
+PLAIN: The work of turning a description of a 3D scene (shapes, materials, lights, camera) into a finished picture made of pixels.
+DO: Choose the render engine for the job and render a still or an animation.
+NAMES: Blender prop scene.render.engine ('CYCLES', 'BLENDER_EEVEE'); Blender operator bpy.ops.render.render
+VERIFY: Read render.engine back; the output image exists at scene.render.filepath after the call.
+AVOID: Do not change engines between test and final frames; lighting differs.
+NEEDS: Offline rendering; Real-time rendering
+names checked in: the manual
+SEE: Real-time rendering; Offline rendering
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rendering

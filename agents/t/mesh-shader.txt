@@ -1,0 +1,10 @@
+Mesh shader [General, expert, Reference]
+PLAIN: A modern graphics-card stage where a small program builds the vertices and triangles of a chunk of geometry itself.
+DO: Allow mesh shader rasterization for Nanite only on hardware that supports it.
+NAMES: UE cvar r.Nanite.MeshShaderRasterization; UE cvar r.Nanite.AllowMeshShaders
+VERIFY: Read the cvar value in the console: it matches the setting and the Nanite stats still run.
+AVOID: Do not force it on unsupported GPUs.
+NEEDS: Nanite
+names checked in: the installed engine
+SEE: Nanite cluster; Culling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20shader

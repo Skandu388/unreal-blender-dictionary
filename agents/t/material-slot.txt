@@ -1,0 +1,10 @@
+Material slot [Both, core, Essential]
+PLAIN: The places on a mesh where materials are assigned; each part of the surface that needs a different material uses its own slot.
+DO: Assign one material slot per surface type, and separate meshes or faces by that slot index.
+NAMES: Blender prop Object.material_slots; Blender operator bpy.ops.object.material_slot_assign
+VERIFY: Read len(obj.material_slots) and each face's material_index; every face index points to a valid slot.
+AVOID: Do not leave faces on slot 0 by accident; check material_index.
+NEEDS: Material slot
+names checked in: the manual
+SEE: Material; Draw call; Material instance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20slot

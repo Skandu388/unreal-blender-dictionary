@@ -1,0 +1,10 @@
+24 fps [General, core, Useful]
+PLAIN: Twenty-four pictures per second, the standard frame rate of film.
+DO: Set the project frame rate to 24 frames per second.
+NAMES: Blender prop RenderSettings.fps; Blender prop RenderSettings.fps_base; UE struct FFrameRate
+SET: fps = 24; fps_base = 1.0
+VERIFY: Read scene.render.fps and fps_base back (24 and 1.0); in Unreal the sequence display rate reads 24 fps.
+AVOID: Never change the rate after keyframing without retiming the keys.
+names checked in: both
+SEE: Frame rate; 30 fps; 180-degree shutter rule
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=24%20fps

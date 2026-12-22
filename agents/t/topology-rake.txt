@@ -1,0 +1,10 @@
+Topology Rake [Blender, expert, Reference]
+PLAIN: A Dyntopo brush setting that aligns new mesh edges to the stroke direction, for cleaner edge flow along sharp features.
+DO: Set Topology Rake on a brush so Dyntopo triangles line up with stroke direction.
+NAMES: Blender prop Brush.topology_rake_factor; Blender operator bpy.ops.sculpt.dynamic_topology_toggle
+VERIFY: Read back topology_rake_factor; wireframe edges follow the stroke direction.
+AVOID: Never apply Topology Rake without Dyntopo.
+NEEDS: Constant Detail
+names checked in: the manual
+SEE: Dyntopo; Edge flow
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Topology%20Rake

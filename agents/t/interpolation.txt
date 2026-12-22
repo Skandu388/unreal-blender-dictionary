@@ -1,0 +1,10 @@
+Interpolation [Both, core, Useful]
+PLAIN: How a value changes between two keyframes: held, in a straight line, or along a curve.
+DO: Set how a value changes between two keys: constant, linear or curved.
+NAMES: Blender prop Keyframe.interpolation; Blender operator bpy.ops.graph.interpolation_type; UE struct FMovieSceneFloatChannel
+VERIFY: Read keyframe.interpolation back; the graph segment has the matching shape.
+AVOID: Never use constant interpolation for smooth motion.
+NEEDS: Curve Editor
+names checked in: both
+SEE: Keyframe; Curve Editor; Ease in and ease out
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Interpolation

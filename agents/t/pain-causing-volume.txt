@@ -1,0 +1,10 @@
+Pain-causing volume [Unreal, pro, Reference]
+PLAIN: A physics volume that damages anything inside it over time, like lava or poison.
+DO: Place a Pain Causing Volume and set damage per second where harm should happen.
+NAMES: UE class APainCausingVolume; UE property DamagePerSec; UE property bPainCausing; UE menu Place Actors panel > Volumes
+VERIFY: A pawn inside loses health each interval; one outside loses none.
+AVOID: Do not leave Pain Causing off.
+NEEDS: Place Actors panel
+names checked in: the installed engine
+SEE: Physics volume; Kill Z; Trigger Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pain-causing%20volume

@@ -1,0 +1,10 @@
+Substance Painter [General, core, Useful]
+PLAIN: Adobe's texturing program for painting materials directly onto 3D models.
+DO: Export textures from Painter with the preset matching the target engine, named by material slot.
+NAMES: none needed
+VERIFY: Exported folder holds one set of maps per material slot, with the expected suffixes.
+AVOID: Never export without checking that the map type matches the shader slots.
+NEEDS: Unwrap; High to low
+no names checked
+SEE: Bake; Normal map; MikkTSpace
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Substance%20Painter

@@ -1,0 +1,10 @@
+Reflection capture [Unreal, core, Essential]
+PLAIN: A probe that takes a 360 degree picture of its surroundings so nearby shiny surfaces can show reflections.
+DO: Place sphere or box reflection captures where shiny surfaces need them, then build them.
+NAMES: UE class ASphereReflectionCapture; UE class ABoxReflectionCapture; UE menu Build > Build Reflection Captures; UE prop ReflectionCaptureResolution
+VERIFY: A chrome sphere must reflect the room; the log must show captures built.
+AVOID: Do not overlap many captures; reflections pop.
+NEEDS: Sky Light
+names checked in: the installed engine
+SEE: Planar reflection; Lumen reflections; Sky Light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reflection%20capture

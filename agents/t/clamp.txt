@@ -1,0 +1,11 @@
+Clamp [General, core, Useful]
+PLAIN: Forcing a number to stay between a minimum and a maximum.
+DO: Limit a value to a range with a Clamp node before it drives colour, opacity or distance.
+NAMES: UE node Clamp; UE node Saturate; Blender node ShaderNodeClamp
+SET: Unreal Clamp defaults Min 0, Max 1
+VERIFY: Feed a value above the maximum and below the minimum: the output equals the maximum and the minimum.
+AVOID: Never clamp Min above Max; the result is undefined.
+NEEDS: Saturate
+names checked in: both
+SEE: Saturate; Remap; Add
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Clamp

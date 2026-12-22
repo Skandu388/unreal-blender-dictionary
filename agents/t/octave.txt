@@ -1,0 +1,11 @@
+Octave [General, pro, Reference]
+SAME AS: fBm
+PLAIN: One layer of a layered noise, with twice the frequency of the one before and, usually, half the strength.
+DO: Add octaves by doubling frequency and halving amplitude each layer.
+NAMES: Blender node ShaderNodeTexNoise
+VERIFY: Frequency of layer n is 2^n times the first; amplitude is 0.5^n.
+AVOID: Never go past the pixel size.
+NEEDS: fBm
+names checked in: the manual
+SEE: fBm; Noise
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Octave

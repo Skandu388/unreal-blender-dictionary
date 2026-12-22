@@ -1,0 +1,10 @@
+Path tracing [Both, core, Useful]
+PLAIN: A way of making images by following many random light paths from the camera through the scene's bounces; it simulates light physically.
+DO: Switch to path tracing for reference images and set samples and bounces.
+NAMES: UE cvar r.PathTracing.SamplesPerPixel; UE cvar r.PathTracing.MaxBounces
+VERIFY: The image must be noise-free at the chosen samples; compare to Lumen for light mismatches.
+AVOID: Do not use path tracing in real time play.
+NEEDS: Ray tracing
+names checked in: both
+SEE: Cycles; Sampling; Denoising
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Path%20tracing

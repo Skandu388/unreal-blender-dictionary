@@ -1,0 +1,10 @@
+Auto LOD [Unreal, pro, Useful]
+PLAIN: Having the engine create the lower detail versions of a mesh automatically by reducing triangles, instead of making each by hand.
+DO: Generate LODs through the reduction settings of the LOD group and compare silhouettes.
+NAMES: UE function SetLodReductionSettings; UE function SetLods; UE property LODGroup; UE function GetLodCount
+VERIFY: GetLodCount(mesh) returns the intended number and each LOD's triangle count falls.
+AVOID: Do not reduce so far the silhouette breaks.
+NEEDS: Reduction settings
+names checked in: the installed engine
+SEE: LOD; Reduction settings; LOD group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Auto%20LOD

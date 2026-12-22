@@ -1,0 +1,10 @@
+CAD [General, pro, Reference]
+PLAIN: Computer-aided design: software for drawing exact engineering and product shapes.
+DO: Import CAD as tessellated meshes with the Datasmith CAD importer, then clean topology.
+NAMES: UE plugin DatasmithCADImporter
+VERIFY: The imported actors show in the level; triangle count is reported in Statistics.
+AVOID: Never use the raw tessellation for deforming or game-ready assets.
+NEEDS: Datasmith
+names checked in: the installed engine
+SEE: NURBS; Tessellation; Datasmith
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=CAD

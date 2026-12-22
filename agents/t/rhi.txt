@@ -1,0 +1,9 @@
+RHI [Unreal, expert, Reference]
+PLAIN: Unreal's own layer that hides the differences between graphics systems such as DirectX and Vulkan.
+DO: Choose the graphics API in the project settings and keep game code API-neutral.
+NAMES: UE ini key DefaultGraphicsRHI; UE ini value DefaultGraphicsRHI_DX12
+VERIFY: The log names the RHI in use at startup and it matches the setting.
+AVOID: Do not write API-specific code for artists' needs.
+names checked in: the installed engine
+SEE: DirectX 12; Shader model; Vulkan
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=RHI

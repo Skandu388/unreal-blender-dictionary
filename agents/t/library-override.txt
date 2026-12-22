@@ -1,0 +1,10 @@
+Library override [Blender, pro, Useful]
+PLAIN: A way to take a linked asset and change some of its properties in your file while it stays linked to the original.
+DO: Make the linked object or collection editable with Object > Library Override > Make, then change only the needed properties.
+NAMES: Blender operator bpy.ops.object.make_override_library; Blender operator bpy.ops.object.reset_override_library; Blender operator bpy.ops.object.clear_override_library; Blender prop ID.override_library
+VERIFY: obj.override_library is not None on the new object; the library link stays in bpy.data.libraries.
+AVOID: Never use Make Local when the asset must keep updating from its source file.
+NEEDS: ID name
+names checked in: both
+SEE: Link; Pose mode; Asset Browser
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Library%20override

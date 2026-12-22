@@ -1,0 +1,10 @@
+In-game cinematic [General, pro, Useful]
+PLAIN: A cutscene drawn live by the game engine with the game's own characters and graphics.
+DO: Play a Level Sequence in the running game with the game's own characters and assets.
+NAMES: UE class ALevelSequenceActor; UE class ULevelSequencePlayer; UE func ULevelSequencePlayer::CreateLevelSequencePlayer
+VERIFY: Trigger the sequence in a play session; the characters perform it live and control returns to the player at the end.
+AVOID: Never forget to restore player input and camera when the sequence ends.
+NEEDS: Sequencer in gameplay; Pre-rendered cutscene
+names checked in: the installed engine
+SEE: Cutscene; Pre-rendered cutscene; Sequencer in gameplay
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=In-game%20cinematic

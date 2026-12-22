@@ -1,0 +1,10 @@
+Distance [General, core, Useful]
+PLAIN: How far apart two points are: the length of the vector between them.
+DO: Measure the gap between two points with a distance node or function, and feed it to fades and masks.
+NAMES: UE node Distance; UE func FVector::Dist; Blender node ShaderNodeVectorMath operation Distance
+VERIFY: Distance between (0,0,0) and (3,4,0) returns 5.
+AVOID: Never compare squared and plain distances in one test; use Dist or DistSquared consistently.
+NEEDS: Vector; Magnitude
+names checked in: both
+SEE: Falloff; Magnitude
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distance

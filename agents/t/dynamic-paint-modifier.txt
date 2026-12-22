@@ -1,0 +1,10 @@
+Dynamic Paint modifier [Blender, expert, Reference]
+PLAIN: Lets objects leave paint, waves or displacement on a surface when they touch it.
+DO: Add Dynamic Paint on the Physics tab and set it as canvas or brush.
+NAMES: Blender modifier type DYNAMIC_PAINT; Blender operator bpy.ops.object.modifier_add
+VERIFY: The canvas shows paint after the brush touches it.
+AVOID: Never set options in the modifier; use the Physics tab.
+NEEDS: Modifier stack
+names checked in: both
+SEE: Force field; Bake; Modifier stack
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dynamic%20Paint%20modifier

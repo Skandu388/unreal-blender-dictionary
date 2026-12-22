@@ -1,0 +1,10 @@
+Convergence [General, pro, Reference]
+PLAIN: When a render has settled: adding more samples no longer visibly changes the picture.
+DO: Raise the sample count until two renders of the same crop differ below the noise level accepted.
+NAMES: none needed
+VERIFY: Subtract two renders of the same crop with different seeds; the difference stays under the accepted limit.
+AVOID: Do not stop at the first quiet-looking tile; check shadows and dark corners.
+NEEDS: Adaptive sampling; Samples per pixel
+no names checked
+SEE: Samples per pixel; Noise; Noise threshold
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Convergence

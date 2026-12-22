@@ -1,0 +1,10 @@
+Collision Complexity [Unreal, pro, Useful]
+PLAIN: A per-mesh setting that decides which kind of collision the mesh uses.
+DO: Set Collision Complexity on the mesh to the value the use needs: Project Default, Simple And Complex, Use Simple As Complex, or Use Complex As Simple.
+NAMES: UE enum ECollisionTraceFlag; UE value CTF_UseSimpleAndComplex; UE value CTF_UseSimpleAsComplex; UE value CTF_UseComplexAsSimple; UE value CTF_UseDefault; UE function GetCollisionComplexity
+VERIFY: get_collision_complexity(mesh) returns the chosen value.
+AVOID: Do not use complex collision as simple for moving physics bodies.
+NEEDS: Simple collision; Complex collision
+names checked in: the installed engine
+SEE: Simple collision; Complex collision; Complex as simple
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collision%20Complexity

@@ -1,0 +1,10 @@
+Ray distance [General, pro, Useful]
+PLAIN: How far from the low-poly surface the baker searches for the high poly, when no cage is used.
+DO: Set Max Ray Distance (or cage extrusion) so the bake reaches the high-poly without catching neighbouring parts.
+NAMES: Blender prop BakeSettings.max_ray_distance; Blender prop BakeSettings.cage_extrusion; Blender prop BakeSettings.use_cage
+VERIFY: Baked map shows the high-poly detail with no streaks or missing areas.
+AVOID: Never leave ray distance at zero when low and high are far apart.
+NEEDS: Selected to Active
+names checked in: the manual
+SEE: Cage; Bake; Extrusion
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ray%20distance

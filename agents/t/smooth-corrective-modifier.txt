@@ -1,0 +1,10 @@
+Smooth Corrective modifier [Blender, pro, Reference]
+PLAIN: Smooths the mesh while trying to keep the original shape, and fixes bad bends after deformation.
+DO: Add the modifier after the Armature modifier and bind to the rest state.
+NAMES: Blender modifier type CORRECTIVE_SMOOTH; Blender operator bpy.ops.object.modifier_add
+VERIFY: obj.modifiers has a CORRECTIVE_SMOOTH after the armature; joint areas show less pinching in a posed screenshot.
+AVOID: Never place it before the Armature modifier.
+NEEDS: Modifier stack
+names checked in: both
+SEE: Armature modifier; Smooth modifier; Weight paint mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smooth%20Corrective%20modifier

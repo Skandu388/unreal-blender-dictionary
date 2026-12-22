@@ -1,0 +1,10 @@
+Vertex animation texture [Unreal, expert, Useful]
+PLAIN: Movement baked into an image: each pixel stores where a vertex goes in each frame, so the GPU plays the motion back.
+DO: Bake the per-vertex motion into a texture and read it by the vertex id and time in the World Position Offset.
+NAMES: UE material input MP_WorldPositionOffset
+VERIFY: The mesh plays the baked motion with the static vertices unchanged.
+AVOID: Never bake a mesh with a changing vertex count.
+NEEDS: Pivot painter
+names checked in: the installed engine
+SEE: World position offset; Pivot painter; Flipbook
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20animation%20texture

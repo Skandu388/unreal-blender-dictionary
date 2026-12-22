@@ -1,0 +1,9 @@
+Determinism [Unreal, expert, Reference]
+PLAIN: An effect that plays out exactly the same every time given the same starting values.
+DO: Enable Determinism on the emitter and set a Random Seed for repeatable results.
+NAMES: UE property bDeterminism; UE property Random Seed
+VERIFY: Two runs show identical particle positions.
+AVOID: Do not rely on it with GPU timing changes.
+names checked in: the installed engine
+SEE: Warm-up; Niagara System
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Determinism

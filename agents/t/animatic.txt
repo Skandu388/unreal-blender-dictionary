@@ -1,0 +1,10 @@
+Animatic [General, core, Useful]
+PLAIN: A storyboard played as a rough movie: still images with rough sound.
+DO: Lay storyboard stills as strips in shot order with temporary audio, then render the strips to a movie to judge timing.
+NAMES: Blender operator bpy.ops.sequencer.image_strip_add; Blender operator bpy.ops.sequencer.sound_strip_add; Blender prop RenderSettings.use_sequencer
+VERIFY: The rendered movie length in frames equals the sum of all shot lengths.
+AVOID: Never polish drawings before the timing is approved.
+NEEDS: Storyboard
+names checked in: the manual
+SEE: Storyboard; Previs; Pacing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animatic

@@ -1,0 +1,10 @@
+Update Rate Optimizations [Unreal, expert, Useful]
+PLAIN: Updating the animation of far-away characters only every few frames and interpolating in between.
+DO: Turn on Enable Update Rate Optimizations on the Skeletal Mesh Component so distant characters update less often.
+NAMES: UE prop bEnableUpdateRateOptimizations; UE cvar a.URO.Enable; UE cvar a.URO.Draw
+VERIFY: With a.URO.Draw on, distant characters show a lower update rate.
+AVOID: Do not enable it on the player character; it lags.
+NEEDS: Animation Budget Allocator
+names checked in: the installed engine
+SEE: LOD for skeletal meshes; Skeletal Mesh; Animation Budget Allocator
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Update%20Rate%20Optimizations

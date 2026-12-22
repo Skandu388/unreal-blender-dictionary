@@ -1,0 +1,10 @@
+High key [General, pro, Reference]
+PLAIN: A bright, even look with little contrast and few deep shadows.
+DO: Raise fill and exposure and use white backgrounds for a low-contrast bright image.
+NAMES: UE prop AutoExposureBias
+VERIFY: The histogram must lean to the right with few shadows.
+AVOID: Do not clip highlights.
+NEEDS: Fill light
+names checked in: the installed engine
+SEE: Low key; Contrast ratio; Mood
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=High%20key

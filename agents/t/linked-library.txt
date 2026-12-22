@@ -1,0 +1,10 @@
+Linked library [Blender, pro, Reference]
+PLAIN: A .blend file whose objects or collections are linked into another file, so changes in the original show up everywhere.
+DO: Link a collection from another .blend file instead of copying it, and make it local only when edits are needed.
+NAMES: Blender operator bpy.ops.wm.link; Blender operator bpy.ops.wm.append; Blender operator bpy.ops.object.make_local; Blender API bpy.data.libraries.load
+VERIFY: bpy.data.libraries lists the source file and the linked object has a library reference.
+AVOID: Do not move or rename the source .blend after linking.
+NEEDS: .blend
+names checked in: the manual
+SEE: Append; Link; Library override
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Linked%20library

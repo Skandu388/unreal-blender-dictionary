@@ -1,0 +1,10 @@
+Animation state [Unreal, core, Essential]
+PLAIN: A named situation of a character, such as idle or run, each with its own animation logic.
+DO: Add a state to a State Machine in the AnimGraph and give it the animation for that situation (idle, run).
+NAMES: UE class UAnimStateNode; UE struct FAnimNode_StateMachine; UE class UAnimBlueprint
+VERIFY: Play in editor and trigger the variable that changes state; the preview shows the state's clip.
+AVOID: Do not drive state change by tick code; drive it by a variable the transition rules read.
+NEEDS: AnimGraph; Blend time
+names checked in: the installed engine
+SEE: State machine; Transition; Animation Blueprint
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20state

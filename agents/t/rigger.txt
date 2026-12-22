@@ -1,0 +1,10 @@
+Rigger [General, pro, Reference]
+PLAIN: A specialist who builds the skeleton and controls that let a character be animated.
+DO: Give the rigger the model and a bone list; require a skeleton asset, weights and named controls.
+NAMES: none needed
+VERIFY: The rig moves through test poses without deformation errors.
+AVOID: Never rig before the model topology is approved.
+NEEDS: Character artist
+no names checked
+SEE: Character artist; Animator; Technical artist
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rigger

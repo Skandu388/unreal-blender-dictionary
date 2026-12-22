@@ -1,0 +1,10 @@
+Transparency [General, core, Useful]
+PLAIN: Seeing clearly through something.
+DO: Choose the blend mode that matches the need: masked for cut-outs, translucent only for real see-through.
+NAMES: UE enum BLEND_Masked; UE enum BLEND_Translucent; Blender prop Material.surface_render_method; Blender node ShaderNodeBsdfTransparent
+VERIFY: Capture on a coloured background: the object shows the colour through it; masked edges have no soft fringe.
+AVOID: Never use translucent where masked is enough; sort and cost problems follow.
+NEEDS: Alpha
+names checked in: both
+SEE: Translucency; Alpha channel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Transparency

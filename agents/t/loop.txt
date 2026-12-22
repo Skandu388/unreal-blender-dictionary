@@ -1,0 +1,10 @@
+Loop [General, core, Useful]
+PLAIN: A section of sound that repeats.
+DO: Mark a sound as looping and check the join point for a click.
+NAMES: UE prop USoundWave.bLooping; UE class USoundNodeLooping
+VERIFY: bLooping reads true; the sound continues past its length without a gap.
+AVOID: Never loop a sound that starts with a hard attack.
+NEEDS: Sound Wave
+names checked in: the installed engine
+SEE: One-shot; Ambience; Loop
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Loop

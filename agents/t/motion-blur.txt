@@ -1,0 +1,10 @@
+Motion blur [Both, core, Essential]
+PLAIN: Smearing of moving things, as when a real camera shutter stays open.
+DO: Set motion blur strength so fast movement smears, and turn it off where it should not appear.
+NAMES: Blender prop RenderSettings.use_motion_blur; Blender prop RenderSettings.motion_blur_shutter; UE prop FPostProcessSettings.MotionBlurAmount; UE prop FPostProcessSettings.MotionBlurMax; UE cvar r.MotionBlurQuality; UE cvar r.DefaultFeature.MotionBlur
+VERIFY: Render a frame of a fast-moving object: its edge is smeared along the motion; with it off, edges are sharp.
+AVOID: Never blur a camera cut by letting the effect carry over it.
+NEEDS: Shutter speed
+names checked in: both
+SEE: Shutter angle; Shutter speed; Frame rate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motion%20blur

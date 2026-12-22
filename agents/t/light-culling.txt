@@ -1,0 +1,10 @@
+Light culling [General, pro, Useful]
+PLAIN: The renderer skipping lights that cannot affect a spot, by sorting lights into a grid of small cells of the view.
+DO: Limit each light's reach with a tight attenuation radius so it is skipped elsewhere.
+NAMES: UE prop AttenuationRadius; UE cvar r.LightCulling.Quality; UE cvar r.LightMaxDrawDistanceScale
+VERIFY: Light Complexity view must show a small count outside the radius.
+AVOID: Do not rely on culling with huge radii.
+NEEDS: Attenuation radius
+names checked in: the installed engine
+SEE: Attenuation radius; Overlapping light complexity; Shadowed light count
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20culling

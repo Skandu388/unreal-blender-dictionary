@@ -1,0 +1,9 @@
+Sharp edge [Blender, core, Reference]
+PLAIN: An edge where shading is deliberately split, so two faces look like they meet at a crisp angle instead of blending smoothly.
+DO: Mark hard edges only where a crisp corner is wanted and keep the rest smooth shaded.
+NAMES: Blender operator bpy.ops.mesh.mark_sharp; Blender operator bpy.ops.object.shade_smooth; Blender modifier WeightedNormal
+VERIFY: In Edit mode the sharp edges are highlighted cyan; the exported mesh shows the crisp corner in the engine.
+AVOID: Do not mark every edge sharp.
+names checked in: the manual
+SEE: Shade smooth; Bevel; Smoothing groups
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sharp%20edge

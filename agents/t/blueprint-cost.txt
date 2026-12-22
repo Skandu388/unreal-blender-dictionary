@@ -1,0 +1,10 @@
+Blueprint cost [Unreal, pro, Reference]
+PLAIN: Blueprints run through a virtual machine and are generally slower than the same logic in C++.
+DO: Find the costly Blueprints in stat game or Insights, then remove per-frame work: no Tick, use events and timers.
+NAMES: UE console command stat game; UE tool Unreal Insights
+VERIFY: stat game shows the Blueprint tick time fall after the change.
+AVOID: Never move code to C++ before profiling shows it is the cost.
+NEEDS: Disable tick; Moving to C++
+names checked in: the installed engine
+SEE: Moving to C++; Tick; Game thread
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blueprint%20cost

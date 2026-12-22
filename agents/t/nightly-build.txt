@@ -1,0 +1,10 @@
+Nightly build [General, core, Reference]
+PLAIN: A build made automatically on a schedule, once a day, usually overnight, so a fresh version is ready each morning.
+DO: Schedule a build and the smoke test every night on the build machine, and report the result with the commit id.
+NAMES: none needed
+VERIFY: The morning report shows the commit id, pass or fail and the log path.
+AVOID: Never leave a red nightly unreported.
+NEEDS: Build machine; Smoke test
+no names checked
+SEE: CI/CD; Smoke test; Build machine
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nightly%20build

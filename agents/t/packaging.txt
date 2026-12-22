@@ -1,0 +1,10 @@
+Packaging [Unreal, core, Essential]
+PLAIN: Turning your project into a standalone game that can be installed and run, by cooking the assets for a platform and compiling the code.
+DO: Use Platforms > Windows > Package Project, or run RunUAT BuildCookRun.
+NAMES: UE command RunUAT; UE variable BuildCookRun
+VERIFY: The output folder contains WindowsNoEditor or Windows with an .exe that starts.
+AVOID: Do not package without Cook and Pak enabled.
+NEEDS: Shipping build
+names checked in: the installed engine
+SEE: Build configuration; Game target; Shipping build
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Packaging

@@ -1,0 +1,11 @@
+Bake margin [Blender, pro, Reference]
+SAME AS: Texture bleeding
+PLAIN: Blender's setting for how many pixels baked colours extend past each island's edge.
+DO: Set the margin in pixels around islands before baking.
+NAMES: Blender prop BakeSettings.margin; Blender prop BakeSettings.margin_type
+VERIFY: Read scene.render.bake.margin back; the baked image continues outside each island by that many pixels.
+AVOID: Do not set margin 0 for textures that use mipmaps.
+NEEDS: Dilation
+names checked in: the manual
+SEE: Dilation; Padding; Baking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bake%20margin

@@ -1,0 +1,9 @@
+Collider (Geometry Nodes) [Blender, pro, Reference]
+PLAIN: A Geometry Nodes node that turns a mesh into a solid obstacle for node-based simulations.
+DO: Feed the collision shape into the Geometry Nodes simulation so the simulated points react to it.
+NAMES: Blender editor Geometry Nodes; Blender node Simulation Zone
+VERIFY: Simulated points stop at or slide along the collider surface instead of passing through it.
+AVOID: Do not use a collider with no thickness; fast points tunnel through it.
+names checked in: the manual
+SEE: Cloth Dynamics; Collision (Blender); Set Effector
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collider%20%28Geometry%20Nodes%29

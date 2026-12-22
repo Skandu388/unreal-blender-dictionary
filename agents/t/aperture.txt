@@ -1,0 +1,10 @@
+Aperture [General, core, Essential]
+PLAIN: The size of the lens opening; a low f number lets in more light and blurs the background more.
+DO: Set the lens opening on the camera and read back the depth of field it gives.
+NAMES: Blender prop CameraDOFSettings.aperture_fstop; Blender prop CameraDOFSettings.use_dof; UE prop UCineCameraComponent.CurrentAperture
+VERIFY: A small f-number gives a visibly blurred background in the render; read the property back.
+AVOID: Never expect blur in Blender until Depth of Field is enabled.
+NEEDS: F-stop
+names checked in: both
+SEE: F-stop; T-stop; Depth of field
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Aperture

@@ -1,0 +1,9 @@
+NAT punch-through [General, expert, Reference]
+PLAIN: A technique that lets two machines behind home routers connect directly, using a third machine only to tell each of them the other's address and port.
+DO: Use a third server only to swap addresses, try a direct connection, and fall back to a relay on failure.
+NAMES: none needed
+VERIFY: Test from two home networks: the connection opens without relay in the log, or the relay is used with a log note.
+AVOID: Do not use the relay by default; it carries all the traffic.
+no names checked
+SEE: Peer-to-peer; Session; EOS
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=NAT%20punch-through

@@ -1,0 +1,11 @@
+Wavelength [General, core, Reference]
+PLAIN: The distance between waves of light, which sets its colour: people see roughly 380 nm (violet) to 750 nm (red).
+DO: Use wavelength in nanometres for spectral work: about 380 (violet) to 750 (red).
+NAMES: Blender node ShaderNodeWavelength
+SET: 380 to 750 nm
+VERIFY: Wavelength node at 380 shows violet, at 550 green, at 750 red in a render.
+AVOID: Never confuse wavelength with frequency; they are inverse.
+NEEDS: Spectrum
+names checked in: the manual
+SEE: Spectrum; Colour temperature
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wavelength

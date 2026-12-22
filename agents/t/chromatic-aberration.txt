@@ -1,0 +1,10 @@
+Chromatic aberration [General, core, Useful]
+PLAIN: Colour edges (red and blue fringes) on high-contrast boundaries, a lens flaw.
+DO: Add a small colour-fringe amount on the post process settings and keep it low for a lens look.
+NAMES: UE struct FPostProcessSettings, property SceneFringeIntensity; UE property ChromaticAberrationStartOffset; UE cvar r.SceneColorFringeQuality
+VERIFY: Screenshot a white-on-black edge near the screen corner: red and blue fringes appear there and are absent at the centre.
+AVOID: Do not use high intensity as a style; it blurs text and UI at the edges.
+NEEDS: Post-processing
+names checked in: the installed engine
+SEE: Lens distortion; Vignette; Post-processing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Chromatic%20aberration

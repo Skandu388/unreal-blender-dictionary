@@ -1,0 +1,10 @@
+RenderDoc [General, pro, Useful]
+PLAIN: A free tool that captures one frame of a game and lets you step through every draw call.
+DO: Capture one frame, then inspect the draw event that looks wrong and its inputs.
+NAMES: none needed
+VERIFY: The capture lists draw events; the wrong output is traced to one event.
+AVOID: Never capture without noting the build and the camera position.
+NEEDS: GPU time
+no names checked
+SEE: PIX; Vendor GPU profiler; ProfileGPU
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=RenderDoc

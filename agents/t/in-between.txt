@@ -1,0 +1,10 @@
+In-between [General, core, Reference]
+PLAIN: A frame made between two keyframes to create the illusion of smooth movement.
+DO: Fill the frames between two keys by hand or by interpolation until the move reads smooth.
+NAMES: Blender operator bpy.ops.graph.interpolation_type; Blender prop Keyframe.interpolation
+VERIFY: Scrub the in-between frames; each channel value lies between its neighbouring keys without a jump.
+AVOID: Do not leave all keys constant; it looks stepped.
+NEEDS: Pose to pose
+names checked in: both
+SEE: Keyframe; Breakdown; Interpolation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=In-between

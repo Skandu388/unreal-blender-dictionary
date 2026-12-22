@@ -1,0 +1,10 @@
+PerfReportTool [Unreal, expert, Reference]
+PLAIN: A tool that turns CSV Profiler files into readable reports and graphs.
+DO: Run PerfReportTool on the csv files of two builds and compare the generated reports.
+NAMES: UE tool PerfReportTool; UE file ReportTypes.xml
+VERIFY: A report folder with graphs is created per csv.
+AVOID: Never compare csv files of different scenes.
+NEEDS: CSV Profiler
+names checked in: the installed engine
+SEE: CSV Profiler; Regression; Automated performance test
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PerfReportTool

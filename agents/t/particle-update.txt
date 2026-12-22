@@ -1,0 +1,10 @@
+Particle Update [Unreal, core, Essential]
+PLAIN: The stack group that runs every frame for every living particle.
+DO: Put per-frame behaviour (forces, colour over life, collision) in Particle Update; Solve Forces and Velocity comes last.
+NAMES: UE enum ParticleUpdateScript; UE module GravityForce; UE module DragForce; UE module ScaleColor; UE module SolveForcesAndVelocity
+VERIFY: Particles change each frame in the preview; remove the module and the effect stops changing.
+AVOID: Never put one-time setup in Particle Update; it re-runs every frame.
+NEEDS: Niagara stack
+names checked in: the installed engine
+SEE: Particle Spawn; Drag; Collision
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle%20Update

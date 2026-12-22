@@ -1,0 +1,10 @@
+PSO [General, pro, Useful]
+PLAIN: A pipeline state object: a prepared bundle of nearly every graphics setting needed for a draw, such as the shaders, blending, depth testing and the formats of the targets.
+DO: Create each pipeline state ahead of use, and record the ones the game needs in a cache.
+NAMES: UE struct FGraphicsPipelineStateInitializer; UE cvar r.ShaderPipelineCache.Enabled; UE cvar r.PSOPrecaching
+VERIFY: A play-through log shows no hitches on first use of a new Material.
+AVOID: Never leave pipeline compilation to the first draw.
+NEEDS: PSO precaching
+names checked in: the installed engine
+SEE: PSO caching; PSO precaching; Hitching
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PSO

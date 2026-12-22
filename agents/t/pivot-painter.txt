@@ -1,0 +1,10 @@
+Pivot painter [Unreal, expert, Reference]
+PLAIN: A tool that records each part's pivot point in textures so a Material can bend each part around its own joint.
+DO: Bake the pivots into textures and use the Pivot Painter 2 functions to move parts around their own pivots.
+NAMES: UE material function ms_PivotPainter2_; UE material function SimplePivotPainterExample
+VERIFY: A tree shows branches rotating around their pivots, not the mesh origin.
+AVOID: Never use it on a mesh whose UV channel for the data is not set.
+NEEDS: Vertex animation texture
+names checked in: the installed engine
+SEE: World position offset; SpeedTree; Vertex animation texture
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pivot%20painter

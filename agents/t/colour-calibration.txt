@@ -1,0 +1,11 @@
+Colour calibration [General, pro, Reference]
+SAME AS: Colour correction
+PLAIN: Adjusting the LED screens and the camera so the colours that reach the camera look as intended.
+DO: Measure the LED wall output through the filming camera and correct the wall or camera colour until a test chart matches the reference.
+NAMES: UE class ADisplayClusterRootActor; UE class UDisplayClusterICVFXCameraComponent
+VERIFY: Film a colour chart on the wall; the chart patch values in the camera image match the source values within the agreed delta E.
+AVOID: Never calibrate with the camera's auto white balance on; lock it first.
+NEEDS: LED volume; ICVFX
+names checked in: the installed engine
+SEE: LED volume; ICVFX; LUT
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Colour%20calibration

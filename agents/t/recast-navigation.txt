@@ -1,0 +1,9 @@
+Recast Navigation [Other engines and libraries, pro, Reference]
+PLAIN: An open-source library that builds a walkable map (navigation mesh) from level geometry (Recast) and finds paths across it (Detour).
+DO: Place a navigation bounds volume over the walkable area so the engine builds a navmesh with Recast.
+NAMES: UE class ANavMeshBoundsVolume; UE class ARecastNavMesh; UE class UNavigationSystemV1
+VERIFY: Press P in the viewport: the green navmesh covers the walkable floor.
+AVOID: Do not leave the volume smaller than the level.
+names checked in: the installed engine
+SEE: NavMesh; Nav Mesh Bounds Volume; Pathfinding
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Recast%20Navigation

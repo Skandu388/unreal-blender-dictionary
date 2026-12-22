@@ -1,0 +1,10 @@
+Asset bundle [Unreal, expert, Reference]
+PLAIN: A named group of soft-referenced assets inside a primary asset, loaded together by the Asset Manager when asked.
+DO: Tag soft-referenced properties with an asset bundle name so a Primary Asset loads only that group.
+NAMES: UE struct FAssetBundleData; UE specifier AssetBundles; UE class UAssetManager
+VERIFY: Loading the primary asset with the bundle name loads the tagged assets and no others.
+AVOID: Do not hard-reference assets that belong in a bundle.
+NEEDS: Primary asset
+names checked in: the installed engine
+SEE: Primary asset; Asset Manager; Soft reference
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20bundle

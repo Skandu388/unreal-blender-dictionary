@@ -1,0 +1,10 @@
+Haptics [Unreal, core, Useful]
+PLAIN: Making the controller vibrate or push back so the player feels what happens in the game, like an explosion or a heavy step.
+DO: Create a Force Feedback Effect asset and play it with Client Play Force Feedback on the Player Controller.
+NAMES: UE class UForceFeedbackEffect; UE function APlayerController::ClientPlayForceFeedback; UE function UGameplayStatics::SpawnForceFeedbackAtLocation
+VERIFY: PIE with a gamepad: the pad vibrates when the node runs.
+AVOID: Do not play it on the server; run it on the owning client.
+NEEDS: Player Controller
+names checked in: the installed engine
+SEE: Player Controller; Enhanced Input; Game feel
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Haptics

@@ -1,0 +1,10 @@
+Guard rail [General, pro, Reference]
+PLAIN: An automatic check that stops something bad from entering the project, such as a texture over its size limit.
+DO: Add an automatic check to the build pipeline that fails on the unwanted thing, such as an oversized asset.
+NAMES: none needed
+VERIFY: A test change that breaks the rule turns the pipeline red.
+AVOID: Never rely on a human to remember the rule.
+NEEDS: CI/CD
+no names checked
+SEE: Audit tools; Performance budget; CI/CD
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Guard%20rail

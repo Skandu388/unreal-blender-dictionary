@@ -1,0 +1,10 @@
+Closed captions [General, pro, Reference]
+PLAIN: Text of the speech and other important sounds that the viewer can switch on or off.
+DO: Ship a caption file with timed text for speech and meaningful sounds, switchable by the viewer.
+NAMES: UE struct FSubtitleCue; UE class USoundWave
+VERIFY: Open the captions on a test build or player; every spoken line and each [sound] cue appears at its time and the toggle hides them.
+AVOID: Never burn the text into the picture; keep it a separate track the viewer can switch off.
+NEEDS: Subtitles
+names checked in: the installed engine
+SEE: Subtitles; Dialogue
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Closed%20captions

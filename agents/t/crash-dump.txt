@@ -1,0 +1,10 @@
+Crash dump [General, pro, Useful]
+PLAIN: A recorded snapshot of a program's state, taken when it crashed.
+DO: Keep the dump with the exact build's symbols and open it to read the call stack.
+NAMES: none needed
+VERIFY: The call stack shows function names, not only addresses.
+AVOID: Never open a dump without matching symbols.
+NEEDS: Debug symbols
+no names checked
+SEE: Crash reporter; Debug symbols; Log
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Crash%20dump

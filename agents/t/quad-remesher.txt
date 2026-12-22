@@ -1,0 +1,10 @@
+Quad Remesher [General, pro, Useful]
+PLAIN: An automatic retopology plug-in made by Exoside that works inside Blender, Maya, 3ds Max, Modo, Fusion 360 and Houdini; it is paid software with a trial.
+DO: Run an external auto-quad tool with a target face count and edge flow guides.
+NAMES: none needed
+VERIFY: Output mesh is all quads; face count within 10% of the target.
+AVOID: Never accept the output without checking face and joint loops.
+NEEDS: Auto-retopology
+no names checked
+SEE: Auto-retopology; ZRemesher; Quad Remesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quad%20Remesher

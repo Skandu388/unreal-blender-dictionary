@@ -1,0 +1,10 @@
+Clustered forward [General, expert, Reference]
+PLAIN: A way of drawing where the lights are first sorted into a grid of cells in front of the camera, so each pixel only checks the lights in its own cell.
+DO: Use forward shading when many lights and clean anti-aliasing matter, and tune the light grid.
+NAMES: UE cvar r.ForwardShading; UE cvar r.Forward.LightGridPixelSize; UE cvar r.Forward.LightGridSizeZ; UE cvar r.Forward.MaxCulledLightsPerCell
+VERIFY: Enable the light grid debug view: cells show light counts, none above the maximum.
+AVOID: Do not set the cell limit lower than the densest area needs.
+NEEDS: Forward rendering
+names checked in: the installed engine
+SEE: Forward shading; Deferred shading
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Clustered%20forward

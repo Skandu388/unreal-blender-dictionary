@@ -1,0 +1,11 @@
+Custom depth and stencil [Unreal, pro, Useful]
+PLAIN: Extra depth and mask images that you choose which objects to write into, used for outlines and effects.
+DO: Enable custom depth with stencil in the project, then mark the objects to draw into it.
+NAMES: UE cvar r.CustomDepth; UE property bRenderCustomDepth; UE property CustomDepthStencilValue; UE property CustomDepthStencilWriteMask
+SET: r.CustomDepth = 3 enables stencil writes (help text); 1 and 2 enable depth only
+VERIFY: Buffer Visualization > Custom Depth shows the marked objects only.
+AVOID: Do not mark every object; it costs a second depth pass.
+NEEDS: Stencil buffer; Outline
+names checked in: the installed engine
+SEE: Stencil buffer; Outline; Post process material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Custom%20depth%20and%20stencil

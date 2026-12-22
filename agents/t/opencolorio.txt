@@ -1,0 +1,10 @@
+OpenColorIO [General, pro, Useful]
+PLAIN: A colour-management library, used by many apps, so that every program converts colours the same way.
+DO: Use an OpenColorIO configuration to move colours between spaces.
+NAMES: UE plugin OpenColorIO; UE class UOpenColorIOConfiguration; UE class UOpenColorIOColorTransform
+VERIFY: A test image with known patches comes out converted; the values match the config.
+AVOID: Do not mix two configurations in one pipeline.
+NEEDS: Working colour space
+names checked in: the installed engine
+SEE: Colour space; View transform; LUT
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=OpenColorIO

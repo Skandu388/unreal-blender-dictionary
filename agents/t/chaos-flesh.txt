@@ -1,0 +1,9 @@
+Chaos Flesh [Unreal, expert, Reference]
+PLAIN: A Chaos system that simulates soft tissue such as muscles and skin with a volume model.
+DO: Enable the Chaos Flesh plugin and make a Flesh asset for soft body.
+NAMES: UE plugin Chaos Flesh; UE class UFleshAsset
+VERIFY: The Flesh asset deforms softly in the preview.
+AVOID: Do not expect it ready; it is Experimental.
+names checked in: the installed engine
+SEE: Soft body; Chaos Cloth
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Chaos%20Flesh

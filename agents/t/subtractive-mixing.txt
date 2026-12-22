@@ -1,0 +1,10 @@
+Subtractive mixing [General, core, Reference]
+PLAIN: Mixing paints, inks or filters: each layer absorbs some of the light, so less is left to reach the eye.
+DO: Mix pigments or filters by multiplying their transmission, so the result is darker, not lighter.
+NAMES: Blender node ShaderNodeMix; UE node Multiply
+VERIFY: Mix cyan and yellow filters: result is green and darker than both; adding more filters never brightens.
+AVOID: Never use subtractive mixing for light sources; they add.
+NEEDS: Additive mixing
+names checked in: both
+SEE: Additive mixing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Subtractive%20mixing

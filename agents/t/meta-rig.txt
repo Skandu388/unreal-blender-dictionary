@@ -1,0 +1,10 @@
+Meta-rig [Blender, pro, Reference]
+PLAIN: A simple skeleton of bone chains that Rigify turns into the full rig.
+DO: Add a meta-rig, fit its bones to the mesh in Edit Mode, then generate the rig.
+NAMES: Blender operator bpy.ops.armature.metarig_sample_add; Blender operator bpy.ops.pose.rigify_generate; Blender prop PoseBone.rigify_type
+VERIFY: A new RIG armature exists after Generate, with control bones and the DEF- bones.
+AVOID: Do not move bones of the generated rig; edit the meta-rig and regenerate.
+NEEDS: Auto-rig
+names checked in: both
+SEE: Rigify; Armature; Rest pose
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Meta-rig

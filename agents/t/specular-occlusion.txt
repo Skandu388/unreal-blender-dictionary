@@ -1,0 +1,10 @@
+Specular occlusion [Unreal, expert, Reference]
+PLAIN: Darkening of reflections where a surface is shielded from the surroundings, such as in crevices.
+DO: Darken reflections where geometry shields the surface by multiplying specular light with an occlusion factor.
+NAMES: none needed
+VERIFY: In a crevice, bright environment reflection must fade; compare a screenshot with the occlusion term off.
+AVOID: Do not use diffuse ambient occlusion alone for reflections.
+NEEDS: Ambient occlusion
+no names checked
+SEE: Ambient occlusion; Reflection capture; Light leak
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Specular%20occlusion

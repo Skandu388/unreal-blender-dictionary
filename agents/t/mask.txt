@@ -1,0 +1,10 @@
+Mask [General, core, Essential]
+PLAIN: A painted area on the model that protects it from sculpt changes; masked points cannot be edited.
+DO: Paint a mask on the area to protect, then sculpt, move or extract only the unmasked part.
+NAMES: Blender operator bpy.ops.sculpt.mask_filter; Blender operator bpy.ops.paint.mask_flood_fill; Blender brush asset Mask
+VERIFY: Masked area appears dark in the viewport and does not move when stroked.
+AVOID: Never forget to clear the mask before the next task.
+NEEDS: Brush
+names checked in: the manual
+SEE: Face Sets; Extract; Sculpt Mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mask

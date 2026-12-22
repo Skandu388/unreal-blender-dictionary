@@ -1,0 +1,10 @@
+Gamma [General, core, Essential]
+PLAIN: A curve that squeezes brightness to match how people see and how old screens behaved; typical value 2.2.
+DO: Keep colour maths in linear light and apply gamma only at the display step.
+NAMES: Blender node ShaderNodeGamma; Blender prop ColorManagedViewSettings.gamma; UE cvar r.TonemapperGamma
+VERIFY: A mid grey of 0.5 in the display lifts or darkens by the gamma power: 0.5 raised to gamma, not 0.5.
+AVOID: Never apply gamma twice, once in the texture and once in the display.
+NEEDS: Linear light; sRGB
+names checked in: both
+SEE: Linear light; sRGB; Linear colour
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gamma

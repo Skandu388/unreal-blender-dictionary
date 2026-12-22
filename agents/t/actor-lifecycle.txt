@@ -1,0 +1,10 @@
+Actor lifecycle [Unreal, core, Useful]
+PLAIN: The fixed order of steps an Actor goes through: it is created, its parts are set up, the game starts it, and later it ends.
+DO: Put setup in the matching lifecycle function: constructor for defaults, PostInitializeComponents, BeginPlay for gameplay start, EndPlay for cleanup.
+NAMES: UE function AActor::PostInitializeComponents; UE function AActor::BeginPlay; UE function AActor::EndPlay; UE function AActor::Tick
+VERIFY: Add UE_LOG in each function, run PIE; the Output Log shows the order of the calls.
+AVOID: Do not read other Actors in the constructor; they are not spawned yet.
+NEEDS: BeginPlay; EndPlay
+names checked in: the installed engine
+SEE: BeginPlay; EndPlay; Constructor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Actor%20lifecycle

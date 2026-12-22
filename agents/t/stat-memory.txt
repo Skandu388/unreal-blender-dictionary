@@ -1,0 +1,10 @@
+stat memory [Unreal, pro, Reference]
+PLAIN: Shows how much memory the engine's systems use.
+DO: Run stat memory to see engine memory by system.
+NAMES: UE console command stat memory
+VERIFY: Lines for physical and system memory show in MB.
+AVOID: Never use it instead of memreport for a fix list.
+NEEDS: memreport
+names checked in: the installed engine
+SEE: RAM; memreport; Memory budget
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20memory

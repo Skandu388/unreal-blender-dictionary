@@ -1,0 +1,10 @@
+Local space [General, core, Essential]
+PLAIN: Positions measured relative to an object's own origin and facing, as if the object were the whole world.
+DO: Express positions relative to the parent when they must follow it, and convert to world only when comparing objects.
+NAMES: UE func GetRelativeLocation; UE func GetComponentLocation; UE func GetRelativeTransform; Blender prop Object.location; Blender prop Object.matrix_world
+VERIFY: Move the parent: the local location stays the same while the world location changes.
+AVOID: Never store world positions on a child that is meant to move with its parent.
+NEEDS: World space; Parent space
+names checked in: both
+SEE: World space; Object space; Parent space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Local%20space

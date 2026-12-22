@@ -1,0 +1,10 @@
+Dialogue [General, core, Useful]
+PLAIN: The lines spoken by the characters.
+DO: Make each spoken line a Dialogue Wave tied to its voice, with its subtitle text, and play it from a track.
+NAMES: UE class UDialogueWave; UE class UDialogueVoice; UE class USoundWave
+VERIFY: Each line plays its sound and shows its subtitle text; the Dialogue Wave lists one context per speaker pair.
+AVOID: Never mix dialogue into the music submix.
+NEEDS: Subtitles
+names checked in: the installed engine
+SEE: VO; Subtitles; Mix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dialogue

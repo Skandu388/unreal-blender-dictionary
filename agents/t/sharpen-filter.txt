@@ -1,0 +1,11 @@
+Sharpen filter [Unreal, core, Reference]
+SAME AS: Sharpening
+PLAIN: A post effect adding edge contrast.
+DO: Set the post process Sharpen value for a slight edge lift and keep it small.
+NAMES: UE struct FPostProcessSettings, property Sharpen; UE cvar r.Tonemapper.Sharpen
+VERIFY: Read Sharpen back; a screenshot of a text-like edge shows more contrast with no bright halo.
+AVOID: Do not stack it with upscaler sharpening; halos appear.
+NEEDS: Sharpening; Upscaling
+names checked in: the installed engine
+SEE: Sharpening; TSR; Post-processing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sharpen%20filter

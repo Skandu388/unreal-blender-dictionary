@@ -1,0 +1,10 @@
+PBR [General, core, Essential]
+PLAIN: A way of describing materials by real-world properties like colour, metal and roughness so they look right under any light.
+DO: Author maps for physically based shading: base colour without light, metallic as 0 or 1, roughness, normal and ambient occlusion.
+NAMES: UE prop UMaterial::BaseColor; UE prop UMaterial::Metallic; UE prop UMaterial::Roughness; UE prop UMaterial::Normal
+VERIFY: Under varying lighting in Lit view the material reads right in every light, with no baked shadow.
+AVOID: Do not paint light direction or shadow into the base colour.
+NEEDS: Base colour; Metallic
+names checked in: the installed engine
+SEE: Base colour; Roughness; Metallic
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PBR

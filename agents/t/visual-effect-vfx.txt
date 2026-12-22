@@ -1,0 +1,10 @@
+Visual effect (VFX) [General, core, Essential]
+PLAIN: Fire, sparks, smoke, magic and similar effects that are added on top of the scene to look spectacular.
+DO: Build the effect in layers by role (flash, core, smoke, sparks) as emitters in one Niagara System.
+NAMES: UE class UNiagaraSystem; UE class UNiagaraEmitter
+VERIFY: Toggle each emitter in the preview; each role is visible on its own.
+AVOID: Never put all roles in one emitter; the timing cannot be tuned per layer.
+NEEDS: Niagara
+names checked in: the installed engine
+SEE: Niagara; Particle system; Post-process effect
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Visual%20effect%20%28VFX%29

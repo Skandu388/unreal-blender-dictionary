@@ -1,0 +1,10 @@
+T_ [Unreal, core, Reference]
+PLAIN: The prefix Epic's naming page gives to a Texture.
+DO: Name Texture assets T_<Name>_<Suffix>.
+NAMES: none needed
+VERIFY: Every asset whose class is Texture starts with T_.
+AVOID: Do not drop the suffix that names the map type.
+NEEDS: Asset naming suffix
+no names checked
+SEE: M_; Naming convention; MI_
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=T_

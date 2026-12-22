@@ -1,0 +1,10 @@
+Specular reflection [General, core, Useful]
+PLAIN: How strongly a non-metal reflects light head-on.
+DO: Control specular reflection through roughness and the specular level, not by painting highlights into colour.
+NAMES: Blender node ShaderNodeBsdfPrincipled; Blender prop Light.specular_factor; UE node Fresnel
+VERIFY: Lower roughness: the highlight shrinks and brightens; at roughness 1 it is wide and dim.
+AVOID: Never bake a highlight into the base colour texture.
+NEEDS: Roughness; Fresnel
+names checked in: both
+SEE: Diffuse reflection; Fresnel effect; Roughness
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Specular%20reflection

@@ -1,0 +1,10 @@
+Modifier stack [Blender, core, Useful]
+PLAIN: The ordered list of modifiers on an object, applied one after another from top to bottom.
+DO: Order the modifiers so the result is built top to bottom, and move one with the move operator.
+NAMES: Blender operator bpy.ops.object.modifier_move_to_index; Blender prop Object.modifiers
+VERIFY: [m.name for m in obj.modifiers] prints the intended order.
+AVOID: Do not put Subdivision before Mirror or Bevel before Array without checking the result.
+NEEDS: Modifier
+names checked in: both
+SEE: Modifier; Apply modifier; Non-destructive workflow
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Modifier%20stack

@@ -1,0 +1,9 @@
+NLA Editor [Blender, pro, Useful]
+PLAIN: An editor that stacks whole actions as strips, like clips in a video editor, so they can be repeated, blended and layered.
+DO: Push the finished action down into an NLA strip and stack more strips on tracks.
+NAMES: Blender operator bpy.ops.nla.action_pushdown; Blender operator bpy.ops.nla.tracks_add; Blender operator bpy.ops.nla.actionclip_add
+VERIFY: len(obj.animation_data.nla_tracks) is greater than 0 and the strip shows in the NLA Editor.
+AVOID: Never leave the action active and also in a strip; it plays twice.
+names checked in: both
+SEE: Action; Action slot; Dope Sheet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=NLA%20Editor

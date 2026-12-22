@@ -1,0 +1,10 @@
+UV Warp modifier [Blender, expert, Reference]
+PLAIN: Moves, rotates and scales the UV coordinates of a mesh from the 3D viewport, using set values or a controller object or bone.
+DO: Add a UV Warp modifier and set the UV Center, offset, scale and rotation.
+NAMES: Blender modifier type UV_WARP; Blender operator bpy.ops.object.modifier_add
+VERIFY: The texture slides in a screenshot.
+AVOID: Never forget the UV Map selection.
+NEEDS: Modifier stack
+names checked in: both
+SEE: UV Project modifier; UV Editor; Empty
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UV%20Warp%20modifier

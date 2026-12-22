@@ -1,0 +1,10 @@
+Bone [Blender, core, Essential]
+PLAIN: One part of a skeleton (armature) that moves the mesh attached to it.
+DO: Create the bone in Edit mode with a name, a parent and a head and tail position.
+NAMES: Blender prop ArmatureEditBones.new; Blender prop EditBone.parent; Blender prop Bone.use_deform
+VERIFY: arm.bones['<name>'].parent.name prints the intended parent.
+AVOID: Do not name bones with defaults like Bone.001; names bind weights and exports.
+NEEDS: Armature
+names checked in: both
+SEE: Armature; Pose mode; Weight paint mode
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bone

@@ -1,0 +1,9 @@
+Sequencer material parameter track [Unreal, pro, Useful]
+PLAIN: Changing a Material's parameters over time in Sequencer.
+DO: Add a Material Parameter track to the component in Sequencer, pick the parameter by exact name, and key it.
+NAMES: UE class UMovieSceneComponentMaterialTrack; UE class UMovieSceneMaterialParameterCollectionTrack; UE class UMovieSceneParameterSection; UE class UMaterialInstanceDynamic
+VERIFY: Scrub the timeline: the parameter value changes and the render follows.
+AVOID: Never misspell the parameter name; the track silently does nothing.
+names checked in: the installed engine
+SEE: Material Instance Dynamic; Parameter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sequencer%20material%20parameter%20track

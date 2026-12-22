@@ -1,0 +1,10 @@
+User interface material [Unreal, pro, Useful]
+PLAIN: A Material made for menus and on-screen displays, used inside UMG images.
+DO: Set the Material domain to User Interface and use it in UMG brushes or image widgets.
+NAMES: UE enum EMaterialDomain MD_UI; UE enum EMaterialShadingModel MSM_Unlit
+VERIFY: The Material shows in a widget in the viewport.
+AVOID: Never use lit or world-space nodes; they have no meaning in UI.
+NEEDS: Post process material
+names checked in: the installed engine
+SEE: Material domain; Unlit
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=User%20interface%20material

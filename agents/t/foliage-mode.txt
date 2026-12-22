@@ -1,0 +1,10 @@
+Foliage mode [Unreal, core, Essential]
+PLAIN: The editor mode for painting trees, bushes and grass onto surfaces with a brush.
+DO: Open the Foliage mode, add foliage types by dropping static meshes, then paint or place instances.
+NAMES: UE class AInstancedFoliageActor; UE class UFoliageType_InstancedStaticMesh; UE menu Modes > Foliage
+VERIFY: An Instanced Foliage Actor exists in the Outliner and its instance count is above zero.
+AVOID: Do not place each plant as a separate actor.
+NEEDS: Details panel
+names checked in: the installed engine
+SEE: Foliage type; Instanced foliage; Procedural Foliage Spawner
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Foliage%20mode

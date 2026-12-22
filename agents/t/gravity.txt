@@ -1,0 +1,10 @@
+Gravity [Blender, core, Reference]
+PLAIN: A sculpt option that adds a gravity pull to brush strokes for a draping effect, with an optional object to set its direction.
+DO: Apply a gravity factor and orientation to the Cloth brush simulation.
+NAMES: Blender prop Sculpt.gravity; Blender prop Sculpt.gravity_object
+VERIFY: Read back gravity; folded cloth sags along the set direction.
+AVOID: Never rely on Gravity in other brushes; cloth brushes only.
+NEEDS: Cloth brush
+names checked in: the manual
+SEE: Cloth brush; Brush; Force
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gravity

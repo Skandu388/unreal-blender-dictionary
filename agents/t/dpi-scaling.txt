@@ -1,0 +1,10 @@
+DPI scaling [Unreal, core, Useful]
+PLAIN: A rule that scales all UI up or down depending on screen size and density so it looks the same size to the eye.
+DO: Set the DPI Curve in Project Settings > Engine > User Interface to scale UMG with resolution.
+NAMES: UE class UUserInterfaceSettings; UE property UUserInterfaceSettings::UIScaleRule; UE property UUserInterfaceSettings::UIScaleCurve
+VERIFY: Change viewport size in PIE; widgets scale together.
+AVOID: Do not size UI in pixel for one resolution.
+NEEDS: Anchor
+names checked in: the installed engine
+SEE: Anchor; Safe zone; UMG
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=DPI%20scaling

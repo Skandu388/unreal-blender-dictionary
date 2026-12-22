@@ -1,0 +1,11 @@
+Edge crease [Blender, core, Reference]
+PLAIN: A brush that cuts a groove while pinching the edges together.
+DO: Set edge crease on selected edges to hold them sharp under Subdivision Surface.
+NAMES: Blender operator bpy.ops.transform.edge_crease; Blender attribute crease_edge
+SET: crease 0.0 to 1.0
+VERIFY: Subdivided mesh keeps the creased edges sharp; Spreadsheet shows crease_edge values.
+AVOID: Do not use creases on meshes that will not be subdivided.
+NEEDS: Subdivision Surface modifier
+names checked in: both
+SEE: Subdivision Surface modifier; Bevel modifier; Topology
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edge%20crease

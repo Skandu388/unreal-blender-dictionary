@@ -1,0 +1,9 @@
+Vertex slide [Blender, pro, Reference]
+PLAIN: Moves a vertex along one of its edges.
+DO: Slide a vertex along its edge.
+NAMES: Blender operator transform.vert_slide
+VERIFY: The vertex moves along its connected edge.
+AVOID: Never use grab on curved edges.
+names checked in: the manual
+SEE: Vertex; Edge slide
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20slide

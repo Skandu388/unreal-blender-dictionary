@@ -1,0 +1,10 @@
+Instance on Points [Blender, core, Useful]
+PLAIN: A Geometry Nodes node that places a copy of an object or collection at each point.
+DO: Add Instance on Points with the points and the instance geometry connected.
+NAMES: Blender node Instance on Points; Blender node Realize Instances
+VERIFY: The Spreadsheet shows an Instances domain with one row per point.
+AVOID: Do not feed the instance geometry into Points; it goes into Instance.
+NEEDS: Distribute Points on Faces
+names checked in: the manual
+SEE: Distribute Points on Faces; Realize Instances; Random Value
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Instance%20on%20Points

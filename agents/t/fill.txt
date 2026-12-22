@@ -1,0 +1,9 @@
+Fill [Blender, core, Reference]
+PLAIN: Creates a face between selected edges or vertices.
+DO: Create a face from the selected boundary edges or vertices.
+NAMES: Blender operator mesh.fill; Blender operator mesh.edge_face_add
+VERIFY: A new face exists over the hole; Select > Select All by Trait > Non Manifold selects nothing there.
+AVOID: Never fill a boundary that is not planar and expect good shading.
+names checked in: the manual
+SEE: Grid fill; N-gon; Bridge edge loops
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fill

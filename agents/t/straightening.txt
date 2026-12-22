@@ -1,0 +1,10 @@
+Straightening [Blender, pro, Reference]
+PLAIN: Moving selected UV points onto a straight line, along the horizontal or the vertical.
+DO: Straighten selected UV edges with the Align operator.
+NAMES: Blender operator bpy.ops.uv.align
+VERIFY: Selected UV points lie on one straight horizontal or vertical line in the UV Editor.
+AVOID: Do not straighten without pinning the neighbours.
+NEEDS: Pinning
+names checked in: the manual
+SEE: Island; Packing; Unwrap
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Straightening

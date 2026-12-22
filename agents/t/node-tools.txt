@@ -1,0 +1,10 @@
+Node tools [Blender, pro, Reference]
+PLAIN: Geometry node groups that run as one-off commands from a menu, instead of as a modifier.
+DO: Make the node group in a Geometry Node Editor of type Tool and mark it as an asset so it appears in the 3D Viewport menus.
+NAMES: Blender editor Geometry Node Editor, Type: Tool; Blender menu Non-Assets
+VERIFY: The tool is listed in the 3D Viewport menu and running it changes the selected mesh once.
+AVOID: Never expect it live like a modifier; it runs once per call.
+NEEDS: Geometry Nodes
+names checked in: the manual
+SEE: Geometry Nodes; Asset Browser; Operator
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Node%20tools

@@ -1,0 +1,10 @@
+Transfer function [General, expert, Reference]
+PLAIN: The rule that converts between light and stored values.
+DO: Select the view transform and display device that match the transfer function of the target screen.
+NAMES: Blender prop ColorManagedViewSettings.view_transform; Blender prop ColorManagedDisplaySettings.display_device
+VERIFY: Read both properties back; a grey ramp displays evenly on the target.
+AVOID: Do not mix transfer functions between steps.
+NEEDS: Colour space; HDR
+names checked in: the manual
+SEE: Gamma; HDR output; PQ
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Transfer%20function

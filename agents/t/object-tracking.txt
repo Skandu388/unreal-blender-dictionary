@@ -1,0 +1,10 @@
+Object tracking [Blender, expert, Reference]
+PLAIN: Tracking a moving object, not the camera, to attach CG to it.
+DO: Create a tracking object, assign the tracks on the moving object and solve it.
+NAMES: Blender operator bpy.ops.clip.tracking_object_new; Blender operator bpy.ops.clip.solve_camera
+VERIFY: The solved object moves with the real object.
+AVOID: Never mix tracks of the camera and the object in one tracking object.
+NEEDS: Motion tracking
+names checked in: the manual
+SEE: Motion tracking; Camera solve
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Object%20tracking

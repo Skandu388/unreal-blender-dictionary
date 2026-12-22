@@ -1,0 +1,10 @@
+Collision preset [Unreal, core, Essential]
+PLAIN: A saved bundle of collision settings, such as BlockAll or OverlapAllDynamic, that you apply to an object with one choice.
+DO: Select a Collision Presets entry on the component such as BlockAll, OverlapAll or Pawn.
+NAMES: UE function UPrimitiveComponent::SetCollisionProfileName; UE function UPrimitiveComponent::SetCollisionEnabled; UE enum ECollisionEnabled
+VERIFY: Console command show Collision draws the collision; Overlap events fire or not as the preset says.
+AVOID: Do not leave custom responses undocumented; make a named preset.
+NEEDS: Collision channel
+names checked in: the installed engine
+SEE: Collision channel; Overlap; Primitive Component
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collision%20preset

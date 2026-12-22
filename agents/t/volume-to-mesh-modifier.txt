@@ -1,0 +1,10 @@
+Volume to Mesh modifier [Blender, pro, Reference]
+PLAIN: Turns a volume object into a surface mesh, from one of its scalar grids such as density.
+DO: Add a Volume to Mesh modifier on a mesh and set its Object to the volume and the grid name.
+NAMES: Blender modifier type VOLUME_TO_MESH; Blender operator bpy.ops.object.modifier_add
+VERIFY: The evaluated mesh has vertices where the density crosses the threshold.
+AVOID: Never set the threshold above the grid's maximum; the mesh stays empty.
+NEEDS: Volume object
+names checked in: both
+SEE: Volume object; Mesh to Volume modifier; Remesh modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volume%20to%20Mesh%20modifier

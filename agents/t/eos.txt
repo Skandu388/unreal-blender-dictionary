@@ -1,0 +1,10 @@
+EOS [Unreal, pro, Useful]
+PLAIN: Epic's free set of online services for login, friends, matchmaking and voice, usable on any platform.
+DO: Enable the OnlineSubsystemEOS plugin, then select it as the platform service in DefaultEngine.ini.
+NAMES: UE plugin OnlineSubsystemEOS; UE plugin EOSShared; UE ini key DefaultPlatformService
+VERIFY: Log shows the EOS subsystem created at startup; IOnlineSubsystem::Get returns it.
+AVOID: Do not ship EOS before product and sandbox ids from Epic's developer portal are set.
+NEEDS: Online Subsystem
+names checked in: the installed engine
+SEE: Online Subsystem; Session; Peer-to-peer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=EOS

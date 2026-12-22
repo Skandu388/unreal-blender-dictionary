@@ -1,0 +1,10 @@
+Event Track [Unreal, pro, Useful]
+PLAIN: A track that fires a Blueprint event or function at a chosen time.
+DO: Add an Event track to the sequence, add a section and key an event that calls the bound function at the given time.
+NAMES: UE class UMovieSceneEventTrack; UE class UMovieSceneEventSection; UE struct FMovieSceneEvent
+VERIFY: Play the sequence; the Blueprint function runs once at the key time, shown by a print or a state change.
+AVOID: Never put an event on a frame that can be skipped when scrubbing; test with playback.
+NEEDS: Section
+names checked in: the installed engine
+SEE: Sequencer in gameplay; Sequencer
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Event%20Track

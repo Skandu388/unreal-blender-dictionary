@@ -1,0 +1,10 @@
+Scene [Blender, core, Useful]
+PLAIN: A complete world inside the file with its own objects, camera, render settings and frame range.
+DO: Use one scene per independent setup; create new ones from the Scene selector and link or copy as needed.
+NAMES: Blender operator bpy.ops.scene.new; Blender collection bpy.data.scenes; Blender prop Window.scene
+VERIFY: Print [s.name for s in bpy.data.scenes] and bpy.context.scene.name; the expected scene must be active.
+AVOID: Do not forget scenes keep their own camera and render settings.
+NEEDS: Scene collection
+names checked in: both
+SEE: View layer; Video Sequencer; Frame range
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scene

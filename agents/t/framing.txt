@@ -1,0 +1,10 @@
+Framing [General, core, Useful]
+PLAIN: Placing the subject and other elements within the picture.
+DO: Place the subject and surrounding elements inside the camera frame as planned, and check them in the camera view.
+NAMES: Blender prop Camera.show_passepartout; Blender prop Camera.show_composition
+VERIFY: A screenshot from the camera shows the subject fully inside the frame with the planned margins.
+AVOID: Never frame in the free view; always check the camera view.
+NEEDS: Composition
+names checked in: the manual
+SEE: Composition; Shot size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Framing

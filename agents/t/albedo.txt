@@ -1,0 +1,11 @@
+Albedo [Both, core, Essential]
+PLAIN: The plain colour of a surface under neutral light, with no highlights or shadows.
+DO: Author base colour in linear reflectance and keep values inside a physical range, never pure black or white.
+NAMES: UE material input BaseColor; Blender node ShaderNodeBsdfPrincipled input Base Color
+SET: linear base colour about 0.03 to 0.90
+VERIFY: Sample the base colour map: minimum is at or above about 0.03 linear and maximum at or below about 0.9 linear.
+AVOID: Never bake lighting, shadows or highlights into the base colour.
+NEEDS: Linear light
+names checked in: both
+SEE: Diffuse reflection; Metal vs dielectric; Global illumination
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Albedo

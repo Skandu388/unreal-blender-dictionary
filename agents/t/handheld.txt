@@ -1,0 +1,10 @@
+Handheld [General, core, Useful]
+PLAIN: The look of a camera carried by a person, which shakes a little.
+DO: Add a small camera shake with noise so the camera looks carried by a person.
+NAMES: UE class UCameraShakeBase; UE class UPerlinNoiseCameraShakePattern; UE class UCameraShakeSourceComponent; Blender operator bpy.ops.graph.fmodifier_add
+VERIFY: Two frames a second apart show a small different offset and rotation of the same framed subject.
+AVOID: Never use strong amplitude on a calm scene.
+NEEDS: Camera Shake
+names checked in: both
+SEE: Camera Shake; Steadicam; Camera move
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Handheld

@@ -1,0 +1,10 @@
+Hitch [General, core, Essential]
+PLAIN: A short freeze that happens when the game loads part of the world while you are playing.
+DO: Find the frame that spikes with stat unit graph and Unreal Insights, then remove the cause (load, spawn, GC).
+NAMES: UE command stat unitgraph; UE command stat unit
+VERIFY: stat unitgraph shows no spikes above budget in the scripted path.
+AVOID: Do not spawn or load synchronously mid-play.
+NEEDS: Async loading
+names checked in: the installed engine
+SEE: Garbage collection; Async loading; Object pooling
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hitch

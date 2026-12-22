@@ -1,0 +1,10 @@
+Texture atlas [General, core, Useful]
+PLAIN: One large image that holds many smaller images packed together; each object reads only its own part.
+DO: Pack several images into one and store each one's rectangle so UVs can be remapped.
+NAMES: none needed
+VERIFY: Every packed image appears at its stored rectangle with no overlap.
+AVOID: Do not remap UVs without padding.
+NEEDS: Padding
+no names checked
+SEE: Sprite sheet; Draw call; Merge actors
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20atlas

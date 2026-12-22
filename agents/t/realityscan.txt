@@ -1,0 +1,10 @@
+RealityScan [General, pro, Useful]
+PLAIN: Epic Games' photogrammetry software: it builds 3D models from unordered photos, laser scans or lidar data.
+DO: Capture overlapping photos, align them, and export a textured mesh.
+NAMES: none needed
+VERIFY: Aligned photo count equals captured count; exported mesh opens with a texture.
+AVOID: Never capture with moving subjects or shiny surfaces.
+NEEDS: Alignment (photogrammetry)
+no names checked
+SEE: Photogrammetry; Point cloud
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=RealityScan

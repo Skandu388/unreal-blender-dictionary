@@ -1,0 +1,10 @@
+XPBD Solver [Blender, expert, Reference]
+PLAIN: A node that runs a physics simulation for hair, cloth and particles with the extended position-based dynamics (XPBD) method.
+DO: Add the XPBD Solver node and feed it the typed bundle from the dynamics asset.
+NAMES: Blender node XPBD Solver; Blender node id GeometryNodeXPBDSolver
+VERIFY: The simulated points move between frames.
+AVOID: Never build the bundle by hand; use the cloth or hair dynamics assets.
+NEEDS: Typed bundle
+names checked in: both
+SEE: Simulation zone; Cloth modifier; Bundles
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=XPBD%20Solver

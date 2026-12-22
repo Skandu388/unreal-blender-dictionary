@@ -1,0 +1,10 @@
+Buffer [General, pro, Reference]
+PLAIN: A region of memory that holds data temporarily while it is being moved or used.
+DO: Allocate a buffer of the needed size and format, and release or reuse it per frame.
+NAMES: UE class FRHIBuffer
+VERIFY: Buffer size in bytes equals count times element size; memory use does not grow frame to frame.
+AVOID: Never create buffers every frame.
+NEEDS: GPU
+names checked in: the installed engine
+SEE: Index buffer; Depth; VRAM
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Buffer

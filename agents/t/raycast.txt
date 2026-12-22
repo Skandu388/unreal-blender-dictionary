@@ -1,0 +1,10 @@
+Raycast [Blender, pro, Useful]
+PLAIN: A node that shoots rays from each element at a target shape and tells whether and where they hit.
+DO: Add a Raycast node, connect the target geometry and a Ray Direction, and read Hit position and normal.
+NAMES: Blender node Raycast; Blender node id GeometryNodeRaycast
+VERIFY: Viewer on Is Hit: the Spreadsheet shows True for the rays that hit the target.
+AVOID: Never leave Ray Length at its default when the target is farther away.
+NEEDS: Sample nodes
+names checked in: both
+SEE: Geometry Proximity; Sample nodes; Instance on Points
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Raycast

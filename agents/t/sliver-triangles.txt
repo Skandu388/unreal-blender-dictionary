@@ -1,0 +1,9 @@
+Sliver triangles [General, pro, Reference]
+PLAIN: Triangles that are extremely long and thin.
+DO: Remove thin triangles with Merge by Distance or Dissolve Degenerate.
+NAMES: Blender operator mesh.dissolve_degenerate; Blender operator mesh.remove_doubles
+VERIFY: Select faces by area finds none under the threshold.
+AVOID: Never leave slivers on shaded surfaces.
+names checked in: the manual
+SEE: Shading artefacts; Triangulate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sliver%20triangles

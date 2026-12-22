@@ -1,0 +1,10 @@
+Index [Blender, pro, Reference]
+PLAIN: A node that gives each element its position number in the list, starting from zero.
+DO: Add an Index node and feed it into Math or Compare to drive a per-element pattern such as every second point.
+NAMES: Blender node Index; Blender node id GeometryNodeInputIndex
+VERIFY: Add a Viewer node on the result: the Spreadsheet shows an Index column counting 0 to n-1 on the viewed domain.
+AVOID: Never read the Index on the wrong domain; check the domain of the evaluated node.
+NEEDS: Viewer node
+names checked in: both
+SEE: Fields; Attribute; Domain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Index

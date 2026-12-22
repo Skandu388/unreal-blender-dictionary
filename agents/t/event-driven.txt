@@ -1,0 +1,10 @@
+Event-driven [General, core, Reference]
+PLAIN: Code whose flow is set by things that happen: it does nothing until an event arrives, then a handler runs.
+DO: React to events (delegates, dispatchers, overlaps) instead of polling in Tick.
+NAMES: UE macro DECLARE_DYNAMIC_MULTICAST_DELEGATE; UE function AActor::SetActorTickEnabled
+VERIFY: With Tick disabled the behaviour still works; Session Frontend profiler shows no Tick for the Actor.
+AVOID: Do not poll a condition every frame that has an event.
+NEEDS: Delegate; Event Dispatcher
+names checked in: the installed engine
+SEE: Tick-driven; Delegate; Event Dispatcher
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Event-driven

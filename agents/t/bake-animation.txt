@@ -1,0 +1,11 @@
+Bake animation [Both, pro, Useful]
+PLAIN: Converting animation made with constraints, drivers or other helpers into plain keyframes so it plays anywhere.
+DO: Bake constraint- or driver-driven motion into plain keyframes before export.
+NAMES: Blender prop bake_anim; Blender prop bake_anim_use_all_bones; Blender prop bake_anim_use_nla_strips; Blender prop bake_anim_use_all_actions
+SET: bake_anim = true
+VERIFY: In the engine the animation plays with no helper bone or constraint.
+AVOID: Do not export with unbaked constraints.
+NEEDS: Skinning
+names checked in: the manual
+SEE: FBX; Alembic; Armature
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bake%20animation

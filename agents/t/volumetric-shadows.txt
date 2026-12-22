@@ -1,0 +1,10 @@
+Volumetric shadows [General, pro, Reference]
+PLAIN: Shadows inside fog or smoke that make visible light beams and dark pockets in the haze.
+DO: Enable volumetric shadows so fog shows dark beams.
+NAMES: UE prop bCastVolumetricShadow; Blender prop SceneEEVEE.use_volumetric_shadows; Blender prop SceneEEVEE.volumetric_shadow_samples
+VERIFY: Shadows must appear in the fog.
+AVOID: Do not enable without fog.
+NEEDS: Volumetric fog
+names checked in: both
+SEE: Volumetric fog; Light shafts; Volume scatter
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volumetric%20shadows

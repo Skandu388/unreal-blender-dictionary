@@ -1,0 +1,10 @@
+Rigid body simulation [General, core, Useful]
+PLAIN: A simulation of solid objects that fall, bounce and collide without changing shape.
+DO: Add the Rigid Body to each object, create the world once, and play the timeline to run it.
+NAMES: Blender op bpy.ops.rigidbody.object_add; Blender op bpy.ops.rigidbody.world_add; Blender prop Scene.rigidbody_world
+VERIFY: scene.rigidbody_world is not None; at a later frame the active objects have moved.
+AVOID: Never move the objects by hand after the first frame; scrubbing breaks the cache.
+NEEDS: Active and Passive
+names checked in: the manual
+SEE: Rigid body; Rigid Body World; Bake
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rigid%20body%20simulation

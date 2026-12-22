@@ -1,0 +1,10 @@
+Blueprint vs C++ split [Unreal, core, Useful]
+PLAIN: The choice about which logic lives in Blueprints and which in C++.
+DO: Keep per-frame and core logic in C++ and expose tunable values and events to Blueprint with UPROPERTY and UFUNCTION specifiers.
+NAMES: UE specifier BlueprintCallable; UE specifier BlueprintImplementableEvent; UE specifier BlueprintNativeEvent; UE specifier BlueprintReadWrite; UE specifier EditAnywhere
+VERIFY: Open the Blueprint child of the C++ class: exposed properties show in Details and the events appear in the graph.
+AVOID: Never put Tick-heavy loops in Blueprint graphs; never expose raw internals.
+NEEDS: Timers vs Tick
+names checked in: the installed engine
+SEE: Blueprint class; Blueprint nativization; Tech debt
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blueprint%20vs%20C%2B%2B%20split

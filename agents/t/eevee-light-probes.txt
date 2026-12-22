@@ -1,0 +1,10 @@
+EEVEE light probes [Blender, pro, Useful]
+PLAIN: Probes used by EEVEE to store light: a volume probe for indirect light, a sphere probe for reflections, a plane probe for mirrors.
+DO: Add a volume, sphere or plane light probe, then bake it.
+NAMES: Blender type LightProbeVolume; Blender type LightProbeSphere; Blender type LightProbePlane; Blender operator bpy.ops.object.lightprobe_cache_bake
+VERIFY: The probe's bake label must show baked; indirect light must appear.
+AVOID: Do not place one probe in an empty area; resolution is wasted.
+NEEDS: Indirect lighting
+names checked in: the manual
+SEE: Light probe; Reflection capture; EEVEE
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=EEVEE%20light%20probes

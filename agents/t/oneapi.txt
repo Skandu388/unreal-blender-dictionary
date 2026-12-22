@@ -1,0 +1,10 @@
+oneAPI [Blender, expert, Reference]
+PLAIN: Intel's GPU compute interface used by Cycles on Intel Arc cards.
+DO: Set the Cycles compute device type to oneAPI on a compatible Intel GPU.
+NAMES: Blender prop CyclesPreferences.compute_device_type; Blender value ONEAPI; Blender menu Preferences > System > Cycles Render Devices
+VERIFY: Read compute_device_type back: it returns ONEAPI and the Intel card shows ticked in the device list.
+AVOID: Do not choose it without an Intel Arc card.
+NEEDS: Cycles
+names checked in: both
+SEE: HIP; CUDA; Metal
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=oneAPI

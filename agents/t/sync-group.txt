@@ -1,0 +1,10 @@
+Sync group [Unreal, pro, Reference]
+PLAIN: A named group of animations whose playback positions are kept in step.
+DO: Give the sequences or the nodes the same Sync Group name with a leader, so markers keep them in phase.
+NAMES: UE menu Sync Group; UE menu Sync Markers
+VERIFY: Blend between walk and run; the left foot contacts stay in phase.
+AVOID: Do not blend clips with different marker names.
+NEEDS: Sync markers
+names checked in: the installed engine
+SEE: Sync markers; Blend Space; Walk cycle
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sync%20group

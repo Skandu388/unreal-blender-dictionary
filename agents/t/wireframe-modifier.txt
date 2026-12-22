@@ -1,0 +1,10 @@
+Wireframe modifier [Blender, pro, Reference]
+PLAIN: Turns edges into thin bars to make a wire-like frame.
+DO: Add a Wireframe modifier and set the thickness to turn edges into wires.
+NAMES: Blender modifier type WIREFRAME; Blender operator bpy.ops.object.modifier_add
+VERIFY: The evaluated mesh has wire geometry with the set thickness.
+AVOID: Never use it on a mesh without faces.
+NEEDS: Modifier stack
+names checked in: both
+SEE: Solidify modifier; Skin modifier; Mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wireframe%20modifier

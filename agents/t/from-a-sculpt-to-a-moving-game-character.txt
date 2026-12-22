@@ -1,0 +1,10 @@
+From a sculpt to a moving game character [Both, core, Essential]
+PLAIN: The whole road of a game character: sculpt the shape, rebuild it as a light clean mesh, unwrap it, bake the sculpt detail, rig it, paint the weights, add hair, animate, export...
+DO: Sculpt, retopologise to clean quads, unwrap, bake the normal map, rig with Rigify, bind with automatic weights, fix weights, export FBX, import with a Physics Asset, retarget, drive with an Animation Blueprint.
+NAMES: Blender button Voxel Remesh; Blender modifier Mirror; Blender operator bpy.ops.object.bake; Blender operator bpy.ops.pose.rigify_generate; Blender operator bpy.ops.object.parent_set; UE class UIKRetargeter; UE class UAnimBlueprint
+VERIFY: Walk, run, jump and attack in play: joints do not collapse, feet do not slide, and each fault is traced to its stage.
+AVOID: Send each fault back to its own stage.
+NEEDS: Retopology; Weight painting
+names checked in: both
+SEE: Retopology; UV unwrap; Baking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=From%20a%20sculpt%20to%20a%20moving%20game%20character

@@ -1,0 +1,10 @@
+Shutter speed [General, core, Useful]
+PLAIN: How long the sensor or film is exposed to light for each picture.
+DO: Set the exposure time per frame; longer gives more motion blur and a brighter image.
+NAMES: UE prop FPostProcessSettings.CameraShutterSpeed; Blender prop RenderSettings.motion_blur_shutter
+VERIFY: Read it back; a moving object's blur length grows with the value.
+AVOID: Never compensate brightness with shutter speed on a fast action shot.
+NEEDS: Exposure triangle
+names checked in: both
+SEE: Shutter angle; Motion blur; Exposure triangle
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shutter%20speed

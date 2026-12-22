@@ -1,0 +1,11 @@
+Roto [General, pro, Reference]
+SAME AS: Masking
+PLAIN: Tracing around a person or object in footage, frame by frame, to cut it out so it can be placed over another background.
+DO: Trace the subject with splines in the Mask editor, key the shape as it changes, and output a matte.
+NAMES: Blender class bpy.types.Mask; Blender node CompositorNodeMask
+VERIFY: The matte follows the subject through the shot with no edge flicker.
+AVOID: Never trace with too many points; use few and key them.
+NEEDS: Masking; Garbage matte
+names checked in: the manual
+SEE: Matte; Chroma key; Reference footage
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Roto

@@ -1,0 +1,10 @@
+Distributed build [General, pro, Reference]
+PLAIN: Splitting the work of a build across several machines to finish sooner.
+DO: Spread compiling over the connected machines, and compare time against a local build.
+NAMES: UE tool Unreal Build Accelerator; UE tool Horde
+VERIFY: The build log reports remote agents used and a shorter total time.
+AVOID: Never mix different toolchain versions in the pool.
+NEEDS: Unreal Build Accelerator
+names checked in: the installed engine
+SEE: Unreal Build Accelerator; Build machine; Incremental build
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distributed%20build

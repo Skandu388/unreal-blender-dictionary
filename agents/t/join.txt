@@ -1,0 +1,9 @@
+Join [Blender, core, Reference]
+PLAIN: Combines multiple objects into one mesh.
+DO: Join the selected objects into the active object.
+NAMES: Blender operator object.join
+VERIFY: Only one object remains; its mesh holds the combined vertex count.
+AVOID: Never join objects that need separate materials slots lost; check the slots after.
+names checked in: the manual
+SEE: Separate; Pivot / origin
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Join

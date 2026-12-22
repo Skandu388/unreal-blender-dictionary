@@ -1,0 +1,10 @@
+Normalise weights [Blender, pro, Essential]
+PLAIN: Making each vertex's weights across all groups add up to exactly 1.
+DO: Normalise all vertex groups so each vertex's weights sum to 1.
+NAMES: Blender operator bpy.ops.object.vertex_group_normalize_all; Blender operator bpy.ops.object.vertex_group_limit_total; Blender prop ToolSettings.use_auto_normalize
+VERIFY: For each vertex, the sum of its deform-group weights is 1.0 within rounding.
+AVOID: Do not normalise with locked groups unless Lock Active is intended.
+NEEDS: Weight (animation); Max influences
+names checked in: both
+SEE: Skin weights; Max influences; Vertex group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Normalise%20weights

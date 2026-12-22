@@ -1,0 +1,11 @@
+Replication Graph [Unreal, pro, Reference]
+USE INSTEAD: Iris
+PLAIN: An older, plugin-based way to decide which Actors each player is told about, built for large player counts.
+DO: Enable the ReplicationGraph plugin and create a UReplicationGraph subclass for a large player count.
+NAMES: UE plugin ReplicationGraph; UE class UReplicationGraph
+VERIFY: The plugin is enabled and the game uses your graph class for relevancy.
+AVOID: Do not choose it without checking Iris first on new projects.
+NEEDS: Iris
+names checked in: the installed engine
+SEE: Replication; Relevancy; Iris
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Replication%20Graph

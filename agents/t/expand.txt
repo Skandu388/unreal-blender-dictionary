@@ -1,0 +1,10 @@
+Expand [Blender, pro, Useful]
+PLAIN: An interactive operator that grows a mask or face set outward from the point under the cursor, as far as you drag the mouse, then you confirm.
+DO: Grow a mask or face set outward over the surface with Expand.
+NAMES: Blender operator bpy.ops.sculpt.expand
+VERIFY: Mask or face set grows with mouse distance; confirm and read the mask in the viewport.
+AVOID: Never expand across a seam you meant to keep.
+NEEDS: Mask; Face Sets
+names checked in: the manual
+SEE: Mask; Face Sets; Auto-Masking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Expand

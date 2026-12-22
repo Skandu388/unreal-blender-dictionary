@@ -1,0 +1,10 @@
+Explode modifier [Blender, expert, Reference]
+PLAIN: Breaks a mesh into pieces that follow the particles emitted by the same object.
+DO: Add an Explode modifier on an object that has a particle system.
+NAMES: Blender modifier type EXPLODE; Blender operator bpy.ops.object.modifier_add
+VERIFY: The mesh breaks into pieces when the particles are born.
+AVOID: Never use it without a particle system.
+NEEDS: Particle System modifier
+names checked in: both
+SEE: Force field; Bake; Modifier stack
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Explode%20modifier

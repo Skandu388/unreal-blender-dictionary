@@ -1,0 +1,10 @@
+Gating [General, pro, Reference]
+PLAIN: Closing off part of the map until the player has done something, such as finding an item or ability.
+DO: Lock a route behind an ability, key or event and place the unlock earlier on the critical path.
+NAMES: none needed
+VERIFY: A walkthrough shows the unlock item reachable before the gate; the gate blocks without it.
+AVOID: Do not place the unlock behind its own gate.
+NEEDS: Critical path
+no names checked
+SEE: Critical path; Backtracking
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gating

@@ -1,0 +1,10 @@
+Boundary brush [Blender, pro, Useful]
+PLAIN: A brush that deforms the open edge of a mesh (a hole or rim, also the edge next to hidden geometry), bending or expanding it into the mesh.
+DO: Deform around a masked or face-set border with the Boundary brush asset.
+NAMES: Blender brush asset Boundary; Blender prop Brush.boundary_deform_type
+VERIFY: Dragging moves the border region as a unit; vertices inside the face set stay fixed.
+AVOID: Never use Boundary without a defined mask or face-set border.
+NEEDS: Face Sets
+names checked in: the manual
+SEE: Face Sets; Pose brush
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Boundary%20brush

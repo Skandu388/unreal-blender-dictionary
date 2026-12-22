@@ -1,0 +1,10 @@
+Techvis [General, expert, Reference]
+PLAIN: A technical plan of how a shot could actually be filmed: camera position, lens, set size and equipment.
+DO: Build the set and camera in 3D with real size and plan the lens and position for each shot.
+NAMES: UE class ACineCameraActor
+VERIFY: The camera frame at the planned position matches the framing in the storyboard.
+AVOID: Never plan the shot without the real set dimensions.
+NEEDS: Postvis
+names checked in: the installed engine
+SEE: Previs; Postvis
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Techvis

@@ -1,0 +1,10 @@
+Hierarchy [Both, core, Essential]
+PLAIN: A family tree of objects where children are attached to parents.
+DO: Build parent and child links so moving the parent moves the children, and keep the root at the origin.
+NAMES: Blender operator bpy.ops.object.parent_set; Blender prop Object.parent; Blender prop Object.matrix_parent_inverse; UE func AttachToComponent; UE func SetupAttachment
+VERIFY: Move the parent: every child's world position changes by the same offset while its local position stays the same.
+AVOID: Never parent without checking the child's transform did not jump.
+NEEDS: Parent space; Pivot
+names checked in: both
+SEE: Parenting; Inheritance of transforms; Parent space
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hierarchy

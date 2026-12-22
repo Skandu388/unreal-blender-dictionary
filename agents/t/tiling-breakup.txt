@@ -1,0 +1,10 @@
+Tiling breakup [General, pro, Useful]
+PLAIN: Methods to hide the visible repeating pattern of a tiled texture.
+DO: Break the visible repeat with texture variation, bombing or a large macro noise over the tiled base.
+NAMES: UE material function TextureVariation; UE material function Texture_Bombing; UE material function TextureBomb_SingleSample
+VERIFY: A wide-angle screenshot shows no repeating tiles on a large floor.
+AVOID: Never rely on random rotation alone; edges can show seams.
+NEEDS: Macro variation
+names checked in: the installed engine
+SEE: Macro variation; Detail texturing; Texture coordinate
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tiling%20breakup

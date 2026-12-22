@@ -1,0 +1,10 @@
+Topology [Blender, core, Essential]
+PLAIN: The way vertices, edges and faces are connected, apart from where they sit.
+DO: Plan edge loops around deforming joints, eyes and the mouth; keep quads and avoid poles in curved areas.
+NAMES: Blender tool Mesh Analysis; Blender operator bpy.ops.mesh.loopcut_slide; Blender modifier Mirror
+VERIFY: Count tris, n-gons and poles with bmesh; face count of n-gons (more than 4 sides) must be 0 for deformed regions.
+AVOID: Do not add detail with triangles on deforming areas.
+NEEDS: Retopology
+names checked in: both
+SEE: Edit mode; Retopology; Subdivision Surface modifier
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Topology

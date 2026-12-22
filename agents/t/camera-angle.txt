@@ -1,0 +1,10 @@
+Camera angle [General, core, Essential]
+PLAIN: The place the camera is put to take a shot relative to the subject: high, low, level with it, or tilted.
+DO: Place the camera at the planned side, height and tilt relative to the subject, then lock the view into it.
+NAMES: Blender operator bpy.ops.view3d.camera_to_view; UE class ACineCameraActor
+VERIFY: A frame from the camera shows the subject from the planned side, with the horizon at the planned height.
+AVOID: Never judge the angle only from the editor view; check the camera view.
+NEEDS: Active camera
+names checked in: both
+SEE: Dutch angle; Over the shoulder; Shot size
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20angle

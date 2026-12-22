@@ -1,0 +1,10 @@
+Editor target [Unreal, pro, Reference]
+PLAIN: The kind of build that produces the editor program (UnrealEditor.exe) and its code libraries, with all the tools and the uncooked assets.
+DO: Define MyProjectEditor.Target.cs with Type = TargetType.Editor and build the Editor target.
+NAMES: UE class TargetRules; UE enum TargetType
+VERIFY: UnrealBuildTool builds MyProjectEditor and the editor opens it.
+AVOID: Do not place editor-only code in the Game module.
+NEEDS: Target.cs
+names checked in: the installed engine
+SEE: Game target; Build configuration; Target.cs
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Editor%20target

@@ -1,0 +1,10 @@
+Nav Modifier Volume [Unreal, pro, Useful]
+PLAIN: A box that changes how the navmesh behaves inside it, such as marking an area as blocked or costly.
+DO: Place a Nav Modifier Volume over an area and set its area class to change its navigation cost or block it.
+NAMES: UE class ANavModifierVolume; UE class UNavModifierComponent
+VERIFY: Press P: the volume's area shows in a different colour; AI paths avoid it or take it as set.
+AVOID: Do not place it outside the nav bounds.
+NEEDS: Nav Mesh Bounds Volume
+names checked in: the installed engine
+SEE: NavMesh; Nav Link Proxy; Nav Mesh Bounds Volume
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nav%20Modifier%20Volume

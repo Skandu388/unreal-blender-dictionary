@@ -1,0 +1,9 @@
+World origin [General, core, Useful]
+PLAIN: The point where all the axes meet, with coordinates 0, 0, 0.
+DO: Keep the model at the world origin with a deliberate pivot before export.
+NAMES: Blender prop Object.location; Blender operator view3d.snap_cursor_to_center
+VERIFY: obj.location prints (0,0,0) or the intended pivot.
+AVOID: Never export with a stray offset.
+names checked in: the manual
+SEE: Pivot / origin
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20origin

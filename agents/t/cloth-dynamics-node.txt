@@ -1,0 +1,10 @@
+Cloth Dynamics node [Blender, pro, Reference]
+PLAIN: A Geometry Nodes node that simulates fabric on a mesh, setting up the stretch and bend rules, gravity, damping and collisions for you.
+DO: Add the Cloth Dynamics node in Add > Simulation and connect it with the XPBD Solver.
+NAMES: Blender node Cloth Dynamics
+VERIFY: The simulated mesh moves between frames.
+AVOID: Never rely on it for production; the manual calls it experimental.
+NEEDS: XPBD Solver
+names checked in: the manual
+SEE: XPBD Solver; Cloth modifier; Simulation zone
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cloth%20Dynamics%20node

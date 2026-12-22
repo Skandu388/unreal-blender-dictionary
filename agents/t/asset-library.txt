@@ -1,0 +1,9 @@
+Asset library [Blender, core, Useful]
+PLAIN: A folder on disk, registered in Blender, that Blender scans for assets.
+DO: Register the library folder in the preferences and refresh it.
+NAMES: Blender API bpy.context.preferences.filepaths.asset_libraries; Blender operator bpy.ops.asset.library_refresh
+VERIFY: len(bpy.context.preferences.filepaths.asset_libraries) grew and the path is listed.
+AVOID: Do not register a folder with no .blend files.
+names checked in: the installed engine
+SEE: Asset Browser; Asset catalog; Link
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20library

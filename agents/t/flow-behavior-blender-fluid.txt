@@ -1,0 +1,9 @@
+Flow behavior (Blender fluid) [Blender, pro, Reference]
+PLAIN: The Blender fluid Flow setting that says whether the object adds fluid (Inflow), removes it (Outflow) or becomes fluid itself (Geometry).
+DO: Set Flow Behavior on the Flow object to Inflow, Outflow or Geometry.
+NAMES: Blender panel Physics > Fluid > Flow > Flow Behavior
+VERIFY: Inflow keeps adding fluid, Geometry adds it once, and Outflow removes fluid when the sim plays.
+AVOID: Do not use Inflow when one splash is wanted.
+names checked in: the manual
+SEE: Mantaflow flow; Mantaflow domain
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Flow%20behavior%20%28Blender%20fluid%29

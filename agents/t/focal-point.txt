@@ -1,0 +1,10 @@
+Focal point [General, core, Useful]
+PLAIN: The part of a scene the viewer's eye is drawn to first (a centre of interest).
+DO: Put the brightest, highest-contrast or largest element at the end of each sightline.
+NAMES: none needed
+VERIFY: Screenshot from the approach: the focal object has the highest luminance contrast in the frame.
+AVOID: Do not place two competing focal points in one view.
+NEEDS: Sightline; Landmark
+no names checked
+SEE: Composition; Hero asset; Landmark
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Focal%20point

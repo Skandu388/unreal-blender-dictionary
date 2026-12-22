@@ -1,0 +1,10 @@
+Reference Viewer [Unreal, pro, Useful]
+PLAIN: A graph tool that shows which assets a chosen asset references and which assets reference it.
+DO: Open the Reference Viewer on an asset before deleting or moving it and read its two directions.
+NAMES: UE menu Reference Viewer
+VERIFY: The graph shows what the asset references and what references it; zero referencers means it can be deleted safely.
+AVOID: Do not delete first and check later.
+NEEDS: Size Map
+names checked in: the installed engine
+SEE: Hard reference; Size Map; Soft reference
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reference%20Viewer

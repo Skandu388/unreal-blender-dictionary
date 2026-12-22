@@ -1,0 +1,10 @@
+Infinite Extent (Unbound) [Unreal, pro, Useful]
+PLAIN: A Post Process Volume setting that makes the volume affect the whole level instead of only the inside of its box.
+DO: Tick Infinite Extent on the Post Process Volume to make it global.
+NAMES: UE prop bUnbound; UE class APostProcessVolume
+VERIFY: Read bUnbound as true; the look applies everywhere.
+AVOID: Do not stack two unbound volumes.
+NEEDS: Post Process Volume
+names checked in: the installed engine
+SEE: Post Process Volume; Exposure; Lumen
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Infinite%20Extent%20%28Unbound%29

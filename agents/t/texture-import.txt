@@ -1,0 +1,10 @@
+Texture import [Unreal, core, Essential]
+PLAIN: Bringing an image file into Unreal so it becomes a Texture asset with its own settings.
+DO: Import the image file into the project as a Texture asset.
+NAMES: UE class UTextureFactory; UE class UTexture2D
+VERIFY: A new Texture2D asset is listed in the Content Browser at the right size.
+AVOID: Do not import data maps without fixing sRGB afterward.
+NEEDS: Texture asset
+names checked in: the installed engine
+SEE: sRGB; Compression Settings; Texture Group
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20import

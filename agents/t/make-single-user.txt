@@ -1,0 +1,9 @@
+Make single user [Blender, core, Reference]
+PLAIN: A command that turns shared data into a private copy, so changing one object no longer changes the others that shared it.
+DO: Run Object > Relations > Make Single User on the object before editing data it shared.
+NAMES: Blender operator bpy.ops.object.make_single_user
+VERIFY: obj.data.users prints 1 afterwards (read it before and after); other objects keep the old data.
+AVOID: Never edit shared mesh or material data without checking .users first.
+names checked in: both
+SEE: Duplicate vs linked duplicate; Users and fake user; Library override
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Make%20single%20user

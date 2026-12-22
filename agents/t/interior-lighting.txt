@@ -1,0 +1,10 @@
+Interior lighting [Unreal, core, Useful]
+PLAIN: Lighting scenes inside rooms, where most light arrives by bouncing from windows and lamps.
+DO: Light the room through its windows with rect lights and a skylight, and add lamps inside.
+NAMES: UE class ARectLight; UE class USkyLightComponent; UE prop DynamicGlobalIlluminationMethod; Blender type AreaLight
+VERIFY: A screenshot of the room must show light entering and spreading with soft gradients.
+AVOID: Do not use only a directional light on a closed room; it leaves the inside dark.
+NEEDS: Rect light; Lumen
+names checked in: both
+SEE: Portal light; Global illumination; Practical light
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Interior%20lighting

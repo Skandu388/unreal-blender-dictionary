@@ -1,0 +1,10 @@
+Driver (Blender) [Blender, pro, Useful]
+PLAIN: A way to make one value (a bone angle, a shape key) follow another value or a formula automatically.
+DO: Add a driver on the property, set its type and variables.
+NAMES: Blender method driver_add; Blender prop Driver.type; Blender prop Driver.expression
+VERIFY: Change the source; the driven property updates in the same frame.
+AVOID: Do not forget Python drivers are disabled when auto-run is off.
+NEEDS: Driver variable; Expression (driver)
+names checked in: both
+SEE: Driver variable; Expression (driver); Graph Editor
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Driver%20%28Blender%29

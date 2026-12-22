@@ -1,0 +1,10 @@
+Handedness [General, core, Useful]
+PLAIN: Two mirror-image ways of arranging X, Y and Z.
+DO: Declare whether the system is left- or right-handed and test it by importing an asymmetric marker.
+NAMES: Blender operator bpy.ops.export_scene.fbx; UE struct FTransform
+VERIFY: The marker keeps its handed shape (for example a spiral turning clockwise) after the round trip; a mirrored copy means the flip is missing.
+AVOID: Never fix a mirrored import with negative scale.
+NEEDS: Coordinate system; Cross product
+names checked in: the manual
+SEE: Up axis; Forward axis; Cross product
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Handedness

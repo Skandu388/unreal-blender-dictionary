@@ -1,0 +1,9 @@
+Mesh instance count [Unreal, expert, Reference]
+PLAIN: How many copies of one mesh exist in a scene.
+DO: Use instances and read the instance count to keep draw calls low.
+NAMES: UE class UInstancedStaticMeshComponent; UE class UHierarchicalInstancedStaticMeshComponent
+VERIFY: The instance count shows in the component Details.
+AVOID: Never use one actor per copy.
+names checked in: the installed engine
+SEE: Instance; Instanced static mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20instance%20count

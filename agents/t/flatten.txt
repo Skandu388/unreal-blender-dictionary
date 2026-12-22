@@ -1,0 +1,10 @@
+Flatten [General, core, Useful]
+PLAIN: A brush that pushes vertices to an average height to make a flat surface; the 'Contrast' direction pushes them away instead.
+DO: Flatten a region toward its average plane with the Flatten/Contrast brush asset.
+NAMES: Blender brush asset Flatten/Contrast; Blender brush asset Plateau; Blender brush asset Fill/Deepen
+VERIFY: Test stroke leaves a plane across the area; a straight edge laid across it touches everywhere.
+AVOID: Never flatten at full strength across a curved surface.
+NEEDS: Brush
+names checked in: the manual
+SEE: Smooth brush; Hard-surface sculpting
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Flatten

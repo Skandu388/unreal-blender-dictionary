@@ -1,0 +1,10 @@
+Edge wear [General, pro, Useful]
+PLAIN: A mask that marks worn edges, used to chip paint or show bare metal.
+DO: Build an edge mask from curvature or a Bevel node, then use it to blend a worn base color and a lower roughness onto the edges.
+NAMES: Blender node ShaderNodeBevel; Blender node ShaderNodeNewGeometry; Blender node ShaderNodeValToRGB; UE node LinearInterpolate
+VERIFY: Render the mask alone: edges white, flats black, no noise on flat faces.
+AVOID: Never drive it from a mesh with uneven density; wear then varies with triangles.
+NEEDS: Remap range
+names checked in: both
+SEE: Lerp; Texture bake; Curvature map
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edge%20wear

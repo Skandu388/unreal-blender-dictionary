@@ -1,0 +1,10 @@
+LOD chain [General, core, Essential]
+PLAIN: A set of versions of one model, each with fewer triangles, used as it gets farther from the camera.
+DO: Create each lower LOD with a lower triangle target and check that the silhouette holds.
+NAMES: UE class UStaticMesh; UE struct FMeshReductionSettings; UE prop FMeshReductionSettings.PercentTriangles; UE cvar r.ForceLOD
+VERIFY: Set r.ForceLOD per level and screenshot: silhouette matches LOD 0 and triangle count falls each step.
+AVOID: Never reduce a LOD without checking the silhouette.
+NEEDS: Triangle count
+names checked in: the installed engine
+SEE: Decimate; Low poly; Proxy mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=LOD%20chain

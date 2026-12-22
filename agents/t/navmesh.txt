@@ -1,0 +1,10 @@
+NavMesh [Unreal, core, Essential]
+PLAIN: A hidden surface the engine builds over walkable ground so AI characters can find paths.
+DO: Add a Nav Mesh Bounds Volume around the walkable area and press P to show the mesh.
+NAMES: UE class ANavMeshBoundsVolume; UE class ARecastNavMesh; UE class UNavigationSystemV1
+VERIFY: Pressing P in the viewport paints green walkable area.
+AVOID: Do not leave the volume smaller than the level.
+NEEDS: Recast Navigation
+names checked in: the installed engine
+SEE: Path following; Crowd avoidance; AI Controller
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=NavMesh

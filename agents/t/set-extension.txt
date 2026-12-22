@@ -1,0 +1,10 @@
+Set extension [General, pro, Reference]
+PLAIN: Making a partly built real set look bigger by adding the missing parts digitally.
+DO: Build the extra set parts as a model or matte painting and match camera, lens and light of the real set.
+NAMES: UE class UStaticMeshComponent
+VERIFY: In the shot the join between real and digital parts cannot be found.
+AVOID: Never differ in light direction between real set and extension.
+NEEDS: Matte painting
+names checked in: the installed engine
+SEE: Matte painting; Plate; Compositing
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Set%20extension

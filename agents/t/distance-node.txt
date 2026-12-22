@@ -1,0 +1,10 @@
+Distance node [Unreal, core, Reference]
+PLAIN: A node returning how far apart two points are.
+DO: Add a Distance node with two positions or vectors to get the length between them as a scalar.
+NAMES: UE class UMaterialExpressionDistance
+VERIFY: The node preview shows 0 at the matching point and rises with separation.
+AVOID: Do not use a Distance node where only a falloff mask is needed; Sphere Mask is cheaper to set up.
+NEEDS: Sphere mask
+names checked in: the installed engine
+SEE: World position; Sphere mask
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distance%20node

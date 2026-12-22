@@ -1,0 +1,10 @@
+Bake group [General, pro, Reference]
+PLAIN: A set of low-poly and high-poly parts that belong together, so the baker only matches parts of the same group.
+DO: Bake each group of parts separately so unrelated parts never bleed into each other.
+NAMES: Blender prop BakeSettings.use_selected_to_active
+VERIFY: Compare each baked map: no detail from a different part appears on it.
+AVOID: Do not select parts of other groups while baking.
+NEEDS: High to low bake
+names checked in: the manual
+SEE: Exploded bake; High to low bake; Ray distance
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bake%20group

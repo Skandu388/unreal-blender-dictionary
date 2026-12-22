@@ -1,0 +1,11 @@
+Unit scale [Blender, core, Essential]
+PLAIN: A factor Blender uses to convert its internal units to the numbers you see in the interface.
+DO: Set scene.unit_settings.scale_length so one Blender unit equals the real size the export expects.
+NAMES: Blender prop UnitSettings.scale_length; Blender prop Scene.unit_settings
+SET: scale_length = 1.0 for metres; 0.01 for centimetres
+VERIFY: Print scene.unit_settings.scale_length and obj.dimensions of a known one-metre cube.
+AVOID: Do not change the scale after modelling; geometry sizes shift.
+NEEDS: Unit system
+names checked in: both
+SEE: Unit system; Apply transforms; FBX
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Unit%20scale

@@ -1,0 +1,10 @@
+1% lows [General, pro, Useful]
+PLAIN: A way of reporting the slowest pictures: the frame rate at the 99th percentile of frame times, so it describes how bad the worst moments are.
+DO: Report the frame time at the 99th percentile over a fixed capture next to the average, and fail the run when it exceeds the budget.
+NAMES: UE tool CSV Profiler; UE tool PerfReportTool
+VERIFY: The report has both an average and a 99th-percentile frame time from the same capture.
+AVOID: Never judge a run by the average alone.
+NEEDS: Percentile; CSV Profiler
+names checked in: the installed engine
+SEE: Percentile; Hitch; Frame time
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=1%25%20lows

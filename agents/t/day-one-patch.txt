@@ -1,0 +1,10 @@
+Day-one patch [General, pro, Reference]
+PLAIN: An update released at launch, after the game's code was locked for release.
+DO: Freeze the release build for manufacturing and ship the later fixes as a patch that downloads at launch.
+NAMES: none needed
+VERIFY: The patch applies to the release build and the version string changes.
+AVOID: Never put a launch-blocking bug in the patch only.
+NEEDS: Patch; Gold master
+no names checked
+SEE: Patch; Gold master; Hotfix
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Day-one%20patch

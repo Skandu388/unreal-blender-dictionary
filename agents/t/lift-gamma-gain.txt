@@ -1,0 +1,10 @@
+Lift gamma gain [Both, pro, Useful]
+PLAIN: Three controls that adjust the dark, middle and bright tones separately.
+DO: Adjust shadows, midtones and highlights separately with a colour balance node or the engine colour grade values.
+NAMES: Blender node Color Balance (CompositorNodeColorBalance); UE struct FPostProcessSettings, properties ColorGammaShadows, ColorGainHighlights, ColorOffsetShadows
+VERIFY: A luminance histogram changes only in the intended band: shadows, midtones or highlights.
+AVOID: Do not move all three together; start with one.
+NEEDS: Colour grading
+names checked in: both
+SEE: Colour grading; Saturation; Contrast
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lift%20gamma%20gain

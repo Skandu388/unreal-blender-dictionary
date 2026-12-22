@@ -1,0 +1,9 @@
+Niagara Debugger [Unreal, pro, Useful]
+PLAIN: A set of on-screen tools that show which systems are alive, their particle counts and cost.
+DO: Open the Niagara Debugger tab and use the FX Outliner and Performance tabs to inspect running systems.
+NAMES: UE tab Niagara Debugger; UE cvar fx.Niagara.Debug.Hud
+VERIFY: The tab lists the running systems with their costs.
+AVOID: Do not debug in a build with no editor; the tab needs the editor.
+names checked in: the installed engine
+SEE: Particle count budget; Niagara; Stat commands
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Niagara%20Debugger

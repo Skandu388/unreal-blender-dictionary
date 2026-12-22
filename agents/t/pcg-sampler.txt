@@ -1,0 +1,10 @@
+PCG Sampler [Unreal, pro, Useful]
+PLAIN: A node that makes points over a surface, such as the landscape, at a chosen spacing.
+DO: Generate points from a surface, a spline or a texture with the sampler node that matches the source.
+NAMES: UE node Surface Sampler; UE node Spline Sampler; UE node Get Texture Data; UE class UPCGSurfaceSamplerSettings; UE class UPCGSplineSamplerSettings
+VERIFY: Output point count changes with the sampler's density settings.
+AVOID: Do not sample a surface with no input data pin connected.
+NEEDS: PCG Graph; PCG Point
+names checked in: the installed engine
+SEE: PCG; PCG Point; Density
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Sampler

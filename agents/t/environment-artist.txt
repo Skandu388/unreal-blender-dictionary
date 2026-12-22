@@ -1,0 +1,10 @@
+Environment artist [General, core, Reference]
+PLAIN: An artist who builds the 3D environment of a game: the places and the objects in them.
+DO: Order each environment piece with a size in metres, a modular grid, a triangle budget and a texture set.
+NAMES: none needed
+VERIFY: The brief states the grid size, triangle budget and material count.
+AVOID: Never model a unique piece when a modular kit covers it.
+NEEDS: LOD
+no names checked
+SEE: Level designer; Lighting artist; Technical artist
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Environment%20artist

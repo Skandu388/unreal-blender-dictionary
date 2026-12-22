@@ -1,0 +1,10 @@
+Inner frustum [Unreal, pro, Reference]
+PLAIN: The part of the LED wall that shows the real camera's own view, in full quality.
+DO: Treat the camera-view region of the wall as the inner frustum and render it at full quality from the tracked camera.
+NAMES: UE class UDisplayClusterICVFXCameraComponent; UE class ADisplayClusterRootActor
+VERIFY: Move the tracked camera; the inner frustum rectangle follows it on the wall and shows the world from the camera's view.
+AVOID: Never make the inner frustum larger than the camera view plus its safety margin; it costs GPU time.
+NEEDS: ICVFX; Outer frustum
+names checked in: the installed engine
+SEE: Outer frustum; ICVFX; Frustum
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Inner%20frustum

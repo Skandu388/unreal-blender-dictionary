@@ -1,0 +1,10 @@
+Alignment (photogrammetry) [General, pro, Useful]
+PLAIN: The step where photogrammetry software works out where each photo was taken from, and which way the camera was pointing, by matching features that overlapping photos share.
+DO: Align the photo set into one camera solution and check that every photo is registered.
+NAMES: none needed
+VERIFY: Alignment report lists all photos as aligned; sparse cloud shows no second disconnected cluster.
+AVOID: Never run reconstruction on a partly aligned set.
+NEEDS: Scan
+no names checked
+SEE: Photogrammetry; Point cloud
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Alignment%20%28photogrammetry%29

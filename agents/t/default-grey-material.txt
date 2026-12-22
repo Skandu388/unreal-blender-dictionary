@@ -1,0 +1,10 @@
+Default grey material [Unreal, core, Reference]
+PLAIN: The plain grid-pattern Material the engine shows when no other Material is available.
+DO: Replace the grey checker default by assigning a real material to every mesh slot.
+NAMES: UE prop DefaultMaterialName
+VERIFY: Read each mesh's material slots; none resolves to /Engine/EngineMaterials/WorldGridMaterial.
+AVOID: Do not ship a mesh whose slot still shows the world grid material.
+NEEDS: Material slot
+names checked in: the installed engine
+SEE: Material
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Default%20grey%20material

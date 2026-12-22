@@ -1,0 +1,9 @@
+Nanite [Unreal, core, Essential]
+PLAIN: Unreal's virtualized geometry system: it draws meshes with millions of triangles by processing only the detail that is visible on screen.
+DO: Enable Nanite on the static mesh for high-poly geometry.
+NAMES: UE struct FMeshNaniteSettings; UE prop NaniteSettings
+VERIFY: Nanite visualisation in the viewport shows clusters on the mesh.
+AVOID: Never enable Nanite on skinned or translucent meshes.
+names checked in: the installed engine
+SEE: Triangle budget; Static mesh; Fallback mesh
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nanite

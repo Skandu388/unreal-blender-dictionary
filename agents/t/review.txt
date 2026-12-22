@@ -1,0 +1,10 @@
+Review [General, core, Reference]
+PLAIN: Checking another person's work before it is accepted.
+DO: Check each asset against a written checklist and record pass or fail with the asset path.
+NAMES: UE class UEditorValidatorBase
+VERIFY: The review record lists the asset path and a result for every checklist item.
+AVOID: Do not accept work with no recorded check.
+NEEDS: Asset audit
+names checked in: the installed engine
+SEE: Asset audit; Naming convention; Naming and budget sheet
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Review

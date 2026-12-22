@@ -1,0 +1,11 @@
+Spatial denoising [General, expert, Reference]
+SAME AS: Denoising
+PLAIN: Reducing noise in a picture using the neighbouring pixels of the same frame.
+DO: Enable denoising and choose the denoiser; spatial smoothing may soften detail.
+NAMES: Blender prop CyclesRenderSettings.use_denoising; Blender prop CyclesRenderSettings.denoiser; Blender prop CyclesRenderSettings.denoising_quality; Blender denoiser OpenImageDenoise
+VERIFY: Render at low samples: noise is gone and edges stay sharp in a crop.
+AVOID: Do not denoise very low samples and expect fine texture.
+NEEDS: Denoising
+names checked in: the manual
+SEE: Denoiser; Temporal accumulation
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spatial%20denoising

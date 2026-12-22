@@ -1,0 +1,10 @@
+60 fps [General, pro, Useful]
+PLAIN: Sixty pictures per second, twice 30.
+DO: Set the project frame rate to 60 and adjust key timing for the doubled frame count.
+NAMES: Blender prop RenderSettings.fps; UE struct FFrameRate
+VERIFY: Read fps back; the movie length in frames is double that of the 30 fps version.
+AVOID: Never keep the old frame range after changing the rate.
+NEEDS: 30 fps
+names checked in: both
+SEE: Frame rate; 30 fps
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=60%20fps

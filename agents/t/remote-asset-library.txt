@@ -1,0 +1,9 @@
+Remote asset library [Blender, pro, Reference]
+PLAIN: An asset library kept on a server, reached over a network, that you can browse and download assets from.
+DO: Right-click an asset in the Asset Browser and choose Download Asset to bring it from the server.
+NAMES: Blender menu Asset Browser > right-click > Download Asset
+VERIFY: After the download the asset is a local file in the library and can be dragged into the scene.
+AVOID: Never assume it works offline; the server must be reachable.
+names checked in: the manual
+SEE: Asset library; Essentials; Asset Browser
+PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Remote%20asset%20library
