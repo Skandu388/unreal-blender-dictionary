@@ -1,5 +1,10 @@
 Simulation Stage [Unreal, expert, Reference]
 PLAIN: A GPU-only Niagara step that runs extra passes over particles or a grid, as many times as you ask, in one frame.
-ASK: Add a simulation stage that blurs the grid density three times per frame.
+DO: Add a Simulation Stage to run a module several times on a grid or particles per frame.
+NAMES: UE class UNiagaraSimulationStageBase; UE property Iteration Source; UE property Num Iterations
+VERIFY: The stage runs the set number of iterations.
+AVOID: Do not use it on CPU; it is meant for GPU.
+NEEDS: GPU simulation
+names checked in: the installed engine
 SEE: GPU simulation; Grid2D collection; Grid3D collection
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Simulation%20Stage

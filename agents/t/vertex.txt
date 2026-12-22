@@ -1,5 +1,10 @@
 Vertex [General, core, Essential]
 PLAIN: A single point in 3D space.
-ASK: Weld the duplicate vertices at the seam so the mesh is watertight.
+DO: Edit vertices through the mesh data and keep position, normal and UV consistent at each vertex.
+NAMES: Blender prop Mesh.vertices; Blender prop MeshVertex.co; UE class UStaticMesh
+VERIFY: len(mesh.vertices) equals the stats overlay count; positions read back as set.
+AVOID: Never delete vertices without checking faces and UV splits that depend on them.
+NEEDS: Mesh
+names checked in: both
 SEE: Triangle; Mesh; Vertex attributes
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex

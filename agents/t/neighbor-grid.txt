@@ -1,5 +1,10 @@
 Neighbor Grid [Unreal, expert, Reference]
 PLAIN: A helper grid that lets each particle quickly find the particles near it.
-ASK: Use a Neighbor Grid so the birds avoid each other.
+DO: Use the Neighbor Grid 3D data interface with the modules Initialize Neighbor Grid and Populate Neighbor Grid to find nearby particles.
+NAMES: UE class UNiagaraDataInterfaceNeighborGrid3D; UE module InitializeNeighborGrid; UE module PopulateNeighborGrid
+VERIFY: Particles read neighbours and react to them.
+AVOID: Do not make the cell size smaller than the interaction radius.
+NEEDS: Grid3D collection
+names checked in: the installed engine
 SEE: Simulation Stage; SPH; GPU simulation
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Neighbor%20Grid

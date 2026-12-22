@@ -1,5 +1,11 @@
 Iris [Unreal, expert, Reference]
 PLAIN: A newer replication system (the way the server sends game state to players) that runs instead of the older one, aimed at bigger worlds and more players.
-ASK: Try Iris replication on a test branch for the 100 player map.
+DO: Enable the Iris plugin and turn on its replication system with the cvar or the command-line switch.
+NAMES: UE cvar net.Iris.UseIrisReplication; UE cmdline -UseIrisReplication=1
+SET: net.Iris.UseIrisReplication = 1
+VERIFY: The log states Iris replication is active at startup.
+AVOID: Do not mix it with old replication code without checking each custom feature.
+NEEDS: Replication Graph
+names checked in: the installed engine
 SEE: Replication; NetDriver; Relevancy
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Iris

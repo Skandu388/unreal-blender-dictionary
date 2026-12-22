@@ -1,5 +1,9 @@
 Preview rendering level [Unreal, pro, Useful]
 PLAIN: An editor setting that shows the level as a weaker target, such as a phone, would draw it.
-ASK: Preview this level as it would render on a phone.
+DO: Switch the editor preview to the weaker target level and look for what breaks.
+NAMES: UE menu Preview Rendering Level; UE enum ERHIFeatureLevel
+VERIFY: The viewport label shows the chosen feature level and materials that cannot run on it show as default or broken.
+AVOID: Do not approve visuals on the strong level only.
+names checked in: the installed engine
 SEE: Feature level; Mobile renderer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Preview%20rendering%20level

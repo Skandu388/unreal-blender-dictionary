@@ -1,5 +1,10 @@
 PBD [General, expert, Reference]
 PLAIN: A fast way to simulate cloth and soft things by moving points straight to where the rules say they should be.
-ASK: Use a PBD solver for the cloth so it stays stable.
+DO: Use position based dynamics: move points to satisfy constraints each step.
+NAMES: none needed
+VERIFY: Constraint lengths hold within a small error after solving.
+AVOID: Do not use too few iterations; it looks stretchy.
+NEEDS: XPBD
+no names checked
 SEE: XPBD; Stiffness; Chaos Cloth
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PBD

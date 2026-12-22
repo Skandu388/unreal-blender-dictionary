@@ -1,5 +1,10 @@
 Dynamic parameter [Unreal, pro, Useful]
 PLAIN: A way to send extra per-particle numbers from Niagara into a material.
-ASK: Send the particle age through a Dynamic Parameter to drive the dissolve.
+DO: Use the Dynamic Parameter node and set its four values from Niagara or Cascade, per particle.
+NAMES: UE class UMaterialExpressionDynamicParameter
+VERIFY: Two particles show different values from the same Material.
+AVOID: Never use it with static meshes; only particles supply it.
+NEEDS: Particle colour node
+names checked in: the installed engine
 SEE: Parameter; Flipbook; Material for particles
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dynamic%20parameter

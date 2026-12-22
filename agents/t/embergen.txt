@@ -1,5 +1,10 @@
 EmberGen [General, pro, Reference]
 PLAIN: A program that simulates and renders fire, smoke and explosions in real time on the graphics card.
-ASK: Render this torch fire in EmberGen as a flipbook with motion vectors.
+DO: Use EmberGen to simulate real-time fire and smoke and export the result as flipbook or VDB.
+NAMES: none needed
+VERIFY: The exported frames play in the engine as a flipbook with matching frame count.
+AVOID: Do not export more frames than the flipbook texture can hold at readable size.
+NEEDS: Baked simulation to flipbook
+no names checked
 SEE: Flipbook; Baked simulation to flipbook; Motion vectors for flipbooks
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=EmberGen

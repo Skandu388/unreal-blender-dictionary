@@ -1,5 +1,10 @@
 Stinger [General, pro, Reference]
 PLAIN: A short musical phrase played on top of the music, or in its place, to mark an event, such as a discovery or a scare.
-ASK: Play a short stinger when the player finds the key.
+DO: Trigger a short music sound on an event, quantised to the beat.
+NAMES: UE class UQuartzSubsystem; UE class UQuartzClockHandle
+VERIFY: Trigger the event; the stinger starts on the next beat and the main music keeps playing.
+AVOID: Never fire stingers on every minor event.
+NEEDS: Dynamic music
+names checked in: the installed engine
 SEE: One-shot; Dynamic music
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stinger

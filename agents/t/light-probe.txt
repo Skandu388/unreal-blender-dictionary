@@ -1,10 +1,9 @@
 Light probe [Blender, pro, Useful]
 PLAIN: Objects in EEVEE that record surrounding light for indirect lighting and reflections.
-DO: Add light probes in Blender to feed indirect lighting in the viewport engine.
-NAMES: Blender operator bpy.ops.object.lightprobe_add
-VERIFY: The probe object appears in the outliner and a mirror ball nearby shows the baked environment.
-AVOID: Do not place probes inside walls.
-NEEDS: Baking
-names checked in: the manual
+DO: Add a light probe (Sphere, Plane or Volume) via Add > Light Probe and bake or place it for EEVEE.
+NAMES: Blender menu Add > Light Probe; Blender data bpy.data.lightprobes; Blender object type LIGHT_PROBE
+VERIFY: bpy.context.object.type prints 'LIGHT_PROBE'; reflections in a Material Preview or EEVEE render change near it.
+AVOID: Never expect an effect in Cycles; probes only matter for EEVEE and Material Preview.
+names checked in: both
 SEE: Light object; EEVEE; Bake
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20probe

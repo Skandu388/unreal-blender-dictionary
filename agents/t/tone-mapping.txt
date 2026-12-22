@@ -1,10 +1,10 @@
 Tone mapping [Both, core, Essential]
 PLAIN: Squeezing bright HDR values into the screen's smaller range so highlights roll off rather than burn out.
-DO: Set the filmic curve values on the post process settings, not the colour grade, to control highlight roll-off.
-NAMES: UE struct FPostProcessSettings, properties FilmSlope, FilmToe, FilmShoulder, FilmBlackClip, FilmWhiteClip; UE cvar r.Tonemapper.Quality; Blender prop scene.view_settings.view_transform
-VERIFY: A screenshot of a bright light source shows a smooth roll-off to white and shadow detail stays visible.
-AVOID: Do not compensate tone-mapper clipping with exposure.
-NEEDS: View transform; Fixed exposure
+DO: Choose one tone mapper for the project and tune the view transform, not the individual materials.
+NAMES: Blender prop ColorManagedViewSettings.view_transform; Blender prop ColorManagedViewSettings.look; UE prop FilmSlope; UE prop FilmToe; UE prop FilmShoulder
+VERIFY: Read view_transform back: the intended one; a bright sky ramp rolls off without a hard clipped band.
+AVOID: Never compare scenes under two different tone mappers.
+NEEDS: HDR; Exposure
 names checked in: both
 SEE: HDR; Exposure; Colour space
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tone%20mapping

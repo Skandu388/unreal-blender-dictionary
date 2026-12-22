@@ -1,5 +1,10 @@
 Index buffer [General, pro, Reference]
 PLAIN: A list of numbers saying which stored vertices form each triangle, so a vertex shared by several triangles is stored only once.
-ASK: Use an index buffer so the shared corners of the mesh are stored once.
+DO: Share vertices through an index buffer and keep indices 16-bit when the vertex count is under 65536.
+NAMES: UE class FRawStaticIndexBuffer; Blender prop MeshLoopTriangle.vertices; Blender prop MeshPolygon.vertices
+VERIFY: Indices count is 3 per triangle; each index is less than the vertex count.
+AVOID: Never duplicate vertices where one shared vertex gives the same shading.
+NEEDS: Vertex
+names checked in: both
 SEE: Vertex; Triangle; Buffer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Index%20buffer

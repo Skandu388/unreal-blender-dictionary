@@ -1,5 +1,10 @@
 Dailies [General, pro, Reference]
 PLAIN: Unedited footage from production, reviewed soon after it is made.
-ASK: Post the new shots for dailies.
+DO: Export the day's raw takes with burned-in timecode and take name for review, and log notes against them.
+NAMES: none needed
+VERIFY: Each file opens, shows its timecode and take name, and every take of the day appears in the review list.
+AVOID: Never grade or trim dailies; reviewers must see the take as shot.
+NEEDS: Timecode
+no names checked
 SEE: Take; Burn-in; Slate
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dailies

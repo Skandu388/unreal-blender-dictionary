@@ -1,5 +1,10 @@
 Per-instance custom data [Unreal, expert, Reference]
 PLAIN: Extra numbers stored for each copy in an instanced mesh, giving each copy a different value.
-ASK: Use per-instance custom data to set a random tint per tree instance.
+DO: Read a custom data float per instance with the PerInstanceCustomData node, with a default for non-instanced.
+NAMES: UE class UMaterialExpressionPerInstanceCustomData; UE class UMaterialExpressionPerInstanceRandom; UE call SetCustomDataValue
+VERIFY: Each instance of a foliage mesh shows a different value.
+AVOID: Never forget the default value; a single mesh reads zero.
+NEEDS: Custom data
+names checked in: the installed engine
 SEE: Instanced static mesh; Custom primitive data; Object position
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Per-instance%20custom%20data

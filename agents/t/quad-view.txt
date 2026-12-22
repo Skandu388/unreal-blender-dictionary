@@ -1,5 +1,9 @@
 Quad view [Blender, pro, Reference]
 PLAIN: A split of the 3D Viewport into four views at once: top, front and right orthographic views and one perspective view.
-ASK: Switch the viewport to quad view so I can line up the front and side.
+DO: Toggle Quad View with View > Area > Toggle Quad View (Ctrl-Alt-Q) for four views of the same scene.
+NAMES: Blender operator bpy.ops.screen.region_quadview; Blender prop SpaceView3D.region_quadviews
+VERIFY: area.spaces[0].region_quadviews is not None (it is None in single view); a screenshot shows four viewports.
+AVOID: Never judge proportions in the perspective quad; use the orthographic ones.
+names checked in: both
 SEE: Orthographic view; Camera view; Snapping
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quad%20view

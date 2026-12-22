@@ -1,5 +1,10 @@
 Premultiplied alpha [General, pro, Reference]
 PLAIN: Two ways to store alpha: straight keeps colour separate from opacity; premultiplied has already multiplied colour by it.
-ASK: Use premultiplied alpha to avoid dark halos.
+DO: Know whether an image is premultiplied and convert it with the right node before and after colour operations.
+NAMES: Blender node CompositorNodeAlphaOver; Blender prop Image.alpha_mode
+VERIFY: Edges show no dark or light fringe after compositing.
+AVOID: Never colour-correct premultiplied images without un-premultiplying.
+NEEDS: Deep compositing
+names checked in: the manual
 SEE: Alpha; Compositing; Blend modes
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Premultiplied%20alpha

@@ -1,9 +1,10 @@
 Weld modifier [Blender, pro, Useful]
 PLAIN: Merges nearby vertices automatically, either by distance or by connected parts.
-DO: Add a Weld modifier to merge nearby vertices.
-NAMES: Blender modifier Weld
-VERIFY: Vertex count drops by the merged amount.
-AVOID: Never weld with a large distance.
-names checked in: the manual
+DO: Add a Weld modifier and set a small Distance to merge the close vertices.
+NAMES: Blender modifier type WELD; Blender operator bpy.ops.object.modifier_add
+VERIFY: The evaluated mesh has fewer vertices than the original.
+AVOID: Never use a Distance above the smallest feature.
+NEEDS: Merge by Distance
+names checked in: both
 SEE: Boolean modifier; Mirror modifier; Merge by Distance
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weld%20modifier

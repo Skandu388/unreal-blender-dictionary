@@ -1,5 +1,10 @@
 Driver variable [Blender, pro, Useful]
 PLAIN: A named input of a driver, such as a property, a bone's transform or the distance between two objects, which the driver's formula can use by name.
-ASK: Add a Transform Channel driver variable reading the elbow bone X rotation.
+DO: Add a driver variable, pick its type and target, and use its name in the expression.
+NAMES: Blender collection Driver.variables; Blender enum SINGLE_PROP; Blender enum TRANSFORMS
+VERIFY: Print driver.variables[0].name and targets[0].data_path; the driven value changes with the source.
+AVOID: Do not repeat variable names; the expression becomes ambiguous.
+NEEDS: Driver (Blender)
+names checked in: both
 SEE: Driver; Expression (driver); Custom property
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Driver%20variable

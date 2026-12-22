@@ -1,5 +1,10 @@
 Depth of field object [Blender, pro, Reference]
 PLAIN: In a Blender camera, the object whose distance is used as the focus point.
-ASK: Use an empty as the depth of field object.
+DO: Set the camera's depth of field focus object to the subject so focus follows it.
+NAMES: Blender prop CameraDOFSettings.focus_object; Blender prop CameraDOFSettings.use_dof; Blender prop CameraDOFSettings.aperture_fstop
+VERIFY: Read camera.data.dof.focus_object; in the render the subject is sharp and objects nearer or farther are blurred.
+AVOID: Never leave focus_object empty while also typing a focus distance that disagrees.
+NEEDS: Focus settings
+names checked in: the manual
 SEE: Focus pull; Camera object; Depth of field
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Depth%20of%20field%20object

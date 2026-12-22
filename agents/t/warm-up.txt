@@ -1,5 +1,9 @@
 Warm-up [Unreal, pro, Useful]
 PLAIN: Running an effect for a few seconds in advance so it is already full when it appears.
-ASK: Set a warm-up of 3 seconds so the chimney smoke is full when the level loads.
+DO: Set Warmup Time on the Niagara System so the effect starts already running.
+NAMES: UE property WarmupTime
+VERIFY: The first frame shows a full effect.
+AVOID: Do not use a long warm-up for many instances.
+names checked in: the installed engine
 SEE: Determinism; Lifetime; Niagara System
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Warm-up

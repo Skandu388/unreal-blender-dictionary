@@ -1,5 +1,10 @@
 Limiter [General, pro, Reference]
 PLAIN: A compressor that stops a signal passing a chosen level, while quieter signals pass through unchanged.
-ASK: Put a limiter at -1 dB on the master to stop clipping.
+DO: Add a dynamics processor as a limiter on the master submix with a ceiling and a fast attack.
+NAMES: UE class USubmixEffectDynamicsProcessorPreset; UE struct FSubmixEffectDynamicsProcessorSettings; UE class USoundSubmix
+VERIFY: Play the loudest passage; the peak meter never passes the ceiling.
+AVOID: Never raise the input until it distorts; use gain staging first.
+NEEDS: Dynamic range; LUFS
+names checked in: the installed engine
 SEE: Compression; LUFS
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Limiter

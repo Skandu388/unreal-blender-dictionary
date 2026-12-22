@@ -1,5 +1,10 @@
 Candela [General, core, Useful]
 PLAIN: A unit for how bright a light is in one direction.
-ASK: Set the spot light to candelas so the IES profile matches.
+DO: Set a light intensity in candelas when the unit is per direction, and keep the unit the same across lights.
+NAMES: UE enum ELightUnits; UE class ULightComponent
+VERIFY: Read the intensity unit on every light: all the same; two lights with equal values look equally bright.
+AVOID: Never mix lumens and candelas without conversion.
+NEEDS: Lumen (unit of light)
+names checked in: the installed engine
 SEE: Lumen (unit of light); Intensity; Lumen unit
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Candela

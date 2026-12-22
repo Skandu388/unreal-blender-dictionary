@@ -1,5 +1,9 @@
 Dependency graph [Blender, expert, Reference]
 PLAIN: Blender's internal record of what depends on what, used to work out the final, evaluated state of the scene.
-ASK: Get the evaluated object from the depsgraph to read the final mesh.
+DO: Read evaluated data from the dependency graph returned by context.evaluated_depsgraph_get().
+NAMES: Blender method Context.evaluated_depsgraph_get; Blender class bpy.types.Depsgraph
+VERIFY: obj.evaluated_get(depsgraph) returns the evaluated object.
+AVOID: Never read evaluated data from the original object.
+names checked in: both
 SEE: Python API; Modifier stack; Driver
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dependency%20graph

@@ -1,5 +1,10 @@
 Light card [Unreal, pro, Reference]
 PLAIN: A bright shape placed on the LED wall, or in its virtual stage, to light actors with a chosen shape of light.
-ASK: Add a Light card above the actor for a rim light.
+DO: Add a light card actor to the nDisplay stage, set its shape, colour, brightness and position on the wall.
+NAMES: UE class ADisplayClusterLightCardActor; UE class ADisplayClusterRootActor
+VERIFY: Start the stage; the card appears as a bright shape on the wall and the actor's face shows its light.
+AVOID: Never place a light card inside the inner frustum; it will show in camera.
+NEEDS: LED volume; Inner frustum
+names checked in: the installed engine
 SEE: LED volume; ICVFX; Outer frustum
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20card

@@ -1,5 +1,10 @@
 Pillarbox [General, pro, Reference]
 PLAIN: Black bars at the left and right of a picture that is narrower than the screen it is shown on.
-ASK: Pillarbox the 4:3 clip.
+DO: Fit narrower content into the wider screen with black bars at left and right, not by stretching.
+NAMES: UE class UCineCameraComponent; UE prop UCineCameraComponent.bConstrainAspectRatio
+VERIFY: The displayed picture keeps its aspect ratio and bars appear on the left and right.
+AVOID: Never stretch the picture to fill the screen.
+NEEDS: Safe area
+names checked in: the installed engine
 SEE: Letterbox; 4:3
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pillarbox

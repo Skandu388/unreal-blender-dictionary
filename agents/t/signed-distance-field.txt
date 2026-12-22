@@ -1,5 +1,10 @@
 Signed distance field [General, pro, Useful]
 PLAIN: A map that stores, for each point in space, how far it is from the nearest surface, with a sign that tells inside from outside.
-ASK: Generate a signed distance field of the statue so the smoke can collide with it.
+DO: Store the distance to the nearest surface, negative inside; sample it for shadows or collision.
+NAMES: UE node DistanceToNearestSurface; UE node DistanceFieldGradient; UE cvar r.GenerateMeshDistanceFields; UE prop bGenerateMeshDistanceField
+VERIFY: Sample inside the object: value negative; on the surface: 0; outside: positive.
+AVOID: Never use distance fields on very thin meshes without checking.
+NEEDS: Distance field
+names checked in: the installed engine
 SEE: Implicit surface; Raycast; Level set
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Signed%20distance%20field

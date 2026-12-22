@@ -1,5 +1,10 @@
 Umbra [General, core, Reference]
 PLAIN: The innermost and darkest part of a shadow, where the object blocks the light source completely.
-ASK: The umbra is too dark; add some fill light.
+DO: Check the darkest part of a shadow is fully dark where the light is blocked completely.
+NAMES: Blender prop Light.shadow_soft_size; UE class ULightComponent
+VERIFY: Sample the core of the shadow: no direct light contribution (value matches only ambient).
+AVOID: Never read a soft partial edge as umbra.
+NEEDS: Penumbra
+names checked in: both
 SEE: Penumbra; Shadow; Soft shadows
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Umbra

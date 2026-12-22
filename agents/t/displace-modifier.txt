@@ -1,5 +1,10 @@
 Displace modifier [Blender, pro, Reference]
 PLAIN: Moves vertices along their normals by an image or texture.
-ASK: Add a Displace modifier with the heightmap texture and strength 0.5.
+DO: Add a Displace modifier with a texture and set Strength and Midlevel.
+NAMES: Blender modifier type DISPLACE; Blender operator bpy.ops.object.modifier_add
+VERIFY: Vertices move along their normals.
+AVOID: Never use it on a mesh with too few vertices.
+NEEDS: Modifier stack
+names checked in: both
 SEE: Subdivision Surface modifier; Remesh modifier; Texture node
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Displace%20modifier

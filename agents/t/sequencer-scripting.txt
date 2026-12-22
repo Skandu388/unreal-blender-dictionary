@@ -1,5 +1,10 @@
 Sequencer scripting [Unreal, expert, Reference]
 PLAIN: Controlling Sequencer from Python or Blueprint code instead of by hand.
-ASK: Use Sequencer scripting in Python to add a camera cut for every shot.
+DO: Use the Sequencer Python or Blueprint functions to add bindings, tracks and sections.
+NAMES: UE class UMovieSceneSequenceExtensions; UE class UMovieSceneSectionExtensions; UE class ULevelSequenceEditorBlueprintLibrary; UE struct FMovieSceneBindingProxy
+VERIFY: After the script runs, the sequence shows the tracks.
+AVOID: Never edit the sequence asset directly without opening it first.
+NEEDS: Section
+names checked in: the installed engine
 SEE: Level Sequence; Track; Sequencer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sequencer%20scripting

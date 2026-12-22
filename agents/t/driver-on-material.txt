@@ -1,5 +1,9 @@
 Driver on material [Blender, pro, Reference]
 PLAIN: A Blender driver is a rule that controls one property from other properties or from an object's movement.
-ASK: Add a driver so the emission strength follows the object's Z location.
+DO: Add a driver to a material property and set its type and expression, so another property or object controls it.
+NAMES: Blender call bpy_struct.driver_add; Blender prop Driver.type; Blender prop Driver.expression; Blender prop FCurve.data_path
+VERIFY: Change the source value and read back the target property; it must follow.
+AVOID: Never type a data path by hand when it can be copied; a wrong path fails silently.
+names checked in: the manual
 SEE: Material Instance Dynamic; Parameter
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Driver%20on%20material

@@ -1,5 +1,10 @@
 Thin translucent [Unreal, expert, Reference]
 PLAIN: A shading model for thin see-through things like stained glass, where colour tints what is behind without bending light.
-ASK: Use Thin translucent for the stained glass window so colour tints without bending.
+DO: Set the shading model to Thin Translucent and feed the transmittance color for glass or film.
+NAMES: UE enum EMaterialShadingModel MSM_ThinTranslucent; UE class UMaterialExpressionThinTranslucentMaterialOutput
+VERIFY: A glass pane tints what is behind it, with specular on top.
+AVOID: Never use it for thick glass.
+NEEDS: Translucency pass
+names checked in: the installed engine
 SEE: Translucent; Shading model; Refraction
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Thin%20translucent

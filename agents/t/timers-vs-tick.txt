@@ -1,5 +1,10 @@
 Timers vs Tick [Unreal, pro, Useful]
 PLAIN: The choice between running code every frame and running it after a delay or at set intervals.
-ASK: Replace the per-frame distance check with a Timer that runs every 0.25 seconds.
+DO: Use a timer for checks needed a few times a second and Tick only for smooth per-frame work.
+NAMES: UE class FTimerManager; UE func GetWorldTimerManager; UE func SetTimer; UE func ClearTimer; UE prop PrimaryActorTick; UE prop bCanEverTick
+VERIFY: Turn Tick off: the timer logic still fires at its interval.
+AVOID: Do not leave Tick enabled when a timer is enough.
+NEEDS: Tick group
+names checked in: the installed engine
 SEE: Tick; Timer; Tick interval
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Timers%20vs%20Tick

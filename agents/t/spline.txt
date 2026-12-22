@@ -1,5 +1,10 @@
 Spline [Unreal, core, Useful]
 PLAIN: A curve made of connected smooth pieces through or near control points.
-ASK: Draw a spline along the path and put fence segments along it.
+DO: Define the path as a spline with control points and sample it by parameter, not by hand-placed vertices.
+NAMES: UE class USplineComponent; UE class USplineMeshComponent; Blender operator bpy.ops.curve.primitive_bezier_curve_add
+VERIFY: Sample at 0 and 1: ends equal the first and last point; length reads as expected.
+AVOID: Never use many points where fewer control points with tangents give the curve.
+NEEDS: Curve
+names checked in: both
 SEE: Bezier; Curve; Spline component
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spline

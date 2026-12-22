@@ -1,5 +1,9 @@
 Fixed bounds [Unreal, pro, Essential]
 PLAIN: A box you set around an effect that tells the engine where its particles are, so the effect is not wrongly hidden.
-ASK: Set fixed bounds of 500 units on the GPU smoke so it stops disappearing at the edge.
+DO: Set Calculate Bounds Mode to Fixed and enter bounds that contain the whole effect.
+NAMES: UE enum ENiagaraEmitterCalculateBoundMode
+VERIFY: The debug bounds box encloses all particles at all times, and the effect never pops out when the camera turns.
+AVOID: Do not leave Dynamic bounds on GPU emitters; bounds can be wrong.
+names checked in: the installed engine
 SEE: GPU simulation; Visibility culling; Culling
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fixed%20bounds

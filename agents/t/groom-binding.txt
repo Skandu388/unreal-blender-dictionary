@@ -1,5 +1,10 @@
 Groom binding [Unreal, pro, Useful]
 PLAIN: The asset that attaches a groom to a particular character mesh so it follows the skull and neck.
-ASK: Create a Groom Binding for this head mesh.
+DO: Create a Groom Binding asset that connects a Groom to a skeletal mesh.
+NAMES: UE class UGroomBindingAsset
+VERIFY: The Groom moves with the skeletal mesh in the viewport.
+AVOID: Do not bind to a different mesh than the one it is made for.
+NEEDS: Groom
+names checked in: the installed engine
 SEE: Groom; Skinning
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Groom%20binding

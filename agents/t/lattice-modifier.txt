@@ -1,5 +1,10 @@
 Lattice modifier [Blender, pro, Reference]
 PLAIN: Deforms the mesh using a lattice cage.
-ASK: Add a Lattice modifier and pick the cage object to squash the ball.
+DO: Add a Lattice modifier to the object and set its Object field to the lattice.
+NAMES: Blender operator bpy.ops.object.modifier_add; Blender modifier type LATTICE; Blender modifier Lattice
+VERIFY: obj.modifiers has type 'LATTICE' with its object set; the evaluated mesh bounds change when a lattice point moves.
+AVOID: Never leave the Object field empty; the modifier then does nothing.
+NEEDS: Lattice
+names checked in: both
 SEE: Lattice; Hook modifier; Mesh Deform modifier
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lattice%20modifier

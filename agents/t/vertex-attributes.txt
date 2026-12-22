@@ -1,5 +1,10 @@
 Vertex attributes [General, pro, Reference]
 PLAIN: The pieces of information stored on each vertex: position, normal, UV, colour, bone weights and more.
-ASK: Store the wind weight as a vertex attribute.
+DO: List every attribute per vertex and keep only the ones the shader reads.
+NAMES: Blender prop Mesh.attributes; Blender prop Mesh.color_attributes; Blender prop Mesh.uv_layers
+VERIFY: Attribute list equals the planned set; none unused.
+AVOID: Never keep extra UV sets or colour layers by default.
+NEEDS: Vertex
+names checked in: the manual
 SEE: Vertex; UV space; Vertex colour
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20attributes

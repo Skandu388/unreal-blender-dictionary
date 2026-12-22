@@ -1,5 +1,10 @@
 Match cut [General, pro, Reference]
 PLAIN: A cut between two shots linked because their composition matches through the action or subject.
-ASK: Do a match cut from the moon to the lamp.
+DO: Cut between two shots that share shape, position or movement so the first flows into the second.
+NAMES: Blender operator bpy.ops.sequencer.split
+VERIFY: Overlay the last frame of shot A and the first frame of shot B at 50 percent; the main shape sits at the same place.
+AVOID: Never match only the idea; match the screen position too.
+NEEDS: Cross-cut
+names checked in: the manual
 SEE: Cut; Continuity
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Match%20cut

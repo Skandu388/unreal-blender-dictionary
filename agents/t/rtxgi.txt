@@ -1,6 +1,11 @@
 RTXGI [General, expert, Reference]
 USE INSTEAD: Lumen unit
 PLAIN: NVIDIA's software kit for ray-traced global illumination, meaning bounced light.
-ASK: Check whether the plugin uses RTXGI probes for the bounce light.
+DO: Treat RTXGI as an NVIDIA plugin outside the stock engine: install it first, or use Lumen for bounced light.
+NAMES: none needed
+VERIFY: The plugin list of the project shows it installed and enabled before any scene uses it.
+AVOID: Do not assume it ships with Unreal Engine.
+NEEDS: Global illumination; Lumen
+no names checked
 SEE: Light probe; Global illumination; Lumen
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=RTXGI

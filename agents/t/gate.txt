@@ -1,5 +1,9 @@
 Gate [Unreal, pro, Reference]
 PLAIN: A node that opens and closes a stream of execution: signals pass through only while it is open.
-ASK: Put a Gate so firing works only while aiming.
+DO: Place a Gate node in the graph, set its start state deliberately, and call Open and Close from the events that control the flow.
+NAMES: none needed
+VERIFY: Fire the input while the gate is closed: the output exec pin must not run; open it and fire again: it runs.
+AVOID: Never leave the start state at default without checking it.
+no names checked
 SEE: Do Once; Branch; Execution pin
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gate

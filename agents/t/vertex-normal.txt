@@ -1,5 +1,10 @@
 Vertex normal [Unreal, core, Useful]
 PLAIN: A node giving the smooth surface direction of the mesh at each point, before normal maps.
-ASK: Use the vertex normal for the moss mask so normal-map detail does not affect it.
+DO: Set vertex normals by smooth shading or custom normals so curved surfaces shade smoothly.
+NAMES: Blender operator bpy.ops.mesh.normals_make_consistent; Blender prop MeshVertex.normal; UE node VertexNormalWS
+VERIFY: Overlay vertex normals: all point outward and none is zero-length; a sphere has no dark patches.
+AVOID: Never scale non-uniformly without applying scale; normals tilt wrongly.
+NEEDS: Smooth shading
+names checked in: both
 SEE: Pixel normal; Dot product; Normal map
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20normal

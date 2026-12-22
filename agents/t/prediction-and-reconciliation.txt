@@ -1,5 +1,10 @@
 Prediction and reconciliation [General, pro, Useful]
 PLAIN: The player's machine shows the result of their input at once (prediction), then corrects itself to the server's state when the server's answer arrives (reconciliation).
-ASK: Use client-side prediction with server reconciliation for the dash ability so it feels instant but the server stays in charge.
+DO: Apply input on the client at once, keep unconfirmed inputs, and replay them over each server correction.
+NAMES: UE class UCharacterMovementComponent; UE class FSavedMove_Character; UE func ClientAdjustPosition
+VERIFY: Run with simulated lag: the local player moves without delay and corrections stay invisible or small.
+AVOID: Never let the client's result override the server.
+NEEDS: Reliable and unreliable
+names checked in: the installed engine
 SEE: Lag compensation; Rollback; Server authority
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Prediction%20and%20reconciliation

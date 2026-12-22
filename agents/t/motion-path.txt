@@ -1,5 +1,9 @@
 Motion path [Blender, pro, Reference]
 PLAIN: A line drawn in the viewport showing where an object or bone travels over a range of frames.
-ASK: Show a motion path for the hand bone over 50 frames.
+DO: Calculate the path from the Motion Paths panel for the frame range being judged.
+NAMES: Blender operator bpy.ops.object.paths_calculate; Blender operator bpy.ops.object.paths_clear
+VERIFY: A path line is visible in the viewport; the Motion Paths panel shows its frame start and end.
+AVOID: Never forget to recalculate after changing keyframes; the line is not live.
+names checked in: both
 SEE: Keyframe; Pose mode; Graph Editor
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motion%20path

@@ -1,10 +1,10 @@
 Landscape layer [Unreal, core, Useful]
 PLAIN: Separate layers of terrain edits stacked on a landscape, like layers in a photo editor; each can be hidden, reordered or adjusted.
-DO: Add a layer in Landscape Paint mode via Target Layers and create its Layer Info asset.
-NAMES: UE class ULandscapeLayerInfoObject; UE node Landscape Layer Blend; UE menu Modes > Landscape > Paint > Target Layers
-VERIFY: Each layer listed in Target Layers has a Layer Info; painting shows its material in the viewport.
-AVOID: Do not paint a layer without a Layer Info asset.
-NEEDS: Landscape; Layer Info
+DO: Create a layer info object per paint layer and name it exactly as the Landscape Layer Blend entry; assign it on the landscape.
+NAMES: UE class ULandscapeLayerInfoObject; UE prop ULandscapeLayerInfoObject::LayerName; UE prop ULandscapeLayerInfoObject::bNoWeightBlend; UE class UMaterialExpressionLandscapeLayerBlend
+VERIFY: Paint a stroke: the layer weight appears in the landscape's layer list and the surface changes.
+AVOID: Never rename the layer in the Material only; the info object name must match.
+NEEDS: Landscape material
 names checked in: the installed engine
 SEE: Landscape layer blend; Landscape material; Landscape
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Landscape%20layer

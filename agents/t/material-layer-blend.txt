@@ -1,5 +1,10 @@
 Material Layer Blend [Unreal, pro, Useful]
 PLAIN: A saved asset that says how one Material Layer is mixed onto the layer below it, usually using a mask.
-ASK: Use a Material Layer Blend with a height mask so rust collects in the cracks.
+DO: Create a Material Layer Blend asset that defines how the upper layer is masked onto the lower one, and select it in the layer stack.
+NAMES: UE class UMaterialFunctionMaterialLayerBlend; UE class UMaterialExpressionMaterialAttributeLayers
+VERIFY: Change the blend mask: the upper layer's area changes in the preview.
+AVOID: Never use a blend that ignores the mask input.
+NEEDS: Material Layer
+names checked in: the installed engine
 SEE: Material Layer; Height lerp; Lerp
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20Layer%20Blend

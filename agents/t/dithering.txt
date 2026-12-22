@@ -1,5 +1,10 @@
 Dithering [General, pro, Essential]
 PLAIN: Adding tiny noise so steps in a gradient blend into smoothness.
-ASK: Turn on dithering when converting to 8-bit.
+DO: Add a small noise before reducing bit depth to hide banding in gradients.
+NAMES: Blender prop RenderSettings.dither_intensity
+VERIFY: Zoom a dark gradient: no stepped bands; dither_intensity reads above 0.
+AVOID: Never dither a data texture.
+NEEDS: Banding
+names checked in: the manual
 SEE: Banding; Bit depth; Film grain
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dithering

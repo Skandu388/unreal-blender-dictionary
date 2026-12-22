@@ -1,5 +1,10 @@
 Masked vs translucent for foliage [Unreal, pro, Useful]
 PLAIN: The decision between cut-out (masked) and see-through (translucent) for leaves and hair.
-ASK: Use a masked blend mode for the leaves, not translucent.
+DO: Set foliage blend mode to Masked and drive Opacity Mask from the leaf alpha; use Translucent only for soft effects.
+NAMES: UE enum EBlendMode BLEND_Masked; UE enum EBlendMode BLEND_Translucent; UE prop UMaterial::OpacityMaskClipValue; UE prop UMaterial::DitherOpacityMask
+VERIFY: Read back BlendMode; leaves show hard edges and sort correctly from every angle.
+AVOID: Never use Translucent for dense foliage; sorting and overdraw break.
+NEEDS: Overdraw
+names checked in: the installed engine
 SEE: Masked; Translucent; Dithered opacity
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Masked%20vs%20translucent%20for%20foliage

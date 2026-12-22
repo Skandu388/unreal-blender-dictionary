@@ -1,5 +1,10 @@
 Matrix [General, pro, Useful]
 PLAIN: A grid of numbers (for 3D, usually 4 by 4) that carries out a move, turn and resize on points, all in one go, when you multiply them together.
-ASK: Multiply the child's matrix by the parent's to get its world matrix.
+DO: Multiply 4 by 4 matrices in the right order and read translation from the last column.
+NAMES: Blender prop Object.matrix_world; Blender prop Object.matrix_local; Blender prop Object.matrix_basis; UE struct FMatrix
+VERIFY: Matrix times its inverse equals identity; translation column equals the object's position.
+AVOID: Never swap multiplication order; matrices do not commute.
+NEEDS: Transform
+names checked in: both
 SEE: Identity; Homogeneous coordinates; Inheritance of transforms
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Matrix

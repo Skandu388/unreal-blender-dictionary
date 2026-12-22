@@ -1,5 +1,10 @@
 Smoothstep [General, pro, Useful]
 PLAIN: A blend between 0 and 1 that eases in and out, instead of a hard straight line.
-ASK: Use smoothstep to fade the mask in softly between 0.2 and 0.6.
+DO: Use smoothstep to ease between two edges instead of a straight ramp.
+NAMES: UE node SmoothStep; Blender node ShaderNodeMapRange
+VERIFY: At t=0 and t=1 the curve is flat: slope 0; midpoint equals 0.5.
+AVOID: Never use it on values outside the edges without clamping.
+NEEDS: Interpolation
+names checked in: both
 SEE: Lerp; Easing; Remap
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smoothstep

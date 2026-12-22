@@ -1,5 +1,9 @@
 Timeline cache [Blender, pro, Reference]
 PLAIN: The coloured bar in Blender's timeline that shows which frames of the simulation are cached.
-ASK: Check the timeline cache bar to see how many frames are baked.
+DO: Read the cache bar in the Timeline: the coloured region shows frames already simulated or baked.
+NAMES: Blender editor Timeline
+VERIFY: The bar covers the whole frame range after baking.
+AVOID: Do not scrub before baking; the sim recalculates.
+names checked in: the manual
 SEE: Physics cache; Bake
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Timeline%20cache

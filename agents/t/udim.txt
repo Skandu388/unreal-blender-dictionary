@@ -1,5 +1,9 @@
 UDIM [General, pro, Useful]
 PLAIN: A way of using several UV squares side by side (tiles 1001, 1002, 1003 ...), each with its own texture, so a big model can have lots of detail.
-ASK: Import the head, body and hands textures named Skin.1001 to Skin.1003 as one UDIM virtual texture.
+DO: Name texture files with UDIM tile numbers and import them as a UDIM set; the UVs go into separate 1001, 1002 tiles.
+NAMES: UE call ImportTextureUDIM; UE class UUDIMTextureFunctionLibrary; Blender prop Image.source
+VERIFY: The texture shows all tiles; each UV tile maps to its own file.
+AVOID: Never put a UV island across a tile border.
+names checked in: both
 SEE: Virtual texture streaming; UV map; UV space
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UDIM

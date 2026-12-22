@@ -1,5 +1,10 @@
 Voxel [General, core, Useful]
 PLAIN: A cube-shaped volume pixel.
-ASK: Use a voxel size of 2 centimetres for the close-up smoke.
+DO: Use voxels where a regular 3D grid fits, and set the voxel size by the finest detail.
+NAMES: Blender operator bpy.ops.object.voxel_remesh; Blender modifier Remesh
+VERIFY: Detail is no smaller than the voxel size; the voxel count stays within budget.
+AVOID: Never use tiny voxels without checking memory.
+NEEDS: Mesh
+names checked in: the manual
 SEE: Remesh; Modeling Mode; Grid3D collection
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Voxel

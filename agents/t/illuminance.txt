@@ -1,5 +1,10 @@
 Illuminance [General, pro, Useful]
 PLAIN: How much light falls on a surface, weighted for human vision.
-ASK: Light the scene like an overcast day, about 1,000 lux.
+DO: Measure light on a surface in lux and set lights to reach the target level.
+NAMES: Blender prop Light.energy; UE class ULightComponent
+VERIFY: Sample the lit surface: lux within 10 percent of target.
+AVOID: Never use illuminance for the output of a lamp; that is flux.
+NEEDS: Lux
+names checked in: both
 SEE: Lux; Irradiance
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Illuminance

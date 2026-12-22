@@ -1,5 +1,9 @@
 ID map [General, pro, Useful]
 PLAIN: A flat-coloured image where each colour marks a different part of a model, so a tool can pick out and paint or tint that part alone.
-ASK: Use an ID map so the player can tint the jacket separately from the trousers.
+DO: Fill each part with one unique flat color, import without compression or filtering, and read the colors as masks.
+NAMES: UE enum TC_Masks; UE prop UTexture::SRGB; UE enum TF_Nearest; UE enum TMGS_NoMipmaps
+VERIFY: Sample two pixels per part: identical color inside a part, different between parts.
+AVOID: Never use filtered mipmaps; colors blend at the borders.
+names checked in: the installed engine
 SEE: Channel packing; Texture sample; Mask
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ID%20map

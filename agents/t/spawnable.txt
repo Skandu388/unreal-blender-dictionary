@@ -1,5 +1,10 @@
 Spawnable [Unreal, pro, Useful]
 PLAIN: An object that Sequencer itself creates when the sequence plays and removes when it ends (it shows a lightning-bolt marker).
-ASK: Make the cinematic camera a Spawnable so it does not stay in the level.
+DO: Convert the binding to spawnable so Sequencer creates it at play and removes it at the end.
+NAMES: UE struct FMovieSceneSpawnable; UE class UMovieSceneSpawnTrack
+VERIFY: The actor does not exist in the level before play, exists during the sequence and is removed after.
+AVOID: Never reference the spawned actor from level Blueprints.
+NEEDS: Possessable
+names checked in: the installed engine
 SEE: Possessable; Binding; Sequencer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spawnable

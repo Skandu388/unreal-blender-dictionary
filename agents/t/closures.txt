@@ -1,5 +1,10 @@
 Closures [Blender, expert, Reference]
 PLAIN: A zone that wraps a small piece of node logic as a reusable function, which can be passed to other node groups and run there.
-ASK: Use a Closure so the caller can pass the falloff function into the group.
+DO: Wrap logic in a Closure zone and run it with Evaluate Closure.
+NAMES: Blender node Closure; Blender node id NodeClosureInput; Blender node id NodeClosureOutput; Blender node id NodeEvaluateClosure
+VERIFY: Evaluate Closure outputs the same values as the logic inside the zone.
+AVOID: Never evaluate with sockets that do not match the closure's signature.
+NEEDS: Bundles
+names checked in: both
 SEE: Bundles; Node group; Geometry Nodes
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Closures

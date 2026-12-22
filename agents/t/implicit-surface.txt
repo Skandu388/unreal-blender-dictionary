@@ -1,5 +1,10 @@
 Implicit surface [General, expert, Reference]
 PLAIN: A shape defined by a formula or a field instead of triangles, such as 'all points one metre from here'.
-ASK: Describe the blob as an implicit surface: every point 1 m from the centre.
+DO: Define the shape by a function f(p) and extract the surface where f(p) equals the chosen value.
+NAMES: Blender node GeometryNodeVolumeToMesh; Blender node GeometryNodeMeshToSDFGrid
+VERIFY: Sample f on the surface: value equals the level (zero); inside has the opposite sign.
+AVOID: Never mesh with a step larger than the thinnest feature.
+NEEDS: Signed distance field
+names checked in: the manual
 SEE: Signed distance field; Level set
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Implicit%20surface

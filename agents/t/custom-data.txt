@@ -1,6 +1,11 @@
 Custom data [Unreal, expert, Reference]
 SAME AS: Per-instance custom data
 PLAIN: Extra numbers attached to a single object or to each copy of an instanced mesh that a Material can read, for variation or masks.
-ASK: Read custom data in the material to tint each tree differently.
+DO: Store per-instance values in the instanced mesh's custom data floats and read them in the Material.
+NAMES: UE call SetCustomDataValue; UE prop NumCustomDataFloats; UE class UMaterialExpressionPerInstanceCustomData
+VERIFY: Two instances show different values from the same Material.
+AVOID: Never read an index beyond NumCustomDataFloats.
+NEEDS: Per-instance custom data
+names checked in: the installed engine
 SEE: Per-instance custom data; Custom primitive data
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Custom%20data

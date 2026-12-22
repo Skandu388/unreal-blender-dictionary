@@ -1,5 +1,11 @@
 Float [General, pro, Useful]
 PLAIN: A decimal-number format taking 32 bits, good for roughly 7 significant digits.
-ASK: Store positions as 32-bit floats and colours as half floats.
+DO: Use 32-bit float and expect about 7 significant digits.
+NAMES: none needed
+SET: about 7 significant digits
+VERIFY: Compare with a double result: differences appear after about 7 digits.
+AVOID: Never compare floats for equality; use a tolerance.
+NEEDS: Double
+no names checked
 SEE: Half; Double; Large World Coordinates
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Float

@@ -1,6 +1,11 @@
 Sub-steps [General, pro, Reference]
 SAME AS: Sub-stepping
 PLAIN: Extra small steps the solver runs inside each frame to be more accurate.
-ASK: Raise the physics sub-steps so the fast-moving crate stops passing through the wall.
+DO: Enable Substepping and set Max Substeps so physics steps smaller than the frame.
+NAMES: UE property bSubstepping; UE property MaxSubstepDeltaTime; UE property MaxSubsteps
+VERIFY: Stacks of boxes stay steady at low fps.
+AVOID: Do not use substeps to hide a wrong mass setup.
+NEEDS: Sub-stepping
+names checked in: the installed engine
 SEE: Time step; Sub-stepping; Solver
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sub-steps

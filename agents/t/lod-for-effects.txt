@@ -1,5 +1,10 @@
 LOD for effects [Unreal, pro, Useful]
 PLAIN: Cheaper versions of an effect used at a distance.
-ASK: Add effect LODs: full detail near, half the particles at 1500 units, only the glow at 4000.
+DO: Set distance based scalability in the Effect Type so far effects use fewer particles or turn off.
+NAMES: UE class UNiagaraEffectType; UE group Scalability
+VERIFY: At far camera distance the preview shows fewer or no particles.
+AVOID: Do not set one cull distance for all effects.
+NEEDS: Effect Type
+names checked in: the installed engine
 SEE: Scalability; Distance culling; LOD
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=LOD%20for%20effects

@@ -1,5 +1,10 @@
 Stream caching [Unreal, pro, Reference]
 PLAIN: Unreal's way of loading long audio from disk in pieces as it plays instead of keeping it all in memory.
-ASK: Stream the music files.
+DO: Enable stream caching and set the loading behaviour of long sounds to stream from disk in chunks.
+NAMES: UE cvar au.streamcaching.MinimumCacheUsage; UE prop USoundWave.LoadingBehavior; UE class USoundWave
+VERIFY: Play the long sound; the cache stats show it loading in chunks and memory stays below the cache limit.
+AVOID: Never stream very short sounds; they play late.
+NEEDS: Compression format
+names checked in: the installed engine
 SEE: Sound Wave; Compression format
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stream%20caching

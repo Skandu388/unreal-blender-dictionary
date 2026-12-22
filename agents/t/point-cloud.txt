@@ -1,5 +1,9 @@
 Point cloud [Blender, pro, Reference]
 PLAIN: An object made of individual points with no edges or faces, each able to carry attributes such as position and colour.
-ASK: Turn the scatter result into a point cloud and render it as small spheres.
+DO: Add a Point Cloud and edit points; use attributes for position and radius.
+NAMES: Blender data bpy.data.pointclouds; Blender object type POINTCLOUD; Blender operator bpy.ops.pointcloud.separate
+VERIFY: bpy.context.object.type prints 'POINTCLOUD'.
+AVOID: Never expect edges or faces.
+names checked in: both
 SEE: Distribute Points on Faces; Instance on Points; Attribute
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Point%20cloud

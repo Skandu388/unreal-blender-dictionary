@@ -1,6 +1,11 @@
 Skeletal Mesh binding [Unreal, pro, Reference]
 SAME AS: Binding
 PLAIN: A character's entry in Sequencer.
-ASK: Add the hero to Sequencer as a Skeletal Mesh Track.
+DO: Add the character to the sequence as a binding, then add a skeletal animation track under it.
+NAMES: UE class UMovieSceneSkeletalAnimationTrack; UE class USkeletalMeshComponent
+VERIFY: The binding lists the animation track and the character plays that animation when scrubbed.
+AVOID: Never treat the binding as a track; add tracks under it.
+NEEDS: Possessable; Spawnable
+names checked in: the installed engine
 SEE: Animation Track; Control Rig in Sequencer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skeletal%20Mesh%20binding

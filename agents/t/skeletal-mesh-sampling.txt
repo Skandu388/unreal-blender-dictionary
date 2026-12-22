@@ -1,5 +1,10 @@
 Skeletal mesh sampling [Unreal, pro, Useful]
 PLAIN: Reading points from the surface or bones of an animated character so particles can spawn on him.
-ASK: Use skeletal mesh sampling to spawn flames from the character's arms.
+DO: Add the Skeletal Mesh data interface and sample bones, sockets or surface to spawn from the mesh.
+NAMES: UE class UNiagaraDataInterfaceSkeletalMesh
+VERIFY: Particles spawn on the mesh surface and follow animation.
+AVOID: Do not forget the mesh must have CPU access.
+NEEDS: Data Interface
+names checked in: the installed engine
 SEE: Data Interface; Mesh renderer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skeletal%20mesh%20sampling

@@ -1,5 +1,10 @@
 Mesh to Volume modifier [Blender, pro, Reference]
 PLAIN: Turns the surface of a mesh object into a volume with a density grid.
-ASK: Add a Mesh to Volume modifier to turn the sphere into a foggy volume.
+DO: Add a Mesh to Volume modifier on a Volume object and set its Object field to the source mesh.
+NAMES: Blender modifier type MESH_TO_VOLUME; Blender operator bpy.ops.object.modifier_add
+VERIFY: The volume object shows a density grid in the viewport; the modifier lists the mesh in its Object field.
+AVOID: Never put it on the mesh itself; it belongs on a volume object.
+NEEDS: Volume object
+names checked in: both
 SEE: Volume to Mesh modifier; Volume object; Remesh modifier
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20to%20Volume%20modifier

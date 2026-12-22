@@ -1,5 +1,10 @@
 Dynamic range [General, core, Reference]
 PLAIN: The ratio between the biggest and smallest values a system can handle, for light the brightest to the darkest.
-ASK: Keep a wide dynamic range: detail in the shadows and in the sky.
+DO: Measure and control the span between the quietest and loudest parts of the mix or image.
+NAMES: UE class ULoudnessNRT; UE class USubmixEffectDynamicsProcessorPreset
+VERIFY: Analyse the final mix; the peak-to-loudness range matches the delivery target, and the quiet passages are still audible.
+AVOID: Never squash the whole mix to a flat level to look loud.
+NEEDS: LUFS; Limiter
+names checked in: the installed engine
 SEE: ISO; Exposure triangle; Colour grade
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dynamic%20range

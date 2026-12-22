@@ -1,5 +1,10 @@
 Texture memory [General, core, Essential]
 PLAIN: The memory a texture takes on the graphics card, set by its size, format and compression.
-ASK: Cut texture memory by compressing the textures and lowering the 4K ones to 2K.
+DO: Budget texture memory per size, format and compression; check the pool and shrink the biggest textures first.
+NAMES: UE cvar r.Streaming.PoolSize; UE cvar r.Streaming.UseFixedPoolSize; UE enum TMGS_Sharpen0; UE enum TC_Default
+VERIFY: Console stat command reports streaming pool use under the pool size; list textures by size and see the top ones reduced.
+AVOID: Never raise the pool size to hide oversize textures.
+NEEDS: VRAM; Mipmap
+names checked in: the installed engine
 SEE: VRAM; Mipmap; Bandwidth
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20memory

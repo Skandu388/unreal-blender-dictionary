@@ -1,5 +1,10 @@
 Custom property [Blender, pro, Useful]
 PLAIN: A value you add yourself to an object, bone, scene or other data, with a name you pick.
-ASK: Add a custom property called ik_fk on the hand control from 0 to 1.
+DO: Add a custom property on the data by key and read it with obj['name'].
+NAMES: Blender operator bpy.ops.wm.properties_add; Blender method ID.id_properties_ui; Blender function bpy.props.FloatProperty
+VERIFY: Print obj['name']; the value must equal the set one.
+AVOID: Do not use spaces or case-varying names; the key is exact.
+NEEDS: Python API
+names checked in: the installed engine
 SEE: Driver; Python API; glTF
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Custom%20property

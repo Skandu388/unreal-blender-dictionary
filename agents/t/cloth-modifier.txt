@@ -1,5 +1,10 @@
 Cloth modifier [Blender, pro, Useful]
 PLAIN: Simulates cloth, fabric that falls, folds and hangs.
-ASK: Add a Cloth modifier to the plane and pin the top edge with a vertex group.
+DO: Add Cloth, pin the fixed part with a vertex group, set quality steps and a collision object.
+NAMES: Blender modifier Cloth; Blender prop ClothSettings.quality; Blender prop ClothSettings.vertex_group_mass
+VERIFY: Scrub the timeline: cloth falls and the pinned vertices stay put.
+AVOID: Do not simulate with a low-density mesh; folds need subdivision.
+NEEDS: Collision modifier; Vertex group
+names checked in: both
 SEE: Force field; Bake; Modifier stack
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cloth%20modifier

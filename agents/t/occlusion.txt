@@ -1,5 +1,10 @@
 Occlusion [Unreal, pro, Useful]
 PLAIN: Muffling a sound when something solid is between the source and the listener.
-ASK: Enable occlusion so the music is muffled through walls.
+DO: Enable occlusion in the sound's attenuation settings so solid objects between source and listener muffle it.
+NAMES: UE prop FSoundAttenuationSettings.bEnableOcclusion; UE prop FSoundAttenuationSettings.OcclusionLowPassFilterFrequency; UE class USoundAttenuation
+VERIFY: Put a wall between source and listener; the sound becomes quieter and loses high frequencies.
+AVOID: Never enable occlusion on every sound; each costs a trace.
+NEEDS: Attenuation
+names checked in: the installed engine
 SEE: Attenuation; Reverb; Audio Volume
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Occlusion

@@ -1,5 +1,10 @@
 Circle of confusion [General, expert, Reference]
 PLAIN: The blurred disc a single point of light turns into when it is out of focus.
-ASK: Reduce the circle of confusion on the far background.
+DO: Set aperture and focus distance, and let the depth-of-field effect size each blur disc from them.
+NAMES: UE prop DepthOfFieldFstop; UE prop DepthOfFieldFocalDistance; UE prop DepthOfFieldSensorWidth; UE cvar r.DepthOfFieldQuality; Blender prop CameraDOFSettings.focus_distance; Blender prop CameraDOFSettings.aperture_fstop
+VERIFY: A point light far from the focus plane renders as a disc; a lower f-stop makes it larger.
+AVOID: Do not change focal length and expect the blur to stay the same.
+NEEDS: Depth of field; Aperture
+names checked in: both
 SEE: Depth of field; Bokeh; Depth buffer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Circle%20of%20confusion

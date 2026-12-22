@@ -1,5 +1,10 @@
 Cloth LOD [Unreal, expert, Reference]
 PLAIN: Cheaper cloth for distant characters, with a simpler setup or none.
-ASK: Disable the cloth simulation beyond 2000 units.
+DO: Disable the cloth simulation at distant LODs using Disable Cloth Simulation.
+NAMES: UE property Disable Cloth Simulation
+VERIFY: At far LODs the cloth is static.
+AVOID: Do not simulate cloth at all LODs.
+NEEDS: Chaos Cloth
+names checked in: the installed engine
 SEE: LOD; Chaos Cloth
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cloth%20LOD

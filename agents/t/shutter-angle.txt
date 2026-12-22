@@ -1,5 +1,10 @@
 Shutter angle [General, pro, Reference]
 PLAIN: The film way of stating exposure time as the open part of a spinning shutter disc, in degrees.
-ASK: Set the shutter angle to 180 degrees.
+DO: Set the shutter angle for the motion blur; 180 degrees is the usual look.
+NAMES: UE class UMoviePipelineCameraSetting; UE prop UMoviePipelineCameraSetting.ShutterTiming; Blender prop RenderSettings.motion_blur_shutter
+VERIFY: Read back the value; moving objects show blur of about the angle's share of a frame.
+AVOID: Never change shutter angle between shots of one scene without reason.
+NEEDS: Dynamic range
+names checked in: both
 SEE: Shutter speed; Motion blur; 180-degree shutter rule
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shutter%20angle

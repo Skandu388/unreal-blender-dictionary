@@ -1,5 +1,9 @@
 Houdini [General, pro, Reference]
 PLAIN: A powerful program from SideFX widely used by film and game studios to make simulations such as fire, smoke, water and destruction.
-ASK: Make the smoke in Houdini and export it as a flipbook.
+DO: Use Houdini as an outside tool for complex simulation and bring in the result as cache or VAT.
+NAMES: none needed
+VERIFY: The imported result plays in the engine matching the Houdini frame range.
+AVOID: Do not import without checking the frame count and scale.
+no names checked
 SEE: Vertex Animation Texture; Alembic; VDB
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Houdini

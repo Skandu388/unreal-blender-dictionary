@@ -1,5 +1,9 @@
 Set Effector [Blender, expert, Reference]
 PLAIN: A Geometry Nodes node that attaches an effector to a geometry so a simulation can pick it up.
-ASK: Attach the effector to the mesh with a Set Effector node named Wind.
+DO: Use a Set effector to write values to points in the Geometry Nodes simulation.
+NAMES: Blender editor Geometry Nodes; Blender node Simulation Zone
+VERIFY: The points take the set values.
+AVOID: Do not forget to connect it.
+names checked in: the manual
 SEE: Custom Effector; Collider (Geometry Nodes)
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Set%20Effector

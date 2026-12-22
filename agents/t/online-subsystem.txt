@@ -1,5 +1,9 @@
 Online Subsystem [Unreal, pro, Useful]
 PLAIN: A common layer that lets game code use online services such as Steam or Xbox Live through one set of calls, for login, sessions and friends.
-ASK: Use the Online Subsystem session interface so the same code creates a lobby on Steam and on other platforms.
+DO: Choose the default online service in the ini and use IOnlineSubsystem calls with delegates for the result.
+NAMES: UE class IOnlineSubsystem; UE ini key DefaultPlatformService
+VERIFY: IOnlineSubsystem::Get returns the chosen service and the log names it at startup.
+AVOID: Do not use the result of an asynchronous call before its delegate fires.
+names checked in: the installed engine
 SEE: Online Services; EOS; Session
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Online%20Subsystem

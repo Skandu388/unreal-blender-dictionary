@@ -1,5 +1,10 @@
 Alpha holdout [Unreal, expert, Reference]
 PLAIN: A blend mode that cuts a hole in the picture, so what is behind shows through in compositing.
-ASK: Set the Blend Mode to AlphaHoldout so this actor leaves a transparent hole in the render for the compositor.
+DO: Set the blend mode to Alpha Holdout to cut a hole in the scene's alpha for compositing.
+NAMES: UE enum EBlendMode BLEND_AlphaHoldout
+VERIFY: The render's alpha channel is transparent where the object sits.
+AVOID: Never use it for normal in-game objects; it only affects the alpha.
+NEEDS: Alpha composite
+names checked in: the installed engine
 SEE: Blend mode; Translucent
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Alpha%20holdout

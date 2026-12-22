@@ -1,5 +1,10 @@
 Net update frequency [Unreal, pro, Useful]
 PLAIN: How many times per second an Actor may send its changes, plus the distance beyond which it is not sent.
-ASK: Lower the Net update frequency of the pickup to 2.
+DO: Lower NetUpdateFrequency on slow Actors and keep MinNetUpdateFrequency below it.
+NAMES: UE prop AActor::NetUpdateFrequency; UE prop AActor::MinNetUpdateFrequency; UE func AActor::SetNetUpdateFrequency; UE prop AActor::NetCullDistanceSquared
+VERIFY: Read the property back in a client session: the replicated Actor updates at the new rate.
+AVOID: Do not leave every Actor at the default rate.
+NEEDS: Relevancy
+names checked in: the installed engine
 SEE: Relevancy; Dormancy; Tick rate
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Net%20update%20frequency

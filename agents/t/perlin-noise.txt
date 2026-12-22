@@ -1,5 +1,10 @@
 Perlin noise [General, pro, Reference]
 PLAIN: A smooth cloudy random pattern invented for film in the 1980s.
-ASK: Use Perlin noise for the soft cloud mask.
+DO: Use a Noise node for smooth cloudy variation and tune scale and detail.
+NAMES: Blender node ShaderNodeTexNoise; UE node Noise
+VERIFY: Output is smooth, values vary slowly; same coordinates give the same value.
+AVOID: Never use Perlin for sharp cell patterns; use Voronoi.
+NEEDS: Seed
+names checked in: both
 SEE: Simplex noise; fBm; Noise
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Perlin%20noise

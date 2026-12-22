@@ -1,5 +1,9 @@
 Advection [General, pro, Reference]
 PLAIN: Carrying a quantity, such as smoke density, along with the flow, like leaves moving on a river.
-ASK: Use a higher-order advection scheme so the smoke stays sharp.
+DO: Move the stored quantity (density, temperature) along the velocity field each step, using a stable scheme.
+NAMES: none needed
+VERIFY: Run the sim with a constant velocity field: the density blob must travel at that speed without growing or vanishing.
+AVOID: Never step by plain forward Euler at large time steps; it blows up or smears.
+no names checked
 SEE: Pressure solve; Niagara Fluids; Grid3D collection
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Advection

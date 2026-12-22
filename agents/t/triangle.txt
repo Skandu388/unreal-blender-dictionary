@@ -1,9 +1,10 @@
 Triangle [General, core, Essential]
 PLAIN: A face with exactly three sides.
-DO: Select triangles and convert them where possible.
-NAMES: Blender operator mesh.tris_convert_to_quads; Blender operator mesh.quads_convert_to_tris
-VERIFY: Select faces by sides equal to 3 returns the triangle list.
-AVOID: Never leave triangles on deforming areas.
+DO: Count and keep triangles as the final cost unit; triangulate before export when shading must match.
+NAMES: Blender modifier Triangulate; Blender operator bpy.ops.mesh.quads_convert_to_tris; Blender prop Mesh.loop_triangles
+VERIFY: Triangle count from the stats overlay equals the budget; every face has 3 vertices after triangulation.
+AVOID: Never judge cost by quad count.
+NEEDS: Vertex
 names checked in: the manual
 SEE: Mesh; Vertex; Winding order
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Triangle

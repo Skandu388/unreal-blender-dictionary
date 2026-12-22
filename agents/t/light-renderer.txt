@@ -1,5 +1,9 @@
 Light renderer [Unreal, pro, Useful]
 PLAIN: Makes each particle give off real light that brightens nearby surfaces, for example flying embers lighting a wall.
-ASK: Add a light renderer to the fireball, one light only, radius 300.
+DO: Add a Light renderer to the emitter so particles cast real light.
+NAMES: UE class UNiagaraLightRendererProperties
+VERIFY: The surroundings brighten at particle positions in the viewport.
+AVOID: Do not give many particles lights; limit the count.
+names checked in: the installed engine
 SEE: Emissive; Renderer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20renderer

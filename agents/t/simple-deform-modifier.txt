@@ -1,5 +1,10 @@
 Simple Deform modifier [Blender, expert, Reference]
 PLAIN: Twists, bends, tapers or stretches an object along an axis.
-ASK: Add a Simple Deform modifier in Twist mode with 90 degrees.
+DO: Add a Simple Deform modifier, pick Twist, Bend, Taper or Stretch and set the axis and angle or factor.
+NAMES: Blender modifier type SIMPLE_DEFORM; Blender operator bpy.ops.object.modifier_add
+VERIFY: The evaluated mesh is twisted, bent, tapered or stretched.
+AVOID: Never forget that it works in local space.
+NEEDS: Modifier stack
+names checked in: both
 SEE: Cast modifier; Lattice modifier; Curve modifier
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Simple%20Deform%20modifier

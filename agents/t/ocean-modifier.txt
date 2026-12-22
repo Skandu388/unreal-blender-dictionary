@@ -1,5 +1,10 @@
 Ocean modifier [Blender, expert, Reference]
 PLAIN: Generates an animated deep-ocean surface made of waves, with foam data.
-ASK: Add an Ocean modifier with a wave scale of 2 and spray on.
+DO: Add an Ocean modifier and set resolution, size and wave scale.
+NAMES: Blender modifier type OCEAN; Blender operator bpy.ops.object.modifier_add
+VERIFY: The mesh becomes a tiled wave grid and moves over time.
+AVOID: Never use a huge resolution; it is slow.
+NEEDS: Modifier stack
+names checked in: both
 SEE: Force field; Bake; Modifier stack
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ocean%20modifier

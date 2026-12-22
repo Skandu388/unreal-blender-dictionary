@@ -1,5 +1,10 @@
 Grease Pencil Draw mode [Blender, pro, Reference]
 PLAIN: The mode in which you draw strokes with brushes on a Grease Pencil object.
-ASK: Enter Draw mode and draw the face outline on a new layer.
+DO: Select the Grease Pencil object, switch to Draw mode and draw the stroke on the active layer.
+NAMES: Blender mode PAINT_GREASE_PENCIL; Blender operator bpy.ops.object.mode_set; Blender operator bpy.ops.object.grease_pencil_add
+VERIFY: Read bpy.context.object.mode: prints 'PAINT_GREASE_PENCIL'; after a stroke the active layer has a frame with strokes.
+AVOID: Never draw with no active layer or no keyframe on the timeline; the stroke lands on the wrong layer or frame.
+NEEDS: Grease Pencil object; Layer (Grease Pencil)
+names checked in: both
 SEE: Grease Pencil object; Layer (Grease Pencil); Onion skinning
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Grease%20Pencil%20Draw%20mode

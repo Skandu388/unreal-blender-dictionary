@@ -1,5 +1,10 @@
 Alembic [Blender, pro, Useful]
 PLAIN: A file format that stores the computed result of an animation as baked geometry, to exchange between programs.
-ASK: Export the cloth simulation as Alembic and import it as a geometry cache.
+DO: Export baked geometry with Export Alembic, or import with Import Alembic for exchange between apps.
+NAMES: Blender operator bpy.ops.wm.alembic_export; Blender operator bpy.ops.wm.alembic_import; Blender menu File > Export > Alembic
+VERIFY: The .abc file exists; re-import it and compare vertex counts per frame.
+AVOID: Do not expect rigs, shape keys or modifiers to survive; only the baked result exports.
+NEEDS: Modifier stack
+names checked in: both
 SEE: USD; Mesh Sequence Cache modifier; FBX
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Alembic

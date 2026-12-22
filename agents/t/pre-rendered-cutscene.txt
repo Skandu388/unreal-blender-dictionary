@@ -1,5 +1,10 @@
 Pre-rendered cutscene [General, pro, Useful]
 PLAIN: A cutscene rendered in advance and played back as a video file.
-ASK: Render the opening as a pre-rendered cutscene at 4K and play it from the menu.
+DO: Render the cutscene to a video file with the render queue and play it with a media player in the game.
+NAMES: UE class UMoviePipelineQueue; UE class UMediaPlayer
+VERIFY: The video plays at the set resolution and frame rate and the game resumes at its end.
+AVOID: Never render at a size or frame rate that the target player does not support.
+NEEDS: Movie Render Queue; In-game cinematic
+names checked in: the installed engine
 SEE: In-game cinematic; Cutscene; Movie Render Queue
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pre-rendered%20cutscene

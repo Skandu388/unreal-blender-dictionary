@@ -1,5 +1,10 @@
 Dolly zoom [General, pro, Reference]
 PLAIN: The camera moves towards or away from the subject while the lens zooms the opposite way, so the subject stays the same size but the background seems to stretch or shrink.
-ASK: Do a dolly zoom on her face as she realises.
+DO: Move the camera along its axis while changing the focal length the opposite way so the subject keeps its size and the background stretches.
+NAMES: UE prop UCineCameraComponent.CurrentFocalLength; UE class UCineCameraComponent
+VERIFY: In the first and last frame the subject occupies the same frame area while the background size changes.
+AVOID: Never key camera distance and focal length with different easing; the subject size will pulse.
+NEEDS: Zoom vs dolly; Zoom lens
+names checked in: the installed engine
 SEE: Zoom vs dolly; Dolly; Field of view
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dolly%20zoom

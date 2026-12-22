@@ -1,5 +1,10 @@
 Hit stop [General, pro, Useful]
 PLAIN: A very short freeze of the characters when an attack connects, so the hit feels heavy.
-ASK: Add hit stop to the sword hit by briefly setting the attacker's Custom Time Dilation near zero.
+DO: Freeze or slow the two characters for a few frames at the moment of impact, then restore normal time.
+NAMES: UE func UGameplayStatics::SetGlobalTimeDilation; UE prop AActor::CustomTimeDilation
+VERIFY: Read back the time dilation value after the pause: it must return to 1.0.
+AVOID: Never leave global dilation low after the timer; slow only the actors involved when others must keep moving.
+NEEDS: Timers vs Tick
+names checked in: the installed engine
 SEE: Game feel; Camera shake; I-frames
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hit%20stop

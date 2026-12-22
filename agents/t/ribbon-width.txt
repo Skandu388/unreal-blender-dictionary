@@ -1,5 +1,10 @@
 Ribbon Width [Unreal, pro, Useful]
 PLAIN: How wide the strip of a ribbon effect is at each point along it.
-ASK: Set the ribbon width to 10 so the trail is easy to see.
+DO: Set the Ribbon Width Binding on the Ribbon renderer or write width in Ribbon Attributes.
+NAMES: UE property Ribbon Width Binding
+VERIFY: The ribbon shows the set width in the preview.
+AVOID: Do not scale the ribbon with mesh scale.
+NEEDS: Ribbon renderer
+names checked in: the installed engine
 SEE: Ribbon renderer; Ribbon ID; Scale Color
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ribbon%20Width

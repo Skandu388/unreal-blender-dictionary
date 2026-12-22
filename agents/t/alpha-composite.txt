@@ -1,5 +1,10 @@
 Alpha composite [Unreal, expert, Reference]
 PLAIN: A translucent blend mode that treats colour as already multiplied by opacity, which makes fades behave correctly.
-ASK: Set the Blend Mode to AlphaComposite (Premultiplied Alpha) so the fading UI icon keeps clean edges.
+DO: Set the blend mode to Alpha Composite so premultiplied alpha blends correctly over the scene.
+NAMES: UE enum EBlendMode BLEND_AlphaComposite; UE enum EDecalBlendMode DBM_AlphaComposite
+VERIFY: A translucent edge shows no dark fringe against a bright background.
+AVOID: Never feed unpremultiplied color into it.
+NEEDS: Modulate
+names checked in: the installed engine
 SEE: Translucent; Blend mode
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Alpha%20composite

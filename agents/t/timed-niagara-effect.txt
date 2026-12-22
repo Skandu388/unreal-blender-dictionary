@@ -1,5 +1,10 @@
 Timed Niagara Effect [Unreal, pro, Useful]
 PLAIN: A Niagara effect that plays for a set time and then ends by itself.
-ASK: Make the hit spark a timed Niagara effect that lasts half a second.
+DO: Spawn a Niagara effect that destroys itself after a set time, using a Niagara System asset and a duration.
+NAMES: UE class UNiagaraSystem
+VERIFY: The effect actor disappears after the duration in play.
+AVOID: Do not leave looping systems with no end; they leak.
+NEEDS: Warm-up
+names checked in: the installed engine
 SEE: Niagara; Niagara System
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Timed%20Niagara%20Effect

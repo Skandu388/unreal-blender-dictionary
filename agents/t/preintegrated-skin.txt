@@ -1,5 +1,10 @@
 Preintegrated skin [Unreal, expert, Reference]
 PLAIN: A cheaper skin shading model that fakes scattering from surface curvature instead of a blur.
-ASK: Use Preintegrated skin on the mobile build to save cost.
+DO: Set the shading model to Preintegrated Skin and feed a scatter-curve texture from the subsurface setup.
+NAMES: UE enum EMaterialShadingModel MSM_PreintegratedSkin
+VERIFY: A face under a light shows soft falloff without a profile asset.
+AVOID: Never expect screen-space scatter; it is a cheaper model.
+NEEDS: Subsurface profile
+names checked in: the installed engine
 SEE: Subsurface profile; Shading model
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Preintegrated%20skin

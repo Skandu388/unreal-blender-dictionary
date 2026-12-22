@@ -1,7 +1,7 @@
 Vertex group [Blender, core, Essential]
 PLAIN: A named set of points with weights, used as a mask for modifiers, particles and nodes.
 DO: Create a named vertex group and assign selected vertices with a weight.
-NAMES: Blender operator bpy.ops.object.vertex_group_add; Blender operator bpy.ops.object.vertex_group_assign; Blender method VertexGroup.add
+NAMES: Blender operator bpy.ops.object.vertex_group_add; Blender operator bpy.ops.object.vertex_group_assign; Blender collection Object.vertex_groups
 SET: weight 0.0 to 1.0
 VERIFY: Print [g.name for g in obj.vertex_groups] and group.weight(index) for a sample vertex.
 AVOID: Do not rename groups used by an armature: bone names must match.

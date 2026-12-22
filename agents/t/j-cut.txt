@@ -1,5 +1,10 @@
 J-cut [General, pro, Reference]
 PLAIN: A transition where the sound of the next scene starts before its picture appears.
-ASK: Use a J-cut so her voice starts before the picture.
+DO: Start the next scene's audio strip a few frames before its picture strip begins.
+NAMES: Blender operator bpy.ops.sequencer.split; Blender operator bpy.ops.sequencer.sound_strip_add
+VERIFY: On the timeline the sound strip of shot B starts earlier than its picture strip; playback hears B before seeing it.
+AVOID: Never lead the sound by so long that it confuses which scene is current.
+NEEDS: L-cut
+names checked in: the manual
 SEE: L-cut; Cut; Audio Track
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=J-cut

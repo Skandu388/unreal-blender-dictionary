@@ -1,5 +1,11 @@
 AgX [Blender, core, Useful]
 PLAIN: A view transform that squeezes very bright colours gently towards white instead of clipping, giving more natural-looking highlights.
-ASK: Switch the view transform to AgX so the bright lamp does not clip to flat orange.
+DO: Set the scene view transform to AgX for colour that rolls off to white without clipping.
+NAMES: Blender prop ColorManagedViewSettings.view_transform; Blender enum AgX
+SET: view_transform = AgX
+VERIFY: Print scene.view_settings.view_transform; it must read 'AgX'.
+AVOID: Do not change the view transform after look development without re-checking the exposure.
+NEEDS: Filmic
+names checked in: both
 SEE: Color management (Blender); Filmic; OpenEXR
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=AgX

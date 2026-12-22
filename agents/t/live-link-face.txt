@@ -1,5 +1,10 @@
 Live Link Face [Unreal, pro, Reference]
 PLAIN: Epic's free iPhone app that streams a performer's facial movement into Unreal.
-ASK: Use Live Link Face to stream my expressions to the MetaHuman.
+DO: Run the Live Link Face app on the iPhone, add the source in Unreal and bind its subject to the character's face.
+NAMES: UE class ULiveLinkFaceSourceSettings; UE class ULiveLinkComponentController
+VERIFY: The subject appears in the Live Link window; the character's face blends move with the performer's.
+AVOID: Never run the phone and the PC on different networks.
+NEEDS: Live Link; Facial capture
+names checked in: the installed engine
 SEE: Live Link; MetaHuman Animator; Facial capture
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Live%20Link%20Face

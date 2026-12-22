@@ -1,5 +1,10 @@
 Parent space [General, pro, Useful]
 PLAIN: The space of the object a child is attached to.
-ASK: Offset the sword in its parent's space so it stays in the hand when the arm moves.
+DO: Convert a child's values into and out of parent space before comparing them.
+NAMES: Blender prop Object.matrix_parent_inverse; Blender prop Object.parent; UE class USceneComponent
+VERIFY: Child local position times the parent matrix equals the child's world position.
+AVOID: Never edit local values and expect world values.
+NEEDS: Local space
+names checked in: both
 SEE: Hierarchy; Parenting; Local space
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Parent%20space

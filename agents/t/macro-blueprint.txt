@@ -1,5 +1,10 @@
 Macro (Blueprint) [Unreal, pro, Useful]
 PLAIN: A reusable piece of graph that is expanded into the graph where it is used when the Blueprint compiles.
-ASK: Make a Macro with two exits for success and failure.
+DO: Put a reusable graph segment in a Blueprint Macro Library or the Blueprint's macro list, then use it as a custom node.
+NAMES: UE enum BPTYPE_MacroLibrary
+VERIFY: After editing, recompile the users: the new behaviour shows in each using Blueprint.
+AVOID: Do not use macros where an overridable function is needed; macros cannot be overridden.
+NEEDS: Blueprint Macro Library
+names checked in: the installed engine
 SEE: Function (Blueprint); Blueprint Macro Library; Execution pin
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Macro%20%28Blueprint%29

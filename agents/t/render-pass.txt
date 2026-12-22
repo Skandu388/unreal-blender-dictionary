@@ -1,10 +1,10 @@
 Render pass [Blender, core, Useful]
 PLAIN: One separate part of a render such as diffuse, shadow or depth, saved for later mixing.
-DO: Add an AOV to the view layer and output it from a shader, to get an extra image channel.
-NAMES: Blender operator bpy.ops.scene.view_layer_add_aov; Blender type AOV; Blender node ShaderNodeOutputAOV
-VERIFY: The render result lists a pass with the AOV's name.
-AVOID: Never rename the AOV in the shader without renaming it in the view layer.
-NEEDS: Multipass
-names checked in: the manual
+DO: Enable the passes in Properties > View Layer > Passes and connect them in the compositor.
+NAMES: Blender prop ViewLayer.use_pass_combined; Blender prop ViewLayer.use_pass_z; Blender prop ViewLayer.use_pass_normal; Blender prop ViewLayer.use_pass_diffuse_color
+VERIFY: Read back each use_pass_* property as True; the Render Layers node shows the matching output socket after a render.
+AVOID: Never turn on all passes; each adds render time and memory.
+NEEDS: View layer
+names checked in: both
 SEE: Compositor; View layer; OpenEXR
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Render%20pass

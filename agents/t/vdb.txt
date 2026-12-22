@@ -1,5 +1,9 @@
 VDB [General, pro, Useful]
 PLAIN: A format and library for storing sparse 3D volumes, such as smoke, clouds or fire, efficiently.
-ASK: Export the smoke simulation as a VDB sequence.
+DO: Set the fluid cache format to OpenVDB to write volumes as .vdb files.
+NAMES: Blender panel Physics > Fluid > Cache > Format > OpenVDB
+VERIFY: The cache folder holds .vdb files per frame.
+AVOID: Do not mix up with the Uni cache; the importers differ.
+names checked in: the manual
 SEE: Sparse volume; Voxel; Heterogeneous volume
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=VDB

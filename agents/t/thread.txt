@@ -1,5 +1,10 @@
 Thread [General, pro, Reference]
 PLAIN: The smallest line of instructions that the operating system can schedule on its own.
-ASK: Move the pathfinding to a worker thread so the game thread stays free.
+DO: Split work into threads only when tasks are independent; keep game-thread data access safe.
+NAMES: UE class FTickFunction
+VERIFY: Run with threads on and off: same result; wall time is lower and no race warnings.
+AVOID: Never touch the same object from two threads without a lock.
+NEEDS: Tick
+names checked in: the installed engine
 SEE: Core; Parallelism
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Thread

@@ -1,5 +1,10 @@
 Uniform scale [General, core, Useful]
 PLAIN: Resizing the same amount in all three directions, so the shape stays in proportion.
-ASK: Use a uniform scale of 1.5 so the barrel keeps its shape.
+DO: Scale all three axes by the same factor so proportions and normals stay correct.
+NAMES: Blender operator bpy.ops.transform.resize; Blender prop Object.scale
+VERIFY: Read Object.scale: x equals y equals z. Dimensions ratios stay as before.
+AVOID: Never type one value into one axis when the shape must stay in proportion.
+NEEDS: Scale
+names checked in: the manual
 SEE: Non-uniform scale; Scale
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Uniform%20scale

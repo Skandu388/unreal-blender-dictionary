@@ -1,5 +1,10 @@
 Visibility Track [Unreal, pro, Useful]
 PLAIN: A track that shows or hides an object at chosen times.
-ASK: Use a Visibility Track to hide the sword in shot 20.
+DO: Add a Visibility track to the binding and key the actor visible or hidden.
+NAMES: UE class UMovieSceneVisibilityTrack
+VERIFY: Scrub; the actor shows and hides at the keys.
+AVOID: Never use it to remove an actor that must not run logic.
+NEEDS: Section
+names checked in: the installed engine
 SEE: Transform Track; Track; Continuity
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Visibility%20Track

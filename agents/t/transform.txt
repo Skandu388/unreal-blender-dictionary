@@ -1,5 +1,10 @@
 Transform [General, core, Essential]
 PLAIN: The three things that place an object: where it is, how it is turned and how big it is.
-ASK: Reset the transform of the imported mesh so it is at 0,0,0 with no rotation and scale 1.
+DO: Set location, rotation and scale as one transform and read it back in the right space.
+NAMES: UE struct FTransform; Blender prop Object.location; Blender prop Object.rotation_euler; Blender prop Object.scale; Blender prop Object.matrix_world
+VERIFY: Read back the three parts: values equal the target; matrix_world translation equals location for an unparented object.
+AVOID: Never edit rotation and scale on a parented object without checking the parent.
+NEEDS: Local space; World space
+names checked in: both
 SEE: Translation; Rotation; Scale
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Transform

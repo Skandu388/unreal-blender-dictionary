@@ -1,5 +1,10 @@
 Focus settings [Unreal, pro, Reference]
 PLAIN: The camera's settings for where the sharp point lies: manual distance, tracking an actor, no override, or off.
-ASK: Set the Focus settings to manual distance 300 cm on the character.
+DO: Set the Cine Camera focus method and the distance or tracked actor that the focus uses.
+NAMES: UE struct FCameraFocusSettings; UE prop FCameraFocusSettings.FocusMethod; UE prop FCameraFocusSettings.ManualFocusDistance; UE prop FCameraFocusSettings.bSmoothFocusChanges
+VERIFY: Read back FocusMethod; the subject at that distance is sharp in the render and the debug focus plane sits on it.
+AVOID: Never leave the focus method on a manual distance while the subject moves.
+NEEDS: Tracking focus
+names checked in: the installed engine
 SEE: Tracking focus; Depth of field; Focus pull
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Focus%20settings

@@ -1,5 +1,10 @@
 Live Link [Both, pro, Reference]
 PLAIN: Unreal's system for streaming live data into the engine, such as motion capture, face tracking or camera tracking.
-ASK: Connect Live Link Face from the iPhone to drive the character's face.
+DO: Add a Live Link source in the Live Link window and bind a subject to the actor with a Live Link Component Controller.
+NAMES: UE class ULiveLinkComponentController; UE class ULiveLinkPreset; UE class ULiveLinkBlueprintLibrary; UE struct FLiveLinkSubjectName
+VERIFY: The subject shows a green status in the Live Link window and the bound actor moves with the incoming data.
+AVOID: Never leave the subject name different from the source's; it will not bind.
+NEEDS: Live Link Face; Facial capture
+names checked in: the installed engine
 SEE: Live Link Face; Virtual Camera; Motion capture
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Live%20Link

@@ -1,5 +1,10 @@
 Shadow catcher [Blender, pro, Reference]
 PLAIN: An object that shows only the shadows and light that fall on it, so it can be placed over a photo.
-ASK: Set the floor as a shadow catcher to place the car on the photo.
+DO: Mark the ground object as a shadow catcher so only the shadows cast on it appear over the footage.
+NAMES: Blender prop Object.is_shadow_catcher; Blender prop RenderSettings.film_transparent
+VERIFY: Render with transparent film on; the plane is invisible except for the shadow, which has partial alpha.
+AVOID: Never place the catcher where the real ground is not flat.
+NEEDS: Holdout
+names checked in: the manual
 SEE: Holdout; Plate; Film transparent
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadow%20catcher

@@ -1,5 +1,10 @@
 Asset catalog [Blender, pro, Useful]
 PLAIN: A folder-like category in Blender's Asset Browser used to organise assets, kept in a text file in the library folder.
-ASK: Create catalogs Props, Materials and Rigs in my asset library.
+DO: Create a catalog and assign assets to it so the library is browsable by folder.
+NAMES: Blender operator bpy.ops.asset.catalog_new; Blender prop AssetMetaData.catalog_id
+VERIFY: Check the catalog tree in the Asset Browser; the asset's catalog_id equals the catalog's UUID.
+AVOID: Do not move catalog files by hand; use the browser so ids stay valid.
+NEEDS: Asset Browser
+names checked in: both
 SEE: Asset library; Asset Browser; Essentials
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20catalog

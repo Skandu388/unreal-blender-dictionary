@@ -1,5 +1,10 @@
 Static component mask parameter [Unreal, expert, Reference]
 PLAIN: A static parameter that turns individual colour channels (red, green, blue, alpha) on or off before running.
-ASK: Use a static component mask parameter to choose which channel of the packed map drives the mask.
+DO: Use a Static Component Mask Parameter to choose RGBA channels in instances, with the cost removed at compile.
+NAMES: UE class UMaterialExpressionStaticComponentMaskParameter
+VERIFY: Two instances read different channels from the same texture.
+AVOID: Never use it for a value that changes at runtime.
+NEEDS: Static switch parameter
+names checked in: the installed engine
 SEE: Static switch parameter; Append and mask
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Static%20component%20mask%20parameter

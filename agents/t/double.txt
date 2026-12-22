@@ -1,5 +1,10 @@
 Double [General, pro, Useful]
 PLAIN: A decimal-number format of 64 bits, with much more precision than a float.
-ASK: Use double precision for the planet-scale positions so they do not jitter.
+DO: Use double precision when single precision loses accuracy, such as large coordinates.
+NAMES: UE struct FVector3d; UE struct FQuat4d
+VERIFY: Positions far from the origin keep millimetre accuracy after the round trip.
+AVOID: Never convert to float far from the origin before subtracting.
+NEEDS: Float; Large World Coordinates
+names checked in: the installed engine
 SEE: Float; Large World Coordinates
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Double

@@ -1,5 +1,9 @@
 Distortion [General, pro, Useful]
 PLAIN: Bending the picture behind an effect, like heat shimmer above a fire or a ripple through the air.
-ASK: Add a faint distortion above the fire to look like heat.
+DO: Make a distortion by pushing the screen behind the effect with a translucent material that uses the Refraction input.
+NAMES: UE material input Refraction
+VERIFY: The background behind the effect looks warped in a screenshot; the same view without the effect is straight.
+AVOID: Do not use opaque colour for heat haze; distortion needs the Refraction path.
+names checked in: the installed engine
 SEE: Shockwave; Refraction; Post-process effect
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distortion

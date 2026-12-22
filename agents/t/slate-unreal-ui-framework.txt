@@ -1,5 +1,9 @@
 Slate (Unreal UI framework) [Unreal, pro, Useful]
 PLAIN: Unreal Engine's framework for programming user interfaces in C++.
-ASK: Use Slate only for the editor tool, UMG for the game.
+DO: Write editor tools and custom controls in C++ with Slate widgets, and use UMG for ordinary game UI.
+NAMES: UE class SWidget; UE class SCompoundWidget; UE macro SLATE_BEGIN_ARGS
+VERIFY: The widget compiles and appears in its tab or viewport.
+AVOID: Do not use Slate for normal game menus.
+names checked in: the installed engine
 SEE: UMG; Widget Blueprint
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Slate%20%28Unreal%20UI%20framework%29

@@ -1,5 +1,10 @@
 Modular gameplay [Unreal, expert, Reference]
 PLAIN: A design where features are separate packages that can be added or removed without editing core code.
-ASK: Structure the game as modular gameplay so modes are plugins.
+DO: Add each feature through the component manager and a Game Feature plugin and not by editing core classes.
+NAMES: UE plugin ModularGameplay; UE class UGameFrameworkComponentManager
+VERIFY: Remove the feature plugin: the game still starts and the feature is gone.
+AVOID: Do not let core code reference feature classes directly.
+NEEDS: Game Features plugin
+names checked in: the installed engine
 SEE: Game Features plugin; Composition over inheritance; Plugin
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Modular%20gameplay

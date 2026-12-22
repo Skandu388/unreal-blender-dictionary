@@ -1,6 +1,11 @@
 Blueprint nativization [Unreal, expert, Reference]
 USE INSTEAD: Blueprint vs C++ split
 PLAIN: A removed legacy feature of Unreal Engine: the engine headers mark it as no longer supported since 5.0.
-ASK: Nativization is gone, so move the hot loop to C++ by hand.
+DO: Move slow Blueprint logic into C++ by hand; the automatic feature no longer exists.
+NAMES: none needed
+VERIFY: Profile the same case before and after the manual move: time per frame drops.
+AVOID: Do not look for a nativization setting.
+NEEDS: Blueprint vs C++ split
+no names checked
 SEE: Blueprint vs C++ split; Blueprint class; Packaging
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blueprint%20nativization

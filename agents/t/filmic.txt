@@ -1,6 +1,11 @@
 Filmic [Blender, pro, Reference]
 USE INSTEAD: AgX
 PLAIN: An older view transform for handling very bright and dark colours in a render.
-ASK: Use Filmic only for old scenes that need the same look.
+DO: Select the Filmic view transform only for legacy files; prefer AgX in new work.
+NAMES: Blender prop ColorManagedViewSettings.view_transform; Blender enum Filmic
+VERIFY: Print scene.view_settings.view_transform.
+AVOID: Do not mix Filmic and AgX looks in one project.
+NEEDS: AgX
+names checked in: both
 SEE: AgX; Color management (Blender); OpenEXR
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Filmic

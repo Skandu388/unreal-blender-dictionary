@@ -1,5 +1,11 @@
 Gimbal lock [Blender, pro, Reference]
 PLAIN: A rotation problem where two rotation axes line up and one direction of rotation is lost, typical with Euler rotation.
-ASK: The camera rig hits gimbal lock when it looks straight up; switch to quaternion rotation.
+DO: Switch to quaternion rotation, or the rotation mode that avoids two aligned axes.
+NAMES: Blender prop Object.rotation_mode; Blender enum QUATERNION
+SET: rotation_mode = QUATERNION
+VERIFY: Print obj.rotation_mode and rotate through 90 degrees on a middle axis; no axis is lost.
+AVOID: Do not animate with Euler near 90 degrees on the middle axis.
+NEEDS: Pose mode
+names checked in: both
 SEE: Keyframe; F-Curve; Euler angles
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gimbal%20lock

@@ -1,5 +1,10 @@
 Two sided foliage [Unreal, pro, Useful]
 PLAIN: A shading model for leaves where light passes through the blade and glows on the far side.
-ASK: Use Two sided foliage with a yellow-green subsurface colour on the tree leaves.
+DO: Set the shading model to Two Sided Foliage, Masked blend mode, and feed Subsurface Color for the light passing through the leaf.
+NAMES: UE enum EMaterialShadingModel MSM_TwoSidedFoliage; UE prop UMaterial::TwoSided; UE material input MP_SubsurfaceColor; UE enum EBlendMode BLEND_Masked
+VERIFY: A leaf lit from behind glows in the subsurface color.
+AVOID: Never leave Two Sided off; the back is invisible.
+NEEDS: Masked vs translucent for foliage
+names checked in: the installed engine
 SEE: Shading model; Masked; Subsurface
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Two%20sided%20foliage

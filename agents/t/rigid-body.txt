@@ -1,5 +1,9 @@
 Rigid body [Blender, core, Reference]
 PLAIN: A physics simulation of solid objects that fall, collide and stack without bending.
-ASK: Add rigid bodies to the crates and bake the stack falling.
+DO: Add Object > Rigid Body > Add Active (or Passive) and run the simulation from frame 1.
+NAMES: Blender operator bpy.ops.rigidbody.mass_calculate; Blender prop Object.rigid_body; Blender menu Object > Rigid Body
+VERIFY: obj.rigid_body is not None; playing the timeline moves the active body.
+AVOID: Never start the playback from a frame other than the cache start.
+names checked in: both
 SEE: Collision modifier; Bake; Force field
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rigid%20body

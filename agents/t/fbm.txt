@@ -1,5 +1,10 @@
 fBm [General, pro, Useful]
 PLAIN: Layering several noises of growing detail on top of each other, so you get large shapes and small ones together.
-ASK: Use fBm noise with five octaves for the terrain.
+DO: Sum octaves of noise with doubling frequency and halving amplitude.
+NAMES: Blender node ShaderNodeTexNoise; UE node Noise
+VERIFY: Output has large shapes plus fine detail; one octave shows only large blobs.
+AVOID: Never add more octaves than pixels can show.
+NEEDS: Octave; Perlin noise
+names checked in: both
 SEE: Noise; Octave; Perlin noise
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=fBm

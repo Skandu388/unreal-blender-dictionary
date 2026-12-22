@@ -1,5 +1,10 @@
 Action slot [Blender, pro, Reference]
 PLAIN: The part of an action that says what the animation is for, so one action can animate several things, such as an object and its material.
-ASK: Assign the action slot for the armature in the action editor.
+DO: Assign an action to the object and pick its slot so one action can animate several subjects.
+NAMES: Blender prop AnimData.action; Blender prop AnimData.action_slot; Blender collection Action.slots
+VERIFY: Print obj.animation_data.action.name and action_slot.name_display; the slot must belong to the object.
+AVOID: Do not assign an action without its slot; the object will not animate.
+NEEDS: Keyframe
+names checked in: both
 SEE: Action; NLA Editor; Keyframe
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Action%20slot

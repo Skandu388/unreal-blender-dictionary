@@ -1,5 +1,10 @@
 Alignment (sprite) [Unreal, pro, Useful]
 PLAIN: The setting that turns a sprite to point along its movement, for streaks and sparks.
-ASK: Set velocity alignment so the sparks stretch along their path.
+DO: Set the Sprite renderer Alignment to Velocity Aligned so sparks and streaks stretch along motion.
+NAMES: UE enum ENiagaraSpriteAlignment; UE module Sprite Facing and Alignment (SpriteFacingAndAlignment)
+VERIFY: In the Niagara preview, moving particles must point along their travel direction; reading back Alignment returns Velocity Aligned.
+AVOID: Do not use Unaligned for streaks; they stay screen-square.
+NEEDS: Sprite renderer
+names checked in: both
 SEE: Sprite renderer; Hit spark
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Alignment%20%28sprite%29

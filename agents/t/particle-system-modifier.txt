@@ -1,6 +1,11 @@
 Particle System modifier [Blender, pro, Reference]
 USE INSTEAD: Hair curves
 PLAIN: The container that runs a particle system (such as emitted particles or hair) on an object.
-ASK: Add a Particle System modifier set to emit 1000 particles.
+DO: Add the particle system from the Particles tab; the modifier then appears in the stack.
+NAMES: Blender modifier type PARTICLE_SYSTEM; Blender operator bpy.ops.object.particle_system_add; Blender prop use_modifier_stack
+VERIFY: obj.modifiers contains a 'PARTICLE_SYSTEM' entry and obj.particle_systems has one item.
+AVOID: Never edit settings in the modifier; set them in the Particles tab.
+NEEDS: Modifier stack
+names checked in: both
 SEE: Force field; Bake; Modifier stack
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle%20System%20modifier

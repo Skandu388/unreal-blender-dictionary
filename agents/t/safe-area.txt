@@ -1,5 +1,10 @@
 Safe area [Unreal, pro, Reference]
 PLAIN: The part of the screen guaranteed to be visible, away from the edges that some TVs and projectors hide.
-ASK: Put the HUD inside a Safe Zone widget and test it with r.DebugSafeZone.TitleRatio 0.96.
+DO: Keep key content and text inside the safe area.
+NAMES: Blender prop SequencerPreviewOverlay.show_safe_areas
+VERIFY: Enable the safe area overlay; all text and key content lies inside the inner box.
+AVOID: Never place titles at the frame edge.
+NEEDS: Pillarbox
+names checked in: the manual
 SEE: Aspect ratio; Letterbox; Overscan
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Safe%20area

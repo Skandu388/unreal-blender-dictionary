@@ -1,5 +1,10 @@
 Fill rate [General, pro, Useful]
 PLAIN: How many pixels the graphics card can draw into video memory per second.
-ASK: The explosion is fill-rate bound, so crop the sprites to the visible shape.
+DO: Reduce overdraw and pixel cost; compare the pixel shader pass time before and after.
+NAMES: UE cvar r.ScreenPercentage
+VERIFY: GPU time of the pass falls when resolution percentage is lowered; if not, fill rate is not the limit.
+AVOID: Never blame fill rate before testing a lower resolution.
+NEEDS: Overdraw
+names checked in: the installed engine
 SEE: Bandwidth; Bottleneck; Overdraw
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fill%20rate

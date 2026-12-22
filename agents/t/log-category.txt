@@ -1,5 +1,9 @@
 Log category [Unreal, pro, Useful]
 PLAIN: A named channel for log messages, such as LogMyGame, so you can filter or change it.
-ASK: Define a LogInventory category.
+DO: Declare one log category per system with a header macro, define it in one cpp file and log through it.
+NAMES: UE macro DECLARE_LOG_CATEGORY_EXTERN; UE macro DEFINE_LOG_CATEGORY; UE macro UE_LOG; UE console command log
+VERIFY: Run the game: lines carry the category name; the log console command changes its verbosity.
+AVOID: Do not log on Tick at Log verbosity.
+names checked in: the installed engine
 SEE: UE_LOG; Console command
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Log%20category

@@ -1,5 +1,10 @@
 Online Services [Unreal, pro, Useful]
 PLAIN: A newer common layer for online features such as login, sessions and friends, that sits between game code and a service's own implementation.
-ASK: Enable the Online Services plugin and use it for login instead of the old Online Subsystem.
+DO: Enable the OnlineServices plugin and call the IOnlineServices interface instead of subsystem calls.
+NAMES: UE plugin OnlineServices; UE class IOnlineServices
+VERIFY: The plugin shows enabled and an IOnlineServices instance is returned for the chosen provider.
+AVOID: Do not mix it with Online Subsystem calls in one feature.
+NEEDS: Online Subsystem
+names checked in: the installed engine
 SEE: Online Subsystem; EOS; Session
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Online%20Services

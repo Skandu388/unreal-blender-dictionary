@@ -1,5 +1,10 @@
 White balance [Blender, core, Essential]
 PLAIN: A colour management setting that makes a chosen white point come out white on the display.
-ASK: Set the white balance to 5600 K so the warm window light reads as neutral.
+DO: Set white balance from a neutral grey or white reference so it renders as neutral.
+NAMES: UE prop WhiteTemp; UE prop WhiteTint; Blender prop Light.temperature; Blender node CompositorNodeColorBalance
+VERIFY: Sample the grey card: R, G and B differ by less than 2 percent.
+AVOID: Never white balance on a coloured surface.
+NEEDS: Colour temperature
+names checked in: both
 SEE: Colour temperature; Exposure; Color grading
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=White%20balance

@@ -1,5 +1,10 @@
 Grid2D collection [Unreal, expert, Reference]
 PLAIN: A flat grid of cells that stores values such as height or velocity so effects can share information across space.
-ASK: Use a Grid2D collection at 256 by 256 to simulate the water ripples.
+DO: Add the Grid2D Collection data interface to store 2D grid data for sim.
+NAMES: UE class UNiagaraDataInterfaceGrid2DCollection
+VERIFY: The grid attributes appear in the Niagara parameters.
+AVOID: Do not use on CPU for large grids.
+NEEDS: Data Interface
+names checked in: the installed engine
 SEE: Grid3D collection; Simulation Stage; Niagara Fluids
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Grid2D%20collection

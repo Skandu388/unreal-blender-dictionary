@@ -1,5 +1,10 @@
 Fake glow [General, pro, Useful]
 PLAIN: A glowing picture (a sprite) drawn where a light would be, instead of adding a real light.
-ASK: Use a fake glow sprite instead of a light for the embers.
+DO: Fake glow with an additive sprite and soft falloff, or add real light with a Light renderer.
+NAMES: UE class UNiagaraLightRendererProperties
+VERIFY: A bright additive halo shows around the source in a screenshot; with the Light renderer nearby surfaces also brighten.
+AVOID: Do not use many real lights per particle; the cost grows quickly.
+NEEDS: Light renderer
+names checked in: the installed engine
 SEE: Light renderer; Emissive
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fake%20glow

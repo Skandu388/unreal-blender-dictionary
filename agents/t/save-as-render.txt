@@ -1,5 +1,10 @@
 Save as Render [Blender, pro, Useful]
 PLAIN: Options that apply the view transform, exposure and gamma when you view or save an image that is not a normal render.
-ASK: Use Save as Render when converting the EXR to PNG so the colours match.
+DO: Tick Save as Render in the image save operator when writing a linear EXR to PNG or JPEG.
+NAMES: Blender option Save as Render in the image save operator
+VERIFY: Open the saved PNG: it matches the Blender image with the view transform and exposure applied.
+AVOID: Do not save a linear EXR to PNG without it; the picture looks dark and flat.
+NEEDS: View transform
+names checked in: the manual
 SEE: EXR; View transform; PNG
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Save%20as%20Render

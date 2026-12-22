@@ -1,5 +1,10 @@
 Network Prediction [Unreal, pro, Useful]
 PLAIN: An Unreal plugin that supplies the building blocks for predicting and rolling back networked movement and similar systems.
-ASK: Check whether the Network Prediction plugin fits before writing our own rollback.
+DO: Enable the NetworkPrediction plugin only when building a custom predicted movement or simulation.
+NAMES: UE plugin NetworkPrediction
+VERIFY: The plugin loads; a test simulation shows corrections on a lagging client.
+AVOID: Do not add it to a Character Movement Component project; that already predicts.
+NEEDS: Prediction and reconciliation
+names checked in: the installed engine
 SEE: Mover; Rollback; Prediction and reconciliation
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Network%20Prediction

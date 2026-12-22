@@ -1,5 +1,10 @@
 Menu Switch [Blender, pro, Reference]
 PLAIN: A node with a drop-down menu that picks which input to pass on.
-ASK: Add a Menu Switch with Low, Medium and High detail choices.
+DO: Add a Menu Switch node, name its items and connect one value per item.
+NAMES: Blender node Menu Switch; Blender node id GeometryNodeMenuSwitch
+VERIFY: The group shows a drop-down in the modifier panel; changing it changes the output in the Spreadsheet.
+AVOID: Never connect the same expensive branch to all items; only the chosen branch runs, so keep branches separate.
+NEEDS: Index Switch
+names checked in: both
 SEE: Modifier inputs; Geometry Nodes; Group input / Group output
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Menu%20Switch

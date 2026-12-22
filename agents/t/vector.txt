@@ -1,5 +1,10 @@
 Vector [General, core, Useful]
 PLAIN: A set of numbers describing a direction and a distance, like 'three steps forward and one up'.
-ASK: Return the direction as a vector from the player to the enemy.
+DO: Represent direction and distance as a vector with named components and do maths with vector operations.
+NAMES: UE struct FVector; Blender node ShaderNodeVectorMath
+VERIFY: Check length and components against a hand calculation for one example.
+AVOID: Never mix positions and directions in one variable.
+NEEDS: Unit vector
+names checked in: both
 SEE: Magnitude; Normalise; Unit vector
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vector

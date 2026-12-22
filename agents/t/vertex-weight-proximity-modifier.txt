@@ -1,5 +1,10 @@
 Vertex Weight Proximity modifier [Blender, expert, Reference]
 PLAIN: Sets a vertex group's weights from the distance to another object or its geometry.
-ASK: Use Vertex Weight Proximity so the displace fades out away from the empty.
+DO: Add the modifier, set the target object and the distance range.
+NAMES: Blender modifier type VERTEX_WEIGHT_PROXIMITY; Blender operator bpy.ops.object.modifier_add
+VERIFY: Weights fall off with distance from the target.
+AVOID: Never leave the target empty.
+NEEDS: Modifier stack
+names checked in: both
 SEE: Vertex Weight Mix modifier; Vertex group; Displace modifier
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20Weight%20Proximity%20modifier

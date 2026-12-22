@@ -1,6 +1,11 @@
 Particle Instance modifier [Blender, expert, Reference]
 USE INSTEAD: Instance on Points
 PLAIN: Copies this object's mesh onto the particles of another object's particle system.
-ASK: Add a Particle Instance modifier so each petal sits on a particle.
+DO: Add the modifier and set its Object to the object with the particle system.
+NAMES: Blender modifier type PARTICLE_INSTANCE; Blender operator bpy.ops.object.modifier_add
+VERIFY: Copies of the mesh appear at the particles.
+AVOID: Never put it on the object that holds the particle system.
+NEEDS: Particle System modifier
+names checked in: both
 SEE: Force field; Bake; Modifier stack
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle%20Instance%20modifier

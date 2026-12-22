@@ -1,5 +1,10 @@
 Quaternion [General, pro, Useful]
 PLAIN: A four-number way of storing a rotation that never gets stuck and blends smoothly.
-ASK: Animate the head with quaternion rotation to avoid flips and gimbal lock.
+DO: Store rotations as quaternions and blend with slerp to avoid gimbal lock.
+NAMES: Blender prop Object.rotation_quaternion; Blender prop Object.rotation_mode; UE struct FQuat
+VERIFY: Quaternion length is 1 within 0.0001; rotating a vector gives the expected result.
+AVOID: Never add quaternions component-wise to combine rotations.
+NEEDS: Euler angles
+names checked in: both
 SEE: Euler angles; Slerp; Gimbal lock
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quaternion

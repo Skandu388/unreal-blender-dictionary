@@ -1,5 +1,10 @@
 PQ [General, expert, Reference]
 PLAIN: An HDR brightness curve where each value stands for a fixed real brightness, up to 10,000 nits.
-ASK: Export with PQ for HDR10.
+DO: Output PQ for HDR displays and set the display luminance values.
+NAMES: UE cvar r.HDR.EnableHDROutput; UE cvar r.HDR.Display.OutputDevice; UE cvar r.HDR.Display.MaxLuminance; Blender display Rec.2100 PQ
+VERIFY: Read r.HDR.EnableHDROutput: 1 on an HDR display; white sits at the paper white level.
+AVOID: Do not send PQ to an SDR display.
+NEEDS: HDR
+names checked in: both
 SEE: HDR output; Nit; Transfer function
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PQ

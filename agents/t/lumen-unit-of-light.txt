@@ -1,5 +1,10 @@
 Lumen (unit of light) [General, pro, Useful]
 PLAIN: A unit for the total amount of light a lamp gives out, as a person sees it.
-ASK: Use a 800 lumen bulb for the lamp.
+DO: Set total light output in lumens and keep the same unit across lamps.
+NAMES: UE enum ELightUnits; UE class ULightComponent
+VERIFY: A lamp in lumens and one in candelas set to the equivalent value give equal brightness in capture.
+AVOID: Never compare lumens of lights with different beam angles by eye.
+NEEDS: Candela
+names checked in: the installed engine
 SEE: Candela; Lux; Intensity
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lumen%20%28unit%20of%20light%29

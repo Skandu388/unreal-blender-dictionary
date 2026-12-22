@@ -1,5 +1,9 @@
 String table [Unreal, pro, Useful]
 PLAIN: An asset listing text strings by key, so text is stored in one place and referenced by key.
-ASK: Move the menu text into a String table.
+DO: Put texts in a String Table asset and reference them by key.
+NAMES: UE class UStringTable; UE macro LOCTABLE; UE func FText::FromStringTable
+VERIFY: Change the table entry: every text that uses the key changes.
+AVOID: Do not paste the same literal in many places.
+names checked in: the installed engine
 SEE: FText; Localisation
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=String%20table

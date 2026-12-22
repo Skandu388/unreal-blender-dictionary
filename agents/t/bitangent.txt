@@ -1,5 +1,10 @@
 Bitangent [General, pro, Useful]
 PLAIN: The third direction of a surface frame, at right angles to both the normal and the tangent, following the direction in which V increases.
-ASK: Flip the bitangent sign if the normal map lighting looks inverted.
+DO: Derive the bitangent as cross(normal, tangent) times the sign stored per vertex.
+NAMES: Blender prop MeshLoop.bitangent_sign; Blender prop MeshLoop.tangent; Blender prop Mesh.calc_tangents
+VERIFY: Normal, tangent and bitangent are mutually perpendicular: dot products near 0.
+AVOID: Never drop the handedness sign when mirroring UVs.
+NEEDS: Tangent space
+names checked in: the manual
 SEE: Tangent; Normal; Tangent space
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bitangent

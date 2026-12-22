@@ -1,5 +1,9 @@
 Shape language for effects [General, pro, Useful]
 PLAIN: Using the outline of an effect to tell the player at a glance what it is.
-ASK: Make the attack's main shape big and clear, and keep the secondary sparks quieter so the shape reads.
+DO: Pick a shape per meaning: round and soft for gentle, sharp and angular for harm.
+NAMES: none needed
+VERIFY: A greyscale screenshot still reads as the intended mood.
+AVOID: Do not mix many shapes in one effect.
+no names checked
 SEE: Readability; Magic effect shapes
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shape%20language%20for%20effects

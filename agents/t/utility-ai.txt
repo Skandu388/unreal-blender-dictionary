@@ -1,5 +1,10 @@
 Utility AI [General, expert, Reference]
 PLAIN: An AI method where each possible action gets a score from the situation, and the best score wins.
-ASK: Use utility AI so the NPC weighs hunger, danger and tiredness.
+DO: Score each action from the situation and run the action with the best score.
+NAMES: UE class FStateTreeConsiderationBase
+VERIFY: Log the scores per decision: the chosen action has the highest value.
+AVOID: Do not let scores change so quickly that the choice flickers.
+NEEDS: State Tree
+names checked in: the installed engine
 SEE: Behavior Tree; State Tree; Environment Query System
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Utility%20AI

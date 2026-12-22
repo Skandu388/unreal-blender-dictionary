@@ -1,5 +1,10 @@
 Master shot [General, pro, Reference]
 PLAIN: A shot that covers a whole scene as one single take, with no editing.
-ASK: Start with a master shot of the dining table.
+DO: Frame the whole scene and the actors in one wide take that can be cut with closer shots.
+NAMES: UE class ACineCameraActor
+VERIFY: The shot lasts the whole scene and every actor is visible in all of it.
+AVOID: Never cross the line of action when the closer shots are added.
+NEEDS: Staging
+names checked in: the installed engine
 SEE: Coverage; Wide shot
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Master%20shot

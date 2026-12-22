@@ -1,5 +1,10 @@
 Sample nodes [Blender, pro, Useful]
 PLAIN: Nodes that read data from a chosen place on a shape: a value at an index, the nearest point, or a position along a curve.
-ASK: Use Sample Nearest Surface to copy the colour from the body to the clothes.
+DO: Pick the Sample node that matches the lookup: by index, nearest point, nearest surface, UV or curve.
+NAMES: Blender node Sample Index; Blender node id GeometryNodeSampleIndex; Blender node id GeometryNodeSampleNearest; Blender node id GeometryNodeSampleNearestSurface; Blender node id GeometryNodeSampleUVSurface; Blender node id GeometryNodeSampleCurve
+VERIFY: Viewer on the result: the Spreadsheet shows values read from the source shape.
+AVOID: Never sample from an empty or wrong-domain geometry.
+NEEDS: Index; Raycast
+names checked in: both
 SEE: Attribute; Fields; Raycast
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sample%20nodes

@@ -1,5 +1,10 @@
 Irradiance [General, pro, Reference]
 PLAIN: How much light power arrives on a surface, per unit area.
-ASK: Bake the sky's irradiance into a probe for the diffuse lighting.
+DO: Measure irradiance as power per area on a surface; compute from radiance times cosine.
+NAMES: Blender prop Light.energy
+VERIFY: A perpendicular surface receives more than a tilted one by cosine of the angle.
+AVOID: Never confuse irradiance with radiance.
+NEEDS: Radiance
+names checked in: the manual
 SEE: Radiance; Illuminance; Light probe
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Irradiance

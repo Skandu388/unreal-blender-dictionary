@@ -1,10 +1,10 @@
 Ray tracing BVH [General, pro, Reference]
 PLAIN: A tree of boxes around objects, which lets a ray skip everything whose box it misses instead of testing every triangle.
-DO: Leave the BVH type at its default; change it only in a Cycles debug test.
-NAMES: Blender prop scene.cycles.debug_bvh_type
-VERIFY: Read the property back; render times between two types are compared on the same frame.
-AVOID: Do not change it in production scenes.
-NEEDS: Persistent data
-names checked in: the manual
+DO: Keep moving geometry few, let the engine rebuild the acceleration structure, and in Cycles leave spatial splits as the scene needs.
+NAMES: UE cvar r.RayTracing.AsyncBuild; UE cvar r.RayTracing.DynamicInstances; Blender prop CyclesRenderSettings.debug_use_spatial_splits; Blender panel Render Properties > Performance > Acceleration Structure
+VERIFY: Compare frame or build time (stat unit in Unreal, render time in Cycles) with the option on and off.
+AVOID: Do not update dynamic geometry every frame without a rebuild budget.
+NEEDS: Hardware ray tracing
+names checked in: both
 SEE: Hardware ray tracing; Ray tracing; Cycles
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ray%20tracing%20BVH

@@ -1,5 +1,9 @@
 Quick Favorites [Blender, pro, Reference]
 PLAIN: A personal pop-up menu you fill with the commands and settings you use most.
-ASK: Add Apply Scale to my Quick Favorites menu.
+DO: Add frequent commands with right-click > Add to Quick Favorites and open them with Q.
+NAMES: Blender menu SCREEN_MT_user_menu; Blender key Q
+VERIFY: Press Q over the viewport: the pop-up lists the added items.
+AVOID: Never expect it in a new file; it is stored in the user preferences.
+names checked in: both
 SEE: Pie menu; Operator search; Keymap
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quick%20Favorites

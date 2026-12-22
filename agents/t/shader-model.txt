@@ -1,5 +1,10 @@
 Shader model [General, pro, Reference]
 PLAIN: A version number for the set of shader features a graphics card and driver support.
-ASK: Use Shader Model 6 for the PC build, because Nanite is enabled for it on Windows.
+DO: Set the target shader model in project settings and branch with feature level switches for older platforms.
+NAMES: UE enum ERHIFeatureLevel SM6; UE enum ERHIFeatureLevel SM5; UE class UMaterialExpressionFeatureLevelSwitch
+VERIFY: Preview each feature level: Materials still compile and render.
+AVOID: Never use SM6-only features without a fallback.
+NEEDS: Feature level switch
+names checked in: the installed engine
 SEE: Feature level; Nanite; RHI
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shader%20model

@@ -1,5 +1,10 @@
 Texture compression [Unreal, core, Essential]
 PLAIN: Shrinking textures to use much less video memory, using formats the graphics card can read directly (BC formats on PC and consoles, ASTC on phones).
-ASK: Use BC5 compression for normal maps and BC7 for hero colour textures.
+DO: Pick the compression setting that matches the texture's data type, and check the result at full resolution.
+NAMES: UE prop UTexture::CompressionSettings; UE enum TC_Normalmap; UE enum TC_Masks; UE enum TC_BC7
+VERIFY: Read CompressionSettings on each texture; zoom in: no blocks or banding in normals.
+AVOID: Never compress normals as the default color type.
+NEEDS: Linear colour
+names checked in: the installed engine
 SEE: Normal map; sRGB; Channel packing
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20compression

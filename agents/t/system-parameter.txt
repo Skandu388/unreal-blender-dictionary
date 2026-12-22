@@ -1,5 +1,10 @@
 System parameter [Unreal, pro, Useful]
 PLAIN: A value that lives on the whole system and is shared by all its emitters.
-ASK: Read the System age to drive the colour on every emitter.
+DO: Create or read a parameter in the System. namespace to share a value across all emitters.
+NAMES: UE namespace System.
+VERIFY: The parameter shows under System in the panel and all emitters can read it.
+AVOID: Do not store per-particle data there.
+NEEDS: Parameter namespace
+names checked in: the installed engine
 SEE: Parameter namespace; Emitter parameter
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=System%20parameter

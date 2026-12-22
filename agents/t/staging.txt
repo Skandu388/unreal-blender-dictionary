@@ -1,5 +1,10 @@
 Staging [General, pro, Reference]
 PLAIN: Arranging the action and the actors so the audience reads it clearly.
-ASK: Check the staging of this pose in silhouette.
+DO: Place the actors and camera so the main action reads at a glance.
+NAMES: none needed
+VERIFY: In the frame the main action has the highest contrast or the clearest position and nothing hides it.
+AVOID: Never place two actions of equal weight in one frame.
+NEEDS: Depth staging
+no names checked
 SEE: Blocking; Composition; Pose to pose
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Staging

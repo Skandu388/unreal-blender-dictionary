@@ -1,5 +1,9 @@
 Gameplay Cameras [Unreal, pro, Useful]
 PLAIN: A newer camera system where cameras are built from nodes and rigs that blend, instead of one Camera Component.
-ASK: Try the Gameplay Cameras plugin for the boss-fight camera rig.
+DO: Enable the GameplayCameras plugin and build camera rigs as node graphs instead of a single Camera Component.
+NAMES: UE plugin GameplayCameras
+VERIFY: Plugins window lists GameplayCameras enabled; PIE view follows the rig.
+AVOID: Do not rely on it for shipping before checking its Experimental state in the current version.
+names checked in: the installed engine
 SEE: Camera Component; Camera Manager; Spring Arm
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gameplay%20Cameras

@@ -1,5 +1,11 @@
 Working colour space [General, pro, Useful]
 PLAIN: The colour space all rendering and compositing maths happens in for a Blender file.
-ASK: Use ACEScg as the working colour space.
+DO: Set the working space at the start of the project and do not change it later.
+NAMES: Blender menu Render Properties > Color Management > Working Space; Blender prop BlendFileColorspace.working_space
+SET: Default = Linear Rec.709; Options include Linear Rec.2020, ACEScg
+VERIFY: Read working_space back from the file: it returns the chosen value.
+AVOID: Do not convert an existing file; it is only an approximation.
+NEEDS: Rec.709
+names checked in: the manual
 SEE: ACEScg; Linear colour; OpenColorIO
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Working%20colour%20space

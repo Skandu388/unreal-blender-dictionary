@@ -1,5 +1,10 @@
 Material complexity budget [Unreal, pro, Useful]
 PLAIN: A team's agreed limit for how costly each Material may be.
-ASK: Set a material complexity budget for props and check each Material against its stats.
+DO: Fix limits for instruction count and sampler count per Material tier, then check each Material against them.
+NAMES: UE console viewmode ShaderComplexity; UE tab Platform Stats in the Material Editor
+VERIFY: Open the shader complexity view; all budgeted Materials stay green and below the agreed limit.
+AVOID: Never accept a Material without measuring it on the lowest target.
+NEEDS: Material stats
+names checked in: the installed engine
 SEE: Instruction count; Texture sampler limit
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20complexity%20budget

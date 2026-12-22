@@ -1,5 +1,10 @@
 LED volume [General, pro, Reference]
 PLAIN: A stage surrounded by large LED screens that show a computer-made world behind the actors.
-ASK: Plan a LED volume stage with a curved wall and ceiling panels.
+DO: Build the stage from an nDisplay root actor that maps the wall panels, and drive it from the engine.
+NAMES: UE class ADisplayClusterRootActor; UE class UDisplayClusterConfigurationData
+VERIFY: Launch the stage; every panel shows its part of the scene and the seams between panels are continuous.
+AVOID: Never place actors under the lit area without calibrated wall colour.
+NEEDS: nDisplay; ICVFX; Colour calibration
+names checked in: the installed engine
 SEE: ICVFX; nDisplay; Inner frustum
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=LED%20volume

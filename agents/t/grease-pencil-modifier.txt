@@ -1,5 +1,10 @@
 Grease Pencil modifier [Blender, pro, Reference]
 PLAIN: Modifiers for Grease Pencil strokes, in four groups: Generate (e.g.
-ASK: Add a Noise Grease Pencil modifier to make the lines wobble.
+DO: Add a Grease Pencil modifier through Properties > Modifiers > Add Modifier instead of editing the strokes by hand.
+NAMES: Blender operator bpy.ops.object.modifier_add; Blender modifier type GREASE_PENCIL_NOISE; Blender modifier type GREASE_PENCIL_SMOOTH; Blender modifier type GREASE_PENCIL_BUILD
+VERIFY: Read obj.modifiers: the new entry is listed and obj.modifiers[i].type prints its GREASE_PENCIL_* type; stroke points in the data stay unchanged.
+AVOID: Never apply the modifier unless the stroke change must be permanent.
+NEEDS: Grease Pencil object
+names checked in: both
 SEE: Modifier; Line Art; Grease Pencil object
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Grease%20Pencil%20modifier

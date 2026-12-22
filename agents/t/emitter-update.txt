@@ -1,5 +1,10 @@
 Emitter Update [Unreal, pro, Useful]
 PLAIN: The stack group that runs every frame for the emitter as a whole, not for each particle.
-ASK: Use Emitter Update to spawn 40 particles per second, rising to 100 in the middle.
+DO: Add spawning modules such as Spawn Rate or Spawn Burst Instantaneous to Emitter Update.
+NAMES: UE script usage EmitterUpdateScript; UE module SpawnRate; UE module SpawnBurst_Instantaneous
+VERIFY: The preview shows the particle count rising per the module settings while the emitter runs.
+AVOID: Do not add Spawn Rate to Particle Update.
+NEEDS: Emitter Spawn
+names checked in: the installed engine
 SEE: Spawn rate; Burst; Emitter Spawn
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Emitter%20Update

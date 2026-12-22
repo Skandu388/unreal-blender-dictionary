@@ -1,5 +1,10 @@
 Virtual Camera [Unreal, pro, Useful]
 PLAIN: A real handheld device, such as a tablet or phone, whose movement and screen control a camera in Unreal.
-ASK: Use a Virtual Camera on a tablet to shoot handheld moves in the level.
+DO: Enable the Virtual Camera plugin, create a virtual camera actor and connect the device.
+NAMES: UE plugin VirtualCamera; UE class ACineCameraActor
+VERIFY: Move the device; the camera in the editor moves with it and the screen shows its view.
+AVOID: Never start without the device connected on the same network.
+NEEDS: Take Recorder
+names checked in: the installed engine
 SEE: Virtual scouting; Live Link
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Virtual%20Camera

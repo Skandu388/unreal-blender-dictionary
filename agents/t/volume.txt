@@ -1,10 +1,10 @@
 Volume [Both, core, Useful]
 PLAIN: Light passing through a thick medium such as fog, smoke or cloud.
-DO: Add volume scattering, then set its bounce and step limits.
-NAMES: Blender prop scene.cycles.volume_bounces; Blender prop scene.cycles.volume_step_rate; Blender prop scene.cycles.volume_max_steps; UE class UExponentialHeightFogComponent; UE property bEnableVolumetricFog; UE class UVolumetricCloudComponent
-VERIFY: A screenshot shows light shafts or fog density where a light crosses the volume; a pass without the volume does not.
-AVOID: Do not raise step counts first; check density and scattering.
-NEEDS: Bounces
+DO: Use a volume material or volume object for fog, smoke and cloud, and bound it with a box.
+NAMES: Blender node ShaderNodeVolumePrincipled; Blender operator bpy.ops.object.volume_add; UE class UExponentialHeightFogComponent; UE enum MD_Volume
+VERIFY: Render: light shafts or density visible inside the bounds and none outside.
+AVOID: Never fill the whole scene with a high-density volume; cost grows with steps.
+NEEDS: Scattering
 names checked in: both
 SEE: Voxel; Scattering; Volumetric fog
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volume

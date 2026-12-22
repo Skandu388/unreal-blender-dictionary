@@ -1,5 +1,11 @@
 Nit [General, core, Useful]
 PLAIN: A unit for the brightness of a screen: one candela per square metre.
-ASK: Keep the emissive screen at about 300 nits so exposure matches the room.
+DO: Express screen brightness in nits (cd per square metre); SDR white is about 100.
+NAMES: UE cvar r.HDR.EnableHDROutput
+SET: SDR white about 100 nits
+VERIFY: Measure the display or read the output device setting: peak matches the target.
+AVOID: Never target nits without knowing the output device.
+NEEDS: Luminance
+names checked in: the installed engine
 SEE: HDR; Luminance; Lux
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nit

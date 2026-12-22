@@ -1,5 +1,10 @@
 Substrate operators [Unreal, pro, Reference]
 PLAIN: Nodes that combine Substrate slabs: stack one on top (Vertical Layer), mix side by side (Horizontal Blend), set how much shows (Coverage Weight), add, or select.
-ASK: Use a Vertical Layer operator to put the dust slab over the metal, then a Horizontal Blend for the paint chips.
+DO: Combine slabs with Vertical Layering to stack, Horizontal Mixing to blend side by side, Add to sum, and Weight to scale.
+NAMES: UE class UMaterialExpressionSubstrateVerticalLayering; UE class UMaterialExpressionSubstrateHorizontalMixing; UE class UMaterialExpressionSubstrateAdd; UE class UMaterialExpressionSubstrateWeight
+VERIFY: The final slab output compiles; mix weight 0 and 1 show each input alone.
+AVOID: Never use Add for blending; it adds energy.
+NEEDS: Substrate slab
+names checked in: the installed engine
 SEE: Substrate; Substrate slab
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Substrate%20operators

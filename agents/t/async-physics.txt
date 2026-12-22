@@ -1,5 +1,10 @@
 Async physics [Unreal, expert, Reference]
 PLAIN: Running physics on its own fixed time rate, apart from the game's frame rate.
-ASK: Enable async physics so the simulation is the same at any frame rate.
+DO: Enable Tick Physics Async and set Async Fixed Time Step Size for fixed-step physics.
+NAMES: UE property bTickPhysicsAsync; UE property AsyncFixedTimeStepSize
+VERIFY: Physics runs at the fixed step, independent of the frame rate.
+AVOID: Do not read physics state on the game thread without care.
+NEEDS: Sub-stepping
+names checked in: the installed engine
 SEE: Time step; Physics prediction; Tick groups
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Async%20physics

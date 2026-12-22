@@ -1,5 +1,10 @@
 World space [General, core, Essential]
 PLAIN: Positions measured from the one fixed centre of the whole scene, shared by everything.
-ASK: Give me the lamp's position in world space, not relative to its parent.
+DO: Convert to world space before comparing positions of different objects.
+NAMES: Blender prop Object.matrix_world; UE struct FTransform; UE node WorldPosition
+VERIFY: Two objects at the same place report equal world positions even when parented differently.
+AVOID: Never compare local coordinates of different parents.
+NEEDS: Local space
+names checked in: both
 SEE: Local space; Object space; Origin
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20space

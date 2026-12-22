@@ -1,5 +1,11 @@
 Nanite foliage [Unreal, pro, Reference]
 PLAIN: Newer Nanite features aimed at plants: Nanite Foliage and Nanite Assemblies (many small parts combined and instanced).
-ASK: Turn on Nanite for the forest trees and check the leaf cutouts still look right.
+DO: Enable Nanite Foliage in the project settings, then Assemblies where needed.
+NAMES: UE cvar r.Nanite.Foliage; UE project setting Nanite Foliage (Experimental)
+SET: r.Nanite.Foliage = 1
+VERIFY: Read r.Nanite.Foliage back; a Nanite foliage mesh renders with visualization clusters.
+AVOID: Do not ship it without checking the experimental label.
+NEEDS: Nanite
+names checked in: the installed engine
 SEE: Nanite; Overdraw; Instancing
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nanite%20foliage

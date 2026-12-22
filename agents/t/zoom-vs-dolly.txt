@@ -1,5 +1,10 @@
 Zoom vs dolly [General, pro, Reference]
 PLAIN: A zoom changes the lens to magnify the picture from a fixed spot; a dolly moves the camera itself, which changes perspective.
-ASK: Use a dolly, not a zoom, to keep the depth natural.
+DO: Choose a zoom for flat magnification and a dolly for parallax.
+NAMES: UE prop UCineCameraComponent.CurrentFocalLength; UE prop USceneComponent.RelativeLocation
+VERIFY: Compare the two moves; the zoom keeps the relationship of foreground and background, and the dolly changes it.
+AVOID: Never use a zoom when parallax is needed.
+NEEDS: Dolly zoom
+names checked in: the installed engine
 SEE: Dolly; Zoom lens; Dolly zoom
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Zoom%20vs%20dolly

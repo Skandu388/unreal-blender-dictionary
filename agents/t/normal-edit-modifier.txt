@@ -1,5 +1,10 @@
 Normal Edit modifier [Blender, expert, Reference]
 PLAIN: Generates or changes the custom shading normals of a mesh with simple rules, for example pointing all of them away from a centre point or towards a target object.
-ASK: Add a Normal Edit modifier so the tree leaves shade like a sphere.
+DO: Add a Normal Edit modifier and choose Radial or Directional mode.
+NAMES: Blender modifier type NORMAL_EDIT; Blender operator bpy.ops.object.modifier_add
+VERIFY: Shading changes in a screenshot without moving geometry.
+AVOID: Never forget to mix with existing normals.
+NEEDS: Modifier stack
+names checked in: both
 SEE: Weighted Normal modifier; Data Transfer modifier; Smooth by Angle
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Normal%20Edit%20modifier

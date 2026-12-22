@@ -1,10 +1,10 @@
 Sorting [Unreal, pro, Useful]
 PLAIN: Ordering particles back to front so see-through sprites overlap correctly.
-DO: Set the translucency sort priority on the component to order see-through objects.
-NAMES: UE property TranslucencySortPriority
-VERIFY: The object with the higher value draws in front in a test view.
-AVOID: Do not use it for opaque surfaces.
-NEEDS: Separate translucency
+DO: Set the Sprite renderer Sort Mode to View Depth for translucent particles that overlap.
+NAMES: UE enum ENiagaraSortMode
+VERIFY: Overlapping particles draw back to front with no popping.
+AVOID: Do not sort every renderer; it costs.
+NEEDS: Sprite renderer
 names checked in: the installed engine
 SEE: Translucency; Order-independent transparency; Separate translucency
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sorting

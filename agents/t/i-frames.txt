@@ -1,5 +1,10 @@
 I-frames [General, pro, Useful]
 PLAIN: A brief period in which a character cannot take damage, such as during a dodge roll.
-ASK: Give the dodge roll i-frames for the middle of the animation, switched on and off by an Anim Notify State.
+DO: Switch invulnerability on and off from animation notifies placed on the exact frames of the dodge animation.
+NAMES: UE class UAnimNotifyState; UE class UAnimNotify; UE class UAnimMontage
+VERIFY: Apply damage during the notify window: health must stay unchanged; just after it: health drops.
+AVOID: Do not make the window longer than the animation reads.
+NEEDS: Animation Montage
+names checked in: the installed engine
 SEE: Hitbox; Hurtbox; Cooldown
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=I-frames

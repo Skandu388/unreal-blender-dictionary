@@ -1,5 +1,10 @@
 Spectrum [General, core, Reference]
 PLAIN: All the wavelengths of light spread out, like the rainbow from a prism.
-ASK: Use a slightly warm white for the sun, not a pure tint.
+DO: Treat colour as light across wavelengths; use a wavelength or blackbody source when the exact hue matters.
+NAMES: Blender node ShaderNodeWavelength; Blender node ShaderNodeBlackbody; UE node BlackBody
+VERIFY: Wavelength 380 to 750 nm sweeps violet through red in a render of the node.
+AVOID: Never mistake RGB mixing for spectral mixing.
+NEEDS: Wavelength
+names checked in: both
 SEE: Wavelength; RGB
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spectrum

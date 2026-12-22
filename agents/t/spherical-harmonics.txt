@@ -1,5 +1,10 @@
 Spherical harmonics [General, expert, Reference]
 PLAIN: A maths shortcut that stores smooth light arriving from all directions using only a handful of numbers.
-ASK: Store the probe light as spherical harmonics.
+DO: Store smooth all-direction light as a few coefficients, such as nine, and use it where fine detail is not needed.
+NAMES: UE struct FSHVector3; UE class USkyLightComponent
+VERIFY: Reconstruct the light from the coefficients: smooth low-frequency shading matches the source; sharp detail is gone.
+AVOID: Do not expect sharp shadows or reflections from it.
+NEEDS: Light probe
+names checked in: the installed engine
 SEE: Light probe; Irradiance; Volumetric Lightmap
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spherical%20harmonics

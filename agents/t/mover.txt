@@ -1,5 +1,10 @@
 Mover [Unreal, pro, Useful]
 PLAIN: A newer plugin-based movement framework built for networked prediction with rollback, meant to eventually succeed the Character Movement Component.
-ASK: Evaluate the Mover plugin for a networked vehicle, knowing it is experimental.
+DO: Add a UMoverComponent to the pawn for networked movement with rollback, after enabling the Mover plugin.
+NAMES: UE class UMoverComponent; UE plugin Mover
+VERIFY: Plugins window shows Mover enabled and the component appears in Add Component.
+AVOID: Do not use it in shipped work before checking its experimental flag.
+NEEDS: Network Prediction
+names checked in: the installed engine
 SEE: Character Movement Component; Prediction and reconciliation; Rollback
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mover

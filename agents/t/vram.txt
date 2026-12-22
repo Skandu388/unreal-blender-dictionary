@@ -1,5 +1,10 @@
 VRAM [General, core, Essential]
 PLAIN: Video memory: memory dedicated to the graphics card, holding the picture being drawn and other graphics data.
-ASK: Keep the textures under 8 GB of VRAM for the minimum-spec card.
+DO: Budget VRAM for textures, meshes and render targets and read the usage while playing.
+NAMES: UE cvar r.Streaming.PoolSize; UE cvar r.Streaming.LimitPoolSizeToVRAM
+VERIFY: Stat command and a GPU monitor show usage below the card size, with no streaming warnings.
+AVOID: Never test only on a card with more VRAM than the target.
+NEEDS: Texture memory
+names checked in: the installed engine
 SEE: RAM; Texture memory; Texture streaming pool
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=VRAM

@@ -1,5 +1,9 @@
 BRDF [General, pro, Useful]
 PLAIN: A rule for how a surface sends incoming light toward the viewer.
-ASK: Use a Cook-Torrance microfacet BRDF for the specular.
+DO: Treat the BRDF as the rule for outgoing light; choose a physically based one with roughness and metalness inputs.
+NAMES: Blender node ShaderNodeBsdfPrincipled; UE enum MSM_DefaultLit
+VERIFY: Energy check: surface never reflects more light than arrives (white furnace render stays at or below 1).
+AVOID: Never use a BRDF that creates energy.
+names checked in: both
 SEE: BSDF; Albedo; Roughness
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=BRDF

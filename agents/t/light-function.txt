@@ -1,10 +1,9 @@
 Light function [Unreal, pro, Useful]
 PLAIN: A material that is multiplied with a light so the light can show patterns, such as moving cloud shadows or a window pattern.
-DO: Assign a light function material and scale it.
-NAMES: UE prop LightFunctionMaterial; UE prop LightFunctionScale; UE cvar r.LightFunctionQuality
-VERIFY: A pattern must appear on the lit surface.
-AVOID: Do not use on lights with MegaLights.
-NEEDS: Gobo
+DO: Create a Material with the Light Function domain and assign it on the light's Light Function Material slot.
+NAMES: UE enum EMaterialDomain MD_LightFunction; UE prop ULightComponent::LightFunctionMaterial; UE prop ULightComponent::LightFunctionScale
+VERIFY: Light a wall: the brightness pattern appears; reading LightFunctionMaterial returns the asset.
+AVOID: Never expect colored output; only a single brightness value is used.
 names checked in: the installed engine
 SEE: Gobo; Directional light; Light units
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20function

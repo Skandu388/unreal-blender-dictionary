@@ -1,6 +1,11 @@
 Simplex noise [General, expert, Reference]
 SAME AS: Perlin noise
 PLAIN: A newer version of Perlin noise that is faster in higher dimensions and has fewer grid artefacts.
-ASK: Use 4D simplex noise so the fog animates without repeating.
+DO: Use simplex noise for faster, fewer-artefact noise in higher dimensions.
+NAMES: UE node Noise
+VERIFY: Output is smooth with no grid-aligned artefacts; 4D version animates smoothly.
+AVOID: Never expect it to equal Perlin value for value.
+NEEDS: Perlin noise
+names checked in: the installed engine
 SEE: Perlin noise; Noise
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Simplex%20noise

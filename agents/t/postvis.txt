@@ -1,5 +1,10 @@
 Postvis [General, expert, Reference]
 PLAIN: Rough temporary effects placed into the filmed footage so the film can be edited before the final effects exist.
-ASK: Make a postvis comp of the dragon over the plate for the editor.
+DO: Put rough comps of the visual effects over the footage with the editor's cut.
+NAMES: Blender node CompositorNodeAlphaOver
+VERIFY: The cut plays with placeholder effects in every effects shot.
+AVOID: Never spend time on final quality in postvis.
+NEEDS: Slap comp; Techvis
+names checked in: the manual
 SEE: Previs; Plate; Slap comp
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Postvis

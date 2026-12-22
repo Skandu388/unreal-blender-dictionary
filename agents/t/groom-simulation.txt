@@ -1,5 +1,10 @@
 Groom simulation [Unreal, pro, Useful]
 PLAIN: Making hair move with physics, so it swings with movement and wind.
-ASK: Turn on groom simulation with more damping so the hair swings less.
+DO: Enable physics in the Groom asset and component to let the strands move.
+NAMES: UE plugin Groom; UE class UGroomComponent
+VERIFY: Moving the character sways the strands in the preview.
+AVOID: Do not simulate all strands; guide strands are enough and cheaper.
+NEEDS: Groom
+names checked in: the installed engine
 SEE: Groom; Hair strands; Damping
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Groom%20simulation

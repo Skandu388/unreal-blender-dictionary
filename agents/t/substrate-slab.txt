@@ -1,5 +1,10 @@
 Substrate slab [Unreal, pro, Useful]
 PLAIN: The basic building block of Substrate: one layer of material described by colour, roughness, metal and more.
-ASK: Add a Substrate slab for the lacquer with low roughness over the base slab.
+DO: Add a Slab BSDF node and fill Base Color, Metallic, Roughness and Normal; connect it to the Front Material output.
+NAMES: UE class UMaterialExpressionSubstrateSlabBSDF; UE material input MP_FrontMaterial
+VERIFY: The preview sphere shows the surface; the Front Material input is connected.
+AVOID: Never connect legacy Base Color inputs alongside a Substrate output.
+NEEDS: Substrate
+names checked in: the installed engine
 SEE: Substrate; Substrate operators; Clear coat
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Substrate%20slab

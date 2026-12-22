@@ -1,5 +1,10 @@
 Multipass [General, pro, Reference]
 PLAIN: Rendering one shot as several separate images, each holding one kind of information, such as colours, depth or normals, and putting them back together later.
-ASK: Render with passes for depth and normals so I can change the fog in the compositor.
+DO: Render separate passes of the shot such as diffuse, shadow and depth and combine them in compositing.
+NAMES: Blender prop ViewLayer.use_pass_z; Blender prop ViewLayer.use_pass_cryptomatte_object
+VERIFY: The render result lists each pass and compositing them reproduces the beauty image.
+AVOID: Never rely on passes you did not test when recombined.
+NEEDS: Cryptomatte
+names checked in: the manual
 SEE: Render pass; Compositing; AOV
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Multipass

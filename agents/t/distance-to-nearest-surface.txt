@@ -1,5 +1,10 @@
 Distance to nearest surface [Unreal, expert, Reference]
 PLAIN: A node reading a stored map of how far each point is from the closest mesh, used for foam, wetness and soft contacts.
-ASK: Use distance to nearest surface to put foam along the shoreline.
+DO: Add the Distance To Nearest Surface node at a world position to read the signed distance, for contact effects.
+NAMES: UE class UMaterialExpressionDistanceToNearestSurface; UE class UMaterialExpressionDistanceFieldGradient; UE cvar r.GenerateMeshDistanceFields
+VERIFY: A sphere moved near a wall changes the output smoothly with distance.
+AVOID: Never expect results without mesh distance fields generated.
+NEEDS: Mesh distance fields
+names checked in: the installed engine
 SEE: Mesh distance fields; Depth fade; Scene depth
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distance%20to%20nearest%20surface

@@ -1,6 +1,11 @@
 X, Y and Z [General, core, Reference]
 SAME AS: Axis
 PLAIN: The three directions of 3D space, usually shown in red, green and blue.
-ASK: Move the lamp 50 cm along X and raise it 100 cm along Z.
+DO: Name axes explicitly and use the same axis meaning in every tool: X red, Y green, Z blue.
+NAMES: Blender prop Object.rotation_euler; UE struct FRotator; UE struct FVector
+VERIFY: Axis gizmo colours: X red, Y green, Z blue; a +X move goes the expected direction in both tools.
+AVOID: Never assume Y is up; check the tool.
+NEEDS: Up axis
+names checked in: both
 SEE: Axis; Up axis; Handedness
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=X%2C%20Y%20and%20Z

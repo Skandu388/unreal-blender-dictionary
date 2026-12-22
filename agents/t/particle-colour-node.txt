@@ -1,5 +1,10 @@
 Particle colour node [Unreal, pro, Useful]
 PLAIN: A node reading a particle's colour from the effect system.
-ASK: Use the Particle Color node to tint the sprite.
+DO: Add the Particle Color node and multiply it into Base Color or Emissive so each particle's color tints the Material.
+NAMES: UE class UMaterialExpressionParticleColor; UE class UMaterialExpressionDynamicParameter
+VERIFY: Change the color in the effect: the rendered particles change color.
+AVOID: Never use it on a Material not marked for particle use.
+NEEDS: Dynamic parameter
+names checked in: the installed engine
 SEE: Parameter; Dynamic parameter
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Particle%20colour%20node

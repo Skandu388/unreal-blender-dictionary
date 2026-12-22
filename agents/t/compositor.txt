@@ -1,5 +1,10 @@
 Compositor [Blender, core, Reference]
 PLAIN: A node editor that processes rendered images after rendering: colour grading, glare, blur, merging render passes.
-ASK: Use the Compositor to add glare and a slight blur to the render.
+DO: Enable the scene's compositing nodes and connect Render Layers to the Composite output.
+NAMES: Blender node Render Layers; Blender node Composite
+VERIFY: Render: the saved image shows the node effects such as Glare or Color Balance.
+AVOID: Do not leave the Composite node unconnected; the render would be empty.
+NEEDS: Node tree
+names checked in: both
 SEE: Render pass; Node group; View layer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Compositor

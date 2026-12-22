@@ -1,5 +1,10 @@
 Ray [General, core, Useful]
 PLAIN: A line that starts at a point and goes on forever in one direction, used to ask what is in that direction.
-ASK: Cast a ray from the camera through the cursor to find what was clicked.
+DO: Cast a ray from an origin along a unit direction and read the first hit instead of testing every object.
+NAMES: Blender prop Scene.ray_cast; UE function UWorld::LineTraceSingleByChannel
+VERIFY: Hit result reports hit true, a hit location and the hit object name; aiming at empty space reports no hit.
+AVOID: Normalize the direction before casting.
+NEEDS: Unit vector
+names checked in: both
 SEE: Raycast; Ray tracing
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ray

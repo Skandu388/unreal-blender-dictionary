@@ -1,6 +1,11 @@
 AABB [General, pro, Reference]
 SAME AS: Bounding box
 PLAIN: A bounding box that always lines up with the world axes, even if the object is tilted.
-ASK: Use an AABB for the quick overlap test.
+DO: Compute a box aligned to world axes from min and max of the points and use it for cheap overlap tests.
+NAMES: UE struct FBox; UE struct FBoxSphereBounds; Blender prop Object.bound_box
+VERIFY: Box min and max equal the per-axis min and max of all vertices; a rotated object's box grows.
+AVOID: Never use an AABB for tight fits of tilted shapes.
+NEEDS: Bounding box
+names checked in: both
 SEE: OBB; Bounding box
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=AABB

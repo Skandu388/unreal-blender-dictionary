@@ -1,5 +1,10 @@
 Warm vs cool [General, core, Reference]
 PLAIN: Reds, oranges and yellows feel warm; blues feel cool.
-ASK: Make the key light warm and the shadows cool.
+DO: Assign warm and cool hues to light and shadow on purpose, and check the pair on a colour wheel.
+NAMES: Blender prop Light.temperature; Blender prop Light.use_temperature; UE prop WhiteTemp
+VERIFY: Sample key light and shadow colours: one is on the warm half, the other on the cool half of the wheel.
+AVOID: Never make everything the same temperature.
+NEEDS: Colour wheel
+names checked in: both
 SEE: Colour temperature; Complementary colours
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Warm%20vs%20cool

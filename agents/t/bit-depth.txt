@@ -1,5 +1,11 @@
 Bit depth [General, core, Reference]
 PLAIN: How many bits are used for each audio sample, which sets how finely each sample is measured.
-ASK: Use 16-bit depth for the height map to avoid banding.
+DO: Set the recording and export bit depth, 24 bit for recording and mixing, 16 bit only for the final delivery.
+NAMES: none needed
+SET: CD audio = 16 bit, 98 dB theoretical signal-to-noise; 24 bit = 146 dB theoretical
+VERIFY: Read the exported file header (ffprobe stream bits_per_sample or sample_fmt) and compare with the target.
+AVOID: Never raise the bit depth of an existing file to fix noise; the noise is already in the file.
+NEEDS: Dynamic range
+no names checked
 SEE: Sample rate; Banding; HDR
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bit%20depth

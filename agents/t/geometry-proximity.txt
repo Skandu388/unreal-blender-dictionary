@@ -1,5 +1,10 @@
 Geometry Proximity [Blender, pro, Reference]
 PLAIN: A node that finds the closest point, edge or face of a target shape and how far it is.
-ASK: Use Geometry Proximity to make moss grow only near the wall.
+DO: Add Geometry Proximity to find the nearest point, edge or face of a target.
+NAMES: Blender node Geometry Proximity; Blender output Distance
+VERIFY: Spreadsheet shows the distance per element.
+AVOID: Do not use a target with no faces if the target element is Faces.
+NEEDS: Fields
+names checked in: both
 SEE: Raycast; Sample nodes; Fields
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Geometry%20Proximity

@@ -1,5 +1,9 @@
 Speaker [Blender, pro, Reference]
 PLAIN: A Blender object that plays a sound at a place in 3D.
-ASK: Add a speaker and attach the footstep sound.
+DO: Add a Speaker with Add > Speaker and assign a sound.
+NAMES: Blender data bpy.data.speakers; Blender class bpy.types.Speaker; Blender object type SPEAKER
+VERIFY: bpy.context.object.type prints 'SPEAKER'.
+AVOID: Never use it for game audio; do that in the engine.
+names checked in: both
 SEE: Video Sequencer; Scene; Timeline
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Speaker

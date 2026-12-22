@@ -1,5 +1,10 @@
 Crop factor [General, pro, Reference]
 PLAIN: A number saying how much smaller a sensor is than the 35 mm "full frame" size, used to compare views.
-ASK: Convert 35mm with a 1.5 crop factor to its full frame equivalent.
+DO: Convert focal length with the sensor crop factor before comparing views: equivalent focal length = focal length times crop factor.
+NAMES: UE struct FCameraFilmbackSettings; UE prop FCameraFilmbackSettings.SensorWidth; UE prop FCameraFilmbackSettings.SensorHeight; Blender prop Camera.sensor_width
+VERIFY: Set the same field of view on two cameras with different sensors; the images frame the same area when the equivalent focal lengths match.
+AVOID: Never copy a focal length between cameras with different sensor sizes.
+NEEDS: Filmback
+names checked in: both
 SEE: Focal length; Filmback; Sensor size
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Crop%20factor

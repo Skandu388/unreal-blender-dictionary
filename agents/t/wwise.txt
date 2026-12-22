@@ -1,5 +1,10 @@
 Wwise [General, pro, Reference]
 PLAIN: Audiokinetic's software for interactive media and games, made of an audio authoring tool and a sound engine.
-ASK: Integrate Wwise so the sound team can author events outside the engine.
+DO: Use the Wwise plugin: generate the sound banks, assign events to game actions and set the parameters.
+NAMES: none needed
+VERIFY: The banks generate with no errors and an event plays in game.
+AVOID: Never edit banks by hand in the game project.
+NEEDS: Middleware; FMOD
+no names checked
 SEE: FMOD; Middleware
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wwise

@@ -1,5 +1,10 @@
 Translation [General, core, Reference]
 PLAIN: Moving something from one place to another without turning or resizing it.
-ASK: Translate the platform 200 cm along X.
+DO: Move the object by an offset vector and leave rotation and scale alone.
+NAMES: Blender operator bpy.ops.transform.translate; Blender prop Object.location; UE struct FVector
+VERIFY: New location equals old plus the offset; rotation and scale read the same as before.
+AVOID: Never translate by setting scale or rotation values.
+NEEDS: Vector
+names checked in: both
 SEE: Transform; Rotation; Scale
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Translation

@@ -1,5 +1,9 @@
 Scratch Pad [Unreal, pro, Useful]
 PLAIN: A small editor inside Niagara where you write your own module with nodes, without leaving the effect.
-ASK: Write a Scratch Pad module that spins particles faster as they age.
+DO: Open the Scratch Pad panel and write a module with nodes inside the system.
+NAMES: UE panel Scratch Pad
+VERIFY: The new module shows in the stack with the written inputs.
+AVOID: Do not copy it between systems by hand; save it as a module.
+names checked in: the installed engine
 SEE: Module; Niagara stack
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scratch%20Pad

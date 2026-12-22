@@ -1,5 +1,10 @@
 Lens distortion [General, pro, Reference]
 PLAIN: A lens bending straight lines in the picture, such as bulging outward or pinching inward.
-ASK: Add slight barrel lens distortion for a handheld look.
+DO: Apply a calibrated lens file so the virtual camera shows the same distortion as the real lens.
+NAMES: UE class ULensFile; UE class ULensDistortionModelHandlerBase
+VERIFY: Overlay the real footage of a grid on the CG grid; the lines coincide at the edges, not just the centre.
+AVOID: Never apply distortion with the wrong focus and zoom entry; the lens file depends on both.
+NEEDS: Matchmove
+names checked in: the installed engine
 SEE: Overscan; Lens breathing; Matchmove
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lens%20distortion

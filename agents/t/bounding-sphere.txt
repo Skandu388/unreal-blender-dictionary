@@ -1,5 +1,10 @@
 Bounding sphere [General, pro, Reference]
 PLAIN: The smallest ball that contains an object.
-ASK: Use a bounding sphere for the quick distance check.
+DO: Fit a sphere around the object and use centre and radius for cheap distance tests.
+NAMES: UE struct FSphere; UE struct FBoxSphereBounds
+VERIFY: All vertices lie within the radius of the centre.
+AVOID: Never use a bounding sphere for long thin objects.
+NEEDS: AABB
+names checked in: the installed engine
 SEE: Bounding box; Frustum
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bounding%20sphere

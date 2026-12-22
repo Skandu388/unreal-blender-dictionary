@@ -1,5 +1,10 @@
 ACES [General, pro, Useful]
 PLAIN: A film industry colour standard that includes a tone curve for good looking highlights.
-ASK: Use ACES so footage from different cameras matches.
+DO: Pick ACES as the working colour pipeline in both tools and assign each texture the matching colour space.
+NAMES: Blender prop ColorManagedViewSettings.view_transform; Blender prop ColorManagedSequencerColorspaceSettings.name
+VERIFY: Colour space names read back as ACES variants; a neutral grey card gives the same value in both tools.
+AVOID: Never convert twice between sRGB and ACES.
+NEEDS: Colour space
+names checked in: the manual
 SEE: Colour space; Tone mapping; AgX
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ACES

@@ -1,5 +1,10 @@
 Sparse volume [Unreal, expert, Reference]
 PLAIN: A volume stored so that empty space takes no memory, which makes big volumes possible in real time.
-ASK: Import the VDB as a sparse volume texture and play it in the smoke material.
+DO: Use a Sparse Volume Texture asset and the matching data interface for volumes.
+NAMES: UE class USparseVolumeTexture
+VERIFY: The texture shows in the Volume renderer.
+AVOID: Do not use a dense texture for sparse data.
+NEEDS: Volume renderer
+names checked in: the installed engine
 SEE: VDB; Heterogeneous volume; Voxel
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sparse%20volume

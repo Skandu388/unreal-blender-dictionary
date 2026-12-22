@@ -1,5 +1,10 @@
 MVVM [Unreal, pro, Useful]
 PLAIN: A pattern and plugin where UI reads from a separate ViewModel object, so the UI updates when the data changes without bindings every frame.
-ASK: Use an MVVM viewmodel for the player stats display.
+DO: Enable the ModelViewViewModel plugin, create a ViewModel class and bind widget properties to it in the UMG viewmodel editor.
+NAMES: UE plugin ModelViewViewModel; UE class UMVVMViewModelBase; UE macro UE_MVVM_SET_PROPERTY_VALUE
+VERIFY: Change the viewmodel value at runtime: the bound widget updates.
+AVOID: Do not set the field directly; use the setter macro or the widget will not be notified.
+NEEDS: Field Notify
+names checked in: the installed engine
 SEE: Property binding; UMG; Event-driven
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=MVVM

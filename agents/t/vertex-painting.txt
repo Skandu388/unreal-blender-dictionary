@@ -1,5 +1,10 @@
 Vertex painting [Both, pro, Useful]
 PLAIN: Painting colours straight onto a model's corner points so a material can read them as a mask or variation.
-ASK: Use vertex painting to put grime in the corners of each wall.
+DO: Paint vertex colors on the mesh and read them with a Vertex Color node as blend masks.
+NAMES: UE class UMeshVertexPaintingTool; UE class UMaterialExpressionVertexColor; Blender node ShaderNodeVertexColor
+VERIFY: The mesh shows different Materials on the painted channels.
+AVOID: Never paint on a low-poly mesh without enough vertices; the blend is blocky.
+NEEDS: Mesh paint
+names checked in: both
 SEE: Vertex colour; Material Layer Blend; Mesh paint
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20painting

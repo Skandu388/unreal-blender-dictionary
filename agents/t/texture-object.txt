@@ -1,5 +1,10 @@
 Texture object [Unreal, pro, Reference]
 PLAIN: A node that passes a texture itself (not a colour) into a Material Function so the function can sample it.
-ASK: Use a texture object input in the function so any texture can be given.
+DO: Add a Texture Object node and connect it to a Material Function's texture input, instead of a sampled color.
+NAMES: UE class UMaterialExpressionTextureObject; UE class UMaterialExpressionTextureObjectParameter
+VERIFY: The function node accepts it, and sampling inside it returns the texture's color.
+AVOID: Never connect a sampled color where a texture object is expected.
+NEEDS: Material function library
+names checked in: the installed engine
 SEE: Material Function; Texture sample
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20object

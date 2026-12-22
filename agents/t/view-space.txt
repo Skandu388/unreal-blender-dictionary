@@ -1,5 +1,10 @@
 View space [General, pro, Reference]
 PLAIN: Positions measured from the camera, with the camera at the centre looking down one axis.
-ASK: Compute the depth fade in view space so it depends on the distance from the camera.
+DO: Use view space for effects relative to the camera, with the camera at the origin.
+NAMES: Blender node ShaderNodeVectorTransform; UE node Transform
+VERIFY: A point in front of the camera has a negative (Blender) or positive (Unreal) depth axis value, by the tool.
+AVOID: Never mix view space and world space values.
+NEEDS: World space
+names checked in: both
 SEE: Screen space; Projection; World space
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=View%20space

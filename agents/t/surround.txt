@@ -1,5 +1,10 @@
 Surround [General, pro, Reference]
 PLAIN: Sound played from several speakers around the listener, such as in a cinema.
-ASK: Mix the cinematic for 5.1 surround.
+DO: Mix to the surround layout and send each source to its speakers with the channels set per source.
+NAMES: UE class USoundSubmix; UE enum EAudioMixerChannel
+VERIFY: Play the test tone on each channel; it comes from the matching speaker.
+AVOID: Never fold surround to stereo without checking the downmix.
+NEEDS: Ambisonics; Binaural
+names checked in: the installed engine
 SEE: Stereo; Spatialisation
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Surround

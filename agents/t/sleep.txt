@@ -1,5 +1,9 @@
 Sleep [General, pro, Reference]
 PLAIN: When a still physics object is switched off until something touches it, to save work.
-ASK: Raise the sleep threshold so resting rubble stops costing time.
+DO: Let bodies sleep at rest using Sleep Family and Custom Sleep Threshold Multiplier.
+NAMES: UE property SleepFamily; UE property CustomSleepThresholdMultiplier
+VERIFY: A resting body goes to sleep and costs nothing.
+AVOID: Do not set the threshold too high; bodies freeze mid-motion.
+names checked in: the installed engine
 SEE: Rigid body; Damping; Chaos Physics
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sleep

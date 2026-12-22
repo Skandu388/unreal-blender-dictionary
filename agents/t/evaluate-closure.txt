@@ -1,6 +1,11 @@
 Evaluate Closure [Blender, expert, Reference]
 SAME AS: Closures
 PLAIN: A node that runs a closure given to it, supplying inputs and reading its outputs.
-ASK: Use Evaluate Closure to apply the falloff closure to each point.
+DO: Add Evaluate Closure and connect a Closure to it.
+NAMES: Blender node Evaluate Closure; Blender node id NodeEvaluateClosure
+VERIFY: Output values match the closure logic.
+AVOID: Never leave the closure input unconnected.
+NEEDS: Closures
+names checked in: both
 SEE: Closures; Bundles; Node group
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Evaluate%20Closure

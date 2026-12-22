@@ -1,5 +1,10 @@
 Steadicam [General, pro, Reference]
 PLAIN: A rig worn by the operator that keeps the camera steady while they walk.
-ASK: Follow her with a steadicam look.
+DO: Add a smoothing filter to the handheld camera path and let it follow with lag.
+NAMES: UE class UCineCameraComponent; UE class UCameraComponent
+VERIFY: Camera motion is smooth with gentle trailing; no sudden jerks.
+AVOID: Never use perfectly rigid motion for a steadicam look.
+NEEDS: Crane shot
+names checked in: the installed engine
 SEE: Handheld; Camera move
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Steadicam

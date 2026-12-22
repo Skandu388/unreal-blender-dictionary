@@ -1,5 +1,10 @@
 Significance [Unreal, pro, Essential]
 PLAIN: A score that tells the engine which effects matter most right now, so the least important can be turned off first.
-ASK: Rank the campfires by significance and keep only the nearest eight running.
+DO: Add a significance handler (Distance or Age) in the Effect Type so less important instances are reduced first.
+NAMES: UE class UNiagaraSignificanceHandlerDistance; UE class UNiagaraSignificanceHandlerAge
+VERIFY: The farther or older instances are culled first in the Debugger.
+AVOID: Do not use no handler with an instance limit.
+NEEDS: Effect Type
+names checked in: the installed engine
 SEE: Significance Manager; Effect Type; Scalability
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Significance

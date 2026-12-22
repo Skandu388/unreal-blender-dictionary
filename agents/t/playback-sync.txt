@@ -1,5 +1,10 @@
 Playback sync [Blender, pro, Reference]
 PLAIN: How playback decides whether to drop frames to keep time with the sound.
-ASK: Set playback sync to sync to audio.
+DO: Set the scene playback sync to drop frames, keep every frame, or follow the audio.
+NAMES: Blender prop Scene.sync_mode
+VERIFY: Read back sync_mode; playback matches the chosen behaviour.
+AVOID: Never review timing with Play Every Frame when the sound matters.
+NEEDS: Frame dropping
+names checked in: the manual
 SEE: Frame dropping; Audio scrubbing; Timeline
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Playback%20sync

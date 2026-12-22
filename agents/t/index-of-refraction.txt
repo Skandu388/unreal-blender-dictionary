@@ -1,5 +1,11 @@
 Index of refraction [General, pro, Useful]
 PLAIN: A number telling how much light bends entering a transparent material.
-ASK: Set the IOR to 1.5 for the glass and 1.33 for water.
+DO: Set the index of refraction from the material: air 1.0, water 1.33, glass 1.5, diamond 2.4.
+NAMES: Blender node ShaderNodeBsdfGlass; Blender node ShaderNodeBsdfPrincipled; UE enum RM_IndexOfRefraction
+SET: air 1.0; water 1.33; glass 1.5; diamond 2.4
+VERIFY: Render a glass sphere: image inside is flipped and shifts with IOR; at 1.0 there is no bending.
+AVOID: Never use an IOR below 1 for solid materials.
+NEEDS: Refraction
+names checked in: both
 SEE: Refraction; Fresnel effect; Fresnel
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Index%20of%20refraction

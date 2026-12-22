@@ -1,5 +1,10 @@
 Pedestal [General, pro, Reference]
 PLAIN: Moving the whole camera straight up or down while the lens stays pointed the same way.
-ASK: Pedestal up to show the crowd.
+DO: Move the camera straight up or down while keeping the lens direction.
+NAMES: UE prop USceneComponent.RelativeLocation; Blender prop Object.location
+VERIFY: Between frames only the camera height changes; the view direction stays unchanged.
+AVOID: Never confuse a pedestal with a tilt.
+NEEDS: Crane shot
+names checked in: both
 SEE: Tilt; Crane shot; Truck
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pedestal

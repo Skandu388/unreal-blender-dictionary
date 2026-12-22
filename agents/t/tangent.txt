@@ -1,5 +1,10 @@
 Tangent [General, core, Useful]
 PLAIN: A direction along the surface following the UV, used with normals and anisotropy.
-ASK: Export tangents with the mesh so the normal map shades correctly.
+DO: Keep a tangent per vertex along U and compute tangents once with the same method the normal map was baked in.
+NAMES: Blender prop Mesh.calc_tangents; Blender prop MeshLoop.tangent; Blender node ShaderNodeTangent; UE prop bUseMikkTSpace
+VERIFY: Tangent is unit length and perpendicular to the normal; a normal map shows no seams at UV splits.
+AVOID: Never mix tangent bases between bake and use.
+NEEDS: UV space
+names checked in: both
 SEE: Bitangent; Normal; Tangent space
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tangent

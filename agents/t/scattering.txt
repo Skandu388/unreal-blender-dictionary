@@ -1,5 +1,10 @@
 Scattering [General, core, Useful]
 PLAIN: Light bouncing in random directions inside or between particles, like in fog or milk.
-ASK: Increase scattering in the fog so the light beams become visible.
+DO: Model scattering with a volume or subsurface shader and tune the density or radius, not the base colour.
+NAMES: Blender node ShaderNodeVolumeScatter; Blender node ShaderNodeSubsurfaceScattering; UE enum MSM_Subsurface
+VERIFY: Render a test: light visibly spreads through fog or the surface edge; with density 0 it vanishes.
+AVOID: Never fake fog by a flat grey overlay.
+NEEDS: Volume
+names checked in: both
 SEE: Subsurface scattering; Volume; Volume scatter
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scattering

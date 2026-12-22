@@ -1,6 +1,11 @@
 Mesh paint [Unreal, pro, Reference]
 SAME AS: Vertex painting
 PLAIN: Painting vertex colours onto meshes placed in a level, directly in the editor.
-ASK: Use Mesh paint mode to paint the red channel on the selected walls.
+DO: Open the Mesh Paint mode, choose Vertex or Texture painting, and paint on the selected mesh.
+NAMES: UE class UMeshPaintMode; UE class UMeshVertexPaintingTool; UE class UMeshTexturePaintingTool; UE class UMaterialExpressionVertexColor
+VERIFY: The mesh's painted color shows; the Material reads it through a Vertex Color node.
+AVOID: Never paint on a mesh with shared instances; all copies change.
+NEEDS: Vertex painting
+names checked in: the installed engine
 SEE: Vertex painting; Vertex colour; Static Mesh
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20paint

@@ -1,5 +1,9 @@
 Playblast [Blender, pro, Useful]
 PLAIN: A quick render of what the viewport shows, used to check animation timing.
-ASK: Make a playblast of the shot for review.
+DO: Render the viewport animation with View > Render Playblast to check timing.
+NAMES: Blender menu 3D Viewport > View > Render Playblast; Blender menu 3D Viewport > View > Render Playblast on Keyframes; Blender operator bpy.ops.render.opengl
+VERIFY: The output path holds one image per frame and the first and last frame match the scene range.
+AVOID: Do not judge final look or materials from it.
+names checked in: the manual
 SEE: Workbench; Viewport shading; Frame range
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Playblast

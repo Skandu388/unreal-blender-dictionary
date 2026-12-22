@@ -1,5 +1,10 @@
 Normal lens [General, pro, Reference]
 PLAIN: A lens whose view is natural looking: its focal length roughly equals the diagonal of the sensor or film.
-ASK: Use a normal lens, about 50mm.
+DO: Pick the focal length close to the sensor diagonal for a natural view.
+NAMES: UE prop FCameraFilmbackSettings.SensorWidth; UE prop FCameraFilmbackSettings.SensorHeight
+VERIFY: Compute the sensor diagonal; the camera's focal length is near it.
+AVOID: Never call a lens normal without checking the sensor size.
+NEEDS: Crop factor
+names checked in: the installed engine
 SEE: Wide angle lens; Telephoto lens; Focal length
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Normal%20lens

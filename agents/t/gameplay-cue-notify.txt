@@ -1,5 +1,10 @@
 Gameplay Cue Notify [Unreal, pro, Useful]
 PLAIN: The asset or class that plays the actual sound and effects for a Gameplay Cue.
-ASK: Add a GameplayCue.Hit.Fire cue notify that plays a burst of sparks and a sizzle.
+DO: Create a Gameplay Cue Notify of the matching type and bind it to a GameplayCue.* tag.
+NAMES: UE class UGameplayCueNotify_Static; UE class AGameplayCueNotify_Actor; UE class UGameplayCueNotify_Burst; UE class AGameplayCueNotify_BurstLatent; UE class AGameplayCueNotify_Looping; UE class UGameplayCueManager
+VERIFY: Execute the cue tag from an ability: the sound and effect play once (burst) or loop until removed.
+AVOID: Use a Static or Burst type for one-shots; looping effects need an Actor or Looping notify.
+NEEDS: Gameplay Cue
+names checked in: the installed engine
 SEE: Gameplay Cue; Gameplay Effect; Gameplay Ability System
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gameplay%20Cue%20Notify

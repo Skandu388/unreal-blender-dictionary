@@ -1,5 +1,10 @@
 Overdraw [General, core, Useful]
 PLAIN: The same pixel being drawn many times by layers stacked in front of each other.
-ASK: This forest has heavy overdraw; show me where with the shader complexity view.
+DO: Reduce stacked see-through layers: replace translucent cards with masked ones and shrink their screen area.
+NAMES: UE console viewmode QuadOverdraw; UE console viewmode ShaderComplexity; UE enum EBlendMode BLEND_Masked
+VERIFY: Open the QuadOverdraw view: the hot (bright) areas shrink after the change.
+AVOID: Never fix overdraw by hiding it in post; reduce the layers.
+NEEDS: Masked vs translucent for foliage
+names checked in: the installed engine
 SEE: Quad overdraw; Translucent; Shader complexity view
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Overdraw

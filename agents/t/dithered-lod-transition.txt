@@ -1,5 +1,10 @@
 Dithered LOD transition [Unreal, expert, Reference]
 PLAIN: Fading from one detail level of a model to the next with a screen-door pattern instead of a sudden pop.
-ASK: Turn on the dithered LOD transition.
+DO: Enable dithered LOD transition on the material so LODs fade instead of popping.
+NAMES: UE prop DitheredLODTransition; UE cvar r.Mobile.AllowDitheredLODTransition
+VERIFY: Move toward the mesh in the viewport: a pattern fade replaces the sudden change.
+AVOID: Do not leave it on materials where the cost is not worth it.
+NEEDS: LOD
+names checked in: the installed engine
 SEE: LOD; LOD selection; Nanite
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dithered%20LOD%20transition

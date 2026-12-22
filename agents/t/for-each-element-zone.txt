@@ -1,5 +1,10 @@
 For Each Element zone [Blender, pro, Useful]
 PLAIN: A zone that runs its nodes once for every element of a shape, for example every face, point or instance.
-ASK: Use a For Each Element zone on faces to build a window for each face.
+DO: Add a For Each Element zone to run nodes per element and join the results.
+NAMES: Blender node For Each Element
+VERIFY: Spreadsheet shows one result per element.
+AVOID: Do not use for simple per-element math; fields are faster.
+NEEDS: Fields
+names checked in: both
 SEE: Repeat zone; Simulation zone; Geometry Nodes
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=For%20Each%20Element%20zone

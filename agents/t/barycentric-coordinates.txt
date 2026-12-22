@@ -1,5 +1,10 @@
 Barycentric coordinates [General, pro, Reference]
 PLAIN: Three weights that say how a point inside a triangle is a mix of its three corners.
-ASK: Use barycentric coordinates to blend the three corner colours across the face.
+DO: Compute weights (u, v, w) with u + v + w = 1 to blend three corner values.
+NAMES: Blender node ShaderNodeBsdfPrincipled
+VERIFY: Weights sum to 1; at a corner one weight is 1 and the others 0; at the centroid each is 1/3.
+AVOID: Never accept weights with negative parts when the point must lie inside the triangle.
+NEEDS: Triangle
+names checked in: the manual
 SEE: Attribute interpolation; Triangle
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Barycentric%20coordinates

@@ -1,5 +1,10 @@
 Mesh Cache modifier [Blender, expert, Reference]
 PLAIN: Makes a mesh move by playing back animation stored in an outside file (an MDD or PC2 file).
-ASK: Add a Mesh Cache modifier with the PC2 file for the flag.
+DO: Add a Mesh Cache modifier and point it at the MDD or PC2 file.
+NAMES: Blender modifier type MESH_CACHE; Blender operator bpy.ops.object.modifier_add
+VERIFY: Scrubbing the timeline moves the vertices.
+AVOID: Never use a cache with a different vertex count or order.
+NEEDS: Modifier stack
+names checked in: both
 SEE: Mesh Sequence Cache modifier; Alembic; Bake
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20Cache%20modifier

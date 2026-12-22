@@ -1,9 +1,10 @@
 Smooth by Angle [Blender, pro, Useful]
 PLAIN: Adds a Smooth By Angle modifier that sets edge sharpness from the angle between neighbouring faces, so flat areas stay crisp and curved ones look smooth.
-DO: Use Shade Auto Smooth to smooth by angle.
-NAMES: Blender operator object.shade_auto_smooth
-VERIFY: A matcap render shows creases only above the angle.
-AVOID: Never use on meshes that need custom normals.
-names checked in: the manual
+DO: Run Object > Shade Auto Smooth on the object, set the angle, and keep edges above it as hard edges.
+NAMES: Blender operator bpy.ops.object.shade_auto_smooth; Blender operator bpy.ops.object.shade_smooth
+VERIFY: A Smooth by Angle entry shows in obj.modifiers; a screenshot shows smooth faces and sharp edges beyond the angle.
+AVOID: Never put it before a modifier that rebuilds the mesh; place it last.
+NEEDS: Modifier stack
+names checked in: both
 SEE: Normals; Edge Split modifier; Weighted Normal modifier
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Smooth%20by%20Angle

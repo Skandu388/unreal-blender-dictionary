@@ -1,5 +1,9 @@
 Effekseer [Other engines and libraries, pro, Reference]
 PLAIN: A free, open-source program for designing particle effects such as fire, sparks, magic and hit effects, separate from any game engine.
-ASK: Can Effekseer effects play in my engine, which plugin version matches my engine version, and is the licence fine for a commercial game?
+DO: Use Effekseer as an external effect editor and import its output via the engine plugin.
+NAMES: none needed
+VERIFY: The imported effect plays in the target engine's viewport with the same timing as in the editor.
+AVOID: Do not assume it shares Niagara assets; it has its own format.
+no names checked
 SEE: Niagara; Particle system; Visual effect (VFX)
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Effekseer

@@ -1,6 +1,11 @@
 Grain jitter [Unreal, expert, Reference]
 USE INSTEAD: Film grain
 PLAIN: The old Unreal setting that randomised film grain each frame.
-ASK: Which Film Grain settings replace the old Grain Jitter in 5.8?
+DO: Set film grain with the Film Grain group of the Post Process Volume; the old GrainJitter field is deprecated.
+NAMES: UE prop FilmGrainIntensity; UE prop FilmGrainIntensityHighlights; UE prop FilmGrainIntensityShadows; UE cvar r.FilmGrain
+VERIFY: Raise the intensity: grain shows in a screenshot; at zero it is gone.
+AVOID: Do not write to the old GrainJitter field.
+NEEDS: Film grain; Post Process Volume
+names checked in: the installed engine
 SEE: Film grain; Post-processing
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Grain%20jitter

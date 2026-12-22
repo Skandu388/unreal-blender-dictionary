@@ -1,5 +1,9 @@
 Ground fog [Unreal, pro, Useful]
 PLAIN: Low mist hugging the floor, usually made of soft particles.
-ASK: Add ground fog around the graveyard with soft depth-faded sprites.
+DO: Use the DepthFade material expression on a mesh or sprite so it fades where it meets the floor.
+NAMES: UE node DepthFade
+VERIFY: No hard edge appears where the fog sprite meets the floor in the screenshot.
+AVOID: Do not use plain opacity; the intersection line shows.
+names checked in: the installed engine
 SEE: Soft particles; Dust
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ground%20fog

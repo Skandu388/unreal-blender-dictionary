@@ -1,5 +1,10 @@
 Shader [General, core, Essential]
 PLAIN: A programmable step in drawing that runs on the GPU and works out things like where vertices go and what colour each pixel gets.
-ASK: Write a shader that shows a rim light on the edge of the character.
+DO: Write or build the shader as a material graph or HLSL snippet and test it on one simple mesh first.
+NAMES: UE node Custom; Blender node ShaderNodeBsdfPrincipled; UE class UMaterial
+VERIFY: Material compiles with zero errors and the test mesh shows the intended result in a capture.
+AVOID: Never pack unrelated effects into one shader; split per purpose.
+NEEDS: GPU
+names checked in: both
 SEE: GPU; Buffer; Vertex shader
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shader

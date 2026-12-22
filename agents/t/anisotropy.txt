@@ -1,5 +1,10 @@
 Anisotropy [General, pro, Useful]
 PLAIN: Stretching a reflection in one direction, like streaks on brushed metal, hair or a vinyl record.
-ASK: Give the pan base anisotropic reflections for a brushed-metal look.
+DO: Set anisotropy and its direction through tangents, and set the reflection stretch along the brushing.
+NAMES: Blender node ShaderNodeBsdfPrincipled; Blender node ShaderNodeTangent; UE node VertexTangentWS
+VERIFY: Highlight on a disc stretches into a line across the brushing direction; at 0 it is round.
+AVOID: Never use anisotropy without correct tangents.
+NEEDS: Tangent
+names checked in: both
 SEE: Roughness; Tangent; Hair shading model
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Anisotropy

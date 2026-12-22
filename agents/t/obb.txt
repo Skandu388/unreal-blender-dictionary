@@ -1,5 +1,10 @@
 OBB [General, pro, Reference]
 PLAIN: A bounding box that turns with the object, so it hugs tilted shapes more tightly.
-ASK: Use an OBB for the rotated crate so the fit is tight.
+DO: Use a box that turns with the object for tight overlap tests.
+NAMES: UE struct FOrientedBox
+VERIFY: Box edges are parallel to the object's local axes; volume is not bigger than the AABB.
+AVOID: Never use an OBB where an AABB test is enough.
+NEEDS: AABB
+names checked in: the installed engine
 SEE: AABB; Bounding box
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=OBB

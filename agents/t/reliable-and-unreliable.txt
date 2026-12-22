@@ -1,5 +1,9 @@
 Reliable and unreliable [Unreal, pro, Useful]
 PLAIN: Two ways to send a networked message.
-ASK: Make the door-open RPC reliable and the footstep sound RPC unreliable.
+DO: Mark rare, important RPCs Reliable and per-frame or cosmetic ones Unreliable.
+NAMES: UE specifier Reliable; UE specifier Unreliable; UE specifier NetMulticast
+VERIFY: Under a lossy network emulation, the reliable event still arrives and the unreliable one may drop.
+AVOID: Do not send continuous data on Reliable; the buffer can overflow.
+names checked in: the installed engine
 SEE: RPC; Replication; Net update frequency
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reliable%20and%20unreliable

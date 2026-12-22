@@ -1,5 +1,10 @@
 Axis conversion [General, core, Useful]
 PLAIN: Turning the directions of one program's coordinate system into another's so the model stands upright and faces the right way.
-ASK: In the Blender export settings set Forward and Up to match Unreal so the character is not rotated 90 degrees.
+DO: Choose forward and up axes explicitly at export and import, then test with an asymmetric object.
+NAMES: Blender operator bpy.ops.export_scene.fbx; Blender operator bpy.ops.import_scene.fbx
+VERIFY: Import an arrow marked at its front: it faces the same way with rotation 0, 0, 0.
+AVOID: Never fix with a rotation on the object.
+NEEDS: Up axis
+names checked in: the manual
 SEE: Up axis; Forward axis; Handedness
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Axis%20conversion

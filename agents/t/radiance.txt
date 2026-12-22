@@ -1,5 +1,10 @@
 Radiance [General, expert, Reference]
 PLAIN: How much light travels from a surface in one direction toward you.
-ASK: Output radiance, not irradiance, for each pixel of the render.
+DO: Use radiance as light per direction; it stays the same along a ray in empty space.
+NAMES: Blender node ShaderNodeEmission
+VERIFY: Pixel values of an emissive surface do not change with distance (only size changes).
+AVOID: Never add inverse-square falloff to radiance.
+NEEDS: Irradiance
+names checked in: the manual
 SEE: Irradiance; Luminance; Nit
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Radiance

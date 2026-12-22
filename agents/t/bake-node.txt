@@ -1,5 +1,10 @@
 Bake node [Blender, pro, Useful]
 PLAIN: A Geometry Nodes node that saves its input result to disk or memory so it is not recalculated.
-ASK: Add a Bake node after the simulation zone and bake it to disk.
+DO: Add a Bake node, pick the geometry to freeze and bake it so the result is cached.
+NAMES: Blender node Bake; Blender operator bpy.ops.object.geometry_node_bake_single
+VERIFY: The node shows baked state; the Spreadsheet shows the cached geometry after reload.
+AVOID: Do not bake before the input is final; edits will not update.
+NEEDS: Geometry Node Editor
+names checked in: both
 SEE: Simulation zone; Bake; Geometry Nodes
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bake%20node
