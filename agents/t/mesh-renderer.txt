@@ -1,9 +1,0 @@
-Mesh renderer [Unreal, pro, Useful]
-PLAIN: Draws each particle as a small 3D model, such as a rock, shard or leaf.
-DO: Add a Mesh renderer and set its Particle Mesh so each particle shows a 3D mesh.
-NAMES: UE class UNiagaraMeshRendererProperties
-VERIFY: The preview shows meshes at particle positions.
-AVOID: Do not use heavy meshes for thousands of particles.
-names checked in: the installed engine
-SEE: Debris; Sprite renderer; Instancing
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20renderer

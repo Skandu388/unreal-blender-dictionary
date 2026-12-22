@@ -1,9 +1,0 @@
-EEVEE [Blender, core, Useful]
-PLAIN: Blender's real-time render engine: fast, usable live in the viewport, and able to make high-quality final renders.
-DO: Set the render engine to EEVEE for fast previews.
-NAMES: Blender enum BLENDER_EEVEE; Blender prop RenderSettings.engine; Blender prop SceneEEVEE.taa_render_samples
-VERIFY: scene.render.engine prints the EEVEE identifier listed in this version's enum.
-AVOID: Do not copy old EEVEE Legacy settings; property names changed.
-names checked in: both
-SEE: Cycles; Light probe; Viewport shading
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=EEVEE

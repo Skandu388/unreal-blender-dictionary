@@ -1,9 +1,0 @@
-bpy.data [Blender, core, Useful]
-PLAIN: The part of Blender's Python scripting interface through which a script reaches the data stored in the file, such as meshes and screens.
-DO: Reach data-blocks by name through bpy.data collections, never through the interface.
-NAMES: Blender API bpy.data.objects; Blender API bpy.data.meshes; Blender API bpy.data.materials
-VERIFY: bpy.data.objects.get('<name>') is not None.
-AVOID: Do not index by a name that may carry a .001 suffix; use get().
-names checked in: both
-SEE: bpy.context; Python API; Data-block
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=bpy.data

@@ -1,9 +1,0 @@
-Gameplay Tag [Unreal, core, Essential]
-PLAIN: A hierarchical label such as Damage.Fire or State.Stunned that you attach to things to describe them.
-DO: Add tags in Project Settings > GameplayTags or .ini and use FGameplayTag variables.
-NAMES: UE struct FGameplayTag; UE struct FGameplayTagContainer; UE function FGameplayTag::RequestGameplayTag; UE class UGameplayTagsManager
-VERIFY: The tag appears in the tag picker; MatchesTag returns true for the parent tag.
-AVOID: Do not use free-form strings for states; use a tag.
-names checked in: the installed engine
-SEE: Actor tag; Gameplay Ability System; Data-driven design
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gameplay%20Tag

@@ -1,9 +1,0 @@
-Pie menu [Blender, core, Reference]
-PLAIN: A circular menu that opens around the mouse; move toward an item and release to choose.
-DO: Invoke the pie menu by its key and choose by direction, or call wm.call_menu_pie from a keymap.
-NAMES: Blender operator bpy.ops.wm.call_menu_pie; Blender class bpy.types.Menu
-VERIFY: The pie must open around the cursor; the chosen entry's operator must appear in Edit > Undo History.
-AVOID: Do not hardcode pie positions; they follow the menu definition order.
-names checked in: both
-SEE: Viewport shading; Pivot point; 3D cursor
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pie%20menu

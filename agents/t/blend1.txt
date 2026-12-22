@@ -1,9 +1,0 @@
-.blend1 [Blender, core, Reference]
-PLAIN: The previous version of a .blend file kept when you save over it, named with a .blend1 ending.
-DO: Restore work from the .blend1 backup by copying it to a new name ending in .blend and opening that copy.
-NAMES: Blender menu File > Save; Blender prop PreferencesFilePaths.save_version
-VERIFY: Run os.path.exists('<file>.blend1') after a second save; it prints True.
-AVOID: Never open or edit the .blend1 in place; copy it first.
-names checked in: both
-SEE: Autosave; Startup file; Packing external files
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=.blend1

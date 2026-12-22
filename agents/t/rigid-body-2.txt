@@ -1,5 +1,0 @@
-Rigid body [Unreal, pro, Reference]
-PLAIN: An AnimGraph node that simulates parts of a skeleton with physics, such as hair, belts or a tail, on top of animation.
-ASK: Add a RigidBody node so the belt and holster swing naturally.
-SEE: AnimDynamics; Spring bone; Physics Asset
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rigid%20body

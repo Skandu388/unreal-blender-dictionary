@@ -1,9 +1,0 @@
-Material editor [Unreal, core, Useful]
-PLAIN: The window where you build a Material by connecting nodes.
-DO: Open the Material asset in the Material Editor to edit the graph, then press Apply to compile.
-NAMES: UE class FMaterialEditor
-VERIFY: The Stats panel shows the instruction counts and no red error text after Apply.
-AVOID: Do not leave a graph edited but un-applied; the level keeps the old shader.
-names checked in: the installed engine
-SEE: Material; Material Instance
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20editor

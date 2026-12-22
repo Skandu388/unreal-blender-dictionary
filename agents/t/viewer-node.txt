@@ -1,9 +1,0 @@
-Viewer node [Blender, pro, Useful]
-PLAIN: A node that shows the data on its input in the 3D viewport and the Spreadsheet, so you can look inside a node tree.
-DO: Connect a socket to a Viewer node (Shift+Ctrl+LMB) to inspect it in the viewport and Spreadsheet.
-NAMES: Blender node Viewer; Blender node id GeometryNodeViewer
-VERIFY: The Spreadsheet shows the viewed data in the Viewer row.
-AVOID: Never leave Viewer nodes in a group that ships as an asset.
-names checked in: both
-SEE: Spreadsheet; Fields; Geometry Nodes
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Viewer%20node

@@ -1,9 +1,0 @@
-Class Default Object [Unreal, pro, Reference]
-PLAIN: The one template object each class keeps.
-DO: Set defaults in the constructor or Class Defaults; read with GetDefault<T>().
-NAMES: UE function GetDefault; UE function UClass::GetDefaultObject
-VERIFY: GetDefault<T>() returns the same values as the Class Defaults tab.
-AVOID: Do not modify the CDO at runtime.
-names checked in: the installed engine
-SEE: UObject; Constructor; UPROPERTY
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Class%20Default%20Object

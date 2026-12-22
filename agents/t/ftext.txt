@@ -1,9 +1,0 @@
-FText [Unreal, core, Useful]
-PLAIN: The text type for anything players read; it carries the information needed for translation.
-DO: Use FText for any string shown to players; use NSLOCTEXT or LOCTEXT.
-NAMES: UE class FText; UE macro LOCTEXT; UE macro NSLOCTEXT
-VERIFY: The text appears in the Localization Dashboard on Gather Text.
-AVOID: Do not build player text by concatenating FStrings.
-names checked in: the installed engine
-SEE: FString; String table; Localisation
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FText

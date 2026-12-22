@@ -1,9 +1,0 @@
-Video Sequencer [Blender, core, Reference]
-PLAIN: A video editing editor built into Blender, with strips for video, images, sound, scenes and effects.
-DO: Use the Video Editing workspace and add strips (movie, image, sound, scene, effect) on channels.
-NAMES: Blender workspace Video Editing; Blender prop Scene.sequence_editor
-VERIFY: scene.sequence_editor is not None; strips appear on the timeline.
-AVOID: Never edit video in the compositor; use strips.
-names checked in: both
-SEE: Strip; Scene strip; Frame rate
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Video%20Sequencer

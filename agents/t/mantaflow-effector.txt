@@ -1,9 +1,0 @@
-Mantaflow effector [Blender, pro, Reference]
-PLAIN: In Blender, an object that interacts with the fluid as an obstacle or guide.
-DO: Set Type to Effector on an object so it pushes or guides the fluid in the domain.
-NAMES: Blender panel Physics > Fluid > Type > Effector
-VERIFY: Fluid moves around or along the effector object when playing.
-AVOID: Do not leave the effector outside the domain.
-names checked in: the manual
-SEE: Mantaflow domain; Mantaflow flow; Collision (Blender)
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mantaflow%20effector

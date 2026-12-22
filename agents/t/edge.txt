@@ -1,9 +1,0 @@
-Edge [General, core, Reference]
-PLAIN: A straight line joining two vertices.
-DO: Select edges and operate on them directly.
-NAMES: Blender operator mesh.select_mode; Blender operator mesh.edge_face_add
-VERIFY: Statistics shows the selected edge count.
-AVOID: Never leave stray edges with no face; they render as nothing.
-names checked in: the manual
-SEE: Vertex; Face; Edge loop
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edge

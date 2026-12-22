@@ -1,9 +1,0 @@
-Hair shading model [Unreal, pro, Reference]
-PLAIN: A shading model made for strands of hair, with two highlights as in real hair.
-DO: Set the Material's shading model to Hair and feed Base Color, Roughness and Scatter inputs for the two highlights.
-NAMES: UE enum EMaterialShadingModel MSM_Hair; UE cvar r.HairStrands.Enable; UE class UGroomComponent; Blender node ShaderNodeBsdfHairPrincipled
-VERIFY: Read back the shading model; a light behind the hair produces a colored secondary highlight.
-AVOID: Never apply the Hair model to a plain mesh without strands or cards.
-names checked in: both
-SEE: Shading model; Masked; Hair cards
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hair%20shading%20model

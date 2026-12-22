@@ -1,9 +1,0 @@
-Niagara Baker [Unreal, expert, Reference]
-PLAIN: A tool that records a Niagara effect into a texture or flipbook.
-DO: Set up a UNiagaraBakerSettings output (flipbook, volume or sparse volume) and bake the system.
-NAMES: UE class UNiagaraBakerSettings
-VERIFY: The baked texture asset appears in the Content Browser.
-AVOID: Do not bake with the wrong frame range.
-names checked in: the installed engine
-SEE: Baked simulation to flipbook; Flipbook
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Niagara%20Baker

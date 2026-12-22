@@ -1,9 +1,0 @@
-SpeedTree [Unreal, pro, Useful]
-PLAIN: A commercial tool for making trees and plants, with special Material nodes to sway trunk, branches and leaves.
-DO: Import the .spm file with the SpeedTree importer and use its generated Material with the SpeedTree node.
-NAMES: UE class UMaterialExpressionSpeedTree; UE class USpeedTreeImportData
-VERIFY: The tree imports with wind and LODs, and the Material contains the SpeedTree node.
-AVOID: Never replace the SpeedTree node with a standard wind setup.
-names checked in: the installed engine
-SEE: Pivot painter; World position offset; Two sided foliage
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=SpeedTree

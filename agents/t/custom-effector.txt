@@ -1,9 +1,0 @@
-Custom Effector [Blender, expert, Reference]
-PLAIN: A Geometry Nodes node that adds your own rule to a simulation, running at a chosen stage of each time step.
-DO: Build a custom effector in Geometry Nodes that changes the simulated points.
-NAMES: Blender editor Geometry Nodes; Blender node Simulation Zone
-VERIFY: The points change by the effector in play.
-AVOID: Do not forget to connect the output.
-names checked in: the manual
-SEE: Custom Force; Set Effector; XPBD Solver
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Custom%20Effector

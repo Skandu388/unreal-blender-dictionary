@@ -1,9 +1,0 @@
-Mesh [Blender, core, Essential]
-PLAIN: An object made of vertices, edges and faces that form a surface.
-DO: Create or edit mesh data with vertices, edges and faces, and check stats after.
-NAMES: Blender API bpy.types.Mesh; Blender prop Mesh.vertices; Blender prop Mesh.polygons
-VERIFY: len(mesh.vertices) and len(mesh.polygons) print the intended counts.
-AVOID: Do not leave loose vertices or doubles after a script edit.
-names checked in: both
-SEE: Edit mode; Modifier; Curve
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh

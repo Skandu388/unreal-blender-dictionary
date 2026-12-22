@@ -1,9 +1,0 @@
-Gradient [Both, core, Reference]
-PLAIN: A smooth blend from one value or colour to another.
-DO: Add a gradient texture node and read its Fac output.
-NAMES: Blender node ShaderNodeTexGradient
-VERIFY: Preview the node: values move smoothly from 0 to 1 along the chosen type.
-AVOID: Do not forget the Mapping node when the direction must change.
-names checked in: the manual
-SEE: Mask; Noise; Color Ramp node
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gradient

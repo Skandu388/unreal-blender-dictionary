@@ -1,9 +1,0 @@
-Custom Force [Blender, expert, Reference]
-PLAIN: A Geometry Nodes node that pushes simulated points with a force you define, as a field or a closure.
-DO: Build a custom force in Geometry Nodes that adds to the velocity inside the Simulation Zone.
-NAMES: Blender editor Geometry Nodes; Blender node Simulation Zone
-VERIFY: Points move along the force direction in play.
-AVOID: Do not apply the force outside the simulation zone.
-names checked in: the manual
-SEE: Custom Effector; Force; Simulation zone
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Custom%20Force

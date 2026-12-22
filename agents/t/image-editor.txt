@@ -1,9 +1,0 @@
-Image Editor [Blender, core, Useful]
-PLAIN: The editor that shows and edits images, such as textures and render results.
-DO: Open an image in the Image Editor and save or pack it before closing.
-NAMES: Blender operator bpy.ops.image.save_all_modified; Blender operator bpy.ops.image.pack
-VERIFY: image.is_dirty prints False after saving.
-AVOID: Do not close the file with unsaved generated images; they are lost.
-names checked in: both
-SEE: UV Editor; Texture paint mode; Packing external files
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Image%20Editor

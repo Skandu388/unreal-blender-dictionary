@@ -1,9 +1,0 @@
-NURBS [General, pro, Reference]
-PLAIN: A smooth mathematical curve or surface defined by control points and weights.
-DO: Convert NURBS surfaces to a mesh before game export.
-NAMES: Blender operator object.convert
-VERIFY: obj.type reads 'MESH'.
-AVOID: Never export NURBS directly.
-names checked in: the manual
-SEE: Bezier curve; Spline; Tessellation
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=NURBS

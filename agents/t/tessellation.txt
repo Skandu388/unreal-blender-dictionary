@@ -1,9 +1,0 @@
-Tessellation [General, pro, Reference]
-PLAIN: Dividing surfaces into many small triangles so they can be drawn.
-DO: Convert surfaces to triangles at a chosen tolerance.
-NAMES: Blender operator mesh.quads_convert_to_tris
-VERIFY: Statistics shows triangles; the silhouette stays smooth.
-AVOID: Never tessellate coarser than the silhouette.
-names checked in: the manual
-SEE: NURBS; Subdivision surface; Displacement map
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tessellation

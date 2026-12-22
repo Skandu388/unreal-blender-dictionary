@@ -1,9 +1,0 @@
-ColorRamp [Blender, core, Reference]
-PLAIN: A Blender node that turns a grey value into a chosen colour or sequence of colours.
-DO: Add a Color Ramp node, set its stops and link a factor into its Fac input to remap a value to colours.
-NAMES: Blender node ShaderNodeValToRGB
-VERIFY: Read the ramp elements; a gradient input shows the stop colours at their positions in the viewport.
-AVOID: Do not leave the interpolation at the default when a hard band is needed; set it to Constant.
-names checked in: the manual
-SEE: Lerp; Curve atlas; Gradient
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=ColorRamp

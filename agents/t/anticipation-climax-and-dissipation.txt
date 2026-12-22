@@ -1,9 +1,0 @@
-Anticipation, climax and dissipation [General, pro, Useful]
-PLAIN: The three beats of an effect: a build-up, the strong moment, and a fade-out.
-DO: Build the effect in three timed phases: a small build-up, one peak burst, then a longer fade-out.
-NAMES: none needed
-VERIFY: Plot the particle count or brightness over time: a low ramp, one clear peak, then a decay longer than the build-up.
-AVOID: Do not start at full intensity; the effect then has no readable beginning.
-no names checked
-SEE: Readability; Impact
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Anticipation%2C%20climax%20and%20dissipation

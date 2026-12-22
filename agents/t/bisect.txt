@@ -1,9 +1,0 @@
-Bisect [Blender, pro, Reference]
-PLAIN: Cuts a mesh along a plane you define, optionally removing one side.
-DO: Cut the mesh with a plane and remove one half or keep both.
-NAMES: Blender operator mesh.bisect
-VERIFY: A straight cut exists on the plane; vertex count rose accordingly.
-AVOID: Never bisect with the plane off-axis by accident.
-names checked in: the manual
-SEE: Knife; Mirror modifier
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bisect

@@ -1,9 +1,0 @@
-Object pooling [Unreal, pro, Useful]
-PLAIN: Keeping a set of ready objects, such as bullets, and reusing them instead of creating and destroying them each time.
-DO: Spawn a fixed set of objects at load, hide and disable them when not in use, and reset every field before reuse.
-NAMES: none needed
-VERIFY: Run a spawn-heavy test: the allocation count stays flat and a reused object holds no old state.
-AVOID: Never reuse an object without resetting all its fields.
-no names checked
-SEE: Spawn; Garbage collection; Hitch
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Object%20pooling

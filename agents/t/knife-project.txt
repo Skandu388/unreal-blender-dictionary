@@ -1,9 +1,0 @@
-Knife project [Blender, pro, Reference]
-PLAIN: Cuts the outline of another object into a mesh as seen from the view.
-DO: Project an outline from another object onto the mesh and cut.
-NAMES: Blender operator mesh.knife_project
-VERIFY: New edges follow the projected outline.
-AVOID: Never project from a perspective view with an unaligned camera.
-names checked in: the manual
-SEE: Knife
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Knife%20project

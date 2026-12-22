@@ -1,9 +1,0 @@
-Network mode [Unreal, pro, Useful]
-PLAIN: Whether this running copy of the game is standalone, a listen server, a dedicated server or a client.
-DO: Read GetNetMode to branch behaviour.
-NAMES: UE enum ENetMode; UE function AActor::GetNetMode; UE enum value NM_Standalone
-VERIFY: Print the value in PIE; it matches the selected Net Mode.
-AVOID: Do not assume Standalone when testing multiplayer.
-names checked in: the installed engine
-SEE: Listen server; Dedicated server; Network role
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Network%20mode

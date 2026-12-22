@@ -1,9 +1,0 @@
-Keymap [Blender, core, Reference]
-PLAIN: The list of which keys and mouse buttons do what.
-DO: Change a shortcut through the keyconfigs and read the keymap item back.
-NAMES: Blender API bpy.context.window_manager.keyconfigs; Blender prop KeyMap.keymap_items
-VERIFY: The keymap item's type and idname print the intended key and operator.
-AVOID: Do not edit the default keymap; add to the user keymap.
-names checked in: both
-SEE: Preferences; Quick Favorites; Operator search
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Keymap

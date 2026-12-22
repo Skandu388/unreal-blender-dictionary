@@ -1,9 +1,0 @@
-Hair curves [Blender, pro, Useful]
-PLAIN: Blender's newer hair system, where each strand is a curve edited with sculpt-like brushes and driven by Geometry Nodes.
-DO: Add the object through Add > Curves > Empty Hair (or Fur) and groom it with curves sculpt mode and geometry nodes.
-NAMES: Blender operator bpy.ops.object.curves_empty_hair_add; Blender data bpy.data.hair_curves; Blender object type CURVES
-VERIFY: Read bpy.context.object.type: prints 'CURVES'; the object appears in bpy.data.hair_curves.
-AVOID: Never build new hair with the old Particle System hair; use this curves object.
-names checked in: both
-SEE: Geometry Nodes; Particle System modifier; Curve
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hair%20curves

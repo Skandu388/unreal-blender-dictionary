@@ -1,9 +1,0 @@
-Vertex paint mode [Blender, pro, Useful]
-PLAIN: The mode for painting colours onto the vertices of a mesh.
-DO: Switch the mesh to Vertex Paint mode to paint colours or masks onto vertices.
-NAMES: Blender mode VERTEX_PAINT; Blender operator bpy.ops.object.mode_set
-VERIFY: bpy.context.object.mode prints 'VERTEX_PAINT'.
-AVOID: Never use it on non-mesh objects.
-names checked in: both
-SEE: Weight paint mode; Texture paint mode; Attribute
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vertex%20paint%20mode

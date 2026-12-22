@@ -1,9 +1,0 @@
-Cloth simulation [Unreal, core, Useful]
-PLAIN: Unreal's system that makes fabric on characters, such as capes and skirts, move with physics.
-DO: Paint Max Distance weights on the skeletal mesh clothing data so the cloth simulates only where painted.
-NAMES: UE plugin Chaos Cloth; UE class USkeletalMeshComponent
-VERIFY: In play, the painted region moves under physics while the unpainted region stays attached to the skin.
-AVOID: Do not paint Max Distance at zero everywhere; the cloth never moves.
-names checked in: the installed engine
-SEE: Skeletal Mesh; Physics Asset; Vertex group
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cloth%20simulation

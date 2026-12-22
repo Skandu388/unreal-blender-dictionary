@@ -1,9 +1,0 @@
-Volume object [Blender, pro, Reference]
-PLAIN: A Blender object type that holds volume data such as smoke, read from VDB or made by a simulation.
-DO: Create the object with Add > Volume (or drag a .vdb file into Blender) and render with its volume material.
-NAMES: Blender data bpy.data.volumes; Blender object type VOLUME; Blender menu Add > Volume
-VERIFY: bpy.context.object.type prints 'VOLUME'.
-AVOID: Never expect a mesh surface; it renders as a volume.
-names checked in: both
-SEE: Volume to Mesh modifier; Fluid modifier; Mesh to Volume modifier
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volume%20object

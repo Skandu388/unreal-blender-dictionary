@@ -1,9 +1,0 @@
-Node gizmos [Blender, expert, Reference]
-PLAIN: Gizmo nodes (Linear, Dial, Transform) put handles in the 3D viewport so a modifier value can be dragged instead of typed.
-DO: Add a Gizmo node (Linear, Dial or Transform) inside the node group and link it to the input value.
-NAMES: Blender node Linear Gizmo; Blender node id GeometryNodeGizmoLinear; Blender node id GeometryNodeGizmoDial; Blender node id GeometryNodeGizmoTransform
-VERIFY: The handle appears in the 3D viewport when the modifier is active and dragging changes the value.
-AVOID: Never expect gizmos from built-in nodes.
-names checked in: both
-SEE: Gizmo; Modifier inputs; Geometry Nodes
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Node%20gizmos

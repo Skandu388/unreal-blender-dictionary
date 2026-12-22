@@ -1,9 +1,0 @@
-Quad [General, core, Essential]
-PLAIN: Faces with four corners, preferred for models that will be subdivided or animated.
-DO: Make faces four-sided with even size.
-NAMES: Blender operator mesh.tris_convert_to_quads; Blender operator mesh.select_face_by_sides
-VERIFY: A wireframe screenshot shows quads; faces by sides not equal to 4 are none.
-AVOID: Never force a quad where it needs a triangle at a flat, hidden spot.
-names checked in: the manual
-SEE: Tri; N-gon; Quads only
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Quad

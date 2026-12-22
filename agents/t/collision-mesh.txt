@@ -1,9 +1,0 @@
-Collision mesh [General, core, Essential]
-PLAIN: The invisible shape of an object that physics and movement use to decide what touches what.
-DO: Name collision meshes with the UCX_ prefix plus the mesh name so the importer makes convex collision.
-NAMES: UE prefix UCX_; UE class UBodySetup
-VERIFY: In the Static Mesh Editor, Show > Simple Collision draws the hulls around the mesh.
-AVOID: Never use concave shapes as UCX_ meshes; each must be convex.
-names checked in: the installed engine
-SEE: Static Mesh Editor; Convex hull; Simple collision
-PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Collision%20mesh
