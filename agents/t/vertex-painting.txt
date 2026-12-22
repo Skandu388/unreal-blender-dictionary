@@ -1,4 +1,4 @@
-Vertex painting [Both, pro]
+Vertex painting [Both, pro, Useful]
 PLAIN: Painting colours straight onto a model's corner points so a material can read them as a mask or variation.
 ASK: Use vertex painting to put grime in the corners of each wall.
 SEE: Vertex colour; Material Layer Blend; Mesh paint

@@ -1,4 +1,4 @@
-Organic modelling [General, core]
+Organic modelling [General, core, Reference]
 PLAIN: Modelling living or natural shapes such as people, animals and plants.
 DO: Shape organic forms by sculpting with Multiresolution or Subdivision Surface above a clean base.
 NAMES: Blender operator object.mode_set; Blender modifier Multiresolution; Blender modifier Subdivision Surface

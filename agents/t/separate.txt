@@ -1,4 +1,4 @@
-Separate [Blender, core]
+Separate [Blender, core, Reference]
 PLAIN: Splits selected geometry into a new object.
 DO: Separate the selection into a new object, by selection, material or loose parts.
 NAMES: Blender operator mesh.separate

@@ -1,5 +1,10 @@
-Shot size [General, core]
+Shot size [General, core, Useful]
 PLAIN: How much of the subject and the space around it is visible in the frame, from a far view to a close-up.
-ASK: List the shot size for each shot.
+DO: Choose the shot size from the beat and set lens or distance to produce it.
+NAMES: Blender prop Camera.lens; UE prop UCineCameraComponent.CurrentFocalLength
+VERIFY: A screenshot shows the planned share of the subject, such as head and shoulders for a close shot.
+AVOID: Never name a size in the list and frame a different one.
+NEEDS: Close-up; Medium shot; Wide shot
+names checked in: both
 SEE: Establishing shot; Close-up; Wide shot
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shot%20size

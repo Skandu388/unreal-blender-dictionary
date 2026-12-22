@@ -1,4 +1,4 @@
-Macro variation [Unreal, pro]
+Macro variation [Unreal, pro, Useful]
 PLAIN: A large-scale pattern laid over a repeating texture, so big patches of colour break up the obvious tiling on large flat surfaces such as terrain.
 ASK: Add macro variation to the grass so it has large colour patches that hide the tiling.
 SEE: Tiling breakup; Detail texturing; Landscape material

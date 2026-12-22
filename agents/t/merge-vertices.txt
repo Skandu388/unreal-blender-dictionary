@@ -1,4 +1,4 @@
-Merge (vertices) [Blender, core]
+Merge (vertices) [Blender, core, Essential]
 PLAIN: A command that joins selected vertices into one.
 DO: Merge the selected vertices at the centre, or by distance for doubles.
 NAMES: Blender operator bpy.ops.mesh.merge; Blender operator bpy.ops.mesh.remove_doubles

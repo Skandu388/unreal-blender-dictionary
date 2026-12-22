@@ -1,4 +1,4 @@
-Subd modelling [Blender, pro]
+Subd modelling [Blender, pro, Useful]
 PLAIN: Modelling a simple low-detail mesh that gets smoothed by subdivision into a smooth, detailed surface.
 DO: Model a low-poly quad cage and use Subdivision Surface with creases.
 NAMES: Blender modifier Subdivision Surface; Blender operator transform.edge_crease

@@ -1,4 +1,4 @@
-MetaHuman Animator [Unreal, core]
+MetaHuman Animator [Unreal, core, Reference]
 PLAIN: Epic's tool that turns video of a face, from a supported iPhone or head-mounted camera, into detailed facial animation on a MetaHuman.
 DO: Use MetaHuman assets as the realistic character, imported through the MetaHuman plugins.
 NAMES: none needed

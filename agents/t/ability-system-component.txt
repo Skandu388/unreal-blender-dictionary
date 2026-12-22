@@ -1,4 +1,4 @@
-Ability System Component [Unreal, pro]
+Ability System Component [Unreal, pro, Useful]
 PLAIN: The Component an Actor needs to hold abilities, attributes and active effects.
 DO: Add UAbilitySystemComponent to the Pawn or Player State and call InitAbilityActorInfo.
 NAMES: UE class UAbilitySystemComponent; UE function UAbilitySystemComponent::InitAbilityActorInfo; UE function UAbilitySystemComponent::GiveAbility; UE function UAbilitySystemComponent::TryActivateAbility

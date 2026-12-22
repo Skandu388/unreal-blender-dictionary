@@ -1,4 +1,4 @@
-Compositor [Blender, core]
+Compositor [Blender, core, Reference]
 PLAIN: A node editor that processes rendered images after rendering: colour grading, glare, blur, merging render passes.
 ASK: Use the Compositor to add glare and a slight blur to the render.
 SEE: Render pass; Node group; View layer

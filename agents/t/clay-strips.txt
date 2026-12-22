@@ -1,4 +1,4 @@
-Clay Strips [Blender, core]
+Clay Strips [Blender, core, Essential]
 PLAIN: A brush that builds up the surface in flat layers; the same as Clay but more aggressive with a square falloff.
 DO: Build up form in layered strokes with the Clay Strips brush asset.
 NAMES: Blender brush asset Clay Strips

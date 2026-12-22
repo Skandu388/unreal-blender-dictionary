@@ -1,4 +1,4 @@
-Volumetric lighting [Both, core]
+Volumetric lighting [Both, core, Reference]
 PLAIN: Light you can see as beams or glowing haze in the air, like sunbeams through a window in dust.
 DO: Enable volumetric fog and give the lights a volumetric scattering intensity above zero.
 NAMES: UE prop VolumetricFog; UE cvar r.VolumetricFog; UE prop VolumetricScatteringIntensity; Blender prop SceneEEVEE.volumetric; Blender prop Light.volume_factor

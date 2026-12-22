@@ -1,4 +1,4 @@
-Texture variation [Unreal, pro]
+Texture variation [Unreal, pro, Useful]
 PLAIN: Tricks that hide repetition in a tiled texture, such as blending several offset, flipped or rotated samples of it.
 DO: Use the TextureVariation material function to break up repeats.
 NAMES: UE function TextureVariation; UE function TextureVariation_RotateUV

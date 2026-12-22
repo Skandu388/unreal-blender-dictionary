@@ -1,4 +1,4 @@
-Pre-rendered cutscene [General, pro]
+Pre-rendered cutscene [General, pro, Useful]
 PLAIN: A cutscene rendered in advance and played back as a video file.
 ASK: Render the opening as a pre-rendered cutscene at 4K and play it from the menu.
 SEE: In-game cinematic; Cutscene; Movie Render Queue

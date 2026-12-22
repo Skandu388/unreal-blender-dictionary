@@ -1,4 +1,4 @@
-Staging [General, pro]
+Staging [General, pro, Reference]
 PLAIN: Arranging the action and the actors so the audience reads it clearly.
 ASK: Check the staging of this pose in silhouette.
 SEE: Blocking; Composition; Pose to pose

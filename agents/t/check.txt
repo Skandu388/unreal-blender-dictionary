@@ -1,4 +1,5 @@
-check [Unreal, core]
+check [Unreal, core, Useful]
+SAME AS: ensure
 PLAIN: A C++ assert that stops the program if its condition is false, in builds where checks are on.
 DO: Use check(expr) for must-be-true conditions in C++ and know it crashes in non-shipping builds.
 NAMES: UE macro check; UE macro checkf; UE macro verify

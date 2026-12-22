@@ -1,4 +1,4 @@
-Instance [Blender, core]
+Instance [Blender, core, Useful]
 PLAIN: A copy of an object that shares its mesh data with the original, so editing one changes both.
 DO: Duplicate with Duplicate Linked so copies share one mesh datablock.
 NAMES: Blender operator bpy.ops.object.duplicate_move_linked; Blender menu Object > Duplicate Linked

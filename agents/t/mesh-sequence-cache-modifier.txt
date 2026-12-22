@@ -1,4 +1,4 @@
-Mesh Sequence Cache modifier [Blender, pro]
+Mesh Sequence Cache modifier [Blender, pro, Reference]
 PLAIN: A Blender modifier that plays back an Alembic or USD file onto an object.
 ASK: Use a Mesh Sequence Cache modifier to play the Alembic of the cloth sim.
 SEE: Alembic; USD; Mesh Cache modifier

@@ -1,4 +1,5 @@
-Hurtbox [General, core]
+Hurtbox [General, core, Useful]
+SAME AS: Hitbox
 PLAIN: An invisible shape on a character that marks where it can be hurt: a hitbox used to detect incoming damage.
 DO: Give the target a collision component on the Pawn channel that hit overlaps can detect.
 NAMES: UE class UCapsuleComponent; UE function UPrimitiveComponent::SetCollisionResponseToChannel

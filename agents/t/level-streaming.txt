@@ -1,4 +1,4 @@
-Level streaming [Unreal, core]
+Level streaming [Unreal, core, Essential]
 PLAIN: Loading and unloading parts of a world while the game runs, so big worlds fit in memory.
 DO: Load levels with Load Stream Level and Unload Stream Level or a Level Streaming Volume.
 NAMES: UE function UGameplayStatics::LoadStreamLevel; UE function UGameplayStatics::UnloadStreamLevel; UE class ULevelStreaming; UE class ALevelStreamingVolume

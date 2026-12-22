@@ -1,4 +1,4 @@
-MVVM [Unreal, pro]
+MVVM [Unreal, pro, Useful]
 PLAIN: A pattern and plugin where UI reads from a separate ViewModel object, so the UI updates when the data changes without bindings every frame.
 ASK: Use an MVVM viewmodel for the player stats display.
 SEE: Property binding; UMG; Event-driven

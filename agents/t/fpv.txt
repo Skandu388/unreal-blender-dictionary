@@ -1,4 +1,4 @@
-FPV [General, core]
+FPV [General, core, Reference]
 PLAIN: A camera view as if the viewer sits inside a remote-controlled craft, steering it while watching the live picture from its front camera.
 DO: Fly the camera path fast and low with a wide field of view, close to obstacles, as a drone pilot's view.
 NAMES: UE class UCameraComponent; UE property FieldOfView

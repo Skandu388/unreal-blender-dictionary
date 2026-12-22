@@ -1,4 +1,4 @@
-Distance field [Unreal, pro]
+Distance field [Unreal, pro, Useful]
 PLAIN: A coarse 3D grid stored with each static mesh that records how far every point is from its surface, used for soft shadows and other effects.
 DO: Enable mesh distance field generation in project settings.
 NAMES: UE prop bGenerateMeshDistanceFields; UE cvar r.GenerateMeshDistanceFields

@@ -1,5 +1,10 @@
-Landscape Component [Unreal, pro]
+Landscape Component [Unreal, pro, Essential]
 PLAIN: A square tile of the landscape; the landscape is a grid of identical square components.
-ASK: Create a landscape with 63 quads per section, 2x2 sections per component and 16x16 components.
+DO: Choose Section Size, Sections Per Component and component count in the New Landscape panel before creation.
+NAMES: UE property ComponentSizeQuads; UE property SubsectionSizeQuads; UE property NumSubsections; UE menu Modes > Landscape > Manage > New
+VERIFY: Read ComponentSizeQuads back from the landscape: it matches the panel.
+AVOID: Do not pick sizes after sculpting; they cannot be changed.
+NEEDS: Landscape resolution rules
+names checked in: the installed engine
 SEE: Section; Landscape; Heightmap
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Landscape%20Component

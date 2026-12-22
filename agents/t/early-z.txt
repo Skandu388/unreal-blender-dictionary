@@ -1,4 +1,5 @@
-Early Z [General, expert]
+Early Z [General, expert, Reference]
+SAME AS: Depth prepass
 PLAIN: Throwing away a hidden pixel as soon as its depth shows something nearer is already drawn, so its expensive shading never runs.
 ASK: Draw the big opaque walls first so early Z can reject the pixels behind them.
 SEE: Depth prepass; Masked; Pixel depth offset

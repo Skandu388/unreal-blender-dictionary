@@ -1,5 +1,10 @@
-Depth [General, core]
+Depth [General, core, Useful]
 PLAIN: A hidden image storing how far from the camera the surface at each pixel is.
-ASK: Fade the fog using scene depth so it gets thicker with distance.
+DO: Read distance from the camera as a depth value and use it for fog, fades and masks.
+NAMES: UE node SceneDepth; UE node PixelDepth; UE node DepthFade; Blender prop ViewLayer.use_pass_z; Blender prop ViewLayer.use_pass_mist
+VERIFY: View the depth output: nearer surfaces differ in value from far ones and values increase with distance.
+AVOID: Never treat depth as 0 to 1; Unreal depth is in world units.
+NEEDS: Near and far clip planes
+names checked in: both
 SEE: Depth precision; Z-fighting; Buffer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Depth

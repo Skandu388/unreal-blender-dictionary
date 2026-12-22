@@ -1,4 +1,4 @@
-Vertex interpolator [Unreal, expert]
+Vertex interpolator [Unreal, expert, Useful]
 PLAIN: A node that moves maths from the pixel stage to the vertex stage so it runs fewer times.
 ASK: Use a vertex interpolator for the wind mask so it is not computed per pixel.
 SEE: Vertex shader; Pixel shader; Custom UV

@@ -1,4 +1,4 @@
-Multiresolution [Blender, core]
+Multiresolution [Blender, core, Essential]
 PLAIN: A modifier that stores several levels of subdivision, so you can sculpt big forms at low levels and fine detail at high ones.
 DO: Add a Multiresolution modifier and subdivide to sculpt levels.
 NAMES: Blender modifier Multiresolution; Blender operator object.multires_subdivide

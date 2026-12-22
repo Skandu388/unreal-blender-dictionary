@@ -1,4 +1,4 @@
-Save state [General, core]
+Save state [General, core, Useful]
 PLAIN: The stored information needed to bring the game back to where it was: where things are, what the player has, what they did.
 DO: Collect only what must persist into a USaveGame and restore it at BeginPlay.
 NAMES: UE class USaveGame; UE function UGameplayStatics::SaveGameToSlot; UE function UGameplayStatics::LoadGameFromSlot

@@ -1,4 +1,4 @@
-Empty [Blender, core]
+Empty [Blender, core, Useful]
 PLAIN: An object with no geometry, shown as axes, an arrow or a shape, used as a handle, pivot or marker.
 DO: Add an empty with a display type and size, and use it as a handle or pivot.
 NAMES: Blender operator bpy.ops.object.empty_add; Blender prop Object.empty_display_type; Blender prop Object.empty_display_size

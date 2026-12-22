@@ -1,4 +1,4 @@
-Alignment (sprite) [Unreal, pro]
+Alignment (sprite) [Unreal, pro, Useful]
 PLAIN: The setting that turns a sprite to point along its movement, for streaks and sparks.
 ASK: Set velocity alignment so the sparks stretch along their path.
 SEE: Sprite renderer; Hit spark

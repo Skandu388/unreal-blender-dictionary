@@ -1,4 +1,4 @@
-Lighting Only view [Unreal, core]
+Lighting Only view [Unreal, core, Useful]
 PLAIN: View mode showing only the lighting result on plain grey surfaces.
 DO: Switch the viewport to Lighting Only to see light on white surfaces.
 NAMES: UE view mode VMI_LightingOnly; UE console command viewmode lightingonly

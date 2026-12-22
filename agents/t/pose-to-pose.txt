@@ -1,4 +1,4 @@
-Pose to pose [General, core]
+Pose to pose [General, core, Reference]
 PLAIN: Animating by first setting the key poses and filling in the frames between them later.
 DO: Key the main poses first, check the timing, then add breakdowns and in-betweens.
 NAMES: none needed

@@ -1,5 +1,10 @@
-Hex colour [General, core]
+Hex colour [General, core, Reference]
 PLAIN: A colour written as six characters like #FF8800, two each for red, green and blue.
-ASK: Use the hex colour #1E90FF.
+DO: Convert a hex code to linear before using it as a shader value.
+NAMES: UE func FColor::FromHex; UE func FLinearColor::FromSRGBColor
+VERIFY: The hex 808080 gives about 0.2159 linear, not 0.5.
+AVOID: Never type hex digits into a linear colour field as if they were linear.
+NEEDS: sRGB; Linear light
+names checked in: the installed engine
 SEE: RGB; sRGB
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hex%20colour

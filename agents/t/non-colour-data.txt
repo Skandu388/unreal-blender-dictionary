@@ -1,4 +1,4 @@
-Non-colour data [General, core]
+Non-colour data [General, core, Essential]
 PLAIN: Texture images that are numbers, not colours (roughness, normals, masks), so they must not be gamma-corrected or colour-managed.
 DO: Mark data textures as non-colour so they are not gamma-corrected.
 NAMES: Blender prop Image.colorspace_settings; Blender value Non-Color; UE property UTexture::SRGB; UE value TC_Masks

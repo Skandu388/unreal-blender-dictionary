@@ -1,5 +1,10 @@
-Material Preview (Blender viewport mode) [Blender, core]
+Material Preview (Blender viewport mode) [Blender, core, Useful]
 PLAIN: Viewport mode using EEVEE with a built-in HDRI to preview materials quickly.
-ASK: Use Material Preview to check the materials.
+DO: Switch the 3D viewport to Material Preview to check materials with the built-in lighting.
+NAMES: Blender prop space_data.shading.type = 'MATERIAL'
+VERIFY: Read shading.type back as 'MATERIAL'; textures and colours show without scene lights.
+AVOID: Do not judge final lighting here; use Rendered view.
+NEEDS: Rendered view
+names checked in: the manual
 SEE: Viewport shading; EEVEE; HDRI
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20Preview%20%28Blender%20viewport%20mode%29

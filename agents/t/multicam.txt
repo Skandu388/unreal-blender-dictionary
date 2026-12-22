@@ -1,4 +1,4 @@
-Multicam [Blender, pro]
+Multicam [Blender, pro, Reference]
 PLAIN: An editing mode where several camera angle strips are cut between like a live switcher.
 ASK: Use multicam editing to cut the three angles.
 SEE: Video Sequencer; Camera markers

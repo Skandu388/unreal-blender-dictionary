@@ -1,9 +1,10 @@
-Wireframe view [Both, core]
+Wireframe view [Both, core, Reference]
 PLAIN: A view that draws only the edges of a model, not its shaded surfaces.
-DO: Switch the viewport to wireframe to read topology.
-NAMES: Blender prop View3DShading.type
-VERIFY: Read shading.type as 'WIREFRAME'; the screenshot shows edges only.
-AVOID: Never judge density in wireframe with hidden modifiers.
-names checked in: the manual
+DO: Switch to wireframe to read mesh edges.
+NAMES: Blender prop space_data.shading.type = 'WIREFRAME'; UE enum value VMI_Wireframe; UE console command viewmode wireframe
+VERIFY: Only edges appear; the face count looks as expected.
+AVOID: Do not rely on it to find hidden flaws; use Mesh Analysis.
+NEEDS: Solid mode
+names checked in: both
 SEE: Face; Edge; Viewport shading
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wireframe%20view

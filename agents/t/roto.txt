@@ -1,5 +1,11 @@
-Roto [General, pro]
+Roto [General, pro, Reference]
+SAME AS: Masking
 PLAIN: Tracing around a person or object in footage, frame by frame, to cut it out so it can be placed over another background.
-ASK: Roto the actor's arm in shots 12 to 18 so the new background shows behind it.
+DO: Trace the frames of a reference video by key poses, then adjust the timing.
+NAMES: none needed
+VERIFY: Key poses sit on the frames of the reference and the motion matches when overlaid.
+AVOID: Do not key every frame; use key poses.
+NEEDS: Straight ahead
+no names checked
 SEE: Matte; Chroma key; Reference footage
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Roto

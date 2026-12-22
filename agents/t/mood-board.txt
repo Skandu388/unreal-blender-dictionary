@@ -1,4 +1,4 @@
-Mood board [General, core]
+Mood board [General, core, Reference]
 PLAIN: A collage of images, text and samples that conveys a general idea or feeling about a topic.
 DO: Collect a small set of reference images with a palette strip and a keyword line for the scene.
 NAMES: none needed

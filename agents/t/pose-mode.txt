@@ -1,5 +1,10 @@
-Pose mode [Blender, core]
+Pose mode [Blender, core, Essential]
 PLAIN: The mode where you move and rotate bones of an armature to pose a character.
-ASK: Switch to Pose Mode and rotate the upper arm 30 degrees.
+DO: Enter Pose mode on the armature to rotate bones; never edit rest bone positions there.
+NAMES: Blender operator bpy.ops.object.mode_set; Blender prop PoseBone.rotation_quaternion; Blender operator bpy.ops.pose.transforms_clear
+VERIFY: Print obj.mode == 'POSE' and obj.pose.bones[name].rotation_quaternion after the edit.
+AVOID: Do not change rest pose in Pose mode; use Edit mode for bone placement.
+NEEDS: Armature modifier
+names checked in: both
 SEE: Armature; Bone collection; Weight paint mode
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pose%20mode

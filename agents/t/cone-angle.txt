@@ -1,4 +1,4 @@
-Cone angle [Unreal, pro]
+Cone angle [Unreal, pro, Useful]
 PLAIN: The width of a spot light's beam; the inner cone is full brightness and the outer cone is where it fades to nothing.
 DO: Set the spot light's cone angles: inner for full brightness, outer for the edge.
 NAMES: UE prop InnerConeAngle; UE prop OuterConeAngle; Blender prop SpotLight.spot_size; Blender prop SpotLight.spot_blend

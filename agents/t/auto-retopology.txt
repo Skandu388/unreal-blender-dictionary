@@ -1,5 +1,10 @@
-Auto-retopology [General, pro]
+Auto-retopology [General, pro, Useful]
 PLAIN: Software that builds a new, cleaner mesh from a dense one automatically.
-ASK: Use auto-retopology for the rock, but retopologise the face by hand.
+DO: Run Quadriflow on a clean sculpt to get a quad mesh at a set face count, then repair poles by hand.
+NAMES: Blender operator bpy.ops.object.quadriflow_remesh; Blender prop target_faces; Blender prop use_preserve_sharp
+VERIFY: Statistics shows face count near target_faces; wireframe shows quads, with loops around eyes and mouth checked by eye.
+AVOID: Never ship auto-retopology without checking loops at joints and face.
+NEEDS: Quads; Poles
+names checked in: the manual
 SEE: ZRemesher; Quad Remesher; Instant Meshes
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Auto-retopology

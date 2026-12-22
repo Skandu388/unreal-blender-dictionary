@@ -1,4 +1,4 @@
-Crowd avoidance [Unreal, pro]
+Crowd avoidance [Unreal, pro, Useful]
 PLAIN: Techniques that make many AI agents steer around each other instead of colliding; RVO and Detour Crowd are two methods.
 DO: Use ADetourCrowdAIController or UCrowdFollowingComponent so AI avoid each other.
 NAMES: UE class UCrowdFollowingComponent; UE class ADetourCrowdAIController

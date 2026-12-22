@@ -1,4 +1,4 @@
-Image sequence [Blender, core]
+Image sequence [Blender, core, Reference]
 PLAIN: Rendering an animation as many numbered image files instead of one video file.
 DO: Render to numbered image files and set the output path and format.
 NAMES: Blender prop RenderSettings.filepath; Blender prop ImageFormatSettings.file_format; Blender operator bpy.ops.render.render

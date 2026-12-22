@@ -1,4 +1,4 @@
-XPBD Solver [Blender, expert]
+XPBD Solver [Blender, expert, Reference]
 PLAIN: A node that runs a physics simulation for hair, cloth and particles with the extended position-based dynamics (XPBD) method.
 ASK: Use the XPBD Solver through the Cloth Dynamics node to drape the cloth over the table.
 SEE: Simulation zone; Cloth modifier; Bundles

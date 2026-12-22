@@ -1,4 +1,4 @@
-Impact [General, core]
+Impact [General, core, Useful]
 PLAIN: The effects that show a thing hitting another: sparks, dust and a flash.
 DO: On hit, read the Physical Material Surface Type of the hit result and spawn the effect that matches it.
 NAMES: UE class UPhysicalMaterial; UE enum EPhysicalSurface; UE prop OnComponentHit

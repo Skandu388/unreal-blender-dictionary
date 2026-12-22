@@ -1,4 +1,4 @@
-Library override [Blender, pro]
+Library override [Blender, pro, Useful]
 PLAIN: A way to take a linked asset and change some of its properties in your file while it stays linked to the original.
 ASK: Make a library override of the linked rig so I can pose it in this shot.
 SEE: Link; Pose mode; Asset Browser

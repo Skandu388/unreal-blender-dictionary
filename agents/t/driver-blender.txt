@@ -1,4 +1,4 @@
-Driver (Blender) [Blender, pro]
+Driver (Blender) [Blender, pro, Useful]
 PLAIN: A way to make one value (a bone angle, a shape key) follow another value or a formula automatically.
 ASK: Add a driver so the corrective shape key follows the elbow rotation.
 SEE: Driver variable; Expression (driver); Graph Editor

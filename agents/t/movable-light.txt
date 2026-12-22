@@ -1,4 +1,4 @@
-Movable light [Unreal, core]
+Movable light [Unreal, core, Useful]
 PLAIN: A fully live light that can move, change and cast live shadows, with the highest cost.
 DO: Set Mobility to Movable only on lights that must move or change at runtime.
 NAMES: UE prop Mobility; UE enum EComponentMobility; UE prop bCastDynamicShadow

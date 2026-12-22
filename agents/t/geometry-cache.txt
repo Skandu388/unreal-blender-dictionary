@@ -1,5 +1,10 @@
-Geometry cache [Unreal, pro]
+Geometry cache [Unreal, pro, Reference]
 PLAIN: An Unreal asset that plays back a mesh animation saved as stored vertex positions, such as a simulation from another program.
-ASK: Import the Alembic as a geometry cache and play it in the sequence.
+DO: Import baked per-frame mesh animation as a Geometry Cache only when skeletal or morph animation cannot express it.
+NAMES: UE class UGeometryCache; UE property bImportGeometryCaches; UE property bFlattenTracks
+VERIFY: The imported asset class is Geometry Cache and it plays in the level.
+AVOID: Do not use it for characters; it is heavy.
+NEEDS: Morph target
+names checked in: the installed engine
 SEE: Alembic; Skeletal Mesh; Bake animation
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Geometry%20cache

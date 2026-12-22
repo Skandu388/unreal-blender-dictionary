@@ -1,5 +1,10 @@
-Memory leak [General, pro]
+Memory leak [General, pro, Useful]
 PLAIN: Memory that was taken and never given back, so usage creeps up until the game slows or crashes.
-ASK: Load the level ten times and compare memory use to check for a memory leak.
+DO: Take memreport at the start and after repeating one action 50 times; a rising total with no cap points to the leaking class.
+NAMES: UE console command memreport; UE console command obj list
+VERIFY: The class count in obj list grows with each repetition for the leaking class only.
+AVOID: Never conclude from one reading; repeat the action.
+NEEDS: memreport
+names checked in: the installed engine
 SEE: Memory fragmentation; Pooling; RAM
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Memory%20leak

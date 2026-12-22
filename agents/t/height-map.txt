@@ -1,4 +1,4 @@
-Height map [General, core]
+Height map [General, core, Useful]
 PLAIN: A grayscale picture where brightness means height: dark is low, bright is high.
 DO: Import a 16-bit greyscale PNG or r16 file as landscape height.
 NAMES: UE menu Modes > Landscape > Manage > New > Import from File; UE file format .r16; UE file format 16-bit PNG

@@ -1,4 +1,4 @@
-Hook modifier [Blender, expert]
+Hook modifier [Blender, expert, Reference]
 PLAIN: Ties vertices to another object so they follow it.
 ASK: Hook the top vertices to an empty so I can move them together.
 SEE: Lattice modifier; Empty; Armature modifier

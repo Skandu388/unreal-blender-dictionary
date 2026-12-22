@@ -1,4 +1,4 @@
-Curve to Tube modifier [Blender, pro]
+Curve to Tube modifier [Blender, pro, Useful]
 PLAIN: A modifier that builds a tube mesh along a curve, with control over radius, resampling, caps and UVs.
 ASK: Add a Curve to Tube modifier to this curve so it becomes a 2 cm cable.
 SEE: Curve; Modifier; Geometry Nodes (modifier)

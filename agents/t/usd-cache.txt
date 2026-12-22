@@ -1,4 +1,4 @@
-USD cache [General, pro]
+USD cache [General, pro, Reference]
 PLAIN: Using the USD scene format to hold baked animation or simulation for sharing between tools.
 ASK: Export the baked simulation as a USD file.
 SEE: Alembic; Mesh Sequence Cache

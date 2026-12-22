@@ -1,5 +1,10 @@
-Text object [Blender, core]
+Text object [Blender, core, Reference]
 PLAIN: An object that makes letters from typed text.
-ASK: Make a text object of the word HELLO and extrude it.
+DO: Add a Text object, edit the body, then convert to mesh or give it an Extrude depth.
+NAMES: Blender operator bpy.ops.object.text_add; Blender prop Curve.extrude; Blender prop TextCurve.body
+VERIFY: Print obj.data.body and obj.dimensions.z after setting extrude; z must grow with the value.
+AVOID: Do not convert to mesh before the text is final.
+NEEDS: Object origin
+names checked in: both
 SEE: Curve; Mesh; Packing external files
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Text%20object

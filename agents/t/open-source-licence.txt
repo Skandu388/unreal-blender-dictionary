@@ -1,4 +1,4 @@
-Open-source licence [General, core]
+Open-source licence [General, core, Reference]
 PLAIN: A licence that lets people use, modify and share the code under stated conditions.
 DO: Record each open-source component with its licence name and version before it enters the project.
 NAMES: none needed

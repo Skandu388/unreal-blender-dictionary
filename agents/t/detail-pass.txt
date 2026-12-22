@@ -1,4 +1,4 @@
-Detail pass [General, core]
+Detail pass [General, core, Useful]
 PLAIN: The last stage of a sculpt, when fine surface details are added after the big shapes (primary forms) and the medium shapes (secondary forms) work.
 DO: Add fine surface detail only on the highest sculpt level, after primary and secondary forms are approved.
 NAMES: Blender prop MultiresModifier.sculpt_levels; Blender prop MultiresModifier.total_levels

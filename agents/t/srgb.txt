@@ -1,4 +1,4 @@
-sRGB [General, core]
+sRGB [General, core, Essential]
 PLAIN: The colour encoding most pictures and screens use, storing brightness in a non-linear way that matches how people see.
 ASK: Turn off sRGB on the roughness-metallic mask texture.
 SEE: Gamma; Colour space; Linear light

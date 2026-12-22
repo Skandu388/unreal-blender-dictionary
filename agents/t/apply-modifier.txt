@@ -1,4 +1,4 @@
-Apply modifier [Blender, core]
+Apply modifier [Blender, core, Essential]
 PLAIN: An export option that bakes the effect of modifiers such as Mirror and Bevel into the exported mesh.
 DO: Apply the modifier by name on the active object when its result must become permanent.
 NAMES: Blender operator bpy.ops.object.modifier_apply; Blender API Object.modifiers

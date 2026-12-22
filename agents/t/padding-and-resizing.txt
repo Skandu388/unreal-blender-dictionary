@@ -1,4 +1,4 @@
-Padding and Resizing [Unreal, pro]
+Padding and Resizing [Unreal, pro, Reference]
 PLAIN: The Unreal texture setting that pads or stretches an odd-sized picture to a power-of-two size, or resizes it to a size you pick.
 DO: Set the PowerOfTwoMode of the texture for padding or resizing.
 NAMES: UE property UTexture::PowerOfTwoMode; UE property UTexture::PaddingColor

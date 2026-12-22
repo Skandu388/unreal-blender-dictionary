@@ -1,4 +1,4 @@
-Distance to nearest surface [Unreal, expert]
+Distance to nearest surface [Unreal, expert, Reference]
 PLAIN: A node reading a stored map of how far each point is from the closest mesh, used for foam, wetness and soft contacts.
 ASK: Use distance to nearest surface to put foam along the shoreline.
 SEE: Mesh distance fields; Depth fade; Scene depth

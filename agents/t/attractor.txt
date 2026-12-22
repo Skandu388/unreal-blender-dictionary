@@ -1,4 +1,4 @@
-Attractor [General, pro]
+Attractor [General, pro, Reference]
 PLAIN: A point or shape that pulls particles toward it.
 ASK: Add a point attractor at the hand so the energy flows in smoothly.
 SEE: Force; Drag; Vector field

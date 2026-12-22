@@ -1,5 +1,10 @@
-Random Value [Blender, core]
+Random Value [Blender, core, Useful]
 PLAIN: A node that gives a random number, vector or true/false for every element.
-ASK: Use Random Value between 0.8 and 1.2 for the instance scale.
+DO: Add Random Value with the data type and seed set; feed an ID or index into Seed for per-element variation.
+NAMES: Blender node Random Value; Blender input Seed
+VERIFY: Open the Spreadsheet: the attribute column shows different values per element within Min and Max.
+AVOID: Do not leave Seed constant when elements need different values; wire ID or Index to it.
+NEEDS: Fields; Spreadsheet
+names checked in: both
 SEE: Instance on Points; Fields; Index
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Random%20Value

@@ -1,4 +1,4 @@
-Pixel depth offset [Unreal, pro]
+Pixel depth offset [Unreal, pro, Reference]
 PLAIN: A Material output that changes the depth of each pixel, nearer or farther, without moving any geometry.
 DO: Link a value to the Pixel Depth Offset pin to push pixels away from the camera and fix intersections.
 NAMES: UE prop UMaterial::PixelDepthOffset

@@ -1,4 +1,4 @@
-Specular IOR Level [Blender, pro]
+Specular IOR Level [Blender, pro, Useful]
 PLAIN: The Principled BSDF input (in its Specular panel, named IOR Level) that scales how strongly non-metal surfaces reflect.
 DO: Set the IOR Level input of the Principled BSDF to scale the specular reflection of non-metals.
 NAMES: Blender node ShaderNodeBsdfPrincipled input IOR Level

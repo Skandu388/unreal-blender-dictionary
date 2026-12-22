@@ -1,4 +1,4 @@
-Workflow: light and render a scene [Unreal, core]
+Workflow: light and render a scene [Unreal, core, Essential]
 PLAIN: The order that gets a scene from an unlit level to a finished still or film: choose live or baked light, build sun, sky and lights, check shadows and reflections, set exposure...
 DO: Choose Lumen or baked light, add sun and sky, fog and lights, then set Post Process exposure, lens and grade, anti-aliasing and screen percentage, and render with Movie Render Pipeline.
 NAMES: UE cvar r.DynamicGlobalIlluminationMethod; UE cvar r.ReflectionMethod; UE cvar r.Shadow.Virtual.Enable; UE class UMoviePipelineDeferredPassBase; UE class UMoviePipelineAntiAliasingSetting; UE property bAtmosphereSunLight

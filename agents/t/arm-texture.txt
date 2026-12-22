@@ -1,4 +1,5 @@
-ARM texture [General, pro]
+ARM texture [General, pro, Reference]
+SAME AS: Channel packing
 PLAIN: A packed texture that stores ambient occlusion (A), roughness (R) and metallic (M) in the red, green and blue channels, the letters giving the order.
 DO: Pack AO in red, roughness in green and metallic in blue and import as a Masks texture.
 NAMES: Blender node ShaderNodeCombineColor; UE value TC_Masks; UE property UTexture::SRGB

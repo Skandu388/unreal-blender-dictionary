@@ -1,4 +1,4 @@
-Static Mesh [Unreal, core]
+Static Mesh [Unreal, core, Essential]
 PLAIN: A model asset that does not bend or animate, such as a rock, wall or prop.
 DO: Import an FBX, assign it to a Static Mesh Component, and set collision.
 NAMES: UE class UStaticMesh; UE class UStaticMeshComponent; UE function UStaticMeshComponent::SetStaticMesh

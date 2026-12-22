@@ -1,10 +1,10 @@
-Virtual texture [Unreal, pro]
+Virtual texture [Unreal, pro, Useful]
 PLAIN: A system that loads only the small tiles of huge textures that are actually visible on screen.
-DO: Add a Runtime Virtual Texture asset and a volume that covers the area.
-NAMES: UE class URuntimeVirtualTexture; UE class ARuntimeVirtualTextureVolume; UE class UMaterialExpressionRuntimeVirtualTextureOutput; UE class UMaterialExpressionRuntimeVirtualTextureSample; UE cvar r.VirtualTextures
-VERIFY: The cvar r.VirtualTextures reads 1 and the volume bounds cover the landscape.
-AVOID: Do not turn on virtual textures without a volume.
-NEEDS: Texture splatting
+DO: Enable virtual textures in the project, and mark large textures as virtual.
+NAMES: UE console variable r.VirtualTextures; UE console variable r.VT.EnableAutoImport
+VERIFY: The texture shows as virtual in its settings and memory falls in stat streaming.
+AVOID: Never make small textures virtual; the overhead outweighs the gain.
+NEEDS: Texture streaming pool
 names checked in: the installed engine
 SEE: Texture streaming pool; Texture compression; Streaming
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Virtual%20texture

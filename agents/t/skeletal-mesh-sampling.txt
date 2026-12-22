@@ -1,4 +1,4 @@
-Skeletal mesh sampling [Unreal, pro]
+Skeletal mesh sampling [Unreal, pro, Useful]
 PLAIN: Reading points from the surface or bones of an animated character so particles can spawn on him.
 ASK: Use skeletal mesh sampling to spawn flames from the character's arms.
 SEE: Data Interface; Mesh renderer

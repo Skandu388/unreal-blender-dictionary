@@ -1,5 +1,10 @@
-Slot [Unreal, pro]
+Slot [Unreal, pro, Useful]
 PLAIN: A named place in the AnimGraph where montages are inserted, for example full body or upper body only.
-ASK: Add an UpperBody slot node so the attack montage only moves the torso.
+DO: Add a Slot node to the AnimGraph with a slot name from the Skeleton's slot manager, so montages can play through it.
+NAMES: UE struct FAnimNode_Slot; UE class UAnimGraphNode_Slot; UE function Montage_Play
+VERIFY: Play a montage on that slot; its pose overrides the graph's input.
+AVOID: Do not use a slot name that no montage uses.
+NEEDS: Animation Montage; AnimGraph
+names checked in: the installed engine
 SEE: Animation Montage; Layered blend per bone; AnimGraph
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Slot

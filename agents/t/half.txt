@@ -1,5 +1,10 @@
-Half [General, pro]
+Half [General, pro, Useful]
 PLAIN: Using 16-bit numbers in shaders for speed, with less accuracy.
-ASK: Use half precision for the colour math in the shader.
+DO: Save intermediate images as 16-bit float to keep values above 1.
+NAMES: Blender prop scene.render.image_settings.file_format = 'OPEN_EXR'; Blender prop scene.render.image_settings.color_depth = '16'; Blender prop scene.render.image_settings.exr_codec
+VERIFY: Read color_depth back as '16'; a saved pixel from a bright light is above 1.0.
+AVOID: Do not use 8-bit PNG for passes or HDR images.
+NEEDS: Multilayer EXR
+names checked in: the manual
 SEE: Float; Banding; Pixel shader
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Half

@@ -1,4 +1,4 @@
-Derived data cache [Unreal, core]
+Derived data cache [Unreal, core, Useful]
 PLAIN: A store of processed versions of assets (such as compiled shaders) so they are not rebuilt every time.
 DO: Share one derived data cache between machines, and re-cook after a shader or texture change instead of copying built data.
 NAMES: UE class FDerivedDataCacheInterface

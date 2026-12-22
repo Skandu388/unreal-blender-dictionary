@@ -1,4 +1,4 @@
-BT Service [Unreal, pro]
+BT Service [Unreal, pro, Useful]
 PLAIN: A routine attached to a node that runs every so often while that branch is active, such as updating the nearest enemy.
 DO: Subclass UBTService and implement TickNode; attach it to a Composite node.
 NAMES: UE class UBTService; UE function UBTService::TickNode; UE property UBTService::Interval

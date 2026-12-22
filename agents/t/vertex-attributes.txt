@@ -1,4 +1,4 @@
-Vertex attributes [General, pro]
+Vertex attributes [General, pro, Reference]
 PLAIN: The pieces of information stored on each vertex: position, normal, UV, colour, bone weights and more.
 ASK: Store the wind weight as a vertex attribute.
 SEE: Vertex; UV space; Vertex colour

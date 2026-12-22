@@ -1,5 +1,10 @@
-Magnitude [General, core]
+Magnitude [General, core, Reference]
 PLAIN: How long a vector is, ignoring direction.
-ASK: Get the magnitude of the velocity vector to read the speed.
+DO: Take the length of a vector to get speed, distance or strength.
+NAMES: UE node Length; UE func FVector::Size; Blender node ShaderNodeVectorMath operation Length
+VERIFY: The length of (3,4,0) is 5; the length of a normalised vector is 1.
+AVOID: Never compare lengths against a square value; use the squared form or take the root.
+NEEDS: Vector; Unit vector
+names checked in: both
 SEE: Vector; Normalise
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Magnitude

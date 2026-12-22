@@ -1,4 +1,4 @@
-Two sided [Unreal, core]
+Two sided [Unreal, core, Useful]
 PLAIN: A setting that draws both the front and back of each polygon instead of only the front.
 DO: Tick Two Sided on materials seen from both sides, such as leaves, flags and cloth cards.
 NAMES: UE prop UMaterial::TwoSided

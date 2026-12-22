@@ -1,4 +1,4 @@
-Default Lit [Unreal, core]
+Default Lit [Unreal, core, Essential]
 PLAIN: The standard shading model for ordinary solid objects such as walls, metal and plastic.
 DO: Keep the Shading Model on Default Lit for ordinary opaque surfaces and change it only for skin, hair, cloth or glass.
 NAMES: UE enum EMaterialShadingModel MSM_DefaultLit; UE prop UMaterial::ShadingModel

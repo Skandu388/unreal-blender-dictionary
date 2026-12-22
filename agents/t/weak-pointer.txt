@@ -1,4 +1,4 @@
-Weak pointer [Unreal, pro]
+Weak pointer [Unreal, pro, Useful]
 PLAIN: A pointer that does not keep its target alive and safely becomes empty if the target is destroyed.
 DO: Use TWeakObjectPtr for non-owning references and check IsValid.
 NAMES: UE class TWeakObjectPtr; UE function TWeakObjectPtr::IsValid; UE function TWeakObjectPtr::Get

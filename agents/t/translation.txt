@@ -1,4 +1,4 @@
-Translation [General, core]
+Translation [General, core, Reference]
 PLAIN: Moving something from one place to another without turning or resizing it.
 ASK: Translate the platform 200 cm along X.
 SEE: Transform; Rotation; Scale

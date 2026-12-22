@@ -1,5 +1,10 @@
-Auto-rig [General, pro]
+Auto-rig [General, pro, Reference]
 PLAIN: Software that builds a skeleton and skin weights on a character model automatically.
-ASK: Auto-rig the background crowd characters.
+DO: Generate the rig with Rigify from a meta-rig or an auto-rig service, then check weights and controls.
+NAMES: Blender operator bpy.ops.pose.rigify_generate; Blender operator bpy.ops.armature.metarig_sample_add; Blender prop PoseBone.rigify_type
+VERIFY: A new armature RIG exists, the mesh deforms when a control is moved, and no vertex has zero weights.
+AVOID: Do not use the result unchecked; fix twisted limbs and weights.
+NEEDS: Meta-rig; Rigging
+names checked in: both
 SEE: Mixamo; Rigify; Automatic weights
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Auto-rig

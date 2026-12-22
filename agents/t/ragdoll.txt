@@ -1,4 +1,4 @@
-Ragdoll [General, core]
+Ragdoll [General, core, Useful]
 PLAIN: A character's body made of rigid parts linked by joints and driven by physics, so it collapses naturally, for example when knocked out.
 DO: Give the skeletal mesh a Physics Asset with a body per bone and a constraint per joint, then switch it to simulate.
 NAMES: UE class UPhysicsAsset; UE function SetSimulatePhysics; UE prop bBlendPhysics

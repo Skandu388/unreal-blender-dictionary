@@ -1,5 +1,10 @@
-Layers [General, core]
+Layers [General, core, Reference]
 PLAIN: A way to store sculpt changes separately from the base shape so they can be turned up or down; ZBrush has these layers.
-ASK: Build the explosion from three layers: a punch, a crack and a rumble.
+DO: Stack two or three plain sounds in a Sound Cue mixer to make one richer sound.
+NAMES: UE class USoundCue; UE class USoundNodeMixer; UE class USoundNodeWavePlayer
+VERIFY: The Sound Cue contains one Wave Player node per layer, all joined to one Mixer.
+AVOID: Never stack layers that fill the same pitch range.
+NEEDS: Sound Cue
+names checked in: the installed engine
 SEE: Sound design; Mix; Detail pass
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Layers

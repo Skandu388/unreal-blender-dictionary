@@ -1,4 +1,4 @@
-Checker map [General, core]
+Checker map [General, core, Useful]
 PLAIN: A test picture of squares put on the model to show whether its UVs are stretched or uneven.
 DO: Assign a checker texture to the mesh and check the squares for equal size and shape.
 NAMES: Blender node ShaderNodeTexChecker; Blender prop SpaceUVEditor.show_stretch

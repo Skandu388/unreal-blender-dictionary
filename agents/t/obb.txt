@@ -1,4 +1,4 @@
-OBB [General, pro]
+OBB [General, pro, Reference]
 PLAIN: A bounding box that turns with the object, so it hugs tilted shapes more tightly.
 ASK: Use an OBB for the rotated crate so the fit is tight.
 SEE: AABB; Bounding box

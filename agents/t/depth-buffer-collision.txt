@@ -1,4 +1,4 @@
-Depth buffer collision [Unreal, pro]
+Depth buffer collision [Unreal, pro, Useful]
 PLAIN: Particles bounce off whatever the camera can see, by testing against the picture of the scene depth.
 ASK: Use depth buffer collision for the GPU sparks so they bounce on the floor.
 SEE: Distance field collision; Analytical collision; GPU simulation

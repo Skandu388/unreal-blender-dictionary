@@ -1,4 +1,4 @@
-Test an app on a slow phone and a slow network [General, core]
+Test an app on a slow phone and a slow network [General, core, Reference]
 PLAIN: An app tuned on a fast computer can feel broken on a weak phone.
 DO: In Chrome DevTools run CPU Calibrate once, set a slowed CPU rate and a slow network profile, reload, note stalls and jumps, fix them, and repeat under the same limits.
 NAMES: none needed

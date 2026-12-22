@@ -1,5 +1,10 @@
-Asset registry [Unreal, pro]
+Asset registry [Unreal, pro, Reference]
 PLAIN: Unreal's index of every asset in the project, with its type, tags and references, which can be searched without loading the assets.
-ASK: Query the asset registry for every static mesh without collision.
+DO: Query the asset registry for assets by path, class or tag instead of loading each asset.
+NAMES: UE interface IAssetRegistry; UE function GetAssetsByPath; UE function GetAssetsByClass; UE function GetReferencers; UE function GetDependencies
+VERIFY: A query returns a list of FAssetData without loading the packages.
+AVOID: Do not query before the scan is finished (use SearchAllAssets or ScanPathsSynchronous).
+NEEDS: Asset tags
+names checked in: the installed engine
 SEE: Content Browser; Reference Viewer; Primary asset
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20registry

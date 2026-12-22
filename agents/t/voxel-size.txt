@@ -1,5 +1,10 @@
-Voxel size [Blender, core]
+Voxel size [Blender, core, Essential]
 PLAIN: The size of the grid cells used by Voxel Remesh; lower values keep finer detail but make a much denser mesh.
-ASK: Use a smaller voxel size around the face to keep the lip detail.
+DO: Set Voxel Size below the smallest feature to be sculpted.
+NAMES: Blender prop Mesh.remesh_voxel_size; Blender operator bpy.ops.object.voxel_size_edit
+VERIFY: Read back remesh_voxel_size; after remesh, smallest feature still shows at least two voxels.
+AVOID: Never pick a voxel size so small that the face count explodes.
+NEEDS: Voxel remesh
+names checked in: the manual
 SEE: Voxel remesh; Detail size
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Voxel%20size

@@ -1,4 +1,4 @@
-Texel density checker [General, pro]
+Texel density checker [General, pro, Essential]
 PLAIN: A view or tool that colours the model by how many texels it has, so uneven density is easy to see.
 DO: Show the checker view on all objects and compare the squares between them.
 NAMES: Blender node ShaderNodeTexChecker; UE view mode Mesh UV Densities Accuracy

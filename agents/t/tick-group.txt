@@ -1,4 +1,4 @@
-Tick group [Unreal, expert]
+Tick group [Unreal, expert, Reference]
 PLAIN: A named stage of the frame (pre-physics, during physics, post-physics, post-update) in which Tick functions run.
 DO: Choose ETickingGroup such as TG_PrePhysics or TG_PostPhysics for the tick function.
 NAMES: UE enum ETickingGroup; UE enum value TG_PrePhysics; UE enum value TG_PostPhysics

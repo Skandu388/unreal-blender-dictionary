@@ -1,4 +1,4 @@
-Copyleft [General, core]
+Copyleft [General, core, Reference]
 PLAIN: Licences such as the GPL and LGPL that require a work you distribute to carry the same kind of licence in some cases.
 DO: Before adding a component, check its licence; if it is GPL or LGPL, flag it for review instead of adding it.
 NAMES: none needed

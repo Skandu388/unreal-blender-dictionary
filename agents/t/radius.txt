@@ -1,4 +1,4 @@
-Radius [General, core]
+Radius [General, core, Useful]
 PLAIN: How wide the brush is.
 DO: Set brush Radius to match the feature size: large for forms, small for detail.
 NAMES: Blender prop Brush.size; Blender prop UnifiedPaintSettings.size; Blender prop UnifiedPaintSettings.use_unified_size

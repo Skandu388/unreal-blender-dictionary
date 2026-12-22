@@ -1,4 +1,4 @@
-Solver [General, core]
+Solver [General, core, Useful]
 PLAIN: The part of a program that works out each step of a simulation from its rules.
 DO: Raise substeps and solver iterations before changing masses or sizes when a simulation jitters.
 NAMES: Blender prop RigidBodyWorld.substeps_per_frame; Blender prop RigidBodyWorld.solver_iterations; UE prop bSubstepping

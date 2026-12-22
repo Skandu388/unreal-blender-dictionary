@@ -1,4 +1,4 @@
-Perforce [General, core]
+Perforce [General, core, Reference]
 PLAIN: P4 (formerly Helix Core) is a version control server that stores all kinds of digital assets, including large files, in one repository.
 DO: Open a file with p4 edit before changing it, group files in a numbered changelist, and submit with a message.
 NAMES: p4 edit; p4 submit; p4 opened

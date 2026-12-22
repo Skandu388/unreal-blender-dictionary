@@ -1,4 +1,4 @@
-Select similar [Blender, pro]
+Select similar [Blender, pro, Reference]
 PLAIN: Selects all elements that share a trait, such as normal direction or area.
 DO: Select elements similar to the current selection.
 NAMES: Blender operator mesh.select_similar

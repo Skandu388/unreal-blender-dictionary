@@ -1,4 +1,4 @@
-Substrate operators [Unreal, pro]
+Substrate operators [Unreal, pro, Reference]
 PLAIN: Nodes that combine Substrate slabs: stack one on top (Vertical Layer), mix side by side (Horizontal Blend), set how much shows (Coverage Weight), add, or select.
 ASK: Use a Vertical Layer operator to put the dust slab over the metal, then a Horizontal Blend for the paint chips.
 SEE: Substrate; Substrate slab

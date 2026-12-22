@@ -1,4 +1,4 @@
-Gradient [Both, core]
+Gradient [Both, core, Reference]
 PLAIN: A smooth blend from one value or colour to another.
 DO: Add a gradient texture node and read its Fac output.
 NAMES: Blender node ShaderNodeTexGradient

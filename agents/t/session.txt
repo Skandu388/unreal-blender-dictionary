@@ -1,4 +1,4 @@
-Session [Unreal, core]
+Session [Unreal, core, Useful]
 PLAIN: A match that players can find and join, with a host, settings and a set of players.
 DO: Create a session through the Online Subsystem session interface, and Find and Join Session to connect.
 NAMES: UE class IOnlineSession; UE class FOnlineSessionSettings; UE function IOnlineSession::CreateSession

@@ -1,4 +1,4 @@
-Frame rate [Blender, core]
+Frame rate [Blender, core, Useful]
 PLAIN: How many pictures the game draws every second.
 DO: Set fps and fps_base together for the intended rate.
 NAMES: Blender prop RenderSettings.fps; Blender prop RenderSettings.fps_base

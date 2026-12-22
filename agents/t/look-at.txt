@@ -1,5 +1,10 @@
-Look-at [Both, pro]
+Look-at [Both, pro, Reference]
 PLAIN: Making the head or eyes turn toward a target automatically.
-ASK: Add a look-at so the head follows the player within 60 degrees.
+DO: Aim the head or eyes at a target with a Look At node in the AnimGraph, or a Damped Track in Blender.
+NAMES: UE struct FAnimNode_LookAt; UE node Look At; Blender constraint Damped Track; Blender constraint Track To
+VERIFY: Move the target; the chosen bone's look axis points at it within its clamp.
+AVOID: Do not forget the clamp angle; the head turns around the neck.
+NEEDS: Damped Track
+names checked in: both
 SEE: Damped Track; Eye rig; Aim Offset
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Look-at

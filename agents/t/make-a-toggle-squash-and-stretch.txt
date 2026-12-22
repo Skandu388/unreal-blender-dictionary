@@ -1,4 +1,4 @@
-Make a toggle squash and stretch [General, core]
+Make a toggle squash and stretch [General, core, Essential]
 PLAIN: A switch knob that only jumps from one side to the other feels dead.
 DO: Make the toggle knob slide between sides, scale along its travel by speed, and ease back to round on landing with a spring-like curve.
 NAMES: none needed

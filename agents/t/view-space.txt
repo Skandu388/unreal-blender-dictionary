@@ -1,4 +1,4 @@
-View space [General, pro]
+View space [General, pro, Reference]
 PLAIN: Positions measured from the camera, with the camera at the centre looking down one axis.
 ASK: Compute the depth fade in view space so it depends on the distance from the camera.
 SEE: Screen space; Projection; World space

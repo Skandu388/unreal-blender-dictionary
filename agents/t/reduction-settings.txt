@@ -1,5 +1,10 @@
-Reduction settings [Unreal, pro]
+Reduction settings [Unreal, pro, Reference]
 PLAIN: Controls in the LOD settings for how much to cut, such as the percentage of triangles kept and how much error is allowed.
-ASK: Set reduction settings to 50 percent triangles for LOD1.
+DO: Set the reduction percentage and the maximum deviation per LOD in the reduction settings.
+NAMES: UE property PercentTriangles; UE property MaxDeviation; UE function SetLodReductionSettings; UE function GetLodReductionSettings
+VERIFY: get_lod_reduction_settings returns the intended percent per LOD.
+AVOID: Do not reduce a LOD so far its silhouette changes.
+NEEDS: Auto LOD
+names checked in: the installed engine
 SEE: Auto LOD; LOD screen size
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reduction%20settings

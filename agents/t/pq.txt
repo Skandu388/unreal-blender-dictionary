@@ -1,4 +1,4 @@
-PQ [General, expert]
+PQ [General, expert, Reference]
 PLAIN: An HDR brightness curve where each value stands for a fixed real brightness, up to 10,000 nits.
 ASK: Export with PQ for HDR10.
 SEE: HDR output; Nit; Transfer function

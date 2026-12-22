@@ -1,4 +1,4 @@
-Texture Editor [Unreal, core]
+Texture Editor [Unreal, core, Useful]
 PLAIN: The Unreal window that opens when you double-click a texture, where you see its channels and change its settings.
 DO: Open the Texture asset in the Texture Editor to inspect its settings and channels.
 NAMES: UE editor Texture Editor; UE class UTexture

@@ -1,4 +1,4 @@
-Multiresolution modifier [Blender, pro]
+Multiresolution modifier [Blender, pro, Essential]
 PLAIN: Allows many levels of subdivision of a mesh to be sculpted, keeping lower levels.
 ASK: Add a Multiresolution modifier and subdivide four times before sculpting.
 SEE: Sculpt mode; Subdivision Surface modifier; Bake

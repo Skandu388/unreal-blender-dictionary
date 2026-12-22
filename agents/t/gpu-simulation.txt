@@ -1,4 +1,4 @@
-GPU simulation [Unreal, pro]
+GPU simulation [Unreal, pro, Essential]
 PLAIN: Particles calculated by the graphics card, so very large numbers are possible.
 ASK: Switch the dust to GPU simulation so I can have 50,000 particles.
 SEE: CPU simulation; Fixed bounds; Simulation Stage

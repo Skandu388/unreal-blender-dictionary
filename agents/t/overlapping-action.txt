@@ -1,4 +1,4 @@
-Overlapping action [General, core]
+Overlapping action [General, core, Essential]
 PLAIN: A force that slows particles down, like moving through air or water.
 DO: Add Drag Force to Particle Update with a Drag value so particle speed decays toward zero.
 NAMES: UE module DragForce; UE module SolveForcesAndVelocity

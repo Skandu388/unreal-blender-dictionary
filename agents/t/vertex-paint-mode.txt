@@ -1,4 +1,4 @@
-Vertex paint mode [Blender, pro]
+Vertex paint mode [Blender, pro, Useful]
 PLAIN: The mode for painting colours onto the vertices of a mesh.
 ASK: Paint a vertex colour mask on the moss areas.
 SEE: Weight paint mode; Texture paint mode; Attribute

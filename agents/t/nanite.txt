@@ -1,4 +1,4 @@
-Nanite [Unreal, core]
+Nanite [Unreal, core, Essential]
 PLAIN: Unreal's virtualized geometry system: it draws meshes with millions of triangles by processing only the detail that is visible on screen.
 DO: Enable Nanite on the static mesh for high-poly geometry.
 NAMES: UE struct FMeshNaniteSettings; UE prop NaniteSettings

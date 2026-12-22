@@ -1,4 +1,4 @@
-Blueprint Function Library [Unreal, pro]
+Blueprint Function Library [Unreal, pro, Useful]
 PLAIN: A Blueprint of helper functions that need no object to run, such as a maths helper, callable from any Blueprint.
 DO: Subclass UBlueprintFunctionLibrary with static UFUNCTION(BlueprintCallable) functions.
 NAMES: UE class UBlueprintFunctionLibrary; UE specifier BlueprintCallable; UE specifier BlueprintPure

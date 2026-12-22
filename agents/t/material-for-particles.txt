@@ -1,4 +1,4 @@
-Material for particles [Unreal, core]
+Material for particles [Unreal, core, Essential]
 PLAIN: A material built for use on particles, reading per-particle colour, size and age.
 DO: Use Particle Color and Dynamic Parameter nodes in the material and tick the Niagara usage flags.
 NAMES: UE class UMaterialExpressionParticleColor; UE class UMaterialExpressionDynamicParameter; UE prop bUsedWithNiagaraSprites; UE prop bUsedWithNiagaraMeshParticles; UE prop bUsedWithNiagaraRibbons

@@ -1,4 +1,4 @@
-Reflection capture [Unreal, core]
+Reflection capture [Unreal, core, Essential]
 PLAIN: A probe that takes a 360 degree picture of its surroundings so nearby shiny surfaces can show reflections.
 DO: Place sphere or box reflection captures where shiny surfaces need them, then build them.
 NAMES: UE class ASphereReflectionCapture; UE class ABoxReflectionCapture; UE menu Build > Build Reflection Captures; UE prop ReflectionCaptureResolution

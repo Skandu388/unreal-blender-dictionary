@@ -1,4 +1,4 @@
-Fluid simulation [Both, core]
+Fluid simulation [Both, core, Useful]
 PLAIN: A simulation of liquids or gases flowing, splashing and swirling.
 DO: Blender: build one Domain plus Flow objects, then bake with the fluid bake operator. Unreal: enable the NiagaraFluids plugin.
 NAMES: Blender op bpy.ops.fluid.bake_data; Blender op bpy.ops.fluid.free_data; UE plugin NiagaraFluids

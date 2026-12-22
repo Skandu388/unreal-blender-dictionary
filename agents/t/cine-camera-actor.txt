@@ -1,5 +1,10 @@
-Cine Camera Actor [Unreal, core]
+Cine Camera Actor [Unreal, core, Essential]
 PLAIN: Unreal's film-style camera with real-world lens and sensor settings.
-ASK: Use a Cine Camera Actor with a Super 35 filmback for the hero shots.
+DO: Spawn a Cine Camera Actor and set its filmback and lens to the real camera it imitates.
+NAMES: UE class ACineCameraActor; UE class UCineCameraComponent; UE struct FCameraFilmbackSettings; UE struct FCameraLensSettings
+VERIFY: Read back SensorWidth, SensorHeight and CurrentFocalLength; the frame shows the expected field of view.
+AVOID: Never use a plain Camera Actor when real lens numbers matter.
+NEEDS: Filmback; Focal length
+names checked in: the installed engine
 SEE: Filmback; Focal length; Aperture
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cine%20Camera%20Actor

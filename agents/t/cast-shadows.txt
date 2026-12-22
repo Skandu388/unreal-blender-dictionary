@@ -1,4 +1,4 @@
-Cast shadows [Unreal, core]
+Cast shadows [Unreal, core, Useful]
 PLAIN: A tick box on lights and objects that decides whether they make shadows.
 DO: Set shadow casting on the light and on each object that must or must not throw shadows.
 NAMES: UE prop CastShadows; UE prop bCastDynamicShadow; UE prop bCastStaticShadow; Blender prop Light.use_shadow

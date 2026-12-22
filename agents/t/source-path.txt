@@ -1,5 +1,10 @@
-Source path [Unreal, pro]
+Source path [Unreal, pro, Reference]
 PLAIN: The location of the original file stored with each imported asset, used by Reimport.
-ASK: Fix the source path and reimport.
+DO: Read the asset's stored source file path and use it for Reimport.
+NAMES: UE class UAssetImportData; UE property AssetImportData; UE context-menu item Reimport
+VERIFY: The path in the asset's import data points to an existing file.
+AVOID: Do not leave an absolute path on a machine other people do not have.
+NEEDS: Reimport
+names checked in: the installed engine
 SEE: Reimport; Source asset
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Source%20path

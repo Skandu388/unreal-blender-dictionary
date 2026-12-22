@@ -1,4 +1,4 @@
-Substance Designer [General, pro]
+Substance Designer [General, pro, Useful]
 PLAIN: A node-based program: you build an image by connecting steps in a graph.
 DO: Build procedural textures as a node graph and export maps.
 NAMES: none needed

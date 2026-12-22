@@ -1,4 +1,4 @@
-3D Viewport [Blender, core]
+3D Viewport [Blender, core, Essential]
 PLAIN: The main window where you look at and edit your scene in three dimensions.
 DO: Run viewport-dependent operators with a VIEW_3D area in the override context.
 NAMES: Blender API bpy.types.SpaceView3D

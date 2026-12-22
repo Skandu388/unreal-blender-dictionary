@@ -1,4 +1,4 @@
-Collision (Blender) [Blender, core]
+Collision (Blender) [Blender, core, Useful]
 PLAIN: A Blender physics setting that lets an object push on cloth, soft body or particles.
 DO: Add Collision physics to the object that cloth, soft bodies or particles must not pass through.
 NAMES: Blender op bpy.ops.object.modifier_add; Blender prop CollisionSettings.use

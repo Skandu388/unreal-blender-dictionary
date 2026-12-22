@@ -1,4 +1,4 @@
-Mapping node [Blender, core]
+Mapping node [Blender, core, Reference]
 PLAIN: A Blender shader node that moves, rotates and scales the coordinates a texture uses, so you can shift or tile it without touching the UVs.
 DO: Add a Mapping node between the Texture Coordinate node and the texture to set Location, Rotation and Scale.
 NAMES: Blender node ShaderNodeMapping; Blender node ShaderNodeTexCoord

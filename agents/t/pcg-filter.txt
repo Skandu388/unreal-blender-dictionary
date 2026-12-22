@@ -1,5 +1,10 @@
-PCG Filter [Unreal, pro]
+PCG Filter [Unreal, pro, Useful]
 PLAIN: A node that keeps or removes points based on a rule such as height, slope or random chance.
-ASK: Add a PCG filter that removes points below the waterline.
+DO: Remove points with a filter node: Density Filter, Filter Data By Attribute or Filter Elements By Index.
+NAMES: UE node Density Filter; UE node Filter Data By Attribute; UE node Filter Elements By Index; UE class UPCGDensityFilterSettings
+VERIFY: Point count after the filter is lower than before; inspect both pins.
+AVOID: Do not filter before the attribute exists.
+NEEDS: PCG Point; PCG Attribute
+names checked in: the installed engine
 SEE: PCG; PCG Point
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Filter

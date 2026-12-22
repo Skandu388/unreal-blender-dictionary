@@ -1,4 +1,4 @@
-Motion tracking [Blender, pro]
+Motion tracking [Blender, pro, Reference]
 PLAIN: Following points in video to learn how the real camera moved.
 ASK: Matchmove the shot so the 3D robot stays fixed on the table.
 SEE: Tracking marker; Camera solve; Plate

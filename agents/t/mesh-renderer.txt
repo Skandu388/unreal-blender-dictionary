@@ -1,4 +1,4 @@
-Mesh renderer [Unreal, pro]
+Mesh renderer [Unreal, pro, Useful]
 PLAIN: Draws each particle as a small 3D model, such as a rock, shard or leaf.
 ASK: Use a mesh renderer with three low-poly rock chunks for the debris.
 SEE: Debris; Sprite renderer; Instancing

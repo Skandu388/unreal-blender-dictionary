@@ -1,4 +1,4 @@
-Merge Actors [Unreal, pro]
+Merge Actors [Unreal, pro, Useful]
 PLAIN: An editor tool that combines several placed meshes into one mesh and one set of materials, with the option to bake materials together.
 DO: Merge static mesh actors into one mesh asset.
 NAMES: UE module MergeActors

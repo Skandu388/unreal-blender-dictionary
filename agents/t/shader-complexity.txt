@@ -1,5 +1,10 @@
-Shader complexity [Unreal, pro]
+Shader complexity [Unreal, pro, Essential]
 PLAIN: Editor views that colour the screen by how expensive each pixel is to draw (Shader Complexity) and by how many triangle layers overlap (Quad Overdraw).
-ASK: Show the shader complexity view and find the smoke that is turning red.
+DO: Switch the viewport to the shader complexity view and fix surfaces that appear white or red.
+NAMES: UE console command ShaderComplexity; UE show flag ShaderComplexity
+VERIFY: The screenshot shows green to white; fewer white areas after the fix.
+AVOID: Never judge it with the editor in a dark empty level.
+NEEDS: GPU time
+names checked in: the installed engine
 SEE: Overdraw; Material instance; GPU-bound
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shader%20complexity

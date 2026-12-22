@@ -1,4 +1,4 @@
-Runtime virtual texturing [Unreal, expert]
+Runtime virtual texturing [Unreal, expert, Useful]
 PLAIN: A texture the engine fills in while playing, storing the combined look of terrain or objects in tiles so other materials can read it cheaply.
 ASK: Set up a Runtime Virtual Texture and volume so the road material blends into the landscape.
 SEE: Virtual texture streaming; Runtime virtual texture sample; Landscape material

@@ -1,4 +1,4 @@
-Lattice [Blender, pro]
+Lattice [Blender, pro, Useful]
 PLAIN: A box-shaped cage of control points that bends any object placed inside it.
 ASK: Put the sword inside a lattice and curve it slightly.
 SEE: Lattice modifier; Mesh; Hook modifier

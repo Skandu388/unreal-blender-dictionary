@@ -1,4 +1,4 @@
-Parent space [General, pro]
+Parent space [General, pro, Useful]
 PLAIN: The space of the object a child is attached to.
 ASK: Offset the sword in its parent's space so it stays in the hand when the arm moves.
 SEE: Hierarchy; Parenting; Local space

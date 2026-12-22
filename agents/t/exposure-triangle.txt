@@ -1,5 +1,10 @@
-Exposure triangle [General, core]
+Exposure triangle [General, core, Useful]
 PLAIN: The three settings, aperture, shutter speed and ISO, that together decide how bright the picture is.
-ASK: Balance the exposure triangle: f/2.8, 1/48, ISO 400.
+DO: Balance aperture, shutter speed and ISO together; change one and compensate with another.
+NAMES: UE prop FPostProcessSettings.DepthOfFieldFstop; UE prop FPostProcessSettings.CameraShutterSpeed; UE prop FPostProcessSettings.CameraISO; UE prop FPostProcessSettings.AutoExposureApplyPhysicalCameraExposure
+VERIFY: After one value changes, mean image brightness stays within the target; read all three back.
+AVOID: Never alter aperture alone and expect the same brightness.
+NEEDS: Aperture; Shutter speed; ISO
+names checked in: the installed engine
 SEE: Aperture; Shutter speed; ISO
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Exposure%20triangle

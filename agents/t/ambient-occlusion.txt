@@ -1,4 +1,4 @@
-Ambient occlusion [General, core]
+Ambient occlusion [General, core, Essential]
 PLAIN: A greyscale map darkening places that get little ambient light, such as creases, corners and gaps.
 DO: Enable ambient occlusion in the renderer and set its radius and intensity to fit the scene scale.
 NAMES: UE struct FPostProcessSettings AmbientOcclusionIntensity; UE struct FPostProcessSettings AmbientOcclusionRadius; UE cvar r.DefaultFeature.AmbientOcclusion; Blender node Ambient Occlusion; Blender prop ViewLayer.use_pass_ambient_occlusion

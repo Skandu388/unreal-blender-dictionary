@@ -1,4 +1,4 @@
-Clean topology [General, core]
+Clean topology [General, core, Essential]
 PLAIN: A mesh with no self-intersections and no doubled or stray elements, ideally with edges laid out to follow the shape.
 DO: Rebuild the mesh as quads with even loops, no n-gons, no poles on curved areas.
 NAMES: Blender operator mesh.select_face_by_sides; Blender operator mesh.quads_convert_to_tris; Blender operator mesh.tris_convert_to_quads

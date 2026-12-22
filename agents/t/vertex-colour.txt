@@ -1,4 +1,4 @@
-Vertex colour [Both, core]
+Vertex colour [Both, core, Useful]
 PLAIN: A node reading the colour painted onto each corner of a mesh, used as free masks.
 ASK: Paint vertex colour on the leaves as a wind mask and read it in the material.
 SEE: Vertex attributes; Mesh; Vertex painting

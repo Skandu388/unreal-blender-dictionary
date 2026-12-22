@@ -1,5 +1,10 @@
-TGA [General, core]
+TGA [General, core, Useful]
 PLAIN: Targa: a simple raster image format that can hold an alpha channel, stored raw or with simple lossless compression.
-ASK: Export the texture as 8-bit TGA with alpha.
+DO: Save TGA when the texture needs a simple lossless format with alpha.
+NAMES: none needed
+VERIFY: Import shows the alpha channel as expected.
+AVOID: Do not use TGA for HDR data.
+NEEDS: PNG
+no names checked
 SEE: PNG; TIFF; Alpha channel
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=TGA

@@ -1,4 +1,4 @@
-Stroke [General, core]
+Stroke [General, core, Reference]
 PLAIN: One drag of the brush across the model, and the rules for how marks are placed along the drag.
 DO: Choose the stroke method that fits the brush: space for lines, dots for stamps, anchored for dragging.
 NAMES: Blender prop Brush.stroke_method; Blender prop Brush.spacing

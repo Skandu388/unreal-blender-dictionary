@@ -1,4 +1,4 @@
-BeginPlay [Unreal, core]
+BeginPlay [Unreal, core, Essential]
 PLAIN: The moment an Actor starts to exist in the running game, after the level has loaded or it was spawned.
 DO: Put gameplay startup in the Event BeginPlay node or AActor::BeginPlay and call Super.
 NAMES: UE function AActor::BeginPlay; UE function AActor::ReceiveBeginPlay

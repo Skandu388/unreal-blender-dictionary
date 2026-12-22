@@ -1,4 +1,4 @@
-Player Controller [Unreal, core]
+Player Controller [Unreal, core, Essential]
 PLAIN: The Controller that represents a human player: it receives input, owns the camera and the user interface.
 DO: Subclass APlayerController for input and UI of one player.
 NAMES: UE class APlayerController; UE function APlayerController::SetInputMode; UE function UGameplayStatics::GetPlayerController

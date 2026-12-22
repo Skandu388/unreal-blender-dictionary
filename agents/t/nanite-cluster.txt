@@ -1,5 +1,10 @@
-Nanite cluster [Unreal, pro]
+Nanite cluster [Unreal, pro, Useful]
 PLAIN: Groups of fracture pieces simulated as one body until damage breaks the group apart.
-ASK: Set two cluster levels so the wall breaks in big chunks first, then rubble.
+DO: Do not edit clusters; control detail through the pixels-per-edge setting.
+NAMES: UE cvar r.Nanite.MaxPixelsPerEdge
+VERIFY: Console command r.Nanite.MaxPixelsPerEdge prints the value; Nanite Visualization shows the cluster colouring.
+AVOID: Do not lower the value on all meshes to hide a single bad mesh.
+NEEDS: Virtualised geometry; Nanite visualization
+names checked in: the installed engine
 SEE: Nanite; Virtualised geometry; Geometry Collection
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nanite%20cluster

@@ -1,5 +1,10 @@
-Dolly [General, core]
+Dolly [General, core, Useful]
 PLAIN: Moving the whole camera towards or away from the subject, usually on a wheeled cart.
-ASK: Dolly in slowly on the hero.
+DO: Move the whole camera along its viewing axis while keeping the lens unchanged.
+NAMES: UE class ACameraRig_Rail; UE prop ACameraRig_Rail.CurrentPositionOnRail
+VERIFY: Between the first and last frame the camera location changes only along its forward axis and the focal length is constant.
+AVOID: Never fake a dolly by zooming; perspective would not change.
+NEEDS: Zoom vs dolly
+names checked in: the installed engine
 SEE: Zoom vs dolly; Truck; Camera Rig Rail
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dolly

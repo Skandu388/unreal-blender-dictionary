@@ -1,4 +1,4 @@
-Stinger [General, pro]
+Stinger [General, pro, Reference]
 PLAIN: A short musical phrase played on top of the music, or in its place, to mark an event, such as a discovery or a scare.
 ASK: Play a short stinger when the player finds the key.
 SEE: One-shot; Dynamic music

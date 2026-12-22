@@ -1,4 +1,4 @@
-Weighted Normal modifier [Blender, pro]
+Weighted Normal modifier [Blender, pro, Essential]
 PLAIN: Changes a mesh's custom normals by giving each face a weight (by area, corner angle or both) so large flat faces shade flat.
 DO: Add a Weighted Normal modifier.
 NAMES: Blender modifier Weighted Normal

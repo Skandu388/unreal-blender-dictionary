@@ -1,5 +1,10 @@
-Ducking [General, core]
+Ducking [General, core, Useful]
 PLAIN: Automatically lowering the level of one sound while another sound is present.
-ASK: Duck the music by 6 dB whenever dialogue plays.
+DO: Lower the music or ambience automatically while dialogue plays, using a sound mix on a sound class.
+NAMES: UE class USoundMix; UE class USoundClass; UE cvar au.Debug.SoundMixes
+VERIFY: au.Debug.SoundMixes lists the mix while dialogue plays; the music level is lower then and returns afterwards.
+AVOID: Never duck by keyframing music volume by hand.
+NEEDS: Sound Mix; Sound Class
+names checked in: the installed engine
 SEE: Sidechain; Mix; Sound Mix
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ducking

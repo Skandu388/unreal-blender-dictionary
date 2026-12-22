@@ -1,4 +1,4 @@
-Geometry Proximity [Blender, pro]
+Geometry Proximity [Blender, pro, Reference]
 PLAIN: A node that finds the closest point, edge or face of a target shape and how far it is.
 ASK: Use Geometry Proximity to make moss grow only near the wall.
 SEE: Raycast; Sample nodes; Fields

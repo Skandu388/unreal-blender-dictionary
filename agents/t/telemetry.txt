@@ -1,5 +1,10 @@
-Telemetry [General, pro]
+Telemetry [General, pro, Reference]
 PLAIN: Data gathered about how software is used and how it performs.
-ASK: Add telemetry for frame rate and crashes, with player consent.
+DO: Send only named events with counts and timings from builds, and keep a schema of the names.
+NAMES: none needed
+VERIFY: A test run produces events matching the schema.
+AVOID: Never send personal data.
+NEEDS: Analytics
+no names checked
 SEE: Analytics; Live ops; Crash reporter
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Telemetry

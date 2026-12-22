@@ -1,4 +1,4 @@
-Movie Render Graph [Unreal, pro]
+Movie Render Graph [Unreal, pro, Useful]
 PLAIN: A node-based way of describing a Movie Render Queue job, as an alternative to the older preset-based settings.
 ASK: Build a Movie Render Graph that outputs EXR and a burn-in.
 SEE: Movie Render Queue; Burn-in; Render pass

@@ -1,4 +1,4 @@
-ColorRamp [Blender, core]
+ColorRamp [Blender, core, Reference]
 PLAIN: A Blender node that turns a grey value into a chosen colour or sequence of colours.
 DO: Add a Color Ramp node, set its stops and link a factor into its Fac input to remap a value to colours.
 NAMES: Blender node ShaderNodeValToRGB

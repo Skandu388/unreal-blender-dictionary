@@ -1,4 +1,4 @@
-Output Pose [Unreal, core]
+Output Pose [Unreal, core, Reference]
 PLAIN: The last node in an AnimGraph, which receives the pose the character will show that frame.
 DO: Connect the final pose to the Output Pose node (the root node of each AnimGraph).
 NAMES: UE node Output Pose; UE struct FAnimNode_Root; UE class UAnimGraphNode_Root

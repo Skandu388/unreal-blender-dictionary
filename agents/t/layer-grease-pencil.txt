@@ -1,4 +1,4 @@
-Layer (Grease Pencil) [Blender, pro]
+Layer (Grease Pencil) [Blender, pro, Reference]
 PLAIN: A drawing level inside a Grease Pencil object, like a layer in 2D art software.
 ASK: Add a Grease Pencil layer called Lines above the Colour layer.
 SEE: Grease Pencil object; Onion skinning; Grease Pencil modifier

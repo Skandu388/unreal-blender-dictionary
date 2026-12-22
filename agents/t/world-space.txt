@@ -1,4 +1,4 @@
-World space [General, core]
+World space [General, core, Essential]
 PLAIN: Positions measured from the one fixed centre of the whole scene, shared by everything.
 ASK: Give me the lamp's position in world space, not relative to its parent.
 SEE: Local space; Object space; Origin

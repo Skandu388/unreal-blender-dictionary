@@ -1,4 +1,4 @@
-Default grey material [Unreal, core]
+Default grey material [Unreal, core, Reference]
 PLAIN: The plain grid-pattern Material the engine shows when no other Material is available.
 DO: Replace the grey checker default by assigning a real material to every mesh slot.
 NAMES: UE prop DefaultMaterialName

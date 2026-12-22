@@ -1,4 +1,4 @@
-Delegate [Unreal, core]
+Delegate [Unreal, core, Useful]
 PLAIN: A stored 'call me when this happens' link: one piece of code announces something and others react without knowing each other.
 DO: Declare with DECLARE_DYNAMIC_MULTICAST_DELEGATE (UObject) or DECLARE_DELEGATE and bind with AddDynamic.
 NAMES: UE macro DECLARE_DYNAMIC_MULTICAST_DELEGATE; UE macro DECLARE_DELEGATE; UE macro AddDynamic; UE macro DECLARE_MULTICAST_DELEGATE

@@ -1,5 +1,10 @@
-Actor group [Unreal, pro]
+Actor group [Unreal, pro, Reference]
 PLAIN: A way to tie several placed objects together as one group.
-ASK: Group the table and chairs so they move together.
+DO: Select actors and use Groups from the level right-click menu to lock them as one unit.
+NAMES: UE class AGroupActor; UE menu level editor right-click > Groups
+VERIFY: A Group Actor appears and moving one member moves all.
+AVOID: Do not use groups for reusable units; use Level Instances.
+NEEDS: Prefab
+names checked in: the installed engine
 SEE: Level Instance; Blueprint actor; Prefab
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Actor%20group

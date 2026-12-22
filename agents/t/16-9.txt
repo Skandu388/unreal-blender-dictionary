@@ -1,4 +1,4 @@
-16:9 [General, core]
+16:9 [General, core, Useful]
 PLAIN: The standard widescreen shape of TVs, monitors and HD video.
 DO: Set the render resolution to a 16:9 pair such as 1920x1080 and make the camera frame match it.
 NAMES: Blender prop RenderSettings.resolution_x; Blender prop RenderSettings.resolution_y; UE prop UCameraComponent.AspectRatio; UE prop UCameraComponent.bConstrainAspectRatio

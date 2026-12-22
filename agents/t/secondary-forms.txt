@@ -1,4 +1,4 @@
-Secondary forms [General, core]
+Secondary forms [General, core, Useful]
 PLAIN: The medium-sized shapes that sit on the big ones.
 DO: Add the medium forms (muscle groups, cheekbones, folds) after the primary forms are approved.
 NAMES: Blender brush asset Clay Strips; Blender brush asset Smooth

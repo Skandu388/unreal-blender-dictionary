@@ -1,5 +1,10 @@
-Proportional editing [Blender, core]
+Proportional editing [Blender, core, Reference]
 PLAIN: A mode where moving a selected part also moves the nearby parts by a falloff, so the change blends smoothly.
-ASK: Turn on proportional editing and move the vertex gently with a smooth falloff.
+DO: Enable proportional editing with a falloff and radius before moving a selection that must blend into its neighbours.
+NAMES: Blender prop ToolSettings.use_proportional_edit; Blender prop ToolSettings.proportional_size; Blender prop ToolSettings.proportional_edit_falloff
+VERIFY: Read use_proportional_edit True; after the move, vertices beyond the radius keep their positions.
+AVOID: Do not forget to turn it off; later moves would drag unrelated parts.
+NEEDS: Selection modes
+names checked in: both
 SEE: Snapping; Edit mode; Operator
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Proportional%20editing

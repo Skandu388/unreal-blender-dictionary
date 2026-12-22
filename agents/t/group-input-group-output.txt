@@ -1,4 +1,4 @@
-Group input / Group output [Blender, core]
+Group input / Group output [Blender, core, Reference]
 PLAIN: The two special nodes at the edges of a node group: one hands in the values from outside, the other sends results out.
 DO: Define node group sockets on the interface and read them from Group Input nodes.
 NAMES: Blender node Group Input; Blender node Group Output; Blender prop NodeTreeInterface.new_socket

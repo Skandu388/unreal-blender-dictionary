@@ -1,4 +1,4 @@
-Details panel [Unreal, core]
+Details panel [Unreal, core, Reference]
 PLAIN: The panel that shows every editable property of whatever you have selected.
 DO: Select the actor in the viewport or Outliner and edit its properties in the Details tab.
 NAMES: UE tab Details; UE class AActor

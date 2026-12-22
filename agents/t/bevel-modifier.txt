@@ -1,4 +1,4 @@
-Bevel modifier [Blender, core]
+Bevel modifier [Blender, core, Essential]
 PLAIN: A modifier that bevels edges automatically and stays editable, limited by angle, weight or vertex group.
 DO: Add a Bevel modifier with width and segments, limited by angle or weight.
 NAMES: Blender modifier Bevel; Blender prop BevelModifier.width; Blender prop BevelModifier.segments

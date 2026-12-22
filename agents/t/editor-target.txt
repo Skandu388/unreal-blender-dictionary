@@ -1,4 +1,4 @@
-Editor target [Unreal, pro]
+Editor target [Unreal, pro, Reference]
 PLAIN: The kind of build that produces the editor program (UnrealEditor.exe) and its code libraries, with all the tools and the uncooked assets.
 DO: Define MyProjectEditor.Target.cs with Type = TargetType.Editor and build the Editor target.
 NAMES: UE class TargetRules; UE enum TargetType

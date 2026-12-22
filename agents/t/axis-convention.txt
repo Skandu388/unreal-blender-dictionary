@@ -1,4 +1,4 @@
-Axis convention [Both, pro]
+Axis convention [Both, pro, Useful]
 PLAIN: Which direction counts as up and forward, and whether the axes are right-handed or left-handed.
 DO: Set the exporter axes to match the target engine.
 NAMES: Blender operator export_scene.fbx; Blender prop axis_forward; Blender prop axis_up

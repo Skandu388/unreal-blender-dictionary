@@ -1,5 +1,10 @@
-PCG Graph [Unreal, pro]
+PCG Graph [Unreal, pro, Essential]
 PLAIN: The network of connected nodes that defines what PCG generates.
-ASK: Build a PCG graph that samples the landscape, filters by slope and spawns rocks.
+DO: Create a PCG Graph asset, wire input data into samplers, filters and a spawner, and assign it to a PCG Component.
+NAMES: UE class UPCGGraph; UE class UPCGComponent; UE class APCGVolume
+VERIFY: Generate: the component's output count is above zero and the graph shows no node errors.
+AVOID: Do not hand-place what the graph should generate.
+NEEDS: PCG
+names checked in: the installed engine
 SEE: PCG; PCG Point; PCG Sampler
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Graph

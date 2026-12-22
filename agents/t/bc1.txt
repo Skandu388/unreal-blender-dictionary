@@ -1,4 +1,4 @@
-BC1 [General, pro]
+BC1 [General, pro, Useful]
 PLAIN: A block compression format for colour with no or one-bit alpha, 4 bits per pixel, the smallest.
 DO: Use BC1 for colour textures without smooth alpha.
 NAMES: UE value TC_Default; UE enum TextureCompressionSettings

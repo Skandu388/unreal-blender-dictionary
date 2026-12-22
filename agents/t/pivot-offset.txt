@@ -1,4 +1,5 @@
-Pivot offset [General, core]
+Pivot offset [General, core, Reference]
+SAME AS: Pivot point
 PLAIN: Moving the pivot away from where the object's centre is without moving the shape.
 ASK: Use a pivot offset so the tree rotates from its roots, not its middle.
 SEE: Pivot; Origin; Joint

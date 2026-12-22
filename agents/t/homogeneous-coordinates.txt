@@ -1,4 +1,4 @@
-Homogeneous coordinates [General, expert]
+Homogeneous coordinates [General, expert, Reference]
 PLAIN: Writing a 3D point with a fourth number, so that moving, turning, scaling and perspective can all be done with one matrix.
 ASK: Add the fourth number (homogeneous coordinates) so a single 4 by 4 matrix can both move and turn the points.
 SEE: Matrix

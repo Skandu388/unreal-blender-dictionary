@@ -1,4 +1,4 @@
-Remap range [General, pro]
+Remap range [General, pro, Reference]
 PLAIN: Converting a number from one range into another, such as -1 to 1 into 0 to 1.
 ASK: Remap the sine from -1..1 to 0..1.
 SEE: Sine; Lerp

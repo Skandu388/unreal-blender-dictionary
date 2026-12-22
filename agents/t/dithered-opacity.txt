@@ -1,4 +1,5 @@
-Dithered opacity [Unreal, pro]
+Dithered opacity [Unreal, pro, Reference]
+SAME AS: Dither
 PLAIN: A trick that fakes see-through by drawing a noisy pattern of solid dots, which anti-aliasing then blends smooth.
 DO: Tick Dither Opacity Mask on a Masked material so its edge fades with a dither pattern.
 NAMES: UE prop UMaterial::DitherOpacityMask

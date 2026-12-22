@@ -1,4 +1,4 @@
-HDRI [Blender, core]
+HDRI [Blender, core, Essential]
 PLAIN: A 360 degree photo that stores real light brightness, used to light a scene and show in reflections.
 DO: Load an HDRI as environment light and background, with its exposure checked.
 NAMES: Blender node Environment Texture; Blender node Background; UE class UTextureCube; UE class USkyLightComponent

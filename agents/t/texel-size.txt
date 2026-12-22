@@ -1,4 +1,4 @@
-Texel size [General, pro]
+Texel size [General, pro, Essential]
 PLAIN: How much real surface one texel (one texture pixel) covers; the reverse of texel density.
 DO: Scale UV islands so every part has the same pixels per metre.
 NAMES: Blender operator bpy.ops.uv.average_islands_scale

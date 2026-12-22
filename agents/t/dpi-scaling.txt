@@ -1,4 +1,4 @@
-DPI scaling [Unreal, core]
+DPI scaling [Unreal, core, Useful]
 PLAIN: A rule that scales all UI up or down depending on screen size and density so it looks the same size to the eye.
 DO: Set the DPI Curve in Project Settings > Engine > User Interface to scale UMG with resolution.
 NAMES: UE class UUserInterfaceSettings; UE property UUserInterfaceSettings::UIScaleRule; UE property UUserInterfaceSettings::UIScaleCurve

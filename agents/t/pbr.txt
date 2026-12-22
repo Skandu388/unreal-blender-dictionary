@@ -1,4 +1,4 @@
-PBR [General, core]
+PBR [General, core, Essential]
 PLAIN: A way of describing materials by real-world properties like colour, metal and roughness so they look right under any light.
 DO: Author maps for physically based shading: base colour without light, metallic as 0 or 1, roughness, normal and ambient occlusion.
 NAMES: UE prop UMaterial::BaseColor; UE prop UMaterial::Metallic; UE prop UMaterial::Roughness; UE prop UMaterial::Normal

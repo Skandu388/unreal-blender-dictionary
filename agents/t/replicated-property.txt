@@ -1,4 +1,4 @@
-Replicated property [Unreal, core]
+Replicated property [Unreal, core, Useful]
 PLAIN: A variable marked to be copied from server to clients automatically when it changes.
 DO: Declare UPROPERTY(Replicated), add the property in GetLifetimeReplicatedProps with DOREPLIFETIME, and enable bReplicates.
 NAMES: UE specifier Replicated; UE macro DOREPLIFETIME; UE function AActor::GetLifetimeReplicatedProps

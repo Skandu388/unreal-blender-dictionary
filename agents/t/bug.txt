@@ -1,4 +1,4 @@
-Bug [General, core]
+Bug [General, core, Reference]
 PLAIN: A mistake in the software that makes it behave wrongly, from a misspelt word on screen to frequent crashes.
 DO: Write each bug with a title, steps, expected result, actual result and build number.
 NAMES: none needed

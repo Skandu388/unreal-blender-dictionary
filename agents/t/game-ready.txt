@@ -1,4 +1,4 @@
-Game-ready [General, core]
+Game-ready [General, core, Essential]
 PLAIN: A label for an asset that has been prepared to run in a real-time engine.
 DO: Reduce the mesh to its triangle budget with clean UVs, baked maps and named materials.
 NAMES: Blender operator bpy.ops.uv.unwrap; Blender operator bpy.ops.object.bake; Blender menu Overlays > Statistics

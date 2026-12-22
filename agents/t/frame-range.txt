@@ -1,4 +1,4 @@
-Frame range [Blender, core]
+Frame range [Blender, core, Useful]
 PLAIN: The first and last frame that are rendered and played back.
 DO: Set frame_start, frame_end and step for rendering and playback.
 NAMES: Blender prop Scene.frame_start; Blender prop Scene.frame_end; Blender prop Scene.frame_step

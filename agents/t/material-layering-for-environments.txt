@@ -1,4 +1,4 @@
-Material layering for environments [Unreal, pro]
+Material layering for environments [Unreal, pro, Useful]
 PLAIN: Building level surfaces from stacked layers like stone, moss and snow, mixed with masks from vertex paint or world position.
 ASK: Use material layers for the environment so every wall shares one moss layer, blended by vertex paint.
 SEE: Material Layer Blend; Vertex painting; World aligned texture

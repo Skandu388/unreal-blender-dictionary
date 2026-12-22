@@ -1,4 +1,5 @@
-Particle edit mode [Blender, expert]
+Particle edit mode [Blender, expert, Reference]
+USE INSTEAD: Hair curves
 PLAIN: The mode to comb and style particle hair by hand.
 ASK: Use particle edit mode to comb the hair particles back.
 SEE: Hair curves; Particle System modifier; Force field

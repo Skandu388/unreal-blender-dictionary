@@ -1,4 +1,4 @@
-Shrink/Fatten [Blender, pro]
+Shrink/Fatten [Blender, pro, Reference]
 PLAIN: Moves selected vertices along their normals.
 DO: Shrink or Fatten moves vertices along normals.
 NAMES: Blender operator transform.shrink_fatten

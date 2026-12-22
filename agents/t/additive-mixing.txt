@@ -1,5 +1,10 @@
-Additive mixing [General, core]
+Additive mixing [General, core, Reference]
 PLAIN: Mixing coloured lights: red, green and blue light added together at full strength make white.
-ASK: Mix the red and green beams additively to get yellow.
+DO: Combine coloured lights by summing RGB per channel, not by averaging.
+NAMES: UE node Add; Blender node ShaderNodeMix
+VERIFY: Sample a pixel: red (1,0,0) plus green (0,1,0) gives (1,1,0), yellow; all three at full gives white.
+AVOID: Never use pigment (subtractive) rules for light colours.
+NEEDS: RGB
+names checked in: both
 SEE: Subtractive mixing; RGB
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Additive%20mixing

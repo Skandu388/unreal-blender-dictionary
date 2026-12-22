@@ -1,4 +1,4 @@
-Extensions platform [Blender, core]
+Extensions platform [Blender, core, Useful]
 PLAIN: Blender's system for finding, installing and updating add-ons and themes from online repositories, including the official extensions.blender.org.
 DO: Install an extension from a repository and read back that it is enabled.
 NAMES: Blender operator bpy.ops.extensions.package_install; Blender operator bpy.ops.preferences.addon_enable

@@ -1,4 +1,4 @@
-Clipping [General, core]
+Clipping [General, core, Useful]
 PLAIN: When an area reaches the maximum (or minimum) brightness that can be shown, so it becomes a flat patch with no detail.
 DO: Check that bright and dark areas are not at the maximum or minimum value, and lower exposure if they are.
 NAMES: Blender prop ColorManagedViewSettings.exposure; UE struct FPostProcessSettings AutoExposureBias

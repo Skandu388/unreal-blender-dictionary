@@ -1,4 +1,4 @@
-Focus and navigation [Unreal, core]
+Focus and navigation [Unreal, core, Useful]
 PLAIN: How the UI knows which button is selected and where the stick moves it next.
 DO: Set initial focus with SetUserFocus and enable keyboard or gamepad navigation on widgets.
 NAMES: UE function UWidget::SetUserFocus; UE function UWidget::SetFocus; UE property UWidget::bIsFocusable

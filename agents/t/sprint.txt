@@ -1,4 +1,4 @@
-Sprint [General, core]
+Sprint [General, core, Useful]
 PLAIN: A fixed period in which the team works toward one chosen goal.
 DO: Set one goal, pick backlog items that fit, and close the sprint with a build that proves the goal.
 NAMES: none needed

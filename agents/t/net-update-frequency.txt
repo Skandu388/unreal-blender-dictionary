@@ -1,4 +1,4 @@
-Net update frequency [Unreal, pro]
+Net update frequency [Unreal, pro, Useful]
 PLAIN: How many times per second an Actor may send its changes, plus the distance beyond which it is not sent.
 ASK: Lower the Net update frequency of the pickup to 2.
 SEE: Relevancy; Dormancy; Tick rate

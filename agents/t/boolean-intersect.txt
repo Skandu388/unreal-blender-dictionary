@@ -1,4 +1,4 @@
-Boolean intersect [Blender, pro]
+Boolean intersect [Blender, pro, Reference]
 PLAIN: Keeps only the space where two shapes overlap.
 DO: Set the Boolean modifier operation to Intersect to keep only the shared volume.
 NAMES: Blender modifier Boolean; Blender prop BooleanModifier.operation

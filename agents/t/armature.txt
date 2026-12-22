@@ -1,4 +1,4 @@
-Armature [Blender, core]
+Armature [Blender, core, Essential]
 PLAIN: An object that holds bones, forming a skeleton that can deform meshes.
 DO: Add an armature object and create its bones in Edit mode, with one root bone.
 NAMES: Blender operator bpy.ops.object.armature_add; Blender API bpy.types.Armature; Blender prop Armature.edit_bones

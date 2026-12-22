@@ -1,4 +1,4 @@
-Boolean union [Blender, core]
+Boolean union [Blender, core, Reference]
 PLAIN: Merges two shapes into one, with the faces inside the joined shape removed.
 DO: Set the Boolean modifier operation to Union to merge two volumes into one shell.
 NAMES: Blender modifier Boolean; Blender prop BooleanModifier.operation

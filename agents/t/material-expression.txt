@@ -1,4 +1,4 @@
-Material expression [Unreal, core]
+Material expression [Unreal, core, Reference]
 PLAIN: A single node in a Material graph, such as a texture sample, a multiply or a constant.
 DO: Add a Material Expression node from the palette to compute a value, and link its output to a pin of the main node.
 NAMES: UE class UMaterialExpression

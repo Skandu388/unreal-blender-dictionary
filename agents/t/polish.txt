@@ -1,4 +1,4 @@
-Polish [General, core]
+Polish [General, core, Useful]
 PLAIN: The final improvements that make everything feel smooth, consistent and finished.
 DO: Run a polish pass as a checklist: fix visible roughness, inconsistent sounds and timing, with no new features.
 NAMES: none needed

@@ -1,4 +1,4 @@
-Particle [General, core]
+Particle [General, core, Essential]
 PLAIN: One small item in an effect, such as a single spark or puff of smoke.
 DO: Treat a particle as one short-lived row of attributes: position, velocity, colour, size, age.
 NAMES: none needed

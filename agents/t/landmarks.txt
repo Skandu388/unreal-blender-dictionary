@@ -1,4 +1,4 @@
-Landmarks [General, core]
+Landmarks [General, core, Useful]
 PLAIN: A recognisable feature used for navigation; in a level, a tall or unusual object visible from far away that tells players where they are.
 DO: Place one tall or unique structure visible from many points of the level and note the sightlines that reach it.
 NAMES: none needed

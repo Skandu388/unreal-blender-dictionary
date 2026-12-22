@@ -1,4 +1,4 @@
-Milestone [General, core]
+Milestone [General, core, Reference]
 PLAIN: A development stage that the developer must reach, with an agreed list of what must be finished.
 DO: Define each milestone as a dated list of checkable deliverables and tick them from build evidence.
 NAMES: none needed

@@ -1,4 +1,4 @@
-Damage system [Unreal, core]
+Damage system [Unreal, core, Useful]
 PLAIN: The engine's built-in way to send damage to an Actor and let it react: Apply Damage, Apply Point Damage and Apply Radial Damage, which reach the Actor's Take Damage.
 DO: Call Apply Damage on the target; handle OnTakeAnyDamage or the overridden TakeDamage.
 NAMES: UE function UGameplayStatics::ApplyDamage; UE function UGameplayStatics::ApplyRadialDamage; UE function UGameplayStatics::ApplyPointDamage; UE function AActor::TakeDamage

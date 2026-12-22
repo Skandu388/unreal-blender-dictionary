@@ -1,5 +1,10 @@
-Trim tool [Blender, pro]
+Trim tool [Blender, pro, Useful]
 PLAIN: Tools that cut away or add geometry along a shape you draw (box, lasso, line or polyline), using a Boolean operation.
-ASK: Use Lasso Trim to cut the armour plate out of the sphere.
+DO: Cut the mesh with a Box, Lasso, Line or Polyline Trim.
+NAMES: Blender operator bpy.ops.sculpt.trim_box_gesture; Blender operator bpy.ops.sculpt.trim_lasso_gesture; Blender operator bpy.ops.sculpt.trim_line_gesture; Blender operator bpy.ops.sculpt.trim_polyline_gesture
+VERIFY: After the gesture, Statistics shows the cut geometry removed or added as selected.
+AVOID: Never trim from a view that is not aligned with the intended cut.
+NEEDS: Mask
+names checked in: the manual
 SEE: Hard-surface sculpting; Voxel remesh
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Trim%20tool

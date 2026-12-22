@@ -1,4 +1,4 @@
-stat fps [Unreal, core]
+stat fps [Unreal, core, Essential]
 PLAIN: A console command that shows the frames-per-second counter (and frame time) on screen.
 DO: Run the console command stat fps to show the frame-rate counter.
 NAMES: UE console command stat fps

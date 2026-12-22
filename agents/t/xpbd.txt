@@ -1,4 +1,4 @@
-XPBD [General, expert]
+XPBD [General, expert, Reference]
 PLAIN: An improved PBD whose stiffness no longer changes with the number of solver steps or the time step.
 ASK: Use XPBD so the cloth stiffness stays the same at any step count.
 SEE: PBD; Stiffness; Chaos Cloth

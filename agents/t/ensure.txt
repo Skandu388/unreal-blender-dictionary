@@ -1,4 +1,4 @@
-ensure [Unreal, core]
+ensure [Unreal, core, Useful]
 PLAIN: A check in C++ code that, when its condition is false, reports the problem with a call stack but lets the game keep running.
 DO: Use ensure(expr) for conditions that must hold but should not crash; it logs a callstack once.
 NAMES: UE macro ensure; UE macro ensureMsgf; UE macro ensureAlways

@@ -1,4 +1,4 @@
-Holdout and indirect-only [Blender, pro]
+Holdout and indirect-only [Blender, pro, Reference]
 PLAIN: Two options on a collection in a view layer: Holdout cuts a transparent hole in the picture; Indirect Only hides the objects but keeps their light, shadows and reflections.
 ASK: Set the floor collection to holdout so I can composite over a photo.
 SEE: View layer; Compositor; Collection

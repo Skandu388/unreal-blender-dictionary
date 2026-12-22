@@ -1,4 +1,4 @@
-Deterministic [General, pro]
+Deterministic [General, pro, Useful]
 PLAIN: Always giving the same result from the same inputs.
 ASK: Make the generator deterministic so the level builds identically on every machine.
 SEE: Seed; Fixed time step

@@ -1,4 +1,4 @@
-Inverse kinematics [Blender, core]
+Inverse kinematics [Blender, core, Useful]
 PLAIN: A way to pose a chain of bones by placing the tip (hand or foot) and letting the rest follow.
 DO: Add an IK constraint to the end bone and set chain length and target.
 NAMES: Blender enum IK; Blender prop KinematicConstraint.chain_count; Blender prop KinematicConstraint.target

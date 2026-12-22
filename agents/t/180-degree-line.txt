@@ -1,4 +1,4 @@
-180-degree line [General, core]
+180-degree line [General, core, Useful]
 PLAIN: An imaginary line through two characters; the camera stays on one side so each stays on the same side of the screen.
 DO: Place every camera of a two-person scene on the same side of the line through both characters; check each new camera against that line before adding it.
 NAMES: none needed

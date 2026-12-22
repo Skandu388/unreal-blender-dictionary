@@ -1,4 +1,4 @@
-Burst [Unreal, core]
+Burst [Unreal, core, Essential]
 PLAIN: Making a whole batch of particles at one moment, such as an explosion's debris.
 DO: Add the module Spawn Burst Instantaneous to Emitter Update and set its Spawn Count for a one-shot puff.
 NAMES: UE module SpawnBurst_Instantaneous; UE group EmitterUpdateScript

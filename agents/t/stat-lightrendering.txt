@@ -1,5 +1,9 @@
-stat lightrendering [Unreal, pro]
+stat lightrendering [Unreal, pro, Reference]
 PLAIN: A console command that shows the numbers for light rendering.
-ASK: Run stat lightrendering and report the shadowed light counts.
+DO: Run stat LightRendering in the console and read the light cost.
+NAMES: UE command stat LightRendering; UE macro STATGROUP_LightRendering
+VERIFY: The overlay must list light timings.
+AVOID: Do not profile in the editor only.
+names checked in: the installed engine
 SEE: Shadowed light count; Overlapping light complexity; Light Complexity view
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20lightrendering

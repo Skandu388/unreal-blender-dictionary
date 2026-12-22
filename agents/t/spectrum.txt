@@ -1,4 +1,4 @@
-Spectrum [General, core]
+Spectrum [General, core, Reference]
 PLAIN: All the wavelengths of light spread out, like the rainbow from a prism.
 ASK: Use a slightly warm white for the sun, not a pure tint.
 SEE: Wavelength; RGB

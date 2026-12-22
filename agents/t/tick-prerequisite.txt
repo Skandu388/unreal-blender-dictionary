@@ -1,4 +1,4 @@
-Tick prerequisite [Unreal, pro]
+Tick prerequisite [Unreal, pro, Useful]
 PLAIN: A rule that one thing must tick before another in the same frame.
 ASK: Make the camera Actor tick after the character with a tick prerequisite so it never lags a frame behind.
 SEE: Tick; Tick group

@@ -1,4 +1,4 @@
-Component [Unreal, core]
+Component [Unreal, core, Essential]
 PLAIN: A reusable piece of behaviour or data you attach to an Actor, such as health, movement or a mesh.
 DO: Add components to an Actor via the Components panel or CreateDefaultSubobject.
 NAMES: UE class UActorComponent; UE function AActor::AddComponentByClass; UE function UObject::CreateDefaultSubobject

@@ -1,4 +1,4 @@
-Impure function [Unreal, core]
+Impure function [Unreal, core, Reference]
 PLAIN: A node with white execution pins.
 DO: Mark a function Pure off when it changes state or costs time; its execution pins run it once.
 NAMES: UE specifier BlueprintPure; UE specifier BlueprintCallable

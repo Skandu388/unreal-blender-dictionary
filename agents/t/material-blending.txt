@@ -1,5 +1,10 @@
-Material blending [General, pro]
+Material blending [General, pro, Useful]
 PLAIN: Making the surfaces of two objects mix where they meet, such as a rock sinking softly into the terrain.
-ASK: Blend the rock material into the terrain where they touch.
+DO: Make a mesh material write to a Runtime Virtual Texture so it blends into the landscape.
+NAMES: UE class URuntimeVirtualTexture; UE class ARuntimeVirtualTextureVolume
+VERIFY: At the contact line no hard edge shows between the mesh and the terrain in a screenshot.
+AVOID: Do not skip the volume that covers the area.
+NEEDS: Landscape
+names checked in: the installed engine
 SEE: Runtime Virtual Texture; Distance field; Vertex paint
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Material%20blending

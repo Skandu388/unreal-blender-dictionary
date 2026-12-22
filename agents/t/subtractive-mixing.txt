@@ -1,4 +1,4 @@
-Subtractive mixing [General, core]
+Subtractive mixing [General, core, Reference]
 PLAIN: Mixing paints, inks or filters: each layer absorbs some of the light, so less is left to reach the eye.
 ASK: Mix the colours subtractively, like paint: more layers, darker result.
 SEE: Additive mixing

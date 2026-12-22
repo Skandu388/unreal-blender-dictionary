@@ -1,4 +1,4 @@
-Ribbon Width [Unreal, pro]
+Ribbon Width [Unreal, pro, Useful]
 PLAIN: How wide the strip of a ribbon effect is at each point along it.
 ASK: Set the ribbon width to 10 so the trail is easy to see.
 SEE: Ribbon renderer; Ribbon ID; Scale Color

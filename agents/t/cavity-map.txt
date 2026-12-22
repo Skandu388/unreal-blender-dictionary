@@ -1,4 +1,4 @@
-Cavity map [General, pro]
+Cavity map [General, pro, Useful]
 PLAIN: A map of tiny dents and crevices, used to darken or dirty fine detail.
 DO: Bake a cavity pass and multiply it over the colour to darken dents.
 NAMES: Blender operator bpy.ops.object.bake; Blender prop CyclesRenderSettings.bake_type

@@ -1,4 +1,4 @@
-Feature level [Unreal, pro]
+Feature level [Unreal, pro, Reference]
 PLAIN: A tier that says what a graphics card and API can do, from phones up to high-end PCs.
 DO: Use a Feature Level Switch node to give weaker platforms a cheaper branch of the material.
 NAMES: UE class UMaterialExpressionFeatureLevelSwitch; UE enum ERHIFeatureLevel ES3_1

@@ -1,4 +1,4 @@
-Material Layer [Unreal, pro]
+Material Layer [Unreal, pro, Useful]
 PLAIN: A saved Material asset of its own kind that holds one surface type (such as rust, paint or dirt) as a bundle of Material Attributes, so layers can be stacked on a...
 ASK: Add a rust Material Layer on top of the painted metal layer.
 SEE: Material Layer Blend; Material Function; Substrate

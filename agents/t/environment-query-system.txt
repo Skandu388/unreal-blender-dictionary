@@ -1,4 +1,4 @@
-Environment Query System [Unreal, pro]
+Environment Query System [Unreal, pro, Useful]
 PLAIN: A way for AI to ask the world a question, such as find a cover spot out of sight within 10 metres, by scoring candidate points.
 DO: Create an EnvQuery with a generator and tests, and run with Run EQS Query.
 NAMES: UE class UEnvQuery; UE class UEnvQueryGenerator_SimpleGrid; UE class UEnvQueryTest_Distance; UE class UEnvQueryManager

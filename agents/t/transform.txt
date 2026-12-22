@@ -1,4 +1,4 @@
-Transform [General, core]
+Transform [General, core, Essential]
 PLAIN: The three things that place an object: where it is, how it is turned and how big it is.
 ASK: Reset the transform of the imported mesh so it is at 0,0,0 with no rotation and scale 1.
 SEE: Translation; Rotation; Scale

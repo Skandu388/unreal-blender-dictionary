@@ -1,5 +1,10 @@
-stat streaming [Unreal, pro]
+stat streaming [Unreal, pro, Useful]
 PLAIN: Displays basic statistics on streaming assets, such as how much memory streaming textures use.
-ASK: Use stat streaming to see if the texture pool is over budget.
+DO: Run stat streaming and check the streaming pool against its limit.
+NAMES: UE console command stat streaming
+VERIFY: Pool size and used amount show in MB.
+AVOID: Never read it while still loading.
+NEEDS: Texture streaming pool
+names checked in: the installed engine
 SEE: Texture streaming pool; Streaming; Mip bias
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=stat%20streaming

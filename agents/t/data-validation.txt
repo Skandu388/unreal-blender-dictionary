@@ -1,5 +1,10 @@
-Data Validation [Unreal, pro]
+Data Validation [Unreal, pro, Useful]
 PLAIN: An Unreal system that runs checks on assets and reports problems, such as bad names or missing settings, before they are saved or submitted.
-ASK: Add a Data Validation rule that fails assets without collision.
+DO: Write a validator and run Validate Assets, or run the validation commandlet in batch.
+NAMES: UE class UEditorValidatorBase; UE function CanValidateAsset; UE function ValidateLoadedAsset; UE function AssetFails; UE function AssetWarning; UE class UDataValidationCommandlet
+VERIFY: The Validate Assets result lists the failing assets and the commandlet returns non-zero on failure.
+AVOID: Do not return pass from CanValidateAsset for assets you do not check.
+NEEDS: Asset audit
+names checked in: the installed engine
 SEE: Asset audit; Commandlet; Naming convention
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Data%20Validation

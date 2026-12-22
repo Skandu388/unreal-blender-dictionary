@@ -1,4 +1,4 @@
-Unit vector [General, core]
+Unit vector [General, core, Useful]
 PLAIN: A vector of length exactly 1, used as a pure direction.
 ASK: Pass the light direction as a unit vector, because the shader expects length 1.
 SEE: Normalise; Normal

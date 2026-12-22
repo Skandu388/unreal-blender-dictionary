@@ -1,5 +1,10 @@
-Real-time compositor [Blender, pro]
+Real-time compositor [Blender, pro, Useful]
 PLAIN: Compositing done live on the GPU in the 3D viewport.
-ASK: Use the real-time compositor for the viewport glare.
+DO: Turn on the viewport compositor to preview node results in the viewport.
+NAMES: Blender prop space_data.shading.use_compositor
+VERIFY: Read it back; the viewport shows the node result, such as a glare.
+AVOID: Do not rely on it for the final output; render and compare.
+NEEDS: Glare
+names checked in: the manual
 SEE: Compositor; Glare; Viewport shading
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Real-time%20compositor

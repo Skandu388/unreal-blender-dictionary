@@ -1,5 +1,10 @@
-Bendy Bones [Blender, pro]
+Bendy Bones [Blender, pro, Reference]
 PLAIN: A Blender bone that can bend smoothly along its own length using segments.
-ASK: Use Bendy Bones with 6 segments for the tail.
+DO: Set Segments on the bone and tune ease and handle types so the bone bends along its length.
+NAMES: Blender prop Bone.bbone_segments; Blender prop Bone.bbone_easein; Blender prop Bone.bbone_easeout; Blender prop Bone.bbone_handle_type_start
+VERIFY: Read bone.bbone_segments; it is above 1 and posing the bone bends the mesh along the segments.
+AVOID: Do not export them to Unreal expecting bending; the game gets only the straight bone.
+NEEDS: Deform bone
+names checked in: both
 SEE: Twist bone; Spline IK; Deform bone
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bendy%20Bones

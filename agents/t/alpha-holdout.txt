@@ -1,4 +1,4 @@
-Alpha holdout [Unreal, expert]
+Alpha holdout [Unreal, expert, Reference]
 PLAIN: A blend mode that cuts a hole in the picture, so what is behind shows through in compositing.
 ASK: Set the Blend Mode to AlphaHoldout so this actor leaves a transparent hole in the render for the compositor.
 SEE: Blend mode; Translucent

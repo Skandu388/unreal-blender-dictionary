@@ -1,4 +1,4 @@
-From blockout to a finished level [Unreal, core]
+From blockout to a finished level [Unreal, core, Essential]
 PLAIN: A level is built in passes: rough shapes first, then a reusable kit of finished pieces, then dressing, light, the look and speed.
 DO: Fix numbers, block out on one grid, playtest, cut a modular kit, trim-sheet texture it, dress, light in layers, then measure and cut.
 NAMES: UE class APlayerStart; UE class ALevelInstance; UE class APackedLevelActor; UE class ADirectionalLight; UE class ASkyAtmosphere; UE console stat unit

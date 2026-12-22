@@ -1,4 +1,4 @@
-Game target [Unreal, pro]
+Game target [Unreal, pro, Reference]
 PLAIN: The kind of build that produces the standalone game program for players, with no editor tools, using cooked assets.
 DO: Define MyProject.Target.cs with Type = TargetType.Game.
 NAMES: UE class TargetRules; UE enum TargetType

@@ -1,5 +1,10 @@
-Transition [Unreal, core]
+Transition [Unreal, core, Useful]
 PLAIN: An arrow between two states with a rule and a blend time, moving the character from one animation to the next.
-ASK: Add a transition from Idle to Run when speed is above 10.
+DO: Join two shots with a transition strip such as a cross dissolve, not a hard cut.
+NAMES: Blender operator bpy.ops.sequencer.effect_strip_add; UE class UMovieSceneFadeTrack
+VERIFY: In the middle frame of the overlap both shots are partly visible.
+AVOID: Never use a transition between two shots in one continuous action.
+NEEDS: Cut
+names checked in: the manual
 SEE: Cut; Fade Track; Dissolve
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Transition

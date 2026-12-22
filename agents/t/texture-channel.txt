@@ -1,4 +1,4 @@
-Texture channel [General, core]
+Texture channel [General, core, Useful]
 PLAIN: A texture holds a few numbers per pixel: red, green, blue and often alpha (transparency).
 DO: Name channels R, G, B and A and use each for one kind of number.
 NAMES: Blender node ShaderNodeSeparateColor; Blender node ShaderNodeCombineColor

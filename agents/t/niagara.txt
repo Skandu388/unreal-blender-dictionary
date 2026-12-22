@@ -1,4 +1,4 @@
-Niagara [Unreal, core]
+Niagara [Unreal, core, Essential]
 PLAIN: Unreal's tool for making particle effects such as fire, smoke, sparks and magic.
 DO: Create the effect as a Niagara System asset with one or more emitters, and enable the Niagara plugin.
 NAMES: UE plugin Niagara; UE class UNiagaraSystem; UE class UNiagaraEmitter

@@ -1,4 +1,4 @@
-Reflection (property system) [Unreal, core]
+Reflection (property system) [Unreal, core, Essential]
 PLAIN: Unreal's reflection system: C++ classes, variables and functions are tagged with macros so the engine and editor know about them and can show them in the editor.
 DO: Mark types and members with UCLASS, UPROPERTY and UFUNCTION so the engine knows them.
 NAMES: UE macro UCLASS; UE macro UPROPERTY; UE macro UFUNCTION; UE class UClass; UE class FProperty

@@ -1,4 +1,4 @@
-Ocean modifier [Blender, expert]
+Ocean modifier [Blender, expert, Reference]
 PLAIN: Generates an animated deep-ocean surface made of waves, with foam data.
 ASK: Add an Ocean modifier with a wave scale of 2 and spray on.
 SEE: Force field; Bake; Modifier stack

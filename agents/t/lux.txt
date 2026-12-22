@@ -1,4 +1,4 @@
-Lux [General, core]
+Lux [General, core, Useful]
 PLAIN: The unit of light landing on a surface: one lumen per square metre.
 ASK: Set the sun directional light to about 100000 lux for midday.
 SEE: Lumen (unit of light); Illuminance; Lumen unit

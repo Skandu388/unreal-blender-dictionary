@@ -1,4 +1,4 @@
-Ignore [Unreal, core]
+Ignore [Unreal, core, Useful]
 PLAIN: A collision response where the object does not react at all, as if the other one were not there.
 DO: Set the response to Ignore on channels that must never interact with this body.
 NAMES: UE enum ECR_Ignore; UE func SetCollisionResponseToChannel

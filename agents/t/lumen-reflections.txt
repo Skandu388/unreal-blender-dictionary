@@ -1,4 +1,4 @@
-Lumen reflections [Unreal, core]
+Lumen reflections [Unreal, core, Essential]
 PLAIN: Lumen's reflections that show the whole scene in shiny surfaces, including parts outside the screen.
 DO: Set ReflectionMethod to Lumen and limit roughness traced for cost.
 NAMES: UE prop ReflectionMethod; UE cvar r.ReflectionMethod; UE cvar r.Lumen.Reflections.Allow; UE cvar r.Lumen.Reflections.MaxRoughnessToTrace

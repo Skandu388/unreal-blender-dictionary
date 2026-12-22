@@ -1,4 +1,4 @@
-Forward rendering [General, pro]
+Forward rendering [General, pro, Useful]
 PLAIN: Lighting each object directly while drawing it.
 DO: Test materials under the forward renderer only when the project enables it.
 NAMES: UE cvar r.ForwardShading

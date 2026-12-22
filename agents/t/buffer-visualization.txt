@@ -1,5 +1,10 @@
-Buffer visualization [Unreal, pro]
+Buffer visualization [Unreal, pro, Useful]
 PLAIN: A view mode submenu showing the GBuffer and other internal images one at a time: base colour, normal, roughness, depth and more.
-ASK: Open Buffer Visualization and show roughness.
+DO: Open the Buffer Visualization view mode to read one internal image at a time.
+NAMES: UE console command viewmode BufferVisualization; UE buffer visualization targets BaseColor, SceneDepth, CustomDepth
+VERIFY: The viewport shows only the chosen buffer, e.g. Scene Depth as greyscale.
+AVOID: Do not read colours off a visualised buffer as final colours.
+NEEDS: GBuffer; Depth buffer
+names checked in: the installed engine
 SEE: GBuffer; Roughness; View mode
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Buffer%20visualization

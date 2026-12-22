@@ -1,4 +1,4 @@
-Edge flow [General, core]
+Edge flow [General, core, Essential]
 PLAIN: How the lines of edges run across a model, following its shape, like the grain in wood.
 DO: Run edge loops along the form so they follow the muscle, panel or curve.
 NAMES: Blender operator mesh.loopcut_slide; Blender operator transform.edge_slide

@@ -1,5 +1,10 @@
-Packing files [Blender, pro]
+Packing files [Blender, pro, Reference]
 PLAIN: Storing external files such as textures inside the .blend file, so it can be moved without breaking.
-ASK: Pack all external files before sending.
+DO: Pack external files into the .blend with Pack Resources and unpack to a known folder when needed.
+NAMES: Blender operator bpy.ops.file.pack_all; Blender operator bpy.ops.file.unpack_all; Blender prop use_autopack
+VERIFY: File > External Data lists no unpacked external file and the .blend renders on another computer.
+AVOID: Do not pack videos from the Sequence Editor; they cannot be packed.
+NEEDS: .blend
+names checked in: the manual
 SEE: Relative paths; Missing texture pink; Embed media
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Packing%20files

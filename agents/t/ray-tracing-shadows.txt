@@ -1,5 +1,10 @@
-Ray tracing shadows [Unreal, pro]
+Ray tracing shadows [Unreal, pro, Useful]
 PLAIN: Shadows found by shooting rays toward the light.
-ASK: Use ray tracing shadows for the sharp sunlight edges.
+DO: Enable ray traced shadows and set samples per pixel.
+NAMES: UE cvar r.RayTracing.Shadows; UE cvar r.RayTracing.Shadows.SamplesPerPixel
+VERIFY: Console command r.RayTracing.Shadows prints 1; soft shadow edges look smooth, not stepped.
+AVOID: Do not raise samples on all lights; the cost rises with each.
+NEEDS: Rays per pixel
+names checked in: the installed engine
 SEE: Virtual Shadow Maps; Hardware ray tracing; Penumbra
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Ray%20tracing%20shadows

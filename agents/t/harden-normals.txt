@@ -1,4 +1,4 @@
-Harden normals [Blender, pro]
+Harden normals [Blender, pro, Useful]
 PLAIN: A Bevel modifier option that keeps the original face normals so bevel strips do not smear shading over flat areas.
 DO: Enable Harden Normals on the Bevel modifier.
 NAMES: Blender modifier Bevel; Blender prop BevelModifier.harden_normals

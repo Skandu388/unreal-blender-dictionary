@@ -1,5 +1,10 @@
-Light rig [General, pro]
+Light rig [General, pro, Useful]
 PLAIN: A saved group of lights that can be dropped into a scene in one step to get the same lighting again.
-ASK: Save this as a light rig for all character shots.
+DO: Save a set of lights as a Blueprint or collection and reuse it.
+NAMES: none needed
+VERIFY: Placing the rig twice must give the same lighting.
+AVOID: Do not rename lights per use.
+NEEDS: Three-point lighting
+no names checked
 SEE: Lookdev; Turntable; Three-point lighting
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20rig

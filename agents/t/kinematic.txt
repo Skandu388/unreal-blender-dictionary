@@ -1,4 +1,4 @@
-Kinematic [General, pro]
+Kinematic [General, pro, Useful]
 PLAIN: A body moved by animation or code, not by physics.
 ASK: Make the elevator kinematic so it pushes crates but does not get pushed.
 SEE: Simulate Physics; Rigid body; Constraint

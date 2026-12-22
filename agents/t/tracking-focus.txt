@@ -1,4 +1,4 @@
-Tracking focus [Unreal, pro]
+Tracking focus [Unreal, pro, Reference]
 PLAIN: A focus mode where the camera keeps an actor or point in sharp focus as it moves.
 ASK: Enable Tracking focus on the hero's head so the face stays sharp.
 SEE: Focus settings; Focus pull; Depth of field

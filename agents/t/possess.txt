@@ -1,4 +1,4 @@
-Possess [Unreal, core]
+Possess [Unreal, core, Useful]
 PLAIN: The act of a Controller taking control of a Pawn.
 DO: Call Possess on the Controller with the Pawn; handle OnPossess in the Pawn.
 NAMES: UE function AController::Possess; UE function AController::UnPossess; UE function APawn::PossessedBy; UE function AController::OnPossess

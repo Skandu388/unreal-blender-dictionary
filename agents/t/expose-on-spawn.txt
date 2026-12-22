@@ -1,4 +1,4 @@
-Expose on Spawn [Unreal, core]
+Expose on Spawn [Unreal, core, Useful]
 PLAIN: A variable option that adds the variable as an input pin on the node that spawns the Blueprint, so you can set it at creation.
 DO: Tick Instance Editable and Expose on Spawn on a variable so Spawn Actor shows it as a pin.
 NAMES: UE specifier ExposeOnSpawn; UE node Spawn Actor from Class

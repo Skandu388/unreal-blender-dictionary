@@ -1,4 +1,4 @@
-Pawn [Unreal, core]
+Pawn [Unreal, core, Essential]
 PLAIN: An Actor that can be possessed, meaning controlled by a player or by AI.
 DO: Subclass APawn for any Actor a Controller can possess.
 NAMES: UE class APawn; UE function APawn::SetupPlayerInputComponent; UE function APawn::PossessedBy

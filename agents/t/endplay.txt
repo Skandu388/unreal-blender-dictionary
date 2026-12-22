@@ -1,4 +1,4 @@
-EndPlay [Unreal, core]
+EndPlay [Unreal, core, Useful]
 PLAIN: The call made when an Actor leaves the game, because it was destroyed or the level ended.
 DO: Clean up in EndPlay: unbind delegates, clear timers, release references.
 NAMES: UE function AActor::EndPlay; UE enum EEndPlayReason; UE function FTimerManager::ClearAllTimersForObject

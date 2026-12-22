@@ -1,4 +1,4 @@
-TSet [Unreal, core]
+TSet [Unreal, core, Useful]
 PLAIN: A collection of unique items where order does not matter, with very fast add, find and remove.
 DO: Use TSet<T> for unique membership and Contains.
 NAMES: UE class TSet; UE function TSet::Contains; UE function TSet::Add

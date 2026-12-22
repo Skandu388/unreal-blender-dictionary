@@ -1,5 +1,10 @@
-2.39:1 [General, pro]
+2.39:1 [General, pro, Reference]
 PLAIN: A very wide cinema shape: 2.39 units wide for each 1 high.
-ASK: Frame the cutscene in 2.39:1.
+DO: Set the render resolution so width divided by height equals 2.39.
+NAMES: Blender prop RenderSettings.resolution_x; Blender prop RenderSettings.resolution_y; UE prop UCameraComponent.AspectRatio
+VERIFY: resolution_x / resolution_y is about 2.39; the camera view shows the whole frame.
+AVOID: Never get the ratio by cropping a 16:9 render without noting the lost pixels.
+NEEDS: Aspect ratio
+names checked in: both
 SEE: Aspect ratio; Letterbox; Anamorphic
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=2.39%3A1

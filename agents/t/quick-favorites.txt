@@ -1,4 +1,4 @@
-Quick Favorites [Blender, pro]
+Quick Favorites [Blender, pro, Reference]
 PLAIN: A personal pop-up menu you fill with the commands and settings you use most.
 ASK: Add Apply Scale to my Quick Favorites menu.
 SEE: Pie menu; Operator search; Keymap

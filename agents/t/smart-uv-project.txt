@@ -1,4 +1,4 @@
-Smart UV Project [Blender, core]
+Smart UV Project [Blender, core, Essential]
 PLAIN: An automatic unwrap in Blender that cuts the model wherever the angle between faces is sharper than a limit you set.
 DO: Run Smart UV Project on the selected faces for a quick automatic unwrap.
 NAMES: Blender operator bpy.ops.uv.smart_project; Blender option Angle Limit; Blender option Margin Method

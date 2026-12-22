@@ -1,5 +1,10 @@
-Crash reporter [Unreal, pro]
+Crash reporter [Unreal, pro, Useful]
 PLAIN: A small program that starts after a crash, shows the crash data and lets the player choose whether to send it, with optional comments.
-ASK: Enable the crash reporter and tell me where reports go.
+DO: Include the crash reporter in the packaged build and keep the build's symbols so reports can be read.
+NAMES: UE property UProjectPackagingSettings::IncludeCrashReporter; UE program CrashReportClient
+VERIFY: After a forced crash the reporter window opens and a report folder exists.
+AVOID: Never ship it enabled to a public server you do not run.
+NEEDS: Crash dump
+names checked in: the installed engine
 SEE: Crash dump; Debug symbols; Log
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Crash%20reporter

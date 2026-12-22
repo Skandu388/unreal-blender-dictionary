@@ -1,4 +1,4 @@
-Screen [General, core]
+Screen [General, core, Useful]
 PLAIN: A blend that lightens: it flips both layers, multiplies them and flips the result, the opposite of multiply.
 ASK: Use a Screen blend for the glow layer.
 SEE: Multiply; Add

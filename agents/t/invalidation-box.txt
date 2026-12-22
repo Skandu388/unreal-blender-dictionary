@@ -1,5 +1,10 @@
-Invalidation Box [Unreal, expert]
+Invalidation Box [Unreal, expert, Reference]
 PLAIN: A UI system that reuses a cached drawing of a menu and repaints only when something in it changes.
-ASK: Wrap the static inventory grid in an Invalidation Box.
+DO: Wrap static UI in an invalidation box and make changes through the box so only changed parts repaint.
+NAMES: UE class UInvalidationBox; UE function UInvalidationBox::SetCanCache; UE console variable Slate.EnableGlobalInvalidation; UE console variable Slate.InvalidationDebugging
+VERIFY: With Slate.InvalidationDebugging on, static parts stay unflagged between frames.
+AVOID: Never cache a box with a changing child.
+NEEDS: UI cost
+names checked in: the installed engine
 SEE: UMG; Slate; Property binding
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Invalidation%20Box

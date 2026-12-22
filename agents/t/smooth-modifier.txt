@@ -1,4 +1,4 @@
-Smooth modifier [Blender, expert]
+Smooth modifier [Blender, expert, Reference]
 PLAIN: Smooths a mesh by averaging vertex positions.
 ASK: Add a Smooth modifier with factor 0.5 and 5 repeats.
 SEE: Smooth Corrective modifier; Smooth Laplacian modifier; Subdivision Surface modifier

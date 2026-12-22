@@ -1,4 +1,4 @@
-Offset surface [Blender, pro]
+Offset surface [Blender, pro, Reference]
 PLAIN: A copy of a surface pushed outward or inward by a set distance.
 DO: Create a shell around a surface with Solidify offset.
 NAMES: Blender modifier Solidify; Blender prop SolidifyModifier.offset

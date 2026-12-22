@@ -1,4 +1,4 @@
-Collision shape [Both, core]
+Collision shape [Both, core, Essential]
 PLAIN: A simple invisible shape, such as a box or capsule, that physics uses instead of the detailed model.
 DO: Use the simplest shape that fits: box, sphere, capsule or convex hull; keep per-triangle collision for static bodies.
 NAMES: Blender prop RigidBodyObject.collision_shape; UE enum CTF_UseSimpleAsComplex; UE enum CTF_UseComplexAsSimple

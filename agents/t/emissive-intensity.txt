@@ -1,4 +1,4 @@
-Emissive intensity [Unreal, pro]
+Emissive intensity [Unreal, pro, Useful]
 PLAIN: How bright a glowing material is, set through the material's Emissive Color input.
 DO: Multiply the material's emissive colour by a number to control brightness.
 NAMES: UE material property MP_EmissiveColor; Blender node Emission

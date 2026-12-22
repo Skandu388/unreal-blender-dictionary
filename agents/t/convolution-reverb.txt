@@ -1,4 +1,4 @@
-Convolution reverb [Unreal, pro]
+Convolution reverb [Unreal, pro, Reference]
 PLAIN: Reverb made from a recording of a real space's response.
 ASK: Use convolution reverb with a church impulse response.
 SEE: Reverb; Impulse response

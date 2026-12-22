@@ -1,5 +1,10 @@
-Animation layers [Blender, pro]
+Animation layers [Blender, pro, Useful]
 PLAIN: Stacking several animations so that each one adds to or changes the ones beneath it.
-ASK: Add an animation layer to adjust the head turn without touching the mocap.
+DO: Push the action to an NLA track as a strip and add further tracks above it, setting blend and influence per strip.
+NAMES: Blender type bpy.types.NlaTrack; Blender type bpy.types.NlaStrip; Blender prop AnimData.nla_tracks; Blender prop NlaStrip.blend_type; Blender prop NlaStrip.influence; Blender operator bpy.ops.nla.action_pushdown
+VERIFY: Read len(obj.animation_data.nla_tracks); it equals the planned layers, and each strip's blend_type is set.
+AVOID: Do not leave the base action still assigned as active while tracks also play.
+NEEDS: Action editor
+names checked in: both
 SEE: Additive animation; NLA editor; Layered blend per bone
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20layers

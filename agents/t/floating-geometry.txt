@@ -1,4 +1,4 @@
-Floating geometry [General, pro]
+Floating geometry [General, pro, Useful]
 PLAIN: Extra pieces of detail placed floating just above the surface of the high-poly model, so their shape is baked into the textures instead of being modelled into the low-poly mesh.
 DO: Find loose pieces floating away from the main body and delete or attach them.
 NAMES: Blender operator mesh.separate; Blender operator mesh.select_linked

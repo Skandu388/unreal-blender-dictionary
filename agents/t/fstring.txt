@@ -1,4 +1,4 @@
-FString [Unreal, core]
+FString [Unreal, core, Useful]
 PLAIN: Unreal's general text type that you can search, change and compare.
 DO: Use FString for mutable text processing; convert to FText for display.
 NAMES: UE class FString; UE function FString::Printf; UE function FString::ToLower

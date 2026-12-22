@@ -1,4 +1,4 @@
-Outer frustum [Unreal, pro]
+Outer frustum [Unreal, pro, Reference]
 PLAIN: The rest of the LED wall, showing the world at lower quality for lighting and reflections.
 ASK: Lower the outer frustum resolution to save performance.
 SEE: Inner frustum; ICVFX; Light card

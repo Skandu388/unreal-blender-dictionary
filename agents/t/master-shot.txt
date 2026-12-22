@@ -1,4 +1,4 @@
-Master shot [General, pro]
+Master shot [General, pro, Reference]
 PLAIN: A shot that covers a whole scene as one single take, with no editing.
 ASK: Start with a master shot of the dining table.
 SEE: Coverage; Wide shot

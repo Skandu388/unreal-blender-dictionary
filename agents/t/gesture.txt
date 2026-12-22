@@ -1,4 +1,4 @@
-Gesture [General, core]
+Gesture [General, core, Useful]
 PLAIN: A quick, flowing drawing of the action and pose of a figure that ignores small detail.
 DO: Block the pose silhouette first with a few large strokes before any form work.
 NAMES: none needed

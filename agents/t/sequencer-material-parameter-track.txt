@@ -1,4 +1,4 @@
-Sequencer material parameter track [Unreal, pro]
+Sequencer material parameter track [Unreal, pro, Useful]
 PLAIN: Changing a Material's parameters over time in Sequencer.
 ASK: Add a material parameter track in Sequencer to fade the glow parameter from 0 to 1.
 SEE: Material Instance Dynamic; Parameter

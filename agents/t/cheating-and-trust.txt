@@ -1,4 +1,4 @@
-Cheating and trust [General, core]
+Cheating and trust [General, core, Reference]
 PLAIN: The rule that you must not trust anything coming from a player's machine, because a cheater can change the game on it.
 DO: Treat every client message as untrusted: validate on the server in each Server RPC _Validate or _Implementation.
 NAMES: UE specifier WithValidation; UE specifier Server; UE function AActor::HasAuthority

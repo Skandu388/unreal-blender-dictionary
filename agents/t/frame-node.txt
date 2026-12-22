@@ -1,4 +1,4 @@
-Frame node [Blender, core]
+Frame node [Blender, core, Reference]
 PLAIN: A box drawn behind nodes to group them visually, with a label.
 DO: Group nodes in a labelled Frame node to organise a large tree.
 NAMES: Blender node Frame; Blender prop Node.parent; Blender prop Node.label

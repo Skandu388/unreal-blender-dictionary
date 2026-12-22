@@ -1,4 +1,4 @@
-Branch (version control) [General, core]
+Branch (version control) [General, core, Useful]
 PLAIN: In version control, a separate line of work that moves forward with its own commits, so changes can be made without disturbing the main line.
 DO: Create a branch per task from the latest main line, work there, and merge main in before handing back.
 NAMES: git checkout -b; git merge

@@ -1,5 +1,10 @@
-MSAA [General, pro]
+MSAA [General, pro, Useful]
 PLAIN: Anti-aliasing that checks edges at several points per pixel.
-ASK: Use 4x MSAA in the VR forward renderer.
+DO: Select MSAA with forward shading and set the sample count.
+NAMES: UE cvar r.MSAACount; UE enum value AAM_MSAA; UE cvar r.ForwardShading
+VERIFY: Console command r.MSAACount prints the count; geometry edges are smooth and textures stay sharp.
+AVOID: Do not expect MSAA to smooth shader or texture shimmer.
+NEEDS: Forward shading; Anti-aliasing
+names checked in: the installed engine
 SEE: Forward shading; TAA; Anti-aliasing
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=MSAA

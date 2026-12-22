@@ -1,4 +1,4 @@
-Soft body [General, core]
+Soft body [General, core, Useful]
 PLAIN: An object that can squash, stretch and wobble, like jelly, instead of staying rigid.
 DO: Add Soft Body physics to the mesh, set a goal vertex group, and bake.
 NAMES: Blender modifier Soft Body; Blender prop SoftBodySettings.use_goal; Blender prop SoftBodySettings.vertex_group_goal; Blender op bpy.ops.ptcache.bake

@@ -1,4 +1,4 @@
-Masked vs translucent for foliage [Unreal, pro]
+Masked vs translucent for foliage [Unreal, pro, Useful]
 PLAIN: The decision between cut-out (masked) and see-through (translucent) for leaves and hair.
 ASK: Use a masked blend mode for the leaves, not translucent.
 SEE: Masked; Translucent; Dithered opacity

@@ -1,4 +1,4 @@
-Compression format [Unreal, pro]
+Compression format [Unreal, pro, Reference]
 PLAIN: The method used to make audio files small.
 ASK: Use Opus compression for voice.
 SEE: Sound Wave; Sample rate; Stream caching

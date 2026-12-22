@@ -1,4 +1,4 @@
-Hit event [Unreal, core]
+Hit event [Unreal, core, Essential]
 PLAIN: The event raised when two things that block each other touch.
 DO: Bind OnComponentHit on the component with Simulation Generates Hit Events enabled.
 NAMES: UE property UPrimitiveComponent::OnComponentHit; UE function UPrimitiveComponent::SetNotifyRigidBodyCollision; UE function AActor::NotifyHit

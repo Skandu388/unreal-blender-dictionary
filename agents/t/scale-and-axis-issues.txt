@@ -1,4 +1,4 @@
-Scale and axis issues [General, core]
+Scale and axis issues [General, core, Reference]
 PLAIN: Problems where an imported model comes in the wrong size or turned the wrong way, because programs use different units and different up and forward axes.
 DO: Set the FBX export scale, forward and up axes so the mesh imports at 1 unit per cm and upright.
 NAMES: Blender prop global_scale; Blender prop apply_scale_options; Blender prop axis_forward; Blender prop axis_up; Blender prop bake_space_transform

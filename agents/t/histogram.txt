@@ -1,4 +1,4 @@
-Histogram [General, pro]
+Histogram [General, pro, Useful]
 PLAIN: A graph of how many pixels are dark, mid-tone or bright in an image.
 DO: Read the histogram of the final image and check for clipping.
 NAMES: UE view mode Lit

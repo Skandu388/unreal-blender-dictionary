@@ -1,4 +1,4 @@
-Permissive licence [General, core]
+Permissive licence [General, core, Reference]
 PLAIN: Open-source licences such as MIT, Apache 2.0 and BSD that let you use, change and sell the code as long as you keep the copyright notice.
 DO: Accept MIT, Apache 2.0 and BSD components after logging name, version and notice text for the credits.
 NAMES: none needed

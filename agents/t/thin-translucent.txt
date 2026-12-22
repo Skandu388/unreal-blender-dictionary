@@ -1,4 +1,4 @@
-Thin translucent [Unreal, expert]
+Thin translucent [Unreal, expert, Reference]
 PLAIN: A shading model for thin see-through things like stained glass, where colour tints what is behind without bending light.
 ASK: Use Thin translucent for the stained glass window so colour tints without bending.
 SEE: Translucent; Shading model; Refraction

@@ -1,4 +1,4 @@
-Repeat zone [Blender, pro]
+Repeat zone [Blender, pro, Useful]
 PLAIN: A Geometry Nodes section that runs its contents a fixed number of times in one go, with output fed back as input.
 ASK: Use a Repeat zone with 5 iterations to subdivide and jitter the shape.
 SEE: Simulation zone; For Each Element zone; Geometry Nodes

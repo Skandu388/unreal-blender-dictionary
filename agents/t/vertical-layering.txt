@@ -1,4 +1,4 @@
-Vertical layering [General, pro]
+Vertical layering [General, pro, Useful]
 PLAIN: Adding and removing layers of the same piece of music as the game's intensity changes.
 ASK: Use vertical layering so extra drums fade in as enemies get closer.
 SEE: Dynamic music; Horizontal re-sequencing

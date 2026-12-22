@@ -1,5 +1,10 @@
-FFmpeg [Blender, core]
+FFmpeg [Blender, core, Useful]
 PLAIN: The free video tool built into Blender, used to write MP4, MOV and other video files.
-ASK: Encode the preview as MP4 with FFmpeg.
+DO: Write a video straight from Blender by choosing the FFMPEG file format and its container and codec.
+NAMES: Blender prop scene.render.image_settings.file_format = 'FFMPEG'; Blender prop scene.render.ffmpeg.format; Blender prop scene.render.ffmpeg.constant_rate_factor; Blender prop scene.render.filepath
+VERIFY: After bpy.ops.render.render(animation=True) the output file exists and ffprobe reports the expected frame count.
+AVOID: Do not leave file_format on an image type when a video is wanted.
+NEEDS: Frame number
+names checked in: the manual
 SEE: Image sequence; Frame range
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FFmpeg

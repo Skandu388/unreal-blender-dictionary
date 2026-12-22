@@ -1,4 +1,4 @@
-Masks compression [Unreal, pro]
+Masks compression [Unreal, pro, Reference]
 PLAIN: The Unreal compression choice named Masks (no sRGB), for textures that hold data such as masks and packed maps rather than colour.
 DO: Choose Masks (no sRGB) for packed data textures.
 NAMES: UE value TC_Masks; UE property UTexture::SRGB

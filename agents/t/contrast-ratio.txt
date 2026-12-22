@@ -1,4 +1,4 @@
-Contrast ratio [General, pro]
+Contrast ratio [General, pro, Useful]
 PLAIN: How many times stronger the main (key) light is than the fill light, which sets how deep the shadows look.
 DO: Set the key to fill ratio by intensity and check it in a screenshot.
 NAMES: UE prop Intensity; Blender prop AreaLight.energy

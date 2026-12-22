@@ -1,4 +1,4 @@
-Adjust Last Operation panel [Blender, core]
+Adjust Last Operation panel [Blender, core, Useful]
 PLAIN: A small panel at the bottom-left of the viewport that shows the settings of the last command you did and lets you change them.
 DO: Change the numbers of the last command in this panel instead of undoing and repeating it.
 NAMES: Blender menu Edit > Adjust Last Operation

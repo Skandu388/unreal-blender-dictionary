@@ -1,4 +1,4 @@
-Non-uniform scale [General, pro]
+Non-uniform scale [General, pro, Useful]
 PLAIN: Resizing by different amounts along different axes, which stretches or squashes the shape.
 ASK: Avoid non-uniform scale on the rotated parent, it will shear the children.
 SEE: Uniform scale; Scale; Parenting

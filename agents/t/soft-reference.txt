@@ -1,4 +1,4 @@
-Soft reference [Unreal, core]
+Soft reference [Unreal, core, Essential]
 PLAIN: A reference by asset name that does not load the asset until you ask for it.
 DO: Use TSoftObjectPtr or TSoftClassPtr and load on demand.
 NAMES: UE class TSoftObjectPtr; UE class TSoftClassPtr; UE struct FSoftObjectPath; UE node Async Load Asset

@@ -1,5 +1,10 @@
-USD in Blender [Blender, pro]
+USD in Blender [Blender, pro, Reference]
 PLAIN: Blender can import and export USD files, carrying meshes, materials, cameras, lights and animation.
-ASK: Export the scene through USD in Blender.
+DO: Use Export USD and Import USD in Blender and compare the scene afterwards.
+NAMES: Blender operator bpy.ops.wm.usd_export; Blender operator bpy.ops.wm.usd_import
+VERIFY: The re-imported scene shows the same object, material and light counts.
+AVOID: Do not assume unsupported shader nodes convert.
+NEEDS: OpenUSD
+names checked in: the manual
 SEE: USD; OpenUSD; USDZ
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=USD%20in%20Blender

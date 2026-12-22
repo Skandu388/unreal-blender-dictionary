@@ -1,4 +1,4 @@
-Explosion [General, core]
+Explosion [General, core, Useful]
 PLAIN: A big burst of fire, smoke, light, debris and a shockwave all at once.
 DO: Layer separate emitters for flash, fireball, smoke, sparks, debris and shockwave, started within 0.2 s of each other.
 NAMES: UE class UNiagaraSystem; UE module SpawnBurst_Instantaneous; UE class UNiagaraLightRendererProperties

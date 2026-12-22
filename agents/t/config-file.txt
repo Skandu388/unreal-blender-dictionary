@@ -1,4 +1,4 @@
-Config file [Unreal, core]
+Config file [Unreal, core, Useful]
 PLAIN: Plain text settings files with the ending .ini.
 DO: Store settings in Config/Default*.ini, section by class, and read with GConfig or UPROPERTY(Config).
 NAMES: UE macro UCLASS; UE specifier Config; UE variable GConfig; UE file DefaultEngine.ini; UE file DefaultGame.ini

@@ -1,5 +1,10 @@
-Complex as simple [Unreal, pro]
+Complex as simple [Unreal, pro, Reference]
 PLAIN: The Collision Complexity value 'Use Complex Collision As Simple': the mesh's own triangles are used for every collision test, not only the exact traces.
-ASK: Set complex as simple for the static building.
+DO: Choose Use Complex Collision As Simple only for static, non-moving geometry that needs exact contact.
+NAMES: UE value CTF_UseComplexAsSimple; UE enum ECollisionTraceFlag
+VERIFY: get_collision_complexity(mesh) returns the Use Complex Collision As Simple value.
+AVOID: Do not use it on a mesh that simulates physics.
+NEEDS: Collision Complexity
+names checked in: the installed engine
 SEE: Complex collision; Use simple as complex; Simple collision
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Complex%20as%20simple

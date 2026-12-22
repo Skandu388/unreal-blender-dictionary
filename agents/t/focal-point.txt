@@ -1,4 +1,4 @@
-Focal point [General, core]
+Focal point [General, core, Useful]
 PLAIN: The part of a scene the viewer's eye is drawn to first (a centre of interest).
 DO: Put the brightest, highest-contrast or largest element at the end of each sightline.
 NAMES: none needed

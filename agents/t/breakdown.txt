@@ -1,4 +1,4 @@
-Breakdown [General, core]
+Breakdown [General, core, Reference]
 PLAIN: A pose between the main key poses that spells out how the movement travels from one to the next.
 DO: Add a key pose between two main poses that sets the path of the motion (the arc, the lag).
 NAMES: none needed

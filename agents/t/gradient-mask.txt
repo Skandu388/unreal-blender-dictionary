@@ -1,4 +1,4 @@
-Gradient mask [General, core]
+Gradient mask [General, core, Reference]
 PLAIN: A smooth fade from 0 to 1 across a space.
 DO: Build a 0 to 1 gradient from a coordinate (UV or world position), then sharpen it with Power or Smoothstep.
 NAMES: UE class UMaterialExpressionTextureCoordinate; UE class UMaterialExpressionPower

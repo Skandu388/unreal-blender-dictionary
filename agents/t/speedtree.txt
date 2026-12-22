@@ -1,4 +1,4 @@
-SpeedTree [Unreal, pro]
+SpeedTree [Unreal, pro, Useful]
 PLAIN: A commercial tool for making trees and plants, with special Material nodes to sway trunk, branches and leaves.
 ASK: Use the SpeedTree material for the oak with wind enabled.
 SEE: Pivot painter; World position offset; Two sided foliage

@@ -1,4 +1,4 @@
-Capsule component [Unreal, core]
+Capsule component [Unreal, core, Useful]
 PLAIN: The invisible pill-shaped collision shape around a Character used for walking and bumping.
 DO: Size UCapsuleComponent half height and radius to the character's body and make it the root.
 NAMES: UE class UCapsuleComponent; UE function UCapsuleComponent::SetCapsuleSize; UE property UCapsuleComponent::CapsuleHalfHeight

@@ -1,4 +1,4 @@
-Cube projection [General, core]
+Cube projection [General, core, Reference]
 PLAIN: Projecting a texture onto a model from the six sides of a box, like shining slides from front, back, left, right, top and bottom.
 DO: Run a cube UV projection on the selected faces.
 NAMES: Blender operator bpy.ops.uv.cube_project

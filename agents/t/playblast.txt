@@ -1,4 +1,4 @@
-Playblast [Blender, pro]
+Playblast [Blender, pro, Useful]
 PLAIN: A quick render of what the viewport shows, used to check animation timing.
 ASK: Make a playblast of the shot for review.
 SEE: Workbench; Viewport shading; Frame range

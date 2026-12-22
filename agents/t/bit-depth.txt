@@ -1,4 +1,4 @@
-Bit depth [General, core]
+Bit depth [General, core, Reference]
 PLAIN: How many bits are used for each audio sample, which sets how finely each sample is measured.
 ASK: Use 16-bit depth for the height map to avoid banding.
 SEE: Sample rate; Banding; HDR

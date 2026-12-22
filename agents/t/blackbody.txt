@@ -1,4 +1,4 @@
-Blackbody [Blender, pro]
+Blackbody [Blender, pro, Useful]
 PLAIN: A Blender node that gives the colour of a hot glowing object from a temperature in kelvin.
 DO: Plug a Blackbody node into an emission colour and set the temperature in kelvin.
 NAMES: Blender node Blackbody; Blender type ShaderNodeBlackbody

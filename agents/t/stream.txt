@@ -1,5 +1,10 @@
-Stream [General, pro]
+Stream [General, pro, Useful]
 PLAIN: In Perforce, a managed kind of branch with its own type (mainline, development, release) and a place in a hierarchy.
-ASK: Create a development stream under main.
+DO: Create work in a Perforce stream of the right type and merge up or copy down along the stream graph.
+NAMES: p4 stream; p4 merge; p4 copy
+VERIFY: p4 streams lists the stream and its parent.
+AVOID: Never merge against the flow of the graph.
+NEEDS: Perforce
+names checked in: the manual
 SEE: Branch; Perforce; Merge
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stream

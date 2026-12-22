@@ -1,4 +1,4 @@
-Plugin [Unreal, core]
+Plugin [Unreal, core, Useful]
 PLAIN: A package of code and/or content you can switch on or off for a project, described by a .uplugin file.
 DO: Create via Edit > Plugins > Add; the .uplugin lists Modules and enable it in the .uproject Plugins array.
 NAMES: UE struct FPluginDescriptor; UE file .uplugin

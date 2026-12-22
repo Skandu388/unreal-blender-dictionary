@@ -1,4 +1,4 @@
-Speaker [Blender, pro]
+Speaker [Blender, pro, Reference]
 PLAIN: A Blender object that plays a sound at a place in 3D.
 ASK: Add a speaker and attach the footstep sound.
 SEE: Video Sequencer; Scene; Timeline

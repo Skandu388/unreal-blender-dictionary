@@ -1,4 +1,4 @@
-Fill rate [General, pro]
+Fill rate [General, pro, Useful]
 PLAIN: How many pixels the graphics card can draw into video memory per second.
 ASK: The explosion is fill-rate bound, so crop the sprites to the visible shape.
 SEE: Bandwidth; Bottleneck; Overdraw

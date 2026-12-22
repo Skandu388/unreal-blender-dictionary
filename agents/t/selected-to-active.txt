@@ -1,4 +1,4 @@
-Selected to Active [Blender, core]
+Selected to Active [Blender, core, Essential]
 PLAIN: A bake option that casts rays from the active low-poly object inward onto the other selected objects (the high poly) and writes their shading into the active object's texture.
 DO: Select the high-poly, make the low-poly active, and enable Selected to Active before baking.
 NAMES: Blender prop BakeSettings.use_selected_to_active; Blender prop BakeSettings.cage_extrusion; Blender prop BakeSettings.max_ray_distance

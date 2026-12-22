@@ -1,4 +1,4 @@
-Remote asset library [Blender, pro]
+Remote asset library [Blender, pro, Reference]
 PLAIN: An asset library kept on a server, reached over a network, that you can browse and download assets from.
 ASK: Add the studio's remote asset library so the team can pull the same props.
 SEE: Asset library; Essentials; Asset Browser

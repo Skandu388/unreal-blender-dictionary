@@ -1,4 +1,4 @@
-Local Player Subsystem [Unreal, pro]
+Local Player Subsystem [Unreal, pro, Useful]
 PLAIN: A Subsystem tied to one human on this machine, which matters for split-screen play.
 DO: Subclass ULocalPlayerSubsystem for per-player client services.
 NAMES: UE class ULocalPlayerSubsystem; UE function ULocalPlayer::GetSubsystem

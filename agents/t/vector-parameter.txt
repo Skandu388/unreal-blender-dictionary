@@ -1,4 +1,4 @@
-Vector parameter [Unreal, core]
+Vector parameter [Unreal, core, Useful]
 PLAIN: A parameter holding several numbers, usually a colour (red, green, blue, alpha) or a direction.
 DO: Add a Vector Parameter node for a colour, name it and set a default colour.
 NAMES: UE class UMaterialExpressionVectorParameter; UE func SetVectorParameterValue

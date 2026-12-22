@@ -1,4 +1,4 @@
-Store [General, core]
+Store [General, core, Useful]
 PLAIN: A place where players get the game, such as Steam or the Epic Games Store.
 DO: Prepare the store page items: build upload, capsule images, description, price, age rating and the build's licence list.
 NAMES: none needed

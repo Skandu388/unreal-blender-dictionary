@@ -1,4 +1,4 @@
-Bounce card [General, pro]
+Bounce card [General, pro, Useful]
 PLAIN: A white card or board used to reflect light back into shadows.
 DO: Add a white bounce surface or a rect light at low intensity to lift shadows.
 NAMES: UE class ARectLight; UE prop IndirectLightingIntensity; Blender type AreaLight

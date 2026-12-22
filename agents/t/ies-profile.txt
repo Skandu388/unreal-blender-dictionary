@@ -1,4 +1,4 @@
-IES profile [Both, pro]
+IES profile [Both, pro, Useful]
 PLAIN: A small data file, from a real lamp maker, that describes exactly how a real lamp spreads its light in each direction.
 DO: Assign an IES file to the light.
 NAMES: UE prop IESTexture; UE prop bUseIESBrightness; Blender node IES Texture

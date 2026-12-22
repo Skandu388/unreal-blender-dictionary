@@ -1,5 +1,10 @@
-Facial capture [General, pro]
+Facial capture [General, pro, Reference]
 PLAIN: Recording the movements of a performer's face so they can drive a digital face.
-ASK: Use face tracking from the phone to animate the character's face.
+DO: Stream the tracked face blend shapes into the character's morph targets by the ARKit shape names.
+NAMES: UE enum EARFaceBlendShape; UE function SetMorphTarget
+VERIFY: Move the head or mouth; the named morph targets change value and the face follows.
+AVOID: Do not rename shape keys; names must equal the ARKit names.
+NEEDS: Blend shape; Facial rig
+names checked in: the installed engine
 SEE: MetaHuman Animator; Live Link Face; Lip sync
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Facial%20capture

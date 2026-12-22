@@ -1,5 +1,10 @@
-Origin rebasing [Unreal, expert]
+Origin rebasing [Unreal, expert, Useful]
 PLAIN: Shifting the whole world's zero point toward the player so numbers stay small and precise.
-ASK: Enable origin rebasing for the flight game so positions stay precise far from the start.
+DO: Enable World Origin Rebasing in World Settings for very large worlds.
+NAMES: UE property bEnableWorldOriginRebasing; UE class AWorldSettings
+VERIFY: Travel far from the origin: actors keep precision and the origin shifts (read the world origin).
+AVOID: Do not enable it when actors use fixed world coordinates.
+NEEDS: World Settings
+names checked in: the installed engine
 SEE: Large World Coordinates; Origin
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Origin%20rebasing

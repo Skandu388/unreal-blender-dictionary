@@ -1,4 +1,4 @@
-Header [Blender, core]
+Header [Blender, core, Reference]
 PLAIN: The strip of menus and buttons along the top (or bottom) of every editor.
 DO: Toggle the area header through the area properties or the context menu.
 NAMES: none needed

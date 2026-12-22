@@ -1,5 +1,10 @@
-PCG Attribute [Unreal, pro]
+PCG Attribute [Unreal, pro, Useful]
 PLAIN: A named value attached to a point or data, such as density, height or biome name.
-ASK: Store a biome attribute on each PCG point and use it to pick the tree type.
+DO: Create and read per-point attributes with Create Attribute and Filter Data By Attribute nodes.
+NAMES: UE class UPCGMetadata; UE node Create Attribute; UE node Filter Data By Attribute
+VERIFY: Open the PCG debug attribute list: the attribute and its values appear on the points.
+AVOID: Do not misspell attribute names; they are case-sensitive.
+NEEDS: PCG Point; PCG Graph
+names checked in: the installed engine
 SEE: PCG Point; PCG Graph; Attribute
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Attribute

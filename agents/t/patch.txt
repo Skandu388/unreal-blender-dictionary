@@ -1,4 +1,4 @@
-Patch [General, core]
+Patch [General, core, Useful]
 PLAIN: Data that modifies an existing piece of software, usually to fix bugs; also an update applied to an already installed game.
 DO: Ship only the changed files as a patch against a named base version, and test the update from that base.
 NAMES: UE UAT argument -createreleaseversion

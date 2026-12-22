@@ -1,5 +1,10 @@
-Python scripting for pipelines [Both, pro]
+Python scripting for pipelines [Both, pro, Reference]
 PLAIN: Writing Python code that drives Blender or Unreal to do asset steps automatically.
-ASK: Write a Python script that exports all props from the .blend into the Unreal folder.
+DO: Write one script per step with arguments and an exit code, run it from the command line, and call both tools by their own modules.
+NAMES: Blender module bpy; UE command-line argument -ExecutePythonScript; Blender argument --python
+VERIFY: Each script exits 0 on a sample asset and non-zero when a check fails.
+AVOID: Do not hard-code absolute paths.
+NEEDS: bpy; Python in the editor
+names checked in: both
 SEE: Headless mode; Automation; Python in the editor
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Python%20scripting%20for%20pipelines

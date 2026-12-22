@@ -1,5 +1,10 @@
-Spot blend [Blender, pro]
+Spot blend [Blender, pro, Reference]
 PLAIN: Blender's setting for how soft the edge of a spot light's cone is.
-ASK: Raise the spot blend to 0.4 for a soft beam edge.
+DO: Set spot blend to soften the cone edge.
+NAMES: Blender prop SpotLight.spot_blend; Blender prop SpotLight.spot_size
+VERIFY: Read spot_blend back; the circle edge must soften.
+AVOID: Do not set it to zero.
+NEEDS: Spot light
+names checked in: the manual
 SEE: Spot light; Cone angle; Soft shadows
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spot%20blend

@@ -1,4 +1,4 @@
-Sort priority [Unreal, pro]
+Sort priority [Unreal, pro, Useful]
 PLAIN: A setting that tells the engine which translucent object draws first.
 DO: Set Translucency Sort Priority on the component to order translucent meshes.
 NAMES: UE prop UPrimitiveComponent::TranslucencySortPriority

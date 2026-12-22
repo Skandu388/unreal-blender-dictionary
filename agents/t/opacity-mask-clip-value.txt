@@ -1,4 +1,4 @@
-Opacity mask clip value [Unreal, pro]
+Opacity mask clip value [Unreal, pro, Reference]
 PLAIN: The cut-off number for a Masked material: pixels below it vanish, above it show.
 DO: Set Opacity Mask Clip Value to move the cutoff of a masked material.
 NAMES: UE prop UMaterial::OpacityMaskClipValue

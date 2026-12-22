@@ -1,4 +1,4 @@
-Set Effector [Blender, expert]
+Set Effector [Blender, expert, Reference]
 PLAIN: A Geometry Nodes node that attaches an effector to a geometry so a simulation can pick it up.
 ASK: Attach the effector to the mesh with a Set Effector node named Wind.
 SEE: Custom Effector; Collider (Geometry Nodes)

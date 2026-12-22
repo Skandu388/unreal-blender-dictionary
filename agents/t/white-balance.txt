@@ -1,4 +1,4 @@
-White balance [Blender, core]
+White balance [Blender, core, Essential]
 PLAIN: A colour management setting that makes a chosen white point come out white on the display.
 ASK: Set the white balance to 5600 K so the warm window light reads as neutral.
 SEE: Colour temperature; Exposure; Color grading

@@ -1,10 +1,10 @@
-Hero asset [General, core]
+Hero asset [General, core, Reference]
 PLAIN: A detailed object made for close inspection by the camera or the player, such as a main character's weapon.
-DO: Give the hero prop the highest detail budget in the scene and place it at a focal point.
-NAMES: none needed
-VERIFY: Its triangle count and texture size are the largest among scene props; it sits at the end of a sightline.
-AVOID: Do not give every prop hero detail.
-NEEDS: Focal point; Budget per scene
-no names checked
+DO: Give a hero asset the highest detail budget, its own LODs and a review at close camera distance.
+NAMES: UE property LODGroup; UE property NaniteSettings
+VERIFY: A screenshot at the closest play distance shows no visible faceting or texture blur.
+AVOID: Do not spend the hero budget on background pieces.
+NEEDS: Mesh budget by type
+names checked in: the installed engine
 SEE: Prop; Triangle budget; Focal point
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Hero%20asset

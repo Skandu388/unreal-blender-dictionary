@@ -1,5 +1,11 @@
-CUDA [Blender, pro]
+CUDA [Blender, pro, Reference]
+USE INSTEAD: OptiX
 PLAIN: Nvidia's older general computing interface that Cycles can use for GPU rendering.
-ASK: Use CUDA since the card is a GTX.
+DO: Set the Cycles compute type to CUDA only when OptiX is unavailable.
+NAMES: Blender prop preferences.addons['cycles'].preferences.compute_device_type = 'CUDA'; Blender prop scene.cycles.device = 'GPU'
+VERIFY: Read compute_device_type back; the render log names the CUDA device.
+AVOID: Do not leave GPU device on while no device is ticked.
+NEEDS: OptiX
+names checked in: the manual
 SEE: OptiX; HIP; Metal
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=CUDA

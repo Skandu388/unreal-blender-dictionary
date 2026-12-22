@@ -1,4 +1,4 @@
-Localisation [Unreal, core]
+Localisation [Unreal, core, Useful]
 PLAIN: Adapting a game to another language and region: keeping all the text players read separate from the code so it can be translated, and fitting the layout to the translations.
 DO: Wrap every player string in FText, then Gather Text in the Localization Dashboard and add cultures.
 NAMES: UE macro LOCTEXT; UE macro NSLOCTEXT; UE class FInternationalization; UE class UKismetInternationalizationLibrary

@@ -1,4 +1,4 @@
-Mix Shader [Blender, core]
+Mix Shader [Blender, core, Reference]
 PLAIN: A Blender node that blends two shaders by a factor, like Lerp for whole looks.
 DO: Add a Mix Shader node, link two shaders into it and drive its Fac input with a mask.
 NAMES: Blender node ShaderNodeMixShader

@@ -1,5 +1,10 @@
-Skeleton Tree [Unreal, pro]
+Skeleton Tree [Unreal, pro, Reference]
 PLAIN: The panel in Unreal's skeleton and skeletal mesh editors that shows bones, sockets and virtual bones in a hierarchy.
-ASK: Check the Skeleton Tree for the missing root bone.
+DO: Use the Skeleton Tree panel to look at bones, add sockets and virtual bones, and set retargeting.
+NAMES: UE class USkeleton; UE class USkeletalMeshSocket; UE struct FVirtualBone
+VERIFY: The tree lists every bone of the skeleton in hierarchy order.
+AVOID: Do not add a bone in the tree; bones come from the mesh import.
+NEEDS: Bone; Virtual bone
+names checked in: the installed engine
 SEE: Skeleton; Socket; Virtual bone
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skeleton%20Tree

@@ -1,4 +1,4 @@
-Root bone [General, core]
+Root bone [General, core, Essential]
 PLAIN: A bone with no parent, at the top of a skeleton's hierarchy, that everything else hangs from.
 DO: Give each skeleton a single root bone with no parent and parent everything under it.
 NAMES: UE struct FReferenceSkeleton; Blender prop EditBone.parent

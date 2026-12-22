@@ -1,5 +1,10 @@
-Asset life cycle [General, core]
+Asset life cycle [General, core, Reference]
 PLAIN: The order a game object goes through: concept, 3D modelling, texturing, rigging and animation if it moves, then export and import into the engine.
-ASK: List the asset life cycle for this crate from concept to placed in the level.
+DO: Define each stage of an asset (concept, model, texture, import, review, release) with an owner and an exit check, and record the stage per asset.
+NAMES: none needed
+VERIFY: A list of assets shows exactly one stage each, and no asset sits in the engine without a passed review.
+AVOID: Do not let an asset skip the review stage.
+NEEDS: Review
+no names checked
 SEE: Blockout; High poly; Low poly
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20life%20cycle

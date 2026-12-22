@@ -1,4 +1,4 @@
-Reroute node [Unreal, core]
+Reroute node [Unreal, core, Reference]
 PLAIN: A small dot that bends a wire to tidy a graph.
 ASK: Add a reroute node to tidy the cable.
 SEE: Named reroute

@@ -1,4 +1,4 @@
-Event Graph [Unreal, core]
+Event Graph [Unreal, core, Essential]
 PLAIN: The canvas inside a Blueprint where events, such as BeginPlay or a hit, start chains of nodes that do things.
 DO: Place events and wiring in the Event Graph; split complex logic into Functions.
 NAMES: UE class UEdGraph; UE function AActor::ReceiveTick

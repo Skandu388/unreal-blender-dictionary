@@ -1,5 +1,10 @@
-Path mode [Blender, pro]
+Path mode [Blender, pro, Reference]
 PLAIN: An export option that decides how texture file paths are written: absolute, relative, copied next to the file, or stripped.
-ASK: Set path mode to copy so the textures travel with the FBX.
+DO: Set Path Mode to Copy with embed or Relative so texture paths still work on another machine.
+NAMES: Blender prop path_mode; Blender prop embed_textures
+VERIFY: The exported file opens on another machine with every texture found.
+AVOID: Do not export absolute paths.
+NEEDS: Embed media
+names checked in: the manual
 SEE: Embed media; Relative paths; Missing texture pink
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Path%20mode

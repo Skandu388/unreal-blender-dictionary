@@ -1,4 +1,4 @@
-Rigging [General, core]
+Rigging [General, core, Essential]
 PLAIN: Building the control system inside a 3D model: a skeleton of bones joined to the surface mesh, plus the controls that move it, so the model can be posed and animated.
 DO: Build the armature, bind the mesh and add controls so the character can be posed.
 NAMES: Blender type bpy.types.Armature; Blender operator bpy.ops.object.parent_set; UE class USkeleton

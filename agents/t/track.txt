@@ -1,5 +1,10 @@
-Track [Unreal, core]
+Track [Unreal, core, Useful]
 PLAIN: One row on the Sequencer timeline that controls one kind of thing, such as an object's movement or a sound.
-ASK: Add a Transform Track for the door and key its rotation.
+DO: Add a track of the needed type to the sequence on the object's binding.
+NAMES: UE class UMovieSceneTrack; UE class UMovieSceneSection
+VERIFY: The track appears under the binding and contains at least one section.
+AVOID: Never add a track of the wrong type and force it with properties.
+NEEDS: Binding
+names checked in: the installed engine
 SEE: Sequencer; Keyframe; Section
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Track

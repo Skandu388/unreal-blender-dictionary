@@ -1,4 +1,4 @@
-Instruction count [Unreal, pro]
+Instruction count [Unreal, pro, Essential]
 PLAIN: The number of steps a shader performs, shown in the Material editor's stats.
 DO: Read the instruction count in the Material Editor Stats panel and keep it under the project budget.
 NAMES: UE class FMaterialEditor

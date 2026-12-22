@@ -1,5 +1,10 @@
-Film grain [General, core]
+Film grain [General, core, Useful]
 PLAIN: A fine speckle added to imitate film stock or break up banding.
-ASK: Add light film grain.
+DO: Set film grain on the post process settings; keep it at 0 where a clean image is required.
+NAMES: UE struct FPostProcessSettings, properties FilmGrainIntensity, FilmGrainIntensityShadows, FilmGrainIntensityMidtones, FilmGrainIntensityHighlights; UE property FilmGrainScale
+VERIFY: Screenshot a flat grey wall: grain gives pixel variance above zero; with FilmGrainIntensity 0 two frames are identical.
+AVOID: Do not add grain on faces or head close-ups; keep it 0.
+NEEDS: Post-processing
+names checked in: the installed engine
 SEE: Banding; Dithering; Noise
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Film%20grain

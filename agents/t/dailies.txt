@@ -1,4 +1,4 @@
-Dailies [General, pro]
+Dailies [General, pro, Reference]
 PLAIN: Unedited footage from production, reviewed soon after it is made.
 ASK: Post the new shots for dailies.
 SEE: Take; Burn-in; Slate

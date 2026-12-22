@@ -1,4 +1,4 @@
-Step height [General, pro]
+Step height [General, pro, Useful]
 PLAIN: The height of one stair step; matters for character movement.
 DO: Set Max Step Height on the Character Movement component to match stair size.
 NAMES: UE class UCharacterMovementComponent; UE prop MaxStepHeight

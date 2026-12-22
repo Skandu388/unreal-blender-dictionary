@@ -1,4 +1,4 @@
-Time step [General, core]
+Time step [General, core, Reference]
 PLAIN: How much simulated time passes between each calculation.
 DO: Raise substeps per frame when fast bodies pass through each other or jitter.
 NAMES: Blender prop RigidBodyWorld.substeps_per_frame; UE prop bSubstepping; UE prop MaxSubstepDeltaTime; UE prop MaxSubsteps

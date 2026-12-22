@@ -1,4 +1,4 @@
-Timers vs Tick [Unreal, pro]
+Timers vs Tick [Unreal, pro, Useful]
 PLAIN: The choice between running code every frame and running it after a delay or at set intervals.
 ASK: Replace the per-frame distance check with a Timer that runs every 0.25 seconds.
 SEE: Tick; Timer; Tick interval

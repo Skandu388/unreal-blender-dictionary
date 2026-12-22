@@ -1,4 +1,4 @@
-Doubles [Blender, core]
+Doubles [Blender, core, Useful]
 PLAIN: Two or more vertices sitting at the same place, so the model has points stacked on top of each other.
 DO: Merge duplicate vertices at the same position with Merge by Distance.
 NAMES: Blender operator mesh.remove_doubles

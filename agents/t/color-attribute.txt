@@ -1,5 +1,10 @@
-Color attribute [Blender, pro]
+Color attribute [Blender, pro, Reference]
 PLAIN: Colour data stored on a mesh's vertices or face corners rather than in a texture.
-ASK: Use polypaint to block in the skin colours on the dense mesh and bake them to textures later.
+DO: Store colour on the mesh as a colour attribute, set its domain, and name it so the engine reads it.
+NAMES: Blender prop Mesh.color_attributes; Blender prop prioritize_active_color; Blender prop colors_type
+VERIFY: The mesh's color_attributes list shows the name and domain and the export has the colour.
+AVOID: Do not export vertex colour for a mesh that has none.
+NEEDS: Blend mask
+names checked in: the manual
 SEE: Vertex colour; Bake
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Color%20attribute

@@ -1,4 +1,4 @@
-Noise texture [Blender, core]
+Noise texture [Blender, core, Reference]
 PLAIN: A Blender node making cloudy random patterns.
 DO: Add a Noise Texture node, set Scale and Detail and use its Fac output as a mask or a height.
 NAMES: Blender node ShaderNodeTexNoise

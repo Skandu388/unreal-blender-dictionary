@@ -1,5 +1,10 @@
-Cross product [General, core]
+Cross product [General, core, Useful]
 PLAIN: A way to take two directions and get a third that stands at right angles to both.
-ASK: Use the cross product of normal and tangent to get a bitangent.
+DO: Get the vector perpendicular to two vectors with a cross product, for normals and turning axes.
+NAMES: UE node Cross; UE func FVector::CrossProduct; Blender node ShaderNodeVectorMath operation Cross Product
+VERIFY: Cross of (1,0,0) and (0,1,0) returns (0,0,1); swapping the inputs flips the sign.
+AVOID: Never assume the order is free; it sets the direction.
+NEEDS: Vector; Handedness
+names checked in: both
 SEE: Dot product; Normal; Handedness
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cross%20product

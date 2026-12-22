@@ -1,5 +1,10 @@
-Billboard [General, core]
+Billboard [General, core, Reference]
 PLAIN: A flat picture that is kept turned toward the camera, standing in for an object.
-ASK: Make the smoke sprites billboards so they never look thin from the side.
+DO: Use a camera-facing plane with a rendered image for far objects, and replace it by the mesh when close.
+NAMES: none needed
+VERIFY: From the intended distance the billboard and the mesh look the same in a screenshot.
+AVOID: Do not use a billboard where the viewer can circle the object.
+NEEDS: Impostor
+no names checked
 SEE: Impostor; LOD; Imposter
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Billboard

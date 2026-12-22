@@ -1,4 +1,5 @@
-Replication Graph [Unreal, pro]
+Replication Graph [Unreal, pro, Reference]
+USE INSTEAD: Iris
 PLAIN: An older, plugin-based way to decide which Actors each player is told about, built for large player counts.
 ASK: Evaluate the Replication Graph for the 64-player map and compare with Iris.
 SEE: Replication; Relevancy; Iris

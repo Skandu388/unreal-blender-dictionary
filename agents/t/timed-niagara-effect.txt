@@ -1,4 +1,4 @@
-Timed Niagara Effect [Unreal, pro]
+Timed Niagara Effect [Unreal, pro, Useful]
 PLAIN: A Niagara effect that plays for a set time and then ends by itself.
 ASK: Make the hit spark a timed Niagara effect that lasts half a second.
 SEE: Niagara; Niagara System

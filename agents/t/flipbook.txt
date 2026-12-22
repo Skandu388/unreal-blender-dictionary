@@ -1,4 +1,4 @@
-Flipbook [Unreal, core]
+Flipbook [Unreal, core, Useful]
 PLAIN: Playing an animation by stepping through the small pictures laid out on one image, in a particle's material.
 DO: Call the FlipBook Material Function with rows, columns and a frame number to play a sprite sheet.
 NAMES: UE asset FlipBook

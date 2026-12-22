@@ -1,5 +1,10 @@
-GPU [General, core]
+GPU [General, core, Reference]
 PLAIN: The graphics processing unit: a chip designed to accelerate computer graphics, with hundreds or thousands of small calculation units working in parallel.
-ASK: Profile the GPU time of the lighting pass.
+DO: Measure GPU cost per frame and cut pixel and shader work when the GPU time is the largest number.
+NAMES: UE command stat unit; UE cvar r.ScreenPercentage; UE viewmode shadercomplexity (VMI_ShaderComplexity)
+VERIFY: Run stat unit: GPU time is the largest of the thread times, and after lowering r.ScreenPercentage it drops.
+AVOID: Never cut triangles first when the GPU time comes from pixels and shaders.
+NEEDS: Bottleneck; Fill rate
+names checked in: the installed engine
 SEE: CPU; VRAM; Parallelism
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=GPU

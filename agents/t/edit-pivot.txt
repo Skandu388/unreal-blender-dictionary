@@ -1,4 +1,4 @@
-Edit Pivot [Unreal, pro]
+Edit Pivot [Unreal, pro, Reference]
 PLAIN: A Modeling Mode tool that moves a mesh's pivot, the point it rotates and scales around, without changing its shape.
 DO: Use the Edit Pivot tool to move the pivot in Modeling Mode.
 NAMES: UE plugin ModelingToolsEditorMode

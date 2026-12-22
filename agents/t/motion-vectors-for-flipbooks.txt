@@ -1,4 +1,4 @@
-Motion vectors for flipbooks [Unreal, expert]
+Motion vectors for flipbooks [Unreal, expert, Reference]
 PLAIN: An extra image that stores, for each pixel, which way it moves from one frame of a flipbook to the next, so a material can smoothly blend between frames.
 ASK: Bake motion vectors with the flipbook so 32 frames play smoothly in slow motion.
 SEE: Flipbook; EmberGen; Houdini

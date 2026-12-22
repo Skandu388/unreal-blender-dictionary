@@ -1,5 +1,10 @@
-Supersampling [General, pro]
+Supersampling [General, pro, Reference]
 PLAIN: Rendering at a much higher resolution than the one displayed and then shrinking the result, for smoother edges.
-ASK: Render the screenshot with supersampling at 200 percent.
+DO: Render above the final size and scale down.
+NAMES: UE cvar r.ScreenPercentage; Blender prop scene.render.resolution_percentage
+VERIFY: Console command r.ScreenPercentage prints a value above 100; the output image keeps its set size.
+AVOID: Do not use it in the live viewport on a weak GPU.
+NEEDS: Screen size
+names checked in: both
 SEE: Screen percentage; Anti-aliasing
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Supersampling

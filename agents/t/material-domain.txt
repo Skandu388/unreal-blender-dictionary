@@ -1,4 +1,4 @@
-Material domain [Unreal, core]
+Material domain [Unreal, core, Useful]
 PLAIN: The setting that says what kind of thing a Material is for: a normal surface, a decal, a post process, a UI, and so on.
 DO: Set the Material Domain to Surface for ordinary meshes and to another domain only for decals, post process, light functions, volumes or UI.
 NAMES: UE prop UMaterial::MaterialDomain; UE enum EMaterialDomain MD_Surface; UE enum EMaterialDomain MD_PostProcess

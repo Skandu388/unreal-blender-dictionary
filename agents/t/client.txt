@@ -1,4 +1,4 @@
-Client [Unreal, core]
+Client [Unreal, core, Useful]
 PLAIN: A player's machine connected to the server, which shows the game and sends input.
 DO: Run presentation and input on the client; send intent to the server through an RPC.
 NAMES: UE enum value NM_Client; UE enum value ROLE_AutonomousProxy; UE specifier Client

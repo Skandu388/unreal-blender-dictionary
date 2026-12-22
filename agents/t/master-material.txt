@@ -1,4 +1,4 @@
-Master material [Unreal, core]
+Master material [Unreal, core, Essential]
 PLAIN: One big, flexible Material that other Materials are made from.
 DO: Build one parent Material with parameters for colour, roughness and textures, and name it with the M_ prefix.
 NAMES: UE class UMaterial; UE class UMaterialInstanceConstant

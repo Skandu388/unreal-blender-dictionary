@@ -1,5 +1,10 @@
-Import checklist [Unreal, pro]
+Import checklist [Unreal, pro, Essential]
 PLAIN: A short list of checks you run on every asset after importing it, to catch mistakes before they spread.
-ASK: Run the import checklist on this mesh.
+DO: After each import, check scale, pivot, collision count, materials, LODs and names, and save the result.
+NAMES: UE function GetSimpleCollisionCount; UE function GetLodCount; UE function GetNumberMaterials; UE function GetNumberVerts
+VERIFY: A script prints each check with a value for the imported asset and no check is missing.
+AVOID: Do not skip a check because the preview looks right.
+NEEDS: Import settings
+names checked in: the installed engine
 SEE: Data Validation; Asset audit
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Import%20checklist

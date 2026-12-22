@@ -1,4 +1,4 @@
-Vertex shader [General, core]
+Vertex shader [General, core, Reference]
 PLAIN: The shader step that runs once for each corner (vertex) of a triangle and decides where it ends up.
 DO: Move per-vertex work such as sway or bulge into World Position Offset instead of per-pixel maths.
 NAMES: UE prop UMaterial::WorldPositionOffset

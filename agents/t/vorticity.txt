@@ -1,4 +1,4 @@
-Vorticity [General, pro]
+Vorticity [General, pro, Reference]
 PLAIN: A measure of how much a fluid is spinning around at a given point.
 ASK: Increase vorticity so the smoke curls more.
 SEE: Turbulence; Viscosity; Niagara Fluids

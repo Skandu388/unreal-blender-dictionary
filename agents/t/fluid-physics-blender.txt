@@ -1,4 +1,4 @@
-Fluid physics (Blender) [Blender, core]
+Fluid physics (Blender) [Blender, core, Useful]
 PLAIN: Blender's fluid simulation, which makes liquid, smoke and fire using the Mantaflow library.
 DO: Add Fluid physics to an object and choose its type: Domain, Flow or Effector.
 NAMES: Blender prop FluidModifier.fluid_type; Blender modifier Fluid

@@ -1,4 +1,4 @@
-Add-on [Blender, core]
+Add-on [Blender, core, Useful]
 PLAIN: A Python package that adds tools and features to Blender.
 DO: Enable an add-on by its module name and read back that it is enabled.
 NAMES: Blender operator bpy.ops.preferences.addon_enable; Blender API bpy.context.preferences.addons

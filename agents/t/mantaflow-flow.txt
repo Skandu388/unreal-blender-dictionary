@@ -1,4 +1,4 @@
-Mantaflow flow [Blender, core]
+Mantaflow flow [Blender, core, Reference]
 PLAIN: In Blender, an object that adds fluid, smoke or fire to the domain.
 DO: Add an object with Fluid type Flow inside the Domain and set flow_type, flow_behavior and flow_source.
 NAMES: Blender prop FluidFlowSettings.flow_type; Blender prop FluidFlowSettings.flow_behavior; Blender prop FluidFlowSettings.flow_source

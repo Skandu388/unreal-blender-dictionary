@@ -1,4 +1,4 @@
-Build modifier [Blender, pro]
+Build modifier [Blender, pro, Reference]
 PLAIN: Makes the faces of a mesh appear or disappear one after another over time.
 ASK: Add a Build modifier so the faces appear over 60 frames.
 SEE: Mask modifier; Timeline; Modifier

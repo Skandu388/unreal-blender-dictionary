@@ -1,4 +1,4 @@
-Polycount [General, core]
+Polycount [General, core, Useful]
 PLAIN: The number of triangles in a model, the usual measure of how heavy it is.
 DO: Read the triangle count and compare it with the budget.
 NAMES: Blender prop View3DOverlay.show_stats

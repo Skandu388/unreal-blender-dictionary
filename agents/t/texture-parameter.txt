@@ -1,4 +1,4 @@
-Texture parameter [Unreal, core]
+Texture parameter [Unreal, core, Useful]
 PLAIN: A parameter that lets an instance swap which image the Material uses.
 DO: Add a Texture Sample Parameter 2D node, name it and set a default texture so instances can swap it.
 NAMES: UE class UMaterialExpressionTextureSampleParameter2D

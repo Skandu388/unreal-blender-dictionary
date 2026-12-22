@@ -1,5 +1,10 @@
-Outliner [Blender, core]
+Outliner [Blender, core, Essential]
 PLAIN: A list or tree of everything in the file: scenes, collections, objects and their data.
-ASK: Use the Outliner to move the lamps into a Lights collection.
+DO: Use the Outliner to find, rename, hide and reparent objects by name instead of clicking in the viewport.
+NAMES: Blender editor Outliner; Blender prop Object.hide_viewport; Blender operator bpy.ops.outliner.item_rename
+VERIFY: Check bpy.data.objects names match the intended list and collection hierarchy.
+AVOID: Do not rely on the viewport selection to find hidden objects.
+NEEDS: Scene collection
+names checked in: both
 SEE: Collection; Data-block; Orphan data
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Outliner

@@ -1,4 +1,4 @@
-Async loading [Unreal, core]
+Async loading [Unreal, core, Useful]
 PLAIN: Loading an asset in the background so the game does not stall while it waits.
 DO: Load assets without blocking the game thread using a soft reference with Async Load Asset or FStreamableManager.
 NAMES: UE struct FStreamableManager; UE function UAssetManager::GetStreamableManager; UE class UAsyncActionLoadPrimaryAsset

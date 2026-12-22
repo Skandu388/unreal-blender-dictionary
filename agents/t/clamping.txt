@@ -1,4 +1,4 @@
-Clamping [Blender, pro]
+Clamping [Blender, pro, Useful]
 PLAIN: A Cycles limit on how bright a single sample may be, used to remove white speckle noise called fireflies.
 DO: Clamp direct and indirect sample values until fireflies vanish.
 NAMES: Blender prop CyclesRenderSettings.sample_clamp_direct; Blender prop CyclesRenderSettings.sample_clamp_indirect

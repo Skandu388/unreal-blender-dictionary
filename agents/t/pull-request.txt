@@ -1,4 +1,4 @@
-Pull request [General, core]
+Pull request [General, core, Useful]
 PLAIN: A request to the owner of a code repository to take in your change.
 DO: Open a pull request with a summary of what and why, the test evidence and the diff; do not merge your own.
 NAMES: gh pr create

@@ -1,4 +1,4 @@
-Hard light [General, core]
+Hard light [General, core, Useful]
 PLAIN: Light from a small source, which casts sharp-edged, dark shadows.
 DO: Use a small light source so shadow edges stay sharp.
 NAMES: UE prop SourceRadius; UE prop SourceLength; Blender prop PointLight.shadow_soft_size; Blender prop SunLight.angle

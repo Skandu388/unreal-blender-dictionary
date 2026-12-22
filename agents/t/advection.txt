@@ -1,4 +1,4 @@
-Advection [General, pro]
+Advection [General, pro, Reference]
 PLAIN: Carrying a quantity, such as smoke density, along with the flow, like leaves moving on a river.
 ASK: Use a higher-order advection scheme so the smoke stays sharp.
 SEE: Pressure solve; Niagara Fluids; Grid3D collection

@@ -1,4 +1,4 @@
-Foliage mode [Unreal, core]
+Foliage mode [Unreal, core, Essential]
 PLAIN: The editor mode for painting trees, bushes and grass onto surfaces with a brush.
 DO: Open the Foliage mode, add foliage types by dropping static meshes, then paint or place instances.
 NAMES: UE class AInstancedFoliageActor; UE class UFoliageType_InstancedStaticMesh; UE menu Modes > Foliage

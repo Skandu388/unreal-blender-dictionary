@@ -1,4 +1,4 @@
-CPU-bound [General, core]
+CPU-bound [General, core, Essential]
 PLAIN: The game is slow because the main processor cannot finish its work in time, while the graphics card waits.
 DO: Test the limit first: lower the resolution; if frame time does not fall, reduce game-thread work (tick, Blueprints, physics).
 NAMES: UE console command stat unit; UE console variable r.ScreenPercentage

@@ -1,4 +1,4 @@
-Allow Static Lighting [Unreal, pro]
+Allow Static Lighting [Unreal, pro, Useful]
 PLAIN: A project setting that switches the whole baked-lighting system on or off; with it off, Static lights and Lightmass do nothing.
 DO: Switch static lighting off in the project settings when only Lumen is used.
 NAMES: UE cvar r.AllowStaticLighting

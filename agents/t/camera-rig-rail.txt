@@ -1,5 +1,10 @@
-Camera Rig Rail [Unreal, pro]
+Camera Rig Rail [Unreal, pro, Reference]
 PLAIN: A spline track that a camera rides along, like a film dolly track.
-ASK: Put the camera on a Camera Rig Rail and animate it along the street.
+DO: Add a Camera Rig Rail actor, shape its spline, attach the camera and animate the position along the rail.
+NAMES: UE class ACameraRig_Rail; UE prop ACameraRig_Rail.CurrentPositionOnRail
+VERIFY: Changing the position value moves the camera along the spline from start to end.
+AVOID: Never rotate the rail after attaching the camera and keying.
+NEEDS: Cine Camera Actor
+names checked in: the installed engine
 SEE: Camera Rig Crane; Dolly; Cine Camera Actor
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20Rig%20Rail

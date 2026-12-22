@@ -1,5 +1,10 @@
-Space switching [General, pro]
+Space switching [General, pro, Useful]
 PLAIN: A control that lets a part, such as a hand, follow different things at different times: the body, the world or a prop.
-ASK: Add space switching on the hand: world, chest or head.
+DO: Add a switch to change the parent of a control with a driven constraint and a property.
+NAMES: Blender prop parent_switch; Blender constraint Child Of; Blender prop ChildOfConstraint.set_inverse_pending
+VERIFY: Switch the property; the control moves with the new parent and does not jump after snapping.
+AVOID: Do not switch without keying the control and the switch together.
+NEEDS: Constraint
+names checked in: both
 SEE: Child Of constraint; Constraint; Custom property
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Space%20switching

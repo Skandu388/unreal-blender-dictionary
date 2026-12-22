@@ -1,5 +1,11 @@
-Stencil buffer [General, pro]
+Stencil buffer [General, pro, Useful]
 PLAIN: A flat picture floating over the view that a brush paints through: the effect only lands inside the picture.
-ASK: Use a stencil of the scar so it lands exactly on the left eyebrow.
+DO: Project a stencil texture on the surface with the brush Texture mapping set to Stencil.
+NAMES: Blender prop BrushTextureSlot.map_mode; Blender prop Brush.texture_slot
+SET: map_mode = STENCIL
+VERIFY: Read back map_mode is STENCIL; a stroke transfers the stencil's pattern onto the surface.
+AVOID: Never apply a stencil before the surface is smooth.
+NEEDS: Brush
+names checked in: the manual
 SEE: Custom depth and stencil; Outline; Depth buffer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stencil%20buffer

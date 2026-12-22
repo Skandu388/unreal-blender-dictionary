@@ -1,4 +1,4 @@
-Composition over inheritance [General, core]
+Composition over inheritance [General, core, Useful]
 PLAIN: A design habit: build things by putting together small parts that each do one job, instead of long chains of parent and child classes.
 DO: Build behaviour by adding Components to Actors instead of deep parent chains.
 NAMES: UE class UActorComponent

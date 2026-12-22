@@ -1,4 +1,5 @@
-Geometry Nodes (modifier) [Blender, core]
+Geometry Nodes (modifier) [Blender, core, Useful]
+SAME AS: Geometry Nodes
 PLAIN: Runs a geometry node tree as a modifier on an object.
 DO: Add the Geometry Nodes modifier and assign the node group to it.
 NAMES: Blender modifier Geometry Nodes; Blender enum NODES; Blender prop NodesModifier.node_group

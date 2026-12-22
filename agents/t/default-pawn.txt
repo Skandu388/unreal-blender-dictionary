@@ -1,4 +1,4 @@
-Default Pawn [Unreal, core]
+Default Pawn [Unreal, core, Useful]
 PLAIN: The body the Game Mode gives a new player when you have not chosen one.
 DO: Set Default Pawn Class in the Game Mode.
 NAMES: UE property AGameModeBase::DefaultPawnClass; UE class ADefaultPawn; UE class ASpectatorPawn

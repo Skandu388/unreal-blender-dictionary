@@ -1,4 +1,4 @@
-Cone emitter [Unreal, core]
+Cone emitter [Unreal, core, Reference]
 PLAIN: Particles sent out inside a cone shape, like a spray or a torch beam.
 DO: Place particles with ConeLocation in Particle Spawn and aim them with AddVelocityInCone using the same angle.
 NAMES: UE module ConeLocation; UE module AddVelocityInCone

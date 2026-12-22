@@ -1,4 +1,4 @@
-Rigid body simulation [General, core]
+Rigid body simulation [General, core, Useful]
 PLAIN: A simulation of solid objects that fall, bounce and collide without changing shape.
 DO: Add the Rigid Body to each object, create the world once, and play the timeline to run it.
 NAMES: Blender op bpy.ops.rigidbody.object_add; Blender op bpy.ops.rigidbody.world_add; Blender prop Scene.rigidbody_world

@@ -1,5 +1,10 @@
-LOD for skeletal meshes [Unreal, pro]
+LOD for skeletal meshes [Unreal, pro, Useful]
 PLAIN: Simpler versions of a character used at a distance, with fewer triangles and often fewer bones.
-ASK: Generate 3 LODs for the character and remove the finger bones at LOD 2.
+DO: Make LODs for the Skeletal Mesh, and set the screen size per LOD; use a shared LOD Settings asset for a group of meshes.
+NAMES: UE struct FSkeletalMeshLODInfo; UE class USkeletalMeshLODSettings; UE prop ScreenSize; UE prop BonesToRemove; UE cvar r.SkeletalMeshLODBias
+VERIFY: Move the camera back; the viewport's LOD shows the next level at the planned screen size, with no pop.
+AVOID: Do not remove bones that are used by the animation or sockets.
+NEEDS: Skeletal Mesh Editor
+names checked in: the installed engine
 SEE: LOD; Skeletal Mesh; Animation Budget Allocator
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=LOD%20for%20skeletal%20meshes

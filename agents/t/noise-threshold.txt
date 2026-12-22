@@ -1,5 +1,10 @@
-Noise threshold [Blender, core]
+Noise threshold [Blender, core, Useful]
 PLAIN: Cycles stops adding samples to pixels that are already clean and focuses on noisy ones.
-ASK: Turn on adaptive sampling with a noise threshold of 0.01.
+DO: Enable adaptive sampling and set its threshold.
+NAMES: Blender prop CyclesRenderSettings.use_adaptive_sampling; Blender prop CyclesRenderSettings.adaptive_threshold; Blender prop CyclesRenderSettings.adaptive_min_samples
+VERIFY: Read the values back; clean areas must stop early.
+AVOID: Do not set min samples to zero.
+NEEDS: Fireflies
+names checked in: the manual
 SEE: Sampling; Denoising; Cycles
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Noise%20threshold

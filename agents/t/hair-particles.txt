@@ -1,4 +1,5 @@
-Hair particles [Blender, pro]
+Hair particles [Blender, pro, Reference]
+USE INSTEAD: Hair for games (strand hair route)
 PLAIN: Blender's older hair method made with a particle system of type Hair.
 ASK: Convert the hair particles to the newer hair curves.
 SEE: Hair curves; Particle system (Blender)

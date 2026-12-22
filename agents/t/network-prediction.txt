@@ -1,4 +1,4 @@
-Network Prediction [Unreal, pro]
+Network Prediction [Unreal, pro, Useful]
 PLAIN: An Unreal plugin that supplies the building blocks for predicting and rolling back networked movement and similar systems.
 ASK: Check whether the Network Prediction plugin fits before writing our own rollback.
 SEE: Mover; Rollback; Prediction and reconciliation

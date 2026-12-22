@@ -1,4 +1,4 @@
-View layer [Blender, core]
+View layer [Blender, core, Useful]
 PLAIN: A named combination of collections and render settings that is rendered as its own set of images.
 ASK: Make a second view layer that renders only the characters.
 SEE: Collection; Compositor; Render pass

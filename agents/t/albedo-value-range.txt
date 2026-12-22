@@ -1,4 +1,4 @@
-Albedo value range [General, pro]
+Albedo value range [General, pro, Useful]
 PLAIN: Real surfaces send back only part of the light: Epic's table of measured base colour for non-metals gives charcoal 0.02 and fresh snow 0.81.
 DO: Keep Base Color values inside a plausible reflectance range, not pure black or white.
 NAMES: Blender node ShaderNodeBsdfPrincipled input Base Color; UE material property Base Color

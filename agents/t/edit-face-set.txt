@@ -1,5 +1,10 @@
-Edit Face Set [Blender, expert]
+Edit Face Set [Blender, expert, Reference]
 PLAIN: A single-click tool that changes the face set under the cursor: grow, shrink, delete geometry, fair positions and more.
-ASK: Grow the face set of the shoulder plate by one ring of faces with Edit Face Set.
+DO: Edit a face set's area with the Edit Face Set tool (grow, shrink, fill holes, delete geometry).
+NAMES: Blender operator bpy.ops.sculpt.face_set_edit
+VERIFY: Face set boundary shifts in the viewport after the edit.
+AVOID: Never edit face sets after remeshing; face sets are lost.
+NEEDS: Face Sets
+names checked in: the manual
 SEE: Face Sets; Initialize Face Sets
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edit%20Face%20Set

@@ -1,4 +1,4 @@
-LOD [General, core]
+LOD [General, core, Essential]
 PLAIN: Level of detail: several versions of one model, from detailed to simple, swapped as it gets further from the camera.
 DO: Add lower-detail versions of a mesh with falling triangle counts and set the screen sizes at which each takes over.
 NAMES: UE property UStaticMesh LOD Group; UE function UStaticMeshComponent::SetForcedLodModel; UE console variable r.StaticMeshLODDistanceScale; UE console variable r.ForceLOD

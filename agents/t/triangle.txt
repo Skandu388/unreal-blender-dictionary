@@ -1,4 +1,4 @@
-Triangle [General, core]
+Triangle [General, core, Essential]
 PLAIN: A face with exactly three sides.
 DO: Select triangles and convert them where possible.
 NAMES: Blender operator mesh.tris_convert_to_quads; Blender operator mesh.quads_convert_to_tris

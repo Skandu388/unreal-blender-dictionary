@@ -1,5 +1,9 @@
-Radial symmetry [Blender, pro]
+Radial symmetry [Blender, pro, Reference]
 PLAIN: Repeating each stroke around an axis a set number of times within 360 degrees.
-ASK: Use radial symmetry with six repeats to sculpt the flower petals.
+DO: Set radial symmetry counts on the axis to sculpt repeating shapes around a centre.
+NAMES: Blender prop Sculpt.radial_symmetry; Blender prop Mesh.use_mirror_x
+VERIFY: Read back Sculpt.radial_symmetry; one stroke is repeated by the set count around the axis.
+AVOID: Never combine radial and mirror symmetry unintentionally.
+names checked in: the manual
 SEE: Symmetry; Hard-surface sculpting
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Radial%20symmetry

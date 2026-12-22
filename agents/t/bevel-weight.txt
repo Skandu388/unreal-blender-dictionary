@@ -1,4 +1,4 @@
-Bevel weight [Blender, pro]
+Bevel weight [Blender, pro, Useful]
 PLAIN: A per-edge value that says how strongly the Bevel modifier rounds that edge.
 DO: Set bevel weights on the edges to bevel and limit the modifier by weight.
 NAMES: Blender operator transform.edge_bevelweight; Blender modifier Bevel

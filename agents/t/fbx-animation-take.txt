@@ -1,5 +1,10 @@
-FBX animation take [General, pro]
+FBX animation take [General, pro, Reference]
 PLAIN: A named animation clip stored inside an FBX file; one file can hold several.
-ASK: Export every action as a separate take in the FBX.
+DO: Export each action as a named take with bake_anim_use_all_actions on, and use unique action names.
+NAMES: Blender prop bake_anim_use_all_actions; Blender prop bake_anim_use_nla_strips; Blender operator bpy.ops.export_scene.fbx; UE class UAnimSequence
+VERIFY: Import the FBX; Unreal creates one Animation Sequence per take with the action's name.
+AVOID: Do not leave test actions with a fake user; they export.
+NEEDS: Export animation clip
+names checked in: the installed engine
 SEE: FBX; Action; Animation Sequence
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=FBX%20animation%20take

@@ -1,4 +1,4 @@
-Wave modifier [Blender, expert]
+Wave modifier [Blender, expert, Reference]
 PLAIN: Adds a moving wave across a mesh.
 ASK: Add a Wave modifier to the plane for a ripple moving along X.
 SEE: Displace modifier; Ocean modifier; Timeline

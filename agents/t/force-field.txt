@@ -1,4 +1,4 @@
-Force field [Blender, core]
+Force field [Blender, core, Reference]
 PLAIN: Blender objects that push or pull physics and particles, such as wind, vortex and turbulence.
 ASK: Add a Wind force field pointing right at strength 5.
 SEE: Cloth modifier; Particle System modifier; Empty

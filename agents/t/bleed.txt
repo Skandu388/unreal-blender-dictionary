@@ -1,4 +1,4 @@
-Bleed [General, core]
+Bleed [General, core, Useful]
 PLAIN: Colour that leaks across an island's edge into its neighbour or the empty background, usually seen as thin coloured lines at seams.
 DO: Extend island colours outward past each island edge so filtering never reads the neighbour.
 NAMES: Blender prop BakeSettings.margin; Blender prop BakeSettings.margin_type

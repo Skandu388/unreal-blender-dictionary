@@ -1,5 +1,10 @@
-Real time capture [Unreal, pro]
+Real time capture [Unreal, pro, Useful]
 PLAIN: A Sky Light setting that re-photographs the sky every frame, so the lighting follows a changing sky such as a moving sun or moving clouds.
-ASK: Turn on Real Time Capture on the Sky Light, set it Movable, so it follows the moving sun.
+DO: Enable Real Time Capture on the Sky Light.
+NAMES: UE prop bRealTimeCapture; UE cvar r.SkyLight.RealTimeReflectionCapture
+VERIFY: Changing the sky must change lighting at once.
+AVOID: Do not use for static skies.
+NEEDS: Sky Light
+names checked in: the installed engine
 SEE: Sky Light; Sky Atmosphere; Time of day
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Real%20time%20capture

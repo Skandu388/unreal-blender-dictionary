@@ -1,4 +1,4 @@
-Negative scale [Blender, pro]
+Negative scale [Blender, pro, Useful]
 PLAIN: A scale value below zero, which mirrors an object on that axis.
 DO: Apply negative scale and recalculate normals.
 NAMES: Blender operator object.transform_apply; Blender operator mesh.normals_make_consistent

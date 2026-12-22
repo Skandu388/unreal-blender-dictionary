@@ -1,4 +1,4 @@
-Thin film [Blender, expert]
+Thin film [Blender, expert, Reference]
 PLAIN: A rainbow shift in colour from thin layers, like soap bubbles or oil.
 ASK: Add thin film iridescence to the bubble.
 SEE: Substrate slab; Fresnel; Principled BSDF

@@ -1,4 +1,4 @@
-Auto merge [Blender, pro]
+Auto merge [Blender, pro, Reference]
 PLAIN: An option that merges vertices automatically when you drag them onto each other.
 DO: Enable Auto Merge so moved vertices weld.
 NAMES: Blender prop ToolSettings.use_mesh_automerge

@@ -1,5 +1,10 @@
-Parallax [General, core]
+Parallax [General, core, Useful]
 PLAIN: Nearby things appearing to shift more than far things when your viewpoint moves.
-ASK: Add layers for stronger parallax in the dolly shot.
+DO: Place objects at different depths and move the camera sideways so near things shift more than far ones.
+NAMES: none needed
+VERIFY: Two frames of a sideways camera move show near objects shifting more pixels than distant ones.
+AVOID: Never move the camera on a flat painted backdrop that has no depth layers.
+NEEDS: Depth staging
+no names checked
 SEE: Dolly; Truck; Depth staging
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Parallax

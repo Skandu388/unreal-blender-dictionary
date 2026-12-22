@@ -1,4 +1,4 @@
-Dust [General, core]
+Dust [General, core, Useful]
 PLAIN: Fine soft particles kicked up by footsteps, landings and impacts.
 DO: Emit soft translucent sprites with low opacity, slow rise, strong drag and an alpha fade over life.
 NAMES: UE module DragForce; UE module ScaleColor; UE module ScaleSpriteSize

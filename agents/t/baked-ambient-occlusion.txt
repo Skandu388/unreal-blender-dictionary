@@ -1,4 +1,4 @@
-Baked ambient occlusion [General, core]
+Baked ambient occlusion [General, core, Useful]
 PLAIN: Baking ambient occlusion, the soft darkening in crevices, into a texture.
 DO: Bake ambient occlusion into a texture and plug it into the material AO input or a lightmap.
 NAMES: Blender prop BakeSettings.type; Blender operator bpy.ops.object.bake; Blender prop CyclesRenderSettings.bake_type

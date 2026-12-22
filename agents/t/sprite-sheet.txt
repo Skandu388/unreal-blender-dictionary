@@ -1,5 +1,10 @@
-Sprite sheet [General, pro]
+Sprite sheet [General, pro, Reference]
 PLAIN: A single image that holds many small pictures, such as the frames of an animation.
-ASK: Make an 8 by 8 sprite sheet for the explosion.
+DO: Pack the frames into one image with equal cells and record rows, columns and frame rate.
+NAMES: none needed
+VERIFY: Frame N of the sheet shows the Nth animation frame when sampled by row and column.
+AVOID: Do not mix cell sizes.
+NEEDS: Texture atlas
+no names checked
 SEE: Texture budget; Texture atlas; Alpha channel
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sprite%20sheet

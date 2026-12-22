@@ -1,4 +1,4 @@
-Sine and cosine [General, core]
+Sine and cosine [General, core, Reference]
 PLAIN: Smooth waves that swing between -1 and 1 forever.
 ASK: Use a sine wave on time to make the lamp bob up and down.
 SEE: Delta time; Remap; Lerp

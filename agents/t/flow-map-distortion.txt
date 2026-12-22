@@ -1,4 +1,4 @@
-Flow map distortion [General, core]
+Flow map distortion [General, core, Reference]
 PLAIN: Parts of the texture that look stretched, squashed or sheared because the flat UV shape differs from the real 3D shape.
 DO: Reduce stretch with Minimize Stretch and check with a checker map.
 NAMES: Blender operator bpy.ops.uv.minimize_stretch; Blender prop SpaceUVEditor.show_stretch

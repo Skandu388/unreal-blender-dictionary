@@ -1,4 +1,4 @@
-Index Switch [Blender, pro]
+Index Switch [Blender, pro, Reference]
 PLAIN: A node that outputs one of its inputs chosen by a whole-number index; only the chosen input is evaluated.
 ASK: Use an Index Switch node to pick the rock variant by index.
 SEE: Menu Switch; Index; Geometry Nodes

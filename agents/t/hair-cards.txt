@@ -1,4 +1,4 @@
-Hair cards [Unreal, core]
+Hair cards [Unreal, core, Useful]
 PLAIN: Flat strips with a hair picture on them, used to fake many strands cheaply.
 ASK: Build hair cards with a strand alpha texture instead of strand grooming for mobile.
 SEE: Hair shading model; Masked; Dithered opacity

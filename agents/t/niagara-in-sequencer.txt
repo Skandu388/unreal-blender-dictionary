@@ -1,4 +1,4 @@
-Niagara in Sequencer [Unreal, pro]
+Niagara in Sequencer [Unreal, pro, Useful]
 PLAIN: Playing a Niagara effect inside a Sequencer shot so it can be scrubbed, replayed and rendered along with the film.
 ASK: Pre-warm and fix the seed on the effect so it scrubs properly in Sequencer.
 SEE: Warm-up; Determinism

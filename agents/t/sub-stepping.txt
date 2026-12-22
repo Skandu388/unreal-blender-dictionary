@@ -1,4 +1,4 @@
-Sub-stepping [General, pro]
+Sub-stepping [General, pro, Useful]
 PLAIN: Running the physics several smaller times within one frame to keep fast or stiff things stable.
 ASK: Turn on physics sub-stepping with 4 sub-steps, because the ragdoll is jittering.
 SEE: Time step; CCD; Solver

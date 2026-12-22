@@ -1,5 +1,10 @@
-Cutscene [General, core]
+Cutscene [General, core, Essential]
 PLAIN: A sequence in a game that is not interactive and interrupts play, used for story, mood or showing what the player did.
-ASK: Add a 20 second cutscene when the boss appears, skippable.
+DO: Build the non-interactive scene as a Level Sequence and play it from gameplay, with player control paused.
+NAMES: UE class ULevelSequence; UE class ALevelSequenceActor; UE class ULevelSequencePlayer; UE struct FMovieSceneSequencePlaybackSettings
+VERIFY: Trigger playback in the running game: the sequence plays to its last frame, then control returns.
+AVOID: Never leave the player free to walk out of the framed shot.
+NEEDS: Level Sequence
+names checked in: the installed engine
 SEE: In-game cinematic; Sequencer in gameplay; Pre-rendered cutscene
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cutscene

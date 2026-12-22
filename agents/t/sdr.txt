@@ -1,4 +1,4 @@
-SDR [General, core]
+SDR [General, core, Reference]
 PLAIN: Standard dynamic range: the older, ordinary brightness range of screens and video, with white at around 100 nits in the standard.
 ASK: Check the SDR version looks right as well as the HDR one.
 SEE: HDR; Tone mapping

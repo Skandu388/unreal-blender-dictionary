@@ -1,4 +1,4 @@
-Input Mapping Context [Unreal, core]
+Input Mapping Context [Unreal, core, Essential]
 PLAIN: An asset that links keys and buttons to Input Actions, and can be switched on or off by priority.
 DO: Create an Input Mapping Context asset, map keys to Input Actions and add it with AddMappingContext at priority.
 NAMES: UE class UInputMappingContext; UE function UInputMappingContext::MapKey; UE function UEnhancedInputLocalPlayerSubsystem::AddMappingContext

@@ -1,4 +1,4 @@
-Dynamic music [General, pro]
+Dynamic music [General, pro, Useful]
 PLAIN: Music that changes as things happen in the game.
 ASK: Use dynamic music that gets more intense when combat starts.
 SEE: Vertical layering; Horizontal re-sequencing; Stinger

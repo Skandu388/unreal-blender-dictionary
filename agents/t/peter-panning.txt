@@ -1,5 +1,10 @@
-Peter-panning [General, pro]
+Peter-panning [General, pro, Useful]
 PLAIN: A shadow error where the shadow detaches from its object, so the object seems to float above the surface.
-ASK: The shadows float off the feet; lower the shadow bias to fix peter-panning.
+DO: Reduce the shadow bias so the shadow touches the object.
+NAMES: UE prop ShadowBias; UE prop ShadowSlopeBias; Blender prop Light.shadow_filter_radius
+VERIFY: A close screenshot must show contact between object and shadow.
+AVOID: Do not raise bias.
+NEEDS: Shadow bias
+names checked in: the installed engine
 SEE: Shadow bias; Shadow acne; Contact shadows
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Peter-panning

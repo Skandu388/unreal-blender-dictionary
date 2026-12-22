@@ -1,4 +1,4 @@
-Animation [General, core]
+Animation [General, core, Essential]
 PLAIN: Making things change over time by giving their values different settings on different frames.
 DO: Change a value over time by setting keys on it at different frames, then play the frame range to read the result.
 NAMES: Blender operator bpy.ops.anim.keyframe_insert_by_name; Blender prop RenderSettings.fps; Blender prop Scene.frame_start; Blender prop Scene.frame_end

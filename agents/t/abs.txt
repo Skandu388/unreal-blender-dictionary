@@ -1,4 +1,4 @@
-Abs [General, pro]
+Abs [General, pro, Reference]
 PLAIN: A node removing the minus sign from a number.
 DO: Add an Abs node to turn negative values positive, for example to mirror a -1 to 1 wave.
 NAMES: UE class UMaterialExpressionAbs

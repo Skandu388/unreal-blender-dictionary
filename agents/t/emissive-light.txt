@@ -1,4 +1,4 @@
-Emissive light [Both, core]
+Emissive light [Both, core, Essential]
 PLAIN: A glowing material (like a neon sign or screen) that also throws real light on nearby surfaces.
 DO: Give the glowing material an emissive output and let Lumen or baking turn it into light.
 NAMES: UE material property MP_EmissiveColor; Blender node Emission; Blender node Principled BSDF

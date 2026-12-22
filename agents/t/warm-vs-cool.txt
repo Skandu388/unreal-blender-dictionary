@@ -1,4 +1,4 @@
-Warm vs cool [General, core]
+Warm vs cool [General, core, Reference]
 PLAIN: Reds, oranges and yellows feel warm; blues feel cool.
 ASK: Make the key light warm and the shadows cool.
 SEE: Colour temperature; Complementary colours

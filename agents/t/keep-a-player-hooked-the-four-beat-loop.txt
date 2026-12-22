@@ -1,4 +1,4 @@
-Keep a player hooked: the four-beat loop [General, core]
+Keep a player hooked: the four-beat loop [General, core, Essential]
 PLAIN: A way to pace an intro, a quest or a level so the player always has a reason to go on.
 DO: Structure each quest, level or intro as four beats: stakes (someone to care about, something to lose, a clock), a big question, a head fake, then an instant rehook that opens a smaller loop.
 NAMES: none needed

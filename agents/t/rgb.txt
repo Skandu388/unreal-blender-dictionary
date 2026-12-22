@@ -1,5 +1,10 @@
-RGB [General, core]
+RGB [General, core, Reference]
 PLAIN: Describing a colour as a mix of red, green and blue light.
-ASK: Set the colour to RGB 255, 128, 0.
+DO: Handle colour as three channels red, green and blue, and split or merge them when only one channel should change.
+NAMES: UE struct FLinearColor; UE struct FColor; Blender node ShaderNodeSeparateColor; Blender node ShaderNodeCombineColor
+VERIFY: Split and recombine a colour: the result equals the original; a pure (1,0,0) shows only the red channel.
+AVOID: Never treat a mask or normal map's channels as colour.
+NEEDS: Additive mixing; Alpha channel
+names checked in: both
 SEE: Additive mixing; HSV; Hex colour
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=RGB

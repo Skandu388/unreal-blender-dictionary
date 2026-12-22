@@ -1,4 +1,4 @@
-UV packing [Blender, core]
+UV packing [Blender, core, Useful]
 PLAIN: Arranging the islands inside the 0-1 square so as little space as possible is wasted.
 DO: Pack all UV islands into the 0 to 1 square with a margin that avoids bleeding.
 NAMES: Blender operator bpy.ops.uv.pack_islands; Blender operator bpy.ops.uv.average_islands_scale

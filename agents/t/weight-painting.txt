@@ -1,5 +1,11 @@
-Weight painting [Blender, core]
+Weight painting [Blender, core, Essential]
 PLAIN: Assigning vertices to a vertex group with a weight between 0 and 1, by painting on the mesh.
-ASK: Switch to Weight Paint mode and fix the shoulder weights after Auto Weights.
+DO: Paint each vertex weight between 0 and 1 and normalise so the total per vertex is 1.
+NAMES: Blender operator bpy.ops.object.vertex_group_normalize_all; Blender operator bpy.ops.object.vertex_group_limit_total
+SET: limit total 4 per vertex
+VERIFY: Sum group weights per vertex with a script; each total must be 1.0 and at most the influence limit.
+AVOID: Do not exceed the engine's per-vertex bone influence limit.
+NEEDS: Vertex group; Pose mode
+names checked in: both
 SEE: Vertex group; Auto weights; Skin weights
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weight%20painting

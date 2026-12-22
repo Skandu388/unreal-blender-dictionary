@@ -1,4 +1,5 @@
-Mantaflow domain [Blender, core]
+Mantaflow domain [Blender, core, Useful]
+SAME AS: Domain (fluid simulation)
 PLAIN: In Blender, the box object that holds the whole fluid simulation, set to Liquid or Gas.
 DO: Bake the Domain data, then the mesh, with the fluid operators, after setting resolution and cache folder.
 NAMES: Blender op bpy.ops.fluid.bake_data; Blender op bpy.ops.fluid.bake_mesh; Blender prop FluidDomainSettings.cache_directory

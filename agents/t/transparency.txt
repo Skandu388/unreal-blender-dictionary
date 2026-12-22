@@ -1,4 +1,4 @@
-Transparency [General, core]
+Transparency [General, core, Useful]
 PLAIN: Seeing clearly through something.
 ASK: Make the window glass transparent so the room behind is visible.
 SEE: Translucency; Alpha channel

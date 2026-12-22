@@ -1,5 +1,10 @@
-Inertialization [Unreal, expert]
+Inertialization [Unreal, expert, Useful]
 PLAIN: A smooth way of blending between animations that continues the old motion's velocity instead of crossfading both.
-ASK: Use inertialization for the transitions to reduce the pops.
+DO: Add an Inertialization node after the blend in the AnimGraph and set the transition to it instead of a cross-fade.
+NAMES: UE struct FAnimNode_Inertialization; UE cvar a.AnimNode.Inertialization.Enable
+VERIFY: Switch states; the pose settles to the new clip with no cross-fade blend of the two clips.
+AVOID: Do not skip the node when the transitions use a zero blend time.
+NEEDS: Pose Search
+names checked in: the installed engine
 SEE: Blend time; Motion Matching; Transition
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Inertialization

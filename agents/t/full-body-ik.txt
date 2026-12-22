@@ -1,5 +1,10 @@
-Full Body IK [Unreal, pro]
+Full Body IK [Unreal, pro, Essential]
 PLAIN: A solver that moves the whole body at once to reach goals such as feet and hands, so the rest of the body follows naturally.
-ASK: Use Full Body IK so the hands reach the door handle with the body following.
+DO: Add a Full Body IK solver to the IK Rig with a root bone and goals, or use the Control Rig Full Body IK node.
+NAMES: UE class UIKRigFBIKSolver; UE struct FRigUnit_FullbodyIK; UE plugin Full Body IK
+VERIFY: Drag a goal; the whole body (hips, spine, limbs) reaches it without a bone moving past its limits.
+AVOID: Do not forget the Root Bone; the solver gives no result.
+NEEDS: IK Rig; Control Rig
+names checked in: the installed engine
 SEE: Inverse kinematics; IK Rig; Control Rig
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Full%20Body%20IK

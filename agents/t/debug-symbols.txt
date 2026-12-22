@@ -1,5 +1,10 @@
-Debug symbols [General, pro]
+Debug symbols [General, pro, Useful]
 PLAIN: Information that maps parts of a compiled program back to names in the source code.
-ASK: Archive the debug symbols for every release.
+DO: Build and store the symbol files next to each build and name them with the build id.
+NAMES: UE UAT argument -nodebuginfo
+VERIFY: The symbol file exists for the build and a crash stack shows function names.
+AVOID: Never delete symbols of a released build.
+NEEDS: Crash dump
+names checked in: the installed engine
 SEE: Crash dump; Crash reporter; Shipping build
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Debug%20symbols

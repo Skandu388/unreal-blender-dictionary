@@ -1,4 +1,4 @@
-Array modifier [Blender, core]
+Array modifier [Blender, core, Useful]
 PLAIN: Makes several copies of an object and lays them out in a line, a circle or a custom pattern.
 DO: Add an Array modifier with a count and a relative or constant offset to repeat the object.
 NAMES: Blender modifier Array; Blender prop ArrayModifier.count

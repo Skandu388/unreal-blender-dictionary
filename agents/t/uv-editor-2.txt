@@ -1,4 +1,4 @@
-UV Editor [Unreal, pro]
+UV Editor [Unreal, pro, Essential]
 PLAIN: Unreal's own window for looking at and editing a mesh's UV layout inside the editor.
 ASK: Open the UV Editor on this static mesh and run the Texel Density tool so every island matches.
 SEE: Texel density; Island; UV map

@@ -1,4 +1,4 @@
-Collision channel [Unreal, core]
+Collision channel [Unreal, core, Essential]
 PLAIN: A named category of collision.
 DO: Add object or trace channels in Project Settings > Engine > Collision and set response per channel.
 NAMES: UE enum ECollisionChannel; UE enum ECollisionResponse; UE function UPrimitiveComponent::SetCollisionResponseToChannel

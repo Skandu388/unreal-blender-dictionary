@@ -1,4 +1,4 @@
-Game Mode [Unreal, core]
+Game Mode [Unreal, core, Essential]
 PLAIN: The rulebook of a match: which Pawn players get, where they start, how the game is won.
 DO: Create AGameModeBase subclass, set it in World Settings > GameMode Override or Project Settings.
 NAMES: UE class AGameModeBase; UE class AGameMode; UE property AGameModeBase::DefaultPawnClass; UE property AGameModeBase::PlayerControllerClass

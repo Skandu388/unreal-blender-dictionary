@@ -1,4 +1,4 @@
-BT Task [Unreal, core]
+BT Task [Unreal, core, Useful]
 PLAIN: A leaf of a Behavior Tree that does something, such as move to a point or wait.
 DO: Subclass UBTTaskNode, implement ExecuteTask and return Succeeded, Failed or InProgress.
 NAMES: UE class UBTTaskNode; UE function UBTTaskNode::ExecuteTask; UE function UBTTaskNode::FinishLatentTask

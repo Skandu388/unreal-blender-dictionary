@@ -1,4 +1,4 @@
-Golden hour [General, core]
+Golden hour [General, core, Useful]
 PLAIN: The time shortly after sunrise or before sunset when sunlight is warmer and softer than at midday.
 DO: Set the sun low in the sky with a warm colour and long shadows.
 NAMES: UE class UDirectionalLightComponent; UE prop bUseTemperature; UE prop Temperature; Blender prop SunLight.angle

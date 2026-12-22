@@ -1,5 +1,10 @@
-Value contrast [General, core]
+Value contrast [General, core, Useful]
 PLAIN: The difference between dark and bright areas of a picture.
-ASK: Increase the value contrast so the hero stands out from the background.
+DO: Raise or lower contrast with the global ColorContrast value of the post process settings.
+NAMES: UE struct FPostProcessSettings, property ColorContrast (FVector4); UE property ToneCurveAmount; Blender prop scene.view_settings.look
+VERIFY: Compare the luminance histogram of two screenshots from the same camera: the spread between darkest and brightest widens or narrows.
+AVOID: Do not fix a flat image by contrast alone; check exposure and tone mapper first.
+NEEDS: Tone mapper; Exposure and gamma
+names checked in: both
 SEE: Value; Dynamic range; Colour grading
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Value%20contrast

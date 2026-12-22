@@ -1,4 +1,4 @@
-Trim sheet [General, pro]
+Trim sheet [General, pro, Essential]
 PLAIN: One texture holding a library of surface strips (edges, panels, pipes) that many models reuse by lining their UVs up with the strips.
 DO: Place UV islands over the strips of a shared texture sheet.
 NAMES: Blender operator bpy.ops.uv.pack_islands

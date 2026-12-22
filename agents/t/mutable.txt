@@ -1,5 +1,10 @@
-Mutable [Unreal, expert]
+Mutable [Unreal, expert, Reference]
 PLAIN: An Unreal system for building customisable characters at runtime, combining parts such as bodies, clothes and morphs into one optimised mesh.
-ASK: Use Mutable so players can combine outfits into one mesh.
+DO: Make a Customizable Object with parts and parameters, compile it and give it to a character.
+NAMES: UE class UCustomizableObject; UE plugin Mutable
+VERIFY: After the compile, changing a parameter changes the mesh at run time.
+AVOID: Do not enable without matching skeletons for the parts.
+NEEDS: Skeletal Mesh Editor
+names checked in: the installed engine
 SEE: Skeletal Mesh; LOD for skeletal meshes; Morph target
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mutable

@@ -1,4 +1,4 @@
-Max Channels [Unreal, pro]
+Max Channels [Unreal, pro, Reference]
 PLAIN: The most sounds the engine plays at the same time; extra, quieter ones are dropped.
 ASK: Cap voice count to 32.
 SEE: Concurrency; Audio thread

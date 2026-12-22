@@ -1,4 +1,4 @@
-Dynamic parameter [Unreal, pro]
+Dynamic parameter [Unreal, pro, Useful]
 PLAIN: A way to send extra per-particle numbers from Niagara into a material.
 ASK: Send the particle age through a Dynamic Parameter to drive the dissolve.
 SEE: Parameter; Flipbook; Material for particles

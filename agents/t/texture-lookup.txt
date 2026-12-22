@@ -1,4 +1,4 @@
-Texture lookup [General, pro]
+Texture lookup [General, pro, Reference]
 PLAIN: One reading of a texture's value in a shader.
 DO: Read texture values through a Texture Sample node.
 NAMES: UE class UMaterialExpressionTextureSample; Blender node ShaderNodeTexImage

@@ -1,4 +1,4 @@
-Hit spark [General, core]
+Hit spark [General, core, Useful]
 PLAIN: Small bright streaks thrown off when metal hits something.
 DO: Emit a short burst of Velocity Aligned sprites with gravity and drag, fading in under half a second.
 NAMES: UE enum ENiagaraSpriteAlignment; UE module SpawnBurst_Instantaneous; UE module GravityForce; UE module DragForce

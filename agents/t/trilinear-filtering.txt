@@ -1,4 +1,4 @@
-Trilinear filtering [General, pro]
+Trilinear filtering [General, pro, Reference]
 PLAIN: Bilinear plus blending between two mip levels, to hide the jump between them.
 ASK: Use trilinear filtering to hide the mip transitions.
 SEE: Bilinear filtering; Mipmap; Anisotropic filtering

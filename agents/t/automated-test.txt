@@ -1,5 +1,10 @@
-Automated test [General, pro]
+Automated test [General, pro, Useful]
 PLAIN: A test that a program runs by itself instead of a person, for example a unit test that checks a small piece of code.
-ASK: Add an automated test for the damage calculation.
+DO: Write the test as code that exits non-zero on failure, and run it from the build command.
+NAMES: UE class FAutomationTestBase; UE macro IMPLEMENT_SIMPLE_AUTOMATION_TEST; UE console command Automation RunTests
+VERIFY: The run prints the test name and Success, or a failure line with the cause.
+AVOID: Never write a test that depends on timing luck.
+NEEDS: Smoke test
+names checked in: the installed engine
 SEE: Screenshot comparison; Smoke test; CI/CD
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Automated%20test

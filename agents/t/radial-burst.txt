@@ -1,4 +1,4 @@
-Radial burst [Unreal, core]
+Radial burst [Unreal, core, Reference]
 PLAIN: Particles thrown out from a point in all directions at once.
 DO: Start from the template RadialBurst or OmnidirectionalBurst and set the spawn count and speed.
 NAMES: UE module RadialBurst; UE module OmnidirectionalBurst; UE module SpawnBurst_Instantaneous

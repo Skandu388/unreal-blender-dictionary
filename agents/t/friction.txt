@@ -1,4 +1,4 @@
-Friction [Both, core]
+Friction [Both, core, Useful]
 PLAIN: How much a surface resists sliding.
 DO: Set Friction and Friction Combine Mode on a Physical Material; in Blender set rigid body friction.
 NAMES: UE class UPhysicalMaterial; UE prop Friction; UE prop FrictionCombineMode; Blender prop RigidBodyObject.friction

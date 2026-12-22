@@ -1,4 +1,4 @@
-HUD [Unreal, core]
+HUD [Unreal, core, Useful]
 PLAIN: The old on-screen layer for drawing text, health bars and crosshairs directly from code.
 DO: Subclass AHUD, set it in Game Mode and draw in DrawHUD; prefer UMG for widgets.
 NAMES: UE class AHUD; UE function AHUD::DrawHUD; UE property AGameModeBase::HUDClass

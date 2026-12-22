@@ -1,10 +1,10 @@
-Intensity [Both, core]
+Intensity [Both, core, Essential]
 PLAIN: How strong a light is.
-DO: Set Intensity and IntensityUnits on each light with a unit suited to its type.
-NAMES: UE prop Intensity; UE prop IntensityUnits; UE enum ELightUnits; Blender prop AreaLight.energy; Blender prop SunLight.energy
-VERIFY: Read Intensity and IntensityUnits back; compare a screenshot against a grey card at the expected brightness.
-AVOID: Do not copy a number between light types; units differ.
-NEEDS: Light units
+DO: Set light strength in a stated unit and compare lights only in the same unit.
+NAMES: UE prop ULightComponentBase::Intensity; UE prop ULocalLightComponent::IntensityUnits; UE enum ELightUnits; Blender prop Light.energy
+VERIFY: Read back the value and the unit; doubling the value doubles the measured pixel brightness in linear values.
+AVOID: Never compare a Unreal candela value to a Blender watt value directly.
+NEEDS: Candela; Lumen (unit of light)
 names checked in: both
 SEE: Lumen (unit of light); Candela; Lux
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Intensity

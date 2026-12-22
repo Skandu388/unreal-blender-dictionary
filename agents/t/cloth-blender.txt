@@ -1,4 +1,4 @@
-Cloth (Blender) [Blender, core]
+Cloth (Blender) [Blender, core, Useful]
 PLAIN: Blender's physics type for fabric.
 DO: Add Cloth physics to the mesh, pin vertices with a vertex group, and bake the cache.
 NAMES: Blender modifier Cloth; Blender prop ClothSettings.vertex_group_mass; Blender prop ClothSettings.quality; Blender prop ClothSettings.use_self_collision; Blender op bpy.ops.ptcache.bake

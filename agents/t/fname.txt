@@ -1,4 +1,4 @@
-FName [Unreal, core]
+FName [Unreal, core, Useful]
 PLAIN: A cheap label for names and identifiers: case-insensitive and immutable.
 DO: Use FName for identifiers compared often; convert with FName(TEXT("Name")).
 NAMES: UE class FName; UE function FName::ToString

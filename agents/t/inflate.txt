@@ -1,4 +1,4 @@
-Inflate [General, core]
+Inflate [General, core, Useful]
 PLAIN: A brush that inflates or shrinks surfaces and volumes, making them puffier or thinner.
 DO: Push surface along its normals with the Inflate/Deflate brush asset to add a rounded volume.
 NAMES: Blender brush asset Inflate/Deflate

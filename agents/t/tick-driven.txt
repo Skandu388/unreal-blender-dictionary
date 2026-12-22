@@ -1,4 +1,4 @@
-Tick-driven [General, core]
+Tick-driven [General, core, Reference]
 PLAIN: Code that checks the state every frame to see if anything changed.
 DO: Use Tick only for per-frame work; turn it off with SetActorTickEnabled(false) otherwise.
 NAMES: UE function AActor::SetActorTickEnabled; UE property AActor::PrimaryActorTick; UE function AActor::SetActorTickInterval

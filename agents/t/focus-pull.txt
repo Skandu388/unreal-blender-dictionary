@@ -1,5 +1,11 @@
-Focus pull [General, core]
+Focus pull [General, core, Reference]
+SAME AS: Rack focus
 PLAIN: Changing the lens focus during a shot, for example to follow an actor moving nearer.
-ASK: Do a focus pull from the cup to her face at frame 60.
+DO: Keyframe the focus distance over time so focus moves from one subject to another.
+NAMES: Blender prop CameraDOFSettings.focus_distance; UE prop UCineCameraComponent.CurrentFocusDistance
+VERIFY: The first subject is sharp at the start frame and the second at the end frame.
+AVOID: Never key the focus distance with straight lines; ease them.
+NEEDS: Depth of field; Rack focus
+names checked in: both
 SEE: Rack focus; Depth of field; Tracking focus
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Focus%20pull

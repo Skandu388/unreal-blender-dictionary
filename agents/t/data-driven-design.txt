@@ -1,4 +1,4 @@
-Data-driven design [General, core]
+Data-driven design [General, core, Useful]
 PLAIN: Keeping the rules and numbers of a game in data files or assets instead of writing them into the code, so they can change without recompiling.
 DO: Move numbers and content into Data Assets or Data Tables; code reads them by id.
 NAMES: UE class UDataAsset; UE class UDataTable; UE class UPrimaryDataAsset

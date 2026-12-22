@@ -1,4 +1,4 @@
-Significance [Unreal, pro]
+Significance [Unreal, pro, Essential]
 PLAIN: A score that tells the engine which effects matter most right now, so the least important can be turned off first.
 ASK: Rank the campfires by significance and keep only the nearest eight running.
 SEE: Significance Manager; Effect Type; Scalability

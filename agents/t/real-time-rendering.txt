@@ -1,5 +1,10 @@
-Real-time rendering [General, core]
+Real-time rendering [General, core, Useful]
 PLAIN: Making each picture so quickly that it is shown at once, fast enough to look like smooth movement, so you can play and move around in it.
-ASK: Keep this scene fully real-time rendering at 60 fps, with no baked images.
+DO: Measure the frame time of the scene against the target budget before adding more visual cost.
+NAMES: UE console command stat unit
+VERIFY: Console command stat unit shows Frame, Game and GPU times in ms; GPU time stays below the frame budget (16.6 ms at 60 fps).
+AVOID: Do not judge speed in the editor viewport with other panels open.
+NEEDS: Offline rendering
+names checked in: the installed engine
 SEE: Offline rendering; Rasterisation; Hybrid rendering
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Real-time%20rendering

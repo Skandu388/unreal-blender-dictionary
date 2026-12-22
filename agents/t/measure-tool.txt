@@ -1,4 +1,4 @@
-Measure tool [Blender, core]
+Measure tool [Blender, core, Reference]
 PLAIN: A tool that drags a ruler between two points to show a distance or an angle.
 DO: Measure a distance or angle with the Measure tool, or read the distance from the vertex positions.
 NAMES: Blender tool builtin.measure; Blender API mathutils.Vector

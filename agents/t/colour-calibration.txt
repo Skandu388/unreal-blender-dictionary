@@ -1,4 +1,5 @@
-Colour calibration [General, pro]
+Colour calibration [General, pro, Reference]
+SAME AS: Colour correction
 PLAIN: Adjusting the LED screens and the camera so the colours that reach the camera look as intended.
 ASK: Run colour calibration so the LED wall matches the camera.
 SEE: LED volume; ICVFX; LUT

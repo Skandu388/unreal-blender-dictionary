@@ -1,4 +1,4 @@
-Sphere projection [General, core]
+Sphere projection [General, core, Reference]
 PLAIN: Mapping the texture onto the model as if wrapped around a ball from its centre.
 DO: Run a sphere UV projection on the selected faces.
 NAMES: Blender operator bpy.ops.uv.sphere_project

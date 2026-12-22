@@ -1,5 +1,10 @@
-OBJ [General, core]
+OBJ [General, core, Reference]
 PLAIN: A simple, old text-based mesh format that holds shape, UVs and normals but no animation or rigging.
-ASK: Export the sculpt as an OBJ to use in another program.
+DO: Export or import OBJ for a plain shape with UVs and normals, and use another format when skeletons or animation are needed.
+NAMES: Blender operator bpy.ops.wm.obj_export; Blender operator bpy.ops.wm.obj_import
+VERIFY: Re-importing the file gives the same vertex and face count.
+AVOID: Do not use OBJ for rigged or animated assets.
+NEEDS: Z-up
+names checked in: the manual
 SEE: FBX; STL; PLY
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=OBJ

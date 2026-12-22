@@ -1,4 +1,4 @@
-Sound to Samples [Blender, pro]
+Sound to Samples [Blender, pro, Reference]
 PLAIN: Creates a curve from a sound file's loudness that can drive properties, so things pulse to music.
 ASK: Bake sound to F-curves to pulse the light with the bass.
 SEE: Sound strip; Keyframe

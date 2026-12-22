@@ -1,4 +1,4 @@
-Vertex animation texture [Unreal, expert]
+Vertex animation texture [Unreal, expert, Useful]
 PLAIN: Movement baked into an image: each pixel stores where a vertex goes in each frame, so the GPU plays the motion back.
 ASK: Bake the cloth simulation into a vertex animation texture and play it in the material.
 SEE: World position offset; Pivot painter; Flipbook

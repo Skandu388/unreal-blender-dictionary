@@ -1,5 +1,10 @@
-Edge flow for deformation [General, pro]
+Edge flow for deformation [General, pro, Useful]
 PLAIN: Building a mesh whose edge loops follow the body's natural contours, with loops where it must bend, such as around joints.
-ASK: Add three edge loops at the elbow for clean deformation.
+DO: Run edge loops around each joint, across the bend, and keep them following the muscles; add loops where the bend is large.
+NAMES: Blender operator bpy.ops.mesh.loopcut_slide; Blender modifier Armature
+VERIFY: Pose the joint to its extreme angle; no face folds, pinches or stretches (check with wireframe and Mesh Analysis).
+AVOID: Do not let a triangle or pole sit on a joint.
+NEEDS: Smooth skinning
+names checked in: both
 SEE: Skinning; Skin weights; Corrective shape
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Edge%20flow%20for%20deformation

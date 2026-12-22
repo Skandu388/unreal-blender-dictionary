@@ -1,4 +1,4 @@
-Decal renderer [Unreal, pro]
+Decal renderer [Unreal, pro, Useful]
 PLAIN: Paints each particle as a decal, a picture projected onto surfaces, for example blood splats or scorch marks.
 ASK: Use a decal renderer so each rain drop leaves a wet splat that fades after 5 seconds.
 SEE: Decal; Impact; Overdraw

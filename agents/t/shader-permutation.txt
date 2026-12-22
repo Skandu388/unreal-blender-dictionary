@@ -1,4 +1,4 @@
-Shader permutation [Unreal, pro]
+Shader permutation [Unreal, pro, Useful]
 PLAIN: One separately compiled version of a shader for each combination of options it must support.
 ASK: This material makes too many shader permutations; remove some static switches.
 SEE: Static switch parameter; Shader compilation; Master material

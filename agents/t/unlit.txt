@@ -1,4 +1,4 @@
-Unlit [Unreal, core]
+Unlit [Unreal, core, Reference]
 PLAIN: A shading model that ignores lights and only shows its emissive colour.
 DO: Set Shading Model to Unlit and drive only Emissive Color for screen graphics and pure glow.
 NAMES: UE enum EMaterialShadingModel MSM_Unlit

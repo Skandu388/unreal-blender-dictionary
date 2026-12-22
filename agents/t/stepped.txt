@@ -1,4 +1,4 @@
-Stepped [General, core]
+Stepped [General, core, Reference]
 PLAIN: A key setting where the value holds until the next key and then jumps, with no in-between movement.
 DO: Set the key interpolation to Constant to hold the value until the next key.
 NAMES: Blender prop Keyframe.interpolation; Blender operator bpy.ops.graph.interpolation_type

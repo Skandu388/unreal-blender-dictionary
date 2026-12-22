@@ -1,4 +1,5 @@
-RTXGI [General, expert]
+RTXGI [General, expert, Reference]
+USE INSTEAD: Lumen unit
 PLAIN: NVIDIA's software kit for ray-traced global illumination, meaning bounced light.
 ASK: Check whether the plugin uses RTXGI probes for the bounce light.
 SEE: Light probe; Global illumination; Lumen

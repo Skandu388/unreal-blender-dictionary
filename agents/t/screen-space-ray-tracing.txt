@@ -1,4 +1,4 @@
-Screen space ray tracing [General, pro]
+Screen space ray tracing [General, pro, Reference]
 PLAIN: Ray tracing that only looks at what is already in the picture, using its depth information.
 ASK: Use screen space ray tracing for the rough floor reflections.
 SEE: Screen space reflections; EEVEE ray tracing; Depth buffer

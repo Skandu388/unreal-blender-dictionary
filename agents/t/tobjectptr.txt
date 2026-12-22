@@ -1,4 +1,4 @@
-TObjectPtr [Unreal, pro]
+TObjectPtr [Unreal, pro, Useful]
 PLAIN: The modern pointer type for UObject variables inside classes, which the garbage collector understands.
 DO: Declare UPROPERTY members as TObjectPtr<UType>.
 NAMES: UE class TObjectPtr

@@ -1,4 +1,4 @@
-Object space normal map [Both, pro]
+Object space normal map [Both, pro, Reference]
 PLAIN: A normal map stored relative to the whole object instead of the surface, so it stays stuck to the object when it is moved or rotated.
 DO: Bake the normal map with Space set to Object for rigid, static meshes.
 NAMES: Blender prop BakeSettings.normal_space

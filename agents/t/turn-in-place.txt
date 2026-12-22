@@ -1,5 +1,10 @@
-Turn in place [Unreal, pro]
+Turn in place [Unreal, pro, Reference]
 PLAIN: An animation for a standing character who rotates on the spot without walking.
-ASK: Add turn in place clips for 90 and 180 degrees.
+DO: Play a turn clip when the facing angle is beyond a threshold and the character stands, and use root motion for it.
+NAMES: UE enum ERootMotionMode; UE prop bEnableRootMotion
+VERIFY: Rotate the aim past the threshold while standing; the turn clip plays and the facing follows.
+AVOID: Do not turn the capsule and the clip both.
+NEEDS: Root motion
+names checked in: the installed engine
 SEE: Locomotion; Foot sliding; Root motion
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Turn%20in%20place

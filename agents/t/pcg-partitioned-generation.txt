@@ -1,5 +1,10 @@
-PCG Partitioned generation [Unreal, expert]
+PCG Partitioned generation [Unreal, expert, Useful]
 PLAIN: Splitting PCG generation into a grid of cells so each part is created separately, which suits large worlds.
-ASK: Enable partitioned generation on the PCG component so the huge forest generates cell by cell.
+DO: Turn on Is Partitioned on the PCG Component so generation splits into grid cells.
+NAMES: UE property bIsPartitioned; UE class UPCGComponent
+VERIFY: Partition actors appear per cell after generation.
+AVOID: Do not use it on small volumes.
+NEEDS: Hierarchical generation
+names checked in: the installed engine
 SEE: PCG; World Partition; Hierarchical generation
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PCG%20Partitioned%20generation

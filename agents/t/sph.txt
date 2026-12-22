@@ -1,4 +1,4 @@
-SPH [General, expert]
+SPH [General, expert, Reference]
 PLAIN: A fluid method where the fluid is a cloud of particles that influence their neighbours, with no grid.
 ASK: Use SPH for the particle water in the real-time effect.
 SEE: Neighbor Grid; Particles vs grids; FLIP

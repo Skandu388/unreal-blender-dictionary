@@ -1,4 +1,4 @@
-Apply transforms [Blender, core]
+Apply transforms [Blender, core, Essential]
 PLAIN: Making an object's position, rotation and scale part of its geometry so the object's own transform values read zero, one.
 DO: Apply scale (and rotation) on the object before modifiers, bevels, physics or export.
 NAMES: Blender operator bpy.ops.object.transform_apply; Blender prop Object.scale

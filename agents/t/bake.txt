@@ -1,4 +1,4 @@
-Bake [Blender, core]
+Bake [Blender, core, Essential]
 PLAIN: Calculating something once and storing the result in a texture, instead of recalculating it every frame.
 DO: Bake the pass to an image that is assigned to an Image Texture node in the material.
 NAMES: Blender operator bpy.ops.object.bake; Blender prop BakeSettings.use_selected_to_active

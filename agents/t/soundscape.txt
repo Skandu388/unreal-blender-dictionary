@@ -1,4 +1,4 @@
-Soundscape [Unreal, expert]
+Soundscape [Unreal, expert, Reference]
 PLAIN: Unreal's tool for building ambient sound layers in a world procedurally.
 ASK: Use Soundscape for forest ambience.
 SEE: Ambience; Audio Volume

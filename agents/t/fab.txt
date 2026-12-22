@@ -1,4 +1,4 @@
-Fab [General, core]
+Fab [General, core, Reference]
 PLAIN: Epic's online marketplace for 3D assets, materials and tools, which replaced the older Unreal Marketplace.
 DO: Download a marketplace asset through the Fab plugin and treat it as a reference or base only after checking its triangle count and license.
 NAMES: UE plugin Fab; UE menu Fab Settings

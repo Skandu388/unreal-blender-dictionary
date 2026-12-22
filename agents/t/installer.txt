@@ -1,4 +1,4 @@
-Installer [General, core]
+Installer [General, core, Reference]
 PLAIN: A program that puts another program's files on a computer.
 DO: Produce one installer file, sign it, and test it on a clean machine: install, start, uninstall.
 NAMES: none needed

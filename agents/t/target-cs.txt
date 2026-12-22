@@ -1,4 +1,4 @@
-Target.cs [Unreal, pro]
+Target.cs [Unreal, pro, Reference]
 PLAIN: A C# file describing what kind of program to build (game, editor, server) and which modules go into it.
 ASK: Add a dedicated server Target.cs.
 SEE: Build.cs; Editor target; Game target

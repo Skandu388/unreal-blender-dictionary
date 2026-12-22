@@ -1,5 +1,10 @@
-Interchange [Unreal, core]
+Interchange [Unreal, core, Essential]
 PLAIN: Unreal's import framework.
-ASK: Import this FBX through Interchange and show me the import dialog's pipeline options before it creates assets.
+DO: Import files through Interchange and choose or configure its import pipelines for the file type.
+NAMES: UE class UInterchangeManager; UE class UInterchangeGenericAssetsPipeline; UE class UInterchangeGenericMeshPipeline; UE cvar Interchange.FeatureFlags.Import.FBX
+VERIFY: The Import dialog shows the pipeline names and the imported assets appear in the Content Browser.
+AVOID: Do not mix legacy FBX options with Interchange options.
+NEEDS: Import settings
+names checked in: the installed engine
 SEE: Import pipeline; Reimport; Datasmith
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Interchange

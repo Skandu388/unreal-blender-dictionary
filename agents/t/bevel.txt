@@ -1,4 +1,4 @@
-Bevel [General, core]
+Bevel [General, core, Essential]
 PLAIN: Replaces a sharp edge with a small angled or rounded strip of faces.
 DO: Bevel the hard edges of the mesh with a width small relative to the object.
 NAMES: Blender operator mesh.bevel; Blender modifier Bevel; Blender prop BevelModifier.width

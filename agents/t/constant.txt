@@ -1,4 +1,4 @@
-Constant [Unreal, core]
+Constant [Unreal, core, Reference]
 PLAIN: A fixed number or colour node.
 DO: Use a Constant node for a fixed number; use a parameter when it must change per instance.
 NAMES: UE class UMaterialExpressionConstant; UE class UMaterialExpressionScalarParameter

@@ -1,4 +1,4 @@
-Actor folder [Unreal, core]
+Actor folder [Unreal, core, Reference]
 PLAIN: A folder in the World Outliner used to group placed objects.
 DO: Group placed actors into named folders in the World Outliner, one folder per area or kind.
 NAMES: UE menu World Outliner right-click > Create Folder; UE property AActor Folder Path (SetFolderPath)

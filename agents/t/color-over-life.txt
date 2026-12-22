@@ -1,4 +1,4 @@
-Color over life [General, core]
+Color over life [General, core, Essential]
 PLAIN: Changing a particle's colour as it ages, for example white-hot to red to dark.
 DO: Add Scale Color to Particle Update and drive its colour with a curve over normalized age.
 NAMES: UE module ScaleColor; UE attr NormalizedAge

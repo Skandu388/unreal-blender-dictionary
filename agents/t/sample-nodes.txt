@@ -1,4 +1,4 @@
-Sample nodes [Blender, pro]
+Sample nodes [Blender, pro, Useful]
 PLAIN: Nodes that read data from a chosen place on a shape: a value at an index, the nearest point, or a position along a curve.
 ASK: Use Sample Nearest Surface to copy the colour from the body to the clothes.
 SEE: Attribute; Fields; Raycast

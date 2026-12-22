@@ -1,4 +1,4 @@
-Preview rendering level [Unreal, pro]
+Preview rendering level [Unreal, pro, Useful]
 PLAIN: An editor setting that shows the level as a weaker target, such as a phone, would draw it.
 ASK: Preview this level as it would render on a phone.
 SEE: Feature level; Mobile renderer

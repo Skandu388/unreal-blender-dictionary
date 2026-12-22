@@ -1,4 +1,4 @@
-Online Services [Unreal, pro]
+Online Services [Unreal, pro, Useful]
 PLAIN: A newer common layer for online features such as login, sessions and friends, that sits between game code and a service's own implementation.
 ASK: Enable the Online Services plugin and use it for login instead of the old Online Subsystem.
 SEE: Online Subsystem; EOS; Session

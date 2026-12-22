@@ -1,4 +1,4 @@
-Server authority [Unreal, core]
+Server authority [Unreal, core, Useful]
 PLAIN: The principle that the server owns the true state, and clients only ask and display.
 DO: Run gameplay decisions only where HasAuthority is true.
 NAMES: UE function AActor::HasAuthority; UE enum value ROLE_Authority

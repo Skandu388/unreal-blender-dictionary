@@ -1,5 +1,10 @@
-Colour space [General, core]
+Colour space [General, core, Essential]
 PLAIN: A definition of what colour numbers mean, so the same numbers always give the same colour.
-ASK: Make sure the texture colour space is correct, since it looks washed out.
+DO: Tag every texture with its colour space: sRGB for colour maps, Non-Color or linear for data maps.
+NAMES: Blender prop Image.colorspace_settings.name (sRGB, Non-Color); UE prop UTexture::SRGB
+VERIFY: Read back the tag of each map: colour maps sRGB, normal, roughness and mask maps Non-Color (Unreal sRGB off).
+AVOID: Never leave normal or roughness maps tagged sRGB; shading goes wrong.
+NEEDS: sRGB; Linear light
+names checked in: both
 SEE: sRGB; Gamut; ACES
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Colour%20space

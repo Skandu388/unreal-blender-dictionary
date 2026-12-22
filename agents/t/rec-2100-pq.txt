@@ -1,4 +1,4 @@
-Rec.2100 PQ [Blender, expert]
+Rec.2100 PQ [Blender, expert, Reference]
 PLAIN: A display choice for HDR screens with wide Rec.2020 gamut, up to 10,000 nits.
 ASK: Select the Rec.2100 PQ display and a 1000 nit view to preview the HDR grade.
 SEE: HDR output; PQ; Rec.2020

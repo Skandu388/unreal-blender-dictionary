@@ -1,4 +1,4 @@
-Image Texture node [Blender, core]
+Image Texture node [Blender, core, Essential]
 PLAIN: A Blender shader node that loads a picture file into the material.
 DO: Add an Image Texture node, load the image and set its colour space.
 NAMES: Blender node Image Texture; Blender prop ShaderNodeTexImage.image; Blender prop ImageColorspaceSettings.name

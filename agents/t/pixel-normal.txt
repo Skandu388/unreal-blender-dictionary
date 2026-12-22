@@ -1,4 +1,4 @@
-Pixel normal [Unreal, pro]
+Pixel normal [Unreal, pro, Reference]
 PLAIN: A node giving the surface direction at each pixel after the normal map is applied.
 DO: Add a Pixel Normal node for the final per-pixel normal in world space.
 NAMES: UE class UMaterialExpressionPixelNormalWS

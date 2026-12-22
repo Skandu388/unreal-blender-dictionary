@@ -1,4 +1,4 @@
-Pre-production [General, core]
+Pre-production [General, core, Reference]
 PLAIN: The planning stage focused on idea and concept development, before the main building starts.
 DO: Produce the concept, a prototype of the core loop and a scope list before any production assets.
 NAMES: none needed

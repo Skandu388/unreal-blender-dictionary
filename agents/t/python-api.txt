@@ -1,5 +1,10 @@
-Python API [Blender, core]
+Python API [Blender, core, Useful]
 PLAIN: Blender's Python API: the set of commands that lets a script do many of the things the interface can do.
-ASK: Use bpy to loop over the collection and export each object.
+DO: Call Blender's bpy module for data and operators; prefer bpy.data over operators when the context is uncertain.
+NAMES: Blender module bpy; Blender module bpy.data; Blender module bpy.types; Blender module bmesh
+VERIFY: Run the script in background mode; exit code 0 and the expected data printed, no traceback.
+AVOID: Do not rely on UI context in background scripts; use bpy.data.
+NEEDS: Operator
+names checked in: both
 SEE: bpy.data; bpy.context; bpy.ops
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Python%20API

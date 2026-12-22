@@ -1,5 +1,10 @@
-Relative path [Blender, core]
+Relative path [Blender, core, Reference]
 PLAIN: A file path written from the .blend's own folder, such as //textures/wood.png, instead of the full drive path.
-ASK: Make all paths relative before I move the project folder.
+DO: Make external file paths relative with Make Paths Relative so the .blend moves with its textures.
+NAMES: Blender operator bpy.ops.file.make_paths_relative; Blender function bpy.path.relpath; Blender function bpy.path.abspath
+VERIFY: Print [i.filepath for i in bpy.data.images]; each external path must begin with //.
+AVOID: Do not make paths relative before saving the file to its final folder.
+NEEDS: Packing external files
+names checked in: the installed engine
 SEE: Packing external files; Link; File Browser
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Relative%20path

@@ -1,4 +1,4 @@
-Chaos Cache [Unreal, expert]
+Chaos Cache [Unreal, expert, Reference]
 PLAIN: A recorded Chaos simulation, such as destruction, that can be played back instead of simulated.
 ASK: Record the wall collapse to a Chaos cache so it plays the same every time.
 SEE: Chaos Destruction; Bake

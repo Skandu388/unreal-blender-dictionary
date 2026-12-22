@@ -1,4 +1,4 @@
-Masked [Unreal, core]
+Masked [Unreal, core, Essential]
 PLAIN: A blend mode where each pixel is either fully solid or fully invisible, based on a mask.
 DO: Set Blend Mode to Masked and drive Opacity Mask from a mask value; pixels below the clip value are cut.
 NAMES: UE enum EBlendMode BLEND_Masked; UE prop UMaterial::OpacityMaskClipValue

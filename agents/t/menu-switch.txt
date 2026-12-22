@@ -1,4 +1,4 @@
-Menu Switch [Blender, pro]
+Menu Switch [Blender, pro, Reference]
 PLAIN: A node with a drop-down menu that picks which input to pass on.
 ASK: Add a Menu Switch with Low, Medium and High detail choices.
 SEE: Modifier inputs; Geometry Nodes; Group input / Group output

@@ -1,4 +1,4 @@
-Construction Script [Unreal, core]
+Construction Script [Unreal, core, Useful]
 PLAIN: A Blueprint graph that runs when an Actor is placed or changed in the editor, so it can adjust itself, such as building a fence from a length value.
 DO: Put placement-time logic in the Construction Script; it re-runs on any edit.
 NAMES: UE function AActor::OnConstruction; UE node Construction Script

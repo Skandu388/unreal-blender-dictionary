@@ -1,4 +1,4 @@
-bpy.ops [Blender, core]
+bpy.ops [Blender, core, Useful]
 PLAIN: The Python way to run operators: actions that finish the moment they are started, such as adding an object, deleting it or setting smooth shading.
 DO: Call operators as bpy.ops.<group>.<name>(...) with the right context and mode.
 NAMES: Blender API bpy.ops; Blender method Operator.poll

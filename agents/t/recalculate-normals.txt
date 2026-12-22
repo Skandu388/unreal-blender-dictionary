@@ -1,4 +1,4 @@
-Recalculate normals [Blender, core]
+Recalculate normals [Blender, core, Useful]
 PLAIN: Making all faces point outward (or inward) consistently by recomputing which way they face.
 DO: Recalculate normals outside on closed meshes.
 NAMES: Blender operator mesh.normals_make_consistent

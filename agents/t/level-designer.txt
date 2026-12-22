@@ -1,4 +1,4 @@
-Level designer [General, core]
+Level designer [General, core, Reference]
 PLAIN: A designer who creates the levels, challenges or missions of a game.
 DO: Order a level with a goal, a path length, a play time target and the pieces from the kit it must use.
 NAMES: none needed

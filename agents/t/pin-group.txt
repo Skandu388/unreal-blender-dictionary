@@ -1,4 +1,4 @@
-Pin group [Blender, pro]
+Pin group [Blender, pro, Useful]
 PLAIN: A vertex group that keeps part of a cloth fixed, such as the top of a flag.
 ASK: Make a pin group on the top edge of the flag.
 SEE: Cloth (Blender); Vertex group

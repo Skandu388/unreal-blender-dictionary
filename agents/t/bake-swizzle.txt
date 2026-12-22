@@ -1,4 +1,4 @@
-Bake swizzle [Blender, pro]
+Bake swizzle [Blender, pro, Reference]
 PLAIN: A Blender bake option that sets which axis goes to which colour channel of a normal bake; used to produce a DirectX-style normal map.
 DO: Choose the axis for each colour channel of a baked normal map.
 NAMES: Blender prop BakeSettings.normal_r; Blender prop BakeSettings.normal_g; Blender prop BakeSettings.normal_b

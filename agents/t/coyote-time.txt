@@ -1,4 +1,4 @@
-Coyote time [General, pro]
+Coyote time [General, pro, Useful]
 PLAIN: A short grace period after the player walks off a ledge, during which they can still jump.
 DO: Allow jump for a short window after leaving a ledge with a timer.
 NAMES: UE function UCharacterMovementComponent::IsMovingOnGround; UE function FTimerManager::SetTimer

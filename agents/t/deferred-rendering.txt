@@ -1,4 +1,4 @@
-Deferred rendering [General, core]
+Deferred rendering [General, core, Useful]
 PLAIN: Unreal's default method: first record surface facts for every pixel, then compute the lighting in a second step.
 DO: Author materials for the deferred path: write surface data to the base pins and avoid per-light math in the material.
 NAMES: UE cvar r.ForwardShading

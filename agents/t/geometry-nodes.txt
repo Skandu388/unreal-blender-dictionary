@@ -1,4 +1,4 @@
-Geometry Nodes [Blender, core]
+Geometry Nodes [Blender, core, Useful]
 PLAIN: Blender's node system for building and changing shapes by rules: you connect boxes (nodes) and the shape is the result, so you can change the recipe later.
 DO: Create a geometry node tree with Group Input and Group Output and connect the geometry through it.
 NAMES: Blender API bpy.data.node_groups.new; Blender node Group Input; Blender node Group Output; Blender enum GeometryNodeTree

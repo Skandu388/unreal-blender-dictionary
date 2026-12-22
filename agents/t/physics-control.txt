@@ -1,4 +1,4 @@
-Physics Control [Unreal, pro]
+Physics Control [Unreal, pro, Reference]
 PLAIN: A plugin that lets you physically control static and skeletal meshes with the Physics Control Component and the Rigid Body With Control animation graph node, so animated characters react to hits.
 ASK: Use physical animation so the guard staggers when hit but keeps walking.
 SEE: Ragdoll; Physics Asset; Constraint

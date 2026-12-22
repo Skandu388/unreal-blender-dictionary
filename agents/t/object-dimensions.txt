@@ -1,4 +1,4 @@
-Object dimensions [Blender, core]
+Object dimensions [Blender, core, Reference]
 PLAIN: The size of an object's bounding box in the current units.
 DO: Read or set the object size in the sidebar or by property.
 NAMES: Blender prop Object.dimensions

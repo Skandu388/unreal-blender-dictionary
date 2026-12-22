@@ -1,4 +1,4 @@
-In-place animation [Unreal, core]
+In-place animation [Unreal, core, Reference]
 PLAIN: An animation, such as a run, whose root stays on one spot while the legs move, so the character does not travel by itself.
 DO: Remove root travel from the clip so the root bone stays at one point while the legs move.
 NAMES: UE prop bEnableRootMotion; UE prop bForceRootLock; UE enum ERootMotionRootLock

@@ -1,4 +1,4 @@
-Camera Manager [Unreal, pro]
+Camera Manager [Unreal, pro, Useful]
 PLAIN: The object that decides the final view each frame, blending between cameras and applying shakes and fades.
 DO: Subclass APlayerCameraManager and set it in the Player Controller; use SetViewTarget for cuts.
 NAMES: UE class APlayerCameraManager; UE function APlayerController::SetViewTargetWithBlend; UE function APlayerCameraManager::StartCameraShake

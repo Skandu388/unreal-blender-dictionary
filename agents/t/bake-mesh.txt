@@ -1,5 +1,10 @@
-Bake mesh [General, pro]
+Bake mesh [General, pro, Essential]
 PLAIN: The meshes used as input to a bake: the high poly source and the low poly target.
-ASK: Check the bake meshes are aligned before baking.
+DO: Create a clean bake mesh with correct normals and UVs for projecting the high-poly detail.
+NAMES: Blender operator bpy.ops.mesh.normals_make_consistent; Blender operator bpy.ops.object.bake
+VERIFY: Face orientation overlay shows all blue; bake output has no black spots.
+AVOID: Never bake from a mesh with flipped normals.
+NEEDS: High to low; Unwrap
+names checked in: the manual
 SEE: Bake; High poly; Cage
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bake%20mesh

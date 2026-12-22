@@ -1,5 +1,10 @@
-Skeleton [Unreal, core]
+Skeleton [Unreal, core, Essential]
 PLAIN: In Unreal, the asset that lists a character's bones and their parent-child layout; animations are made for one Skeleton asset, and every Skeletal Mesh that uses it can play them.
-ASK: Make the new animations use the same Skeleton asset as the Mannequin so they play on both characters.
+DO: Create one USkeleton for characters sharing a bone hierarchy and assign it at import.
+NAMES: UE class USkeleton; UE class USkeletalMesh
+VERIFY: The skeletal mesh's Skeleton field names the shared asset and animations play on it.
+AVOID: Do not rename or remove bones after animations exist.
+NEEDS: SK_
+names checked in: the installed engine
 SEE: Skeletal Mesh; Armature; Leaf bones
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skeleton

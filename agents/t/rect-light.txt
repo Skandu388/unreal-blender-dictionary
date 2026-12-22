@@ -1,4 +1,4 @@
-Rect light [Unreal, core]
+Rect light [Unreal, core, Essential]
 PLAIN: A light shaped like a flat rectangle (you set its Source Width and Height), like a window or a softbox, that gives soft, natural-looking shadows.
 DO: Add a rect light and size its Source Width and Height to the real window or panel.
 NAMES: UE class ARectLight; UE class URectLightComponent; UE prop SourceWidth; UE prop SourceHeight; UE prop SourceTexture

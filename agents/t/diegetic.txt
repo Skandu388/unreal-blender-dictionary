@@ -1,5 +1,10 @@
-Diegetic [General, core]
+Diegetic [General, core, Useful]
 PLAIN: Sound that belongs to the story world, so the characters can hear it too.
-ASK: Make the radio diegetic, so it gets quieter when the camera leaves the room.
+DO: Play the sound as a spatialised source at the world position of whatever makes it, so its direction and distance are heard.
+NAMES: UE prop FSoundAttenuationSettings.bSpatialize; UE class USoundAttenuation
+VERIFY: Moving the listener around the source changes its pan and level.
+AVOID: Never route a story-world sound as a flat 2D sound.
+NEEDS: Non-diegetic; Attenuation
+names checked in: the installed engine
 SEE: Non-diegetic; Mix
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Diegetic

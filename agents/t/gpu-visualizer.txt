@@ -1,5 +1,10 @@
-GPU Visualizer [Unreal, pro]
+GPU Visualizer [Unreal, pro, Essential]
 PLAIN: A window listing how long the graphics card spends on each part of a frame.
-ASK: Open the GPU Visualizer capture and show me the shadow pass cost.
+DO: Run ProfileGPU, then read the tree from the largest pass down and note its milliseconds.
+NAMES: UE console command ProfileGPU; UE tool GPU Visualizer
+VERIFY: The window opens with a pass tree and a total near the GPU line of stat unit.
+AVOID: Never profile with the editor viewport out of focus.
+NEEDS: ProfileGPU
+names checked in: the installed engine
 SEE: ProfileGPU; GPU time; Virtual Shadow Maps cost
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=GPU%20Visualizer

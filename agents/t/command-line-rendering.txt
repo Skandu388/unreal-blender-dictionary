@@ -1,5 +1,10 @@
-Command line rendering [Blender, pro]
+Command line rendering [Blender, pro, Reference]
 PLAIN: Rendering a Blender file from a terminal command without opening the interface.
-ASK: Use command line rendering to render frames 1 to 250 of the .blend file.
+DO: Render from a terminal with blender -b file.blend -o //out_#### -F PNG -a (animation) or -f 1 (one frame).
+NAMES: Blender argument -b; Blender argument -o; Blender argument -F; Blender argument -a; Blender argument -f; Blender argument -E
+VERIFY: The numbered image files exist in the output folder and the process exits 0.
+AVOID: Do not put options after -a; the render starts at once.
+NEEDS: bpy
+names checked in: the manual
 SEE: Background mode; Headless mode; Render farm
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Command%20line%20rendering

@@ -1,4 +1,4 @@
-Limited dissolve [Blender, pro]
+Limited dissolve [Blender, pro, Useful]
 PLAIN: Automatically removes edges and vertices from flat areas within an angle limit.
 DO: Dissolve edges between near-flat faces.
 NAMES: Blender operator mesh.dissolve_limited

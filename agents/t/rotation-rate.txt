@@ -1,4 +1,4 @@
-Rotation rate [General, core]
+Rotation rate [General, core, Reference]
 PLAIN: How fast a sprite spins around its centre.
 DO: Add Sprite Rotation Rate (or Mesh Rotation Rate) to Particle Update with a rate and a random range.
 NAMES: UE module SpriteRotationRate; UE module MeshRotationRate

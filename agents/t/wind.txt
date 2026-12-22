@@ -1,4 +1,4 @@
-Wind [Unreal, core]
+Wind [Unreal, core, Useful]
 PLAIN: Movement of leaves and grass in a breeze, usually made in the material.
 DO: Place a Wind Directional Source in the level, set strength and speed, and add a Wind Force module to the emitter.
 NAMES: UE class AWindDirectionalSource; UE class UWindDirectionalSourceComponent; UE module WindForce

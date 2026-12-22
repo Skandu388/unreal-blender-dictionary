@@ -1,4 +1,4 @@
-Authority check [Unreal, core]
+Authority check [Unreal, core, Useful]
 PLAIN: A Blueprint node or C++ test that runs different code on the server and on clients.
 DO: Guard server-only logic with HasAuthority in C++ or the Switch Has Authority node.
 NAMES: UE function AActor::HasAuthority; UE function AActor::GetLocalRole

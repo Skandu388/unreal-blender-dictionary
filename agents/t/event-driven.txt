@@ -1,4 +1,4 @@
-Event-driven [General, core]
+Event-driven [General, core, Reference]
 PLAIN: Code whose flow is set by things that happen: it does nothing until an event arrives, then a handler runs.
 DO: React to events (delegates, dispatchers, overlaps) instead of polling in Tick.
 NAMES: UE macro DECLARE_DYNAMIC_MULTICAST_DELEGATE; UE function AActor::SetActorTickEnabled

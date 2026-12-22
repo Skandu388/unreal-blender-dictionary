@@ -1,5 +1,10 @@
-MegaLights [Unreal, pro]
+MegaLights [Unreal, pro, Essential]
 PLAIN: An Unreal feature for using many dynamic shadowed lights at once, by tracing a few rays per pixel to the most important lights and then cleaning up the noise.
-ASK: Enable MegaLights so the street can have hundreds of shadowed lamps.
+DO: Enable MegaLights in project settings and allow it per light.
+NAMES: UE cvar r.MegaLights.EnableForProject; UE cvar r.MegaLights.Allow; UE prop bAllowMegaLights
+VERIFY: Read r.MegaLights.Allow back; many shadowed lights must run at stable cost.
+AVOID: Do not use with directional lights; unsupported.
+NEEDS: Hardware ray tracing
+names checked in: the installed engine
 SEE: Hardware ray tracing; Shadowed light count; Denoising
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=MegaLights

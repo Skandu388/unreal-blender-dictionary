@@ -1,5 +1,11 @@
-Normal Map node [Blender, core]
+Normal Map node [Blender, core, Essential]
 PLAIN: A Blender node that converts a normal map image into the normal data the shader uses, with a Strength setting.
-ASK: Connect the normal map image through a Normal Map node to the BSDF.
+DO: Plug the normal image into a Normal Map node set to Tangent Space, set the image to Non-Color, and connect its Normal output to the BSDF Normal input.
+NAMES: Blender shader node Normal Map; Blender prop ShaderNodeNormalMap.space; Blender enum colorspace Non-Color
+SET: space = Tangent Space
+VERIFY: Render a Material Preview: the surface must show relief and the Color Space of the image reads Non-Color.
+AVOID: Never leave the normal image in sRGB; shading comes out wrong.
+NEEDS: Principled BSDF; Normals
+names checked in: both
 SEE: Principled BSDF; Image Texture node; Normals
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Normal%20Map%20node

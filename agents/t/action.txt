@@ -1,4 +1,4 @@
-Action [Blender, core]
+Action [Blender, core, Essential]
 PLAIN: The container that holds an object's animation, like a reusable clip, which can be assigned to objects.
 DO: Create or assign an action to the object's animation_data and key properties into it.
 NAMES: Blender API bpy.types.Action; Blender prop AnimData.action; Blender API bpy.data.actions

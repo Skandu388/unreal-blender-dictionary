@@ -1,5 +1,10 @@
-World Partition HLOD [Unreal, pro]
+World Partition HLOD [Unreal, pro, Essential]
 PLAIN: Simplified stand-in models for faraway cells, so the distance looks full without loading everything.
-ASK: Build World Partition HLODs so the distant city shows as simple shapes.
+DO: Assign HLOD layers and run Build > World Partition > Build HLODs.
+NAMES: UE class UHLODLayer; UE menu Build > World Partition > Build HLODs
+VERIFY: The build finishes; distant cells show proxy meshes (Show HLODs Over Loaded Regions).
+AVOID: Do not build with unsaved changes.
+NEEDS: Proxy mesh (HLOD)
+names checked in: the installed engine
 SEE: HLOD; World Partition; Proxy mesh
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World%20Partition%20HLOD

@@ -1,4 +1,4 @@
-Distance node [Unreal, core]
+Distance node [Unreal, core, Reference]
 PLAIN: A node returning how far apart two points are.
 DO: Add a Distance node with two positions or vectors to get the length between them as a scalar.
 NAMES: UE class UMaterialExpressionDistance

@@ -1,4 +1,4 @@
-Level set [General, expert]
+Level set [General, expert, Reference]
 PLAIN: A surface defined as the places where a function equals a chosen value, usually zero.
 ASK: Treat the surface as the level set where the distance field equals 0.
 SEE: Signed distance field; Implicit surface

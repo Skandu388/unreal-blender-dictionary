@@ -1,4 +1,4 @@
-Compute shader [General, pro]
+Compute shader [General, pro, Reference]
 PLAIN: A shader that does general number-crunching on the graphics card, not only drawing.
 ASK: Write a compute shader to fill the wind texture.
 SEE: Shader; Pixel shader

@@ -1,4 +1,4 @@
-Collision preset [Unreal, core]
+Collision preset [Unreal, core, Essential]
 PLAIN: A saved bundle of collision settings, such as BlockAll or OverlapAllDynamic, that you apply to an object with one choice.
 DO: Select a Collision Presets entry on the component such as BlockAll, OverlapAll or Pawn.
 NAMES: UE function UPrimitiveComponent::SetCollisionProfileName; UE function UPrimitiveComponent::SetCollisionEnabled; UE enum ECollisionEnabled

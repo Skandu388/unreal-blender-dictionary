@@ -1,4 +1,4 @@
-Single source of truth [General, core]
+Single source of truth [General, core, Reference]
 PLAIN: The rule that every piece of information is stored in exactly one place, and everything else reads it from there.
 DO: Store each value once in a Data Asset or a game state, read it elsewhere.
 NAMES: UE class UDataAsset; UE class AGameStateBase

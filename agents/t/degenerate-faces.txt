@@ -1,4 +1,4 @@
-Degenerate faces [Blender, pro]
+Degenerate faces [Blender, pro, Reference]
 PLAIN: Faces that have almost no area because their points sit on top of each other or on one line.
 DO: Remove zero-area faces.
 NAMES: Blender operator mesh.dissolve_degenerate

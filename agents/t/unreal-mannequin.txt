@@ -1,4 +1,4 @@
-Unreal Mannequin [Unreal, core]
+Unreal Mannequin [Unreal, core, Essential]
 PLAIN: The stand-in character with a standard skeleton that Epic supplies for testing animation.
 DO: Use the Mannequin (Manny/Quinn) as the stand-in skeleton for tests and as the target for retargeted animation.
 NAMES: UE class USkeleton; UE class UIKRigDefinition

@@ -1,4 +1,4 @@
-Relevancy [Unreal, pro]
+Relevancy [Unreal, pro, Useful]
 PLAIN: The engine's decision about which Actors each player needs to be told about, by distance and other rules.
 ASK: Set the net cull distance so far-away props are not relevant to players who cannot see them.
 SEE: Replication; Net update frequency; Dormancy

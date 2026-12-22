@@ -1,4 +1,4 @@
-Mesh [Blender, core]
+Mesh [Blender, core, Essential]
 PLAIN: An object made of vertices, edges and faces that form a surface.
 DO: Create or edit mesh data with vertices, edges and faces, and check stats after.
 NAMES: Blender API bpy.types.Mesh; Blender prop Mesh.vertices; Blender prop Mesh.polygons

@@ -1,4 +1,4 @@
-Compile [Unreal, core]
+Compile [Unreal, core, Essential]
 PLAIN: Checking a Blueprint and turning it into the form the game runs, which also shows errors and warnings.
 DO: Press Compile on the Blueprint toolbar (F7) and read the Compiler Results panel.
 NAMES: UE menu Compile

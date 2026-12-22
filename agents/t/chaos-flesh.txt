@@ -1,4 +1,4 @@
-Chaos Flesh [Unreal, expert]
+Chaos Flesh [Unreal, expert, Reference]
 PLAIN: A Chaos system that simulates soft tissue such as muscles and skin with a volume model.
 ASK: Use Chaos Flesh for the creature's belly jiggle.
 SEE: Soft body; Chaos Cloth

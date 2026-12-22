@@ -1,9 +1,10 @@
-Non-destructive workflow [Blender, core]
+Non-destructive workflow [Blender, core, Useful]
 PLAIN: Working in a way that keeps the original data and can be changed later, using modifiers, nodes and layers.
-DO: Keep edits as modifiers and apply them only at the end.
-NAMES: Blender operator object.modifier_apply; Blender operator object.modifier_add
-VERIFY: obj.modifiers lists the stack; the base mesh vertex count stays unchanged.
-AVOID: Never apply a modifier while later modifiers depend on its order.
-names checked in: the manual
+DO: Keep source meshes untouched: add modifiers, shape keys, linked data and node setups instead of applying edits.
+NAMES: Blender modifier stack bpy.types.Object.modifiers; Blender operator bpy.ops.object.modifier_apply
+VERIFY: Print [m.name for m in obj.modifiers]; the list must still contain the effects and obj.data vertex count must equal the original.
+AVOID: Never apply a modifier until the final export step.
+NEEDS: Modifier stack
+names checked in: both
 SEE: Modifier; Geometry Nodes; Apply modifier
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Non-destructive%20workflow

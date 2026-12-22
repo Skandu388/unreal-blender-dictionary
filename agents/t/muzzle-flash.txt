@@ -1,4 +1,4 @@
-Muzzle flash [General, core]
+Muzzle flash [General, core, Useful]
 PLAIN: The bright burst at the end of a gun when it fires.
 DO: Spawn a one-frame-to-three-frame Sub-UV sprite burst with a Light Renderer light, attached to the muzzle socket.
 NAMES: UE module SubUVAnimation; UE class UNiagaraLightRendererProperties; UE module SpawnBurst_Instantaneous

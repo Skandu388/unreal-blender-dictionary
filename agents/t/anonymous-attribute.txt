@@ -1,4 +1,4 @@
-Anonymous attribute [Blender, expert]
+Anonymous attribute [Blender, expert, Reference]
 PLAIN: A piece of data stored on a shape without a name you chose, passed between nodes through an Attribute Field link.
 ASK: Why is my captured value not in the spreadsheet? It is an anonymous attribute.
 SEE: Capture Attribute; Attribute; Fields

@@ -1,4 +1,4 @@
-Initial velocity [General, core]
+Initial velocity [General, core, Essential]
 PLAIN: The speed and direction a particle has the moment it is born.
 DO: Set starting speed in Particle Spawn with AddVelocity, AddVelocityInCone or AddVelocityFromPoint.
 NAMES: UE module AddVelocity; UE module AddVelocityInCone; UE module AddVelocityFromPoint

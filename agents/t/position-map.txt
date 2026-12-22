@@ -1,4 +1,4 @@
-Position map [General, expert]
+Position map [General, expert, Reference]
 PLAIN: A baked image whose red, green and blue store the X, Y and Z position of each surface point.
 DO: Bake the Position pass for world-space coordinates in colour.
 NAMES: Blender prop CyclesRenderSettings.bake_type; Blender operator bpy.ops.object.bake

@@ -1,4 +1,4 @@
-Peer-to-peer [General, core]
+Peer-to-peer [General, core, Reference]
 PLAIN: Players' machines connect to each other directly and share the work, without a central game server.
 DO: Prefer client-server for authority; use peer-to-peer only where the platform requires and no cheating matters.
 NAMES: UE class UNetDriver; UE class UIpNetDriver

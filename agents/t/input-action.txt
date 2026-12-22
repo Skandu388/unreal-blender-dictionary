@@ -1,4 +1,4 @@
-Input Action [Unreal, core]
+Input Action [Unreal, core, Essential]
 PLAIN: An asset that names one thing a player can do, such as Jump, and says what kind of value it gives.
 DO: Create an Input Action asset, choose its Value Type, add it to a Mapping Context and bind it on UEnhancedInputComponent.
 NAMES: UE class UInputAction; UE enum EInputActionValueType; UE function UEnhancedInputComponent::BindAction

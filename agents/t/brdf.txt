@@ -1,4 +1,4 @@
-BRDF [General, pro]
+BRDF [General, pro, Useful]
 PLAIN: A rule for how a surface sends incoming light toward the viewer.
 ASK: Use a Cook-Torrance microfacet BRDF for the specular.
 SEE: BSDF; Albedo; Roughness

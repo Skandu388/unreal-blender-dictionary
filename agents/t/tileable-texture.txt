@@ -1,10 +1,10 @@
-Tileable texture [General, core]
+Tileable texture [General, core, Useful]
 PLAIN: A texture made to be repeated side by side so that it covers a large area without a visible joint.
-DO: Make the texture edge continue into the opposite edge.
-NAMES: Blender node ShaderNodeTexCoord; Blender node ShaderNodeMapping
-VERIFY: Place two copies side by side: no visible seam at the join.
-AVOID: Do not leave repeats obvious.
-NEEDS: Tiling; Texture variation
-names checked in: the manual
+DO: Make the texture seamless and repeat it by UV scale; check on a large flat surface.
+NAMES: none needed
+VERIFY: Render a large plane with the texture: no visible seam lines and repeat is not obvious at the intended view.
+AVOID: Do not tile a texture with strong unique features.
+NEEDS: Material blending
+no names checked
 SEE: Tiling; Detail normal; Texture variation
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tileable%20texture

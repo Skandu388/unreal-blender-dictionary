@@ -1,4 +1,4 @@
-Edge [General, core]
+Edge [General, core, Reference]
 PLAIN: A straight line joining two vertices.
 DO: Select edges and operate on them directly.
 NAMES: Blender operator mesh.select_mode; Blender operator mesh.edge_face_add

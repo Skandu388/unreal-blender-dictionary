@@ -1,4 +1,4 @@
-Scalability settings [Unreal, core]
+Scalability settings [Unreal, core, Essential]
 PLAIN: Unreal's built-in system of quality levels, so one game can run on weak and strong machines.
 DO: Set quality through the scalability groups instead of single variables, and save the level in the user settings.
 NAMES: UE console command Scalability; UE console variable sg.ShadowQuality; UE console variable sg.TextureQuality; UE class UGameUserSettings; UE file BaseScalability.ini

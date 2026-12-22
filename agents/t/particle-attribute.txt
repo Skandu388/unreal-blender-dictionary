@@ -1,4 +1,4 @@
-Particle attribute [Unreal, core]
+Particle attribute [Unreal, core, Essential]
 PLAIN: A value stored separately for each particle, such as its position, velocity, size or colour.
 DO: Read or write per-particle values in the Particles namespace, for example NormalizedAge and Lifetime.
 NAMES: UE attr NormalizedAge; UE attr Lifetime; UE attr SpriteSize

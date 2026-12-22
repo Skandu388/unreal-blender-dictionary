@@ -1,4 +1,4 @@
-Streamable Manager [Unreal, expert]
+Streamable Manager [Unreal, expert, Reference]
 PLAIN: A helper object that loads soft-referenced assets in the background and keeps them loaded until you release the handle.
 DO: Use FStreamableManager::RequestAsyncLoad with a delegate.
 NAMES: UE struct FStreamableManager; UE function FStreamableManager::RequestAsyncLoad; UE struct FStreamableHandle

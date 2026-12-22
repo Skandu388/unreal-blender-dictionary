@@ -1,4 +1,4 @@
-Instance Editable [Unreal, core]
+Instance Editable [Unreal, core, Useful]
 PLAIN: A Blueprint variable option that shows the variable in the details panel of each placed copy, so designers can change it per copy.
 DO: Tick Instance Editable on a variable so each placed instance can override it in Details.
 NAMES: UE specifier EditAnywhere; UE specifier EditInstanceOnly; UE specifier ExposeOnSpawn

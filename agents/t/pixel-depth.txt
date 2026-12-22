@@ -1,4 +1,4 @@
-Pixel depth [Unreal, pro]
+Pixel depth [Unreal, pro, Reference]
 PLAIN: A node giving how far this very pixel is from the camera.
 DO: Add a Pixel Depth node for distance of the pixel from the camera plane.
 NAMES: UE class UMaterialExpressionPixelDepth

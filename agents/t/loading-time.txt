@@ -1,4 +1,4 @@
-Loading time [General, core]
+Loading time [General, core, Useful]
 PLAIN: How long the player waits to get into a level or menu.
 DO: Measure load time from request to first playable frame with a log timestamp, then compare per build.
 NAMES: UE tool Unreal Insights; UE console command stat startfile

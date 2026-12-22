@@ -1,4 +1,4 @@
-Surface [Blender, expert]
+Surface [Blender, expert, Reference]
 PLAIN: A smooth sheet defined by a grid of control points.
 DO: Add a NURBS surface for smooth parametric surfaces.
 NAMES: Blender operator surface.primitive_nurbs_surface_surface_add

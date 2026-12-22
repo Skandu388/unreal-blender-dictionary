@@ -1,4 +1,4 @@
-Cycles [Blender, core]
+Cycles [Blender, core, Useful]
 PLAIN: Blender's physically based path-tracing render engine, which follows light rays for realistic results.
 DO: Set the render engine to Cycles, then set device and samples.
 NAMES: Blender enum CYCLES; Blender prop RenderSettings.engine; Blender prop CyclesRenderSettings.samples; Blender prop CyclesRenderSettings.device

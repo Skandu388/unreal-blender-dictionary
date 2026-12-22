@@ -1,4 +1,4 @@
-Test your own app before others do [General, core]
+Test your own app before others do [General, core, Reference]
 PLAIN: Fourteen quick attacks to try on your own app before real people do.
 DO: Attack your own app in a browser: open the admin address, change IDs, search the code for API keys, edit prices, order minus quantities, fake payment, redeem a code many times, inject script and database commands, and check .env is not committed.
 NAMES: none needed

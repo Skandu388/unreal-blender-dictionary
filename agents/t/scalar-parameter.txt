@@ -1,4 +1,4 @@
-Scalar parameter [Unreal, core]
+Scalar parameter [Unreal, core, Useful]
 PLAIN: A parameter holding one number, such as roughness amount or tiling.
 DO: Add a Scalar Parameter node, set its Parameter Name and Default Value, and use it for a single number such as roughness.
 NAMES: UE class UMaterialExpressionScalarParameter; UE func SetScalarParameterValue

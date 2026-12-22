@@ -1,4 +1,4 @@
-Zoom lens [General, pro]
+Zoom lens [General, pro, Reference]
 PLAIN: A lens whose focal length, and so angle of view, can be changed.
 ASK: Do a slow zoom lens move in on her face.
 SEE: Prime lens; Zoom vs dolly; Focal length

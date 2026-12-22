@@ -1,4 +1,4 @@
-Displacement node [Blender, pro]
+Displacement node [Blender, pro, Reference]
 PLAIN: A Blender node that turns a height image into displacement of the surface or just a bump, depending on material settings.
 DO: Add a Displacement node, feed a height map and link its Displacement output to the Material Output.
 NAMES: Blender node ShaderNodeDisplacement; Blender prop Material.displacement_method

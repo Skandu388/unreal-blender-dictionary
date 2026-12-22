@@ -1,4 +1,4 @@
-World aligned texture [Unreal, pro]
+World aligned texture [Unreal, pro, Useful]
 PLAIN: An Unreal material function that maps textures by world position so they line up across several objects and need no UVs.
 ASK: Use a world aligned texture for the cliff so seams between rocks vanish.
 SEE: Triplanar; Texture coordinate; World position

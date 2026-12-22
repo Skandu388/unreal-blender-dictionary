@@ -1,4 +1,4 @@
-AgX [Blender, core]
+AgX [Blender, core, Useful]
 PLAIN: A view transform that squeezes very bright colours gently towards white instead of clipping, giving more natural-looking highlights.
 ASK: Switch the view transform to AgX so the bright lamp does not clip to flat orange.
 SEE: Color management (Blender); Filmic; OpenEXR

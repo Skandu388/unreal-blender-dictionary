@@ -1,4 +1,4 @@
-Profile first [General, core]
+Profile first [General, core, Essential]
 PLAIN: Rule: use a measuring tool to find where the time goes before changing anything.
 DO: Capture a measurement before any optimisation and name the cost it shows; change only what the capture points at.
 NAMES: UE console command stat unit; UE console command ProfileGPU; UE tool Unreal Insights

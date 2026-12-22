@@ -1,5 +1,10 @@
-Binary asset [General, core]
+Binary asset [General, core, Reference]
 PLAIN: A file that is not readable as text, such as Unreal's .uasset and .umap files.
-ASK: Treat the uasset as a binary asset and lock it before editing.
+DO: Keep binary assets under version-control locking or checkout and never merge them.
+NAMES: none needed
+VERIFY: Status of the file is checked out by exactly one person before editing.
+AVOID: Do not edit the same binary file in parallel.
+NEEDS: Checkout
+no names checked
 SEE: Git LFS; Lock; .uasset
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Binary%20asset

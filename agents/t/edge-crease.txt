@@ -1,4 +1,4 @@
-Edge crease [Blender, core]
+Edge crease [Blender, core, Reference]
 PLAIN: A brush that cuts a groove while pinching the edges together.
 DO: Set edge crease to keep edges sharp under subdivision.
 NAMES: Blender operator transform.edge_crease; Blender modifier Subdivision Surface

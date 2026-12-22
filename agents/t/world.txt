@@ -1,5 +1,10 @@
-World [Blender, core]
+World [Blender, core, Useful]
 PLAIN: The environment the scene sits in: the background and the light that comes from all around.
-ASK: Load an HDRI in the World tab for the sky lighting.
+DO: Set the world color or HDRI in the World properties; adjust strength for scene exposure.
+NAMES: Blender prop Scene.world; Blender node Background; Blender node Environment Texture
+VERIFY: Render: the background shows the world color or HDRI; read Background strength from the node.
+AVOID: Do not forget the world lights the scene; a black world leaves it dark.
+NEEDS: Render engine
+names checked in: both
 SEE: Light object; EEVEE; Cycles
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=World

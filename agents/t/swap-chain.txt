@@ -1,4 +1,4 @@
-Swap chain [General, expert]
+Swap chain [General, expert, Reference]
 PLAIN: The row of images that the graphics system takes turns showing on screen while the next ones are being drawn.
 ASK: Set the swap chain to triple buffering to smooth the output.
 SEE: Back buffer; Vsync

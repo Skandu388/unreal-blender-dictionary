@@ -1,4 +1,4 @@
-UPROPERTY [Unreal, core]
+UPROPERTY [Unreal, core, Essential]
 PLAIN: The macro placed above a variable so Unreal tracks it: shows it in the editor, saves it, replicates it and keeps its object alive.
 DO: Annotate members with UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=...).
 NAMES: UE macro UPROPERTY; UE specifier EditAnywhere; UE specifier BlueprintReadWrite; UE specifier VisibleAnywhere; UE specifier Transient

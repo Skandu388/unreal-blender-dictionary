@@ -1,4 +1,4 @@
-Reference footage [General, core]
+Reference footage [General, core, Useful]
 PLAIN: Video of a person, animal or action filmed to use as a guide while animating.
 DO: Film or collect a clip of the action and compare its timing to the animation frame by frame.
 NAMES: none needed

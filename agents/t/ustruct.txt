@@ -1,4 +1,4 @@
-USTRUCT [Unreal, core]
+USTRUCT [Unreal, core, Useful]
 PLAIN: A macro that makes a plain bundle of variables visible to Unreal, so it can be used in Blueprints, Data Tables and saves.
 DO: Declare USTRUCT(BlueprintType) struct FName with GENERATED_BODY() and UPROPERTY members.
 NAMES: UE macro USTRUCT; UE macro GENERATED_BODY; UE specifier BlueprintType; UE struct FTableRowBase

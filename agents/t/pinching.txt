@@ -1,10 +1,10 @@
-Pinching [General, core]
+Pinching [General, core, Useful]
 PLAIN: The pinched, squeezed look at a joint when a limb twists a lot, like a sweet in its paper.
-DO: Add a supporting loop or remove the pole where subdivision pinches.
-NAMES: Blender modifier Subdivision Surface; Blender operator mesh.dissolve_verts
-VERIFY: A smooth matcap render shows no point where lines converge.
-AVOID: Never place poles at the centre of a curved surface.
-NEEDS: Subdivision surface
-names checked in: the manual
+DO: Add twist bones along the limb and spread the weights across them, or enable Preserve Volume on the Armature modifier.
+NAMES: Blender modifier Armature; Blender prop ArmatureModifier.use_deform_preserve_volume; Blender prop Bone.bbone_segments
+VERIFY: Twist the forearm 90 degrees; the mesh does not pinch to a narrow point at the wrist.
+AVOID: Do not fix it by scaling the mesh.
+NEEDS: Twist bone; Dual quaternion skinning
+names checked in: both
 SEE: Pole; Subdivision surface; Twist bone
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pinching

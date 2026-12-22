@@ -1,4 +1,4 @@
-Color management (Blender) [Blender, core]
+Color management (Blender) [Blender, core, Useful]
 PLAIN: Settings that decide how the numbers of a render become colours on a screen, including the view transform.
 DO: Set the view transform on the scene and keep data textures Non-Color.
 NAMES: Blender prop ColorManagedViewSettings.view_transform; Blender prop ColorManagedInputColorspaceSettings.name; Blender prop Scene.view_settings

@@ -1,4 +1,4 @@
-Skeletal animation [Unreal, core]
+Skeletal animation [Unreal, core, Essential]
 PLAIN: Moving a character by moving a hidden skeleton of bones; the skin of the model follows the bones.
 DO: Add a Skeletal Animation track to the character's binding and assign the animation asset on its section.
 NAMES: UE class UMovieSceneSkeletalAnimationTrack; UE class UMovieSceneSkeletalAnimationSection

@@ -1,4 +1,4 @@
-Input Action value type [Unreal, pro]
+Input Action value type [Unreal, pro, Useful]
 PLAIN: The kind of value an Input Action carries: yes/no, one number, two numbers or three numbers.
 ASK: Make the Move Input Action an Axis2D and the Jump Input Action Digital.
 SEE: Input Action; Input Modifier; Enhanced Input

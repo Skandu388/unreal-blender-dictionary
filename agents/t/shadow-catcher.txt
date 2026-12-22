@@ -1,4 +1,4 @@
-Shadow catcher [Blender, pro]
+Shadow catcher [Blender, pro, Reference]
 PLAIN: An object that shows only the shadows and light that fall on it, so it can be placed over a photo.
 ASK: Set the floor as a shadow catcher to place the car on the photo.
 SEE: Holdout; Plate; Film transparent

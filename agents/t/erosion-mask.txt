@@ -1,5 +1,10 @@
-Erosion mask [General, pro]
+Erosion mask [General, pro, Reference]
 PLAIN: A map from a terrain tool showing where erosion wore the ground away and where the material settled.
-ASK: Use the erosion mask to paint sand in the deposit areas.
+DO: Export the erosion mask from the terrain tool and use it as a landscape layer or material input.
+NAMES: UE class ULandscapeLayerInfoObject; UE node Landscape Layer Blend
+VERIFY: The mask file has the same resolution as the heightmap; painted layer follows the eroded areas.
+AVOID: Do not stretch the mask to another size.
+NEEDS: Heightmap; Paint layer
+names checked in: the installed engine
 SEE: Erosion; Weightmap; Gaea
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Erosion%20mask

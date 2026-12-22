@@ -1,4 +1,5 @@
-Tick rate [General, pro]
+Tick rate [General, pro, Reference]
+SAME AS: Tick interval
 PLAIN: How many times per second the server updates and sends the game state.
 ASK: Run the server at a 60 Hz tick rate.
 SEE: Net update frequency; Lag compensation; Game loop

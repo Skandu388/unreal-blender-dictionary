@@ -1,4 +1,4 @@
-Walk cycle [General, core]
+Walk cycle [General, core, Essential]
 PLAIN: A short loop of animation of a character walking, drawn or keyed so that the end joins the start and it can repeat forever.
 DO: Key the contact, down, passing and up poses of the walk and make the last frame loop to the first.
 NAMES: Blender type bpy.types.FModifierCycles

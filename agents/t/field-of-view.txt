@@ -1,5 +1,10 @@
-Field of view [General, core]
+Field of view [General, core, Essential]
 PLAIN: How much of the scene the camera sees, usually given as an angle in degrees.
-ASK: Set the field of view to 90 degrees for the player camera.
+DO: Set the camera's angle of view through focal length and sensor size, or through field of view directly.
+NAMES: Blender prop Camera.lens; Blender prop Camera.sensor_width; UE prop UCameraComponent.FieldOfView
+VERIFY: Read the angle back; a wider value shows more of the scene from the same position.
+AVOID: Never change the field of view to move closer; that changes perspective.
+NEEDS: Focal length
+names checked in: both
 SEE: Focal length; Lens distortion; Sensor size
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Field%20of%20view

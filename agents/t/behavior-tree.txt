@@ -1,4 +1,4 @@
-Behavior Tree [Unreal, core]
+Behavior Tree [Unreal, core, Essential]
 PLAIN: A tree-shaped plan for AI decisions: it tries branches left to right until one works, such as attack, else chase, else patrol.
 DO: Create a Behavior Tree asset with a Blackboard, then run it from an AI Controller with Run Behavior Tree.
 NAMES: UE class UBehaviorTree; UE class UBehaviorTreeComponent; UE function AAIController::RunBehaviorTree

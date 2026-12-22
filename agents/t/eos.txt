@@ -1,4 +1,4 @@
-EOS [Unreal, pro]
+EOS [Unreal, pro, Useful]
 PLAIN: Epic's free set of online services for login, friends, matchmaking and voice, usable on any platform.
 ASK: Add EOS for friends and matchmaking.
 SEE: Online Subsystem; Session; Peer-to-peer

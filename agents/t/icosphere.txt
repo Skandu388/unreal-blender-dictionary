@@ -1,4 +1,4 @@
-Icosphere [Blender, pro]
+Icosphere [Blender, pro, Reference]
 PLAIN: A ball built from triangles of even size.
 DO: Add an Ico Sphere for an even triangle spread.
 NAMES: Blender operator mesh.primitive_ico_sphere_add

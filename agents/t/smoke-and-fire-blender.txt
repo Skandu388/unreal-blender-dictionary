@@ -1,4 +1,4 @@
-Smoke and fire (Blender) [Blender, core]
+Smoke and fire (Blender) [Blender, core, Useful]
 PLAIN: Blender's gas simulation for smoke and flame, using a flow object that emits into a domain.
 DO: Set the Flow type to Smoke, Fire or Fire + Smoke on the Flow object and bake the Domain.
 NAMES: Blender prop FluidFlowSettings.flow_type; Blender prop FluidDomainSettings.domain_type

@@ -1,4 +1,4 @@
-High to low [General, core]
+High to low [General, core, Essential]
 PLAIN: The standard way of making game assets: build a detailed model and a light one, then transfer the detail by baking.
 DO: Bake the high-poly sculpt onto the low-poly mesh with Selected to Active.
 NAMES: Blender operator bpy.ops.object.bake; Blender prop BakeSettings.use_selected_to_active; Blender prop BakeSettings.cage_extrusion; Blender prop BakeSettings.max_ray_distance

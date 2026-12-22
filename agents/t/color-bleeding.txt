@@ -1,4 +1,4 @@
-Color bleeding [General, pro]
+Color bleeding [General, pro, Reference]
 PLAIN: The tint a coloured surface gives to nearby surfaces through bounced light.
 DO: Turn on indirect bounces and place a coloured surface near a white one.
 NAMES: UE prop DynamicGlobalIlluminationMethod; Blender prop CyclesRenderSettings.diffuse_bounces

@@ -1,4 +1,4 @@
-Min spec [General, core]
+Min spec [General, core, Reference]
 PLAIN: The weakest machine on which the game must still run acceptably.
 DO: State the weakest CPU, GPU, memory and storage; run the benchmark scene on that machine and record frame time.
 NAMES: UE console command stat unit; UE class UGameUserSettings

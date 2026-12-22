@@ -1,4 +1,4 @@
-Baked lighting [General, core]
+Baked lighting [General, core, Essential]
 PLAIN: Light that is calculated once in advance and stored in textures, so it costs little while playing.
 DO: Bake the lighting for static objects and lights, then check the result in the Lit view.
 NAMES: UE cvar r.AllowStaticLighting; UE menu Build > Build Lighting Only; UE prop Mobility; UE class ULevel

@@ -1,4 +1,4 @@
-Quick Liquid and Quick Smoke [Blender, core]
+Quick Liquid and Quick Smoke [Blender, core, Reference]
 PLAIN: Blender shortcuts that set up a whole fluid simulation, domain and source, in one click.
 DO: Select the object and run the quick operator, which builds the domain and the flow setup in one step.
 NAMES: Blender op bpy.ops.object.quick_smoke; Blender op bpy.ops.object.quick_liquid

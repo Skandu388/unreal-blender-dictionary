@@ -1,4 +1,4 @@
-Cast modifier [Blender, expert]
+Cast modifier [Blender, expert, Reference]
 PLAIN: Pushes the shape toward a sphere, cylinder or cuboid.
 ASK: Add a Cast modifier to make the cube a bit like a sphere.
 SEE: Simple Deform modifier; Smooth modifier; Mesh

@@ -1,5 +1,10 @@
-Limit Rotation [Blender, pro]
+Limit Rotation [Blender, pro, Reference]
 PLAIN: A constraint that keeps a bone's or object's rotation within a chosen angle range on each axis.
-ASK: Add Limit Rotation to the knee so it cannot bend backwards.
+DO: Add a Limit Rotation constraint on the bone with min and max angles on each axis it needs to limit.
+NAMES: Blender constraint Limit Rotation; Blender prop LimitRotationConstraint.use_limit_x; Blender prop LimitRotationConstraint.min_x
+VERIFY: Rotate the bone beyond the limit; the evaluated rotation stays at the limit.
+AVOID: Do not limit in the wrong space; use Local Space for joints.
+NEEDS: Control bone
+names checked in: both
 SEE: Constraint; Bone; Pose Mode
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Limit%20Rotation

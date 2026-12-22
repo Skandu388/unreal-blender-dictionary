@@ -1,5 +1,10 @@
-Max samples [Blender, core]
+Max samples [Blender, core, Useful]
 PLAIN: The upper limit of samples Cycles takes for each pixel in a final render.
-ASK: Set max samples to 1024.
+DO: Set the Cycles render sample count for the final render and the viewport separately.
+NAMES: Blender prop scene.cycles.samples; Blender prop scene.cycles.preview_samples
+VERIFY: Read both back; the render log shows that sample count per tile or frame.
+AVOID: Do not set viewport samples as high as the final render.
+NEEDS: Adaptive sampling; Time limit
+names checked in: the manual
 SEE: Noise threshold; Time limit; Adaptive sampling
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Max%20samples

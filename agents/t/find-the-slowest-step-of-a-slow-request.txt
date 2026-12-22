@@ -1,4 +1,4 @@
-Find the slowest step of a slow request [General, core]
+Find the slowest step of a slow request [General, core, Reference]
 PLAIN: Before changing anything, record one slow request as a chart of timed steps.
 DO: Record one slow action as an OpenTelemetry trace, find the longest span, fix that one (index the searched column, cache or parallelise the outside call), and record again.
 NAMES: none needed

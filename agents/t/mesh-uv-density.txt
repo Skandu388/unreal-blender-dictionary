@@ -1,4 +1,4 @@
-Mesh UV Density [Unreal, expert]
+Mesh UV Density [Unreal, expert, Reference]
 PLAIN: A viewport colouring that shows whether the sizes Unreal assumes for a mesh's texture coordinates match what is really drawn.
 DO: Open the Mesh UV Densities Accuracy view mode and look for red or blue areas.
 NAMES: UE editor Mesh UV Densities Accuracy View Mode

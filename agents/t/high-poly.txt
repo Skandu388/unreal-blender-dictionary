@@ -1,10 +1,10 @@
-High poly [General, core]
+High poly [General, core, Essential]
 PLAIN: A very detailed model made of a great many polygons, built to hold fine detail that the game does not draw directly.
-DO: Keep the dense sculpt as a separate bake source object, not the exported mesh.
-NAMES: Blender prop BakeSettings.use_selected_to_active
-VERIFY: Count faces: the high-poly has many times the low-poly count and is hidden from export.
-AVOID: Do not ship the high-poly in the game.
-NEEDS: Low-poly
+DO: Build the high poly only as a bake source and keep it outside the game export.
+NAMES: Blender operator bpy.ops.object.bake
+VERIFY: The high poly is excluded from the export selection and its bake output exists.
+AVOID: Do not export the high poly as the game mesh.
+NEEDS: Low poly
 names checked in: the manual
 SEE: Low poly; Bake; Normal map
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=High%20poly

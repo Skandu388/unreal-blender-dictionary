@@ -1,4 +1,4 @@
-Batch scripts [Blender, pro]
+Batch scripts [Blender, pro, Useful]
 PLAIN: Python scripts that Blender runs from the command line without its interface, so the same job can be repeated on many files.
 ASK: Write a batch script that opens each .blend in a folder and exports an FBX.
 SEE: Background mode; Command-line arguments; FBX

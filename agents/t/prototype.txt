@@ -1,4 +1,5 @@
-Prototype [General, core]
+Prototype [General, core, Reference]
+SAME AS: MVP
 PLAIN: A rough, quickly built version made to test whether an idea works or is fun.
 DO: Build the riskiest mechanic in grey boxes with placeholder art in the shortest time.
 NAMES: none needed

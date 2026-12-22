@@ -1,4 +1,4 @@
-Primitives [General, core]
+Primitives [General, core, Reference]
 PLAIN: Basic ready-made shapes: cube, sphere, cylinder, cone, plane and torus.
 DO: Add a mesh primitive and set its size in the operator panel.
 NAMES: Blender operator mesh.primitive_cube_add; Blender operator mesh.primitive_uv_sphere_add; Blender operator mesh.primitive_ico_sphere_add; Blender operator mesh.primitive_cylinder_add

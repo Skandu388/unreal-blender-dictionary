@@ -1,4 +1,4 @@
-Greybox [General, core]
+Greybox [General, core, Essential]
 PLAIN: Another word for a blockout: building the level from plain geometric shapes with no detail to test scale and flow.
 DO: Build the space or object as plain grey volumes at real scale to test proportions.
 NAMES: Blender operator mesh.primitive_cube_add; Blender prop Object.dimensions

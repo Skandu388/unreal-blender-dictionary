@@ -1,4 +1,4 @@
-Shading model [Unreal, core]
+Shading model [Unreal, core, Essential]
 PLAIN: The setting that chooses which lighting maths a Material uses, such as normal, skin, hair or cloth.
 DO: Choose the Shading Model that matches the surface: Default Lit, Subsurface, Clear Coat, Hair, Eye, Cloth or Unlit.
 NAMES: UE prop UMaterial::ShadingModel; UE enum EMaterialShadingModel MSM_Unlit; UE enum EMaterialShadingModel MSM_Subsurface

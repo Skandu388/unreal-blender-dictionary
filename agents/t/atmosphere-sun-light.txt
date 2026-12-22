@@ -1,4 +1,4 @@
-Atmosphere Sun Light [Unreal, core]
+Atmosphere Sun Light [Unreal, core, Essential]
 PLAIN: A tick box on a directional light that tells the sky to follow it: the sun disk, sky colour, sunset and cloud lighting all come from that light.
 DO: Tick the atmosphere sun flag on exactly one directional light so Sky Atmosphere follows it.
 NAMES: UE class UDirectionalLightComponent; UE prop bAtmosphereSunLight; UE prop AtmosphereSunLightIndex; UE class USkyAtmosphereComponent

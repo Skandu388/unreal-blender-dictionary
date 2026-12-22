@@ -1,4 +1,4 @@
-Laplacian Deform modifier [Blender, expert]
+Laplacian Deform modifier [Blender, expert, Reference]
 PLAIN: Deforms with anchor points while trying to keep the surface detail.
 ASK: Use a Laplacian Deform modifier with an anchor group to pull the tail.
 SEE: Hook modifier; Mesh Deform modifier; Vertex group

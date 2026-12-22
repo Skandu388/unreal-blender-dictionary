@@ -1,4 +1,4 @@
-Shutter angle [General, pro]
+Shutter angle [General, pro, Reference]
 PLAIN: The film way of stating exposure time as the open part of a spinning shutter disc, in degrees.
 ASK: Set the shutter angle to 180 degrees.
 SEE: Shutter speed; Motion blur; 180-degree shutter rule

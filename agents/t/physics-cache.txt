@@ -1,4 +1,5 @@
-Physics cache [Blender, core]
+Physics cache [Blender, core, Reference]
+SAME AS: Cache
 PLAIN: The stored frames of a Blender physics simulation, held in memory or on disk.
 DO: Bake the cache for the simulation, play from it, and free it before changing any setting.
 NAMES: Blender op bpy.ops.ptcache.bake; Blender op bpy.ops.ptcache.free_bake; Blender prop PointCache.frame_start; Blender prop PointCache.frame_end

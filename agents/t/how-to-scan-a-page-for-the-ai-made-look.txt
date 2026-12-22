@@ -1,4 +1,4 @@
-How to scan a page for the AI-made look [General, core]
+How to scan a page for the AI-made look [General, core, Reference]
 PLAIN: A pre-release scan of a page or screen for the habits that make a design look machine-made, since the pile-up of them gives it away and not any one alone.
 DO: Scan a page for common defaults (arrows on every button, sparkle icons, everything in cards, three icon cards in a row, glows, coloured left borders, tiny labels, numbered sections, fake stats), count them, and replace unchosen ones.
 NAMES: none needed

@@ -1,4 +1,4 @@
-Modifier inputs [Blender, core]
+Modifier inputs [Blender, core, Useful]
 PLAIN: The controls in the modifier panel that come from the group inputs of a geometry node tree.
 DO: Set the values of the modifier inputs by their identifiers on the Geometry Nodes modifier.
 NAMES: Blender prop NodesModifier.node_group; Blender prop NodeTreeInterfaceSocket.identifier

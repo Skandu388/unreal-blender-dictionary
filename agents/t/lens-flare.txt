@@ -1,5 +1,10 @@
-Lens flare [General, core]
+Lens flare [General, core, Useful]
 PLAIN: Streaks and circles of light caused by bright sources scattering inside a lens.
-ASK: Add subtle lens flare to the headlights.
+DO: Enable lens flare in the post process only for bright, direct sources.
+NAMES: UE struct FPostProcessSettings LensFlareIntensity; UE prop BloomIntensity
+VERIFY: A screenshot must show streaks only when the sun is in view.
+AVOID: Do not apply it to dim lamps.
+NEEDS: Bloom
+names checked in: the installed engine
 SEE: Bloom; Exposure; Anamorphic
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lens%20flare

@@ -1,5 +1,10 @@
-Bone count [Unreal, pro]
+Bone count [Unreal, pro, Essential]
 PLAIN: How many bones a skeleton has.
-ASK: Keep the crowd character under 60 bones.
+DO: Count the skeleton bones, delete bones nothing weights, and turn on 16-bit bone indices when a section needs more bones than 8-bit indices allow.
+NAMES: UE cvar r.GPUSkin.Support16BitBoneIndex; UE class URendererSettings; UE class USkeleton
+VERIFY: Read the Skeleton Tree's bone count; with the cvar on, a mesh whose section has many bones renders without bone errors.
+AVOID: Do not add bones that nothing weights or uses.
+NEEDS: Max influences
+names checked in: the installed engine
 SEE: Skeleton; LOD for skeletal meshes; Deform bone
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bone%20count

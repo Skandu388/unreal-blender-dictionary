@@ -1,4 +1,4 @@
-Secondary action [General, core]
+Secondary action [General, core, Reference]
 PLAIN: Smaller movements that support the main action, such as swinging arms while walking.
 DO: Add a small supporting movement (arm swing, breathing) that does not take the focus off the main action.
 NAMES: none needed

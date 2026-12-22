@@ -1,5 +1,10 @@
-Streaming volume [Unreal, pro]
+Streaming volume [Unreal, pro, Useful]
 PLAIN: An invisible box in the level.
-ASK: Add a streaming volume at the town gate that loads the Town sublevel.
+DO: Place a Level Streaming Volume and link a sublevel so it loads when the viewer is inside.
+NAMES: UE class ALevelStreamingVolume; UE class ULevelStreaming
+VERIFY: Entering the volume loads the sublevel; leaving unloads it.
+AVOID: Do not leave the volume unlinked to a level.
+NEEDS: Sublevel
+names checked in: the installed engine
 SEE: Level Streaming; Sublevel; Trigger Volume
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Streaming%20volume

@@ -1,5 +1,10 @@
-A/B measurement [General, pro]
+A/B measurement [General, pro, Reference]
 PLAIN: Comparing two versions of one thing, changing only that one thing, and measuring both.
-ASK: Do an A/B measurement of shadows on versus off in the benchmark scene.
+DO: Run the same scene, camera path and machine twice, changing exactly one setting, and compare frame time and memory.
+NAMES: none needed
+VERIFY: Two captures differ in one named setting; the result lists both numbers.
+AVOID: Never compare runs from different machines or scenes.
+NEEDS: Benchmark scene
+no names checked
 SEE: Benchmark scene; Profile first; Percentile
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=A%2FB%20measurement

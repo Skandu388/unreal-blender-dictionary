@@ -1,4 +1,4 @@
-Spectral dispersion [General, pro]
+Spectral dispersion [General, pro, Reference]
 PLAIN: White light splitting into its colours because each colour bends by a slightly different amount, as in a prism or a diamond.
 DO: Give the glass a slightly different refraction per colour channel for a rainbow edge fringe.
 NAMES: Blender node Principled BSDF input Dispersion

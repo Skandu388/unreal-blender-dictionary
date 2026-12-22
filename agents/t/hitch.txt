@@ -1,4 +1,4 @@
-Hitch [General, core]
+Hitch [General, core, Essential]
 PLAIN: A short freeze that happens when the game loads part of the world while you are playing.
 DO: Find the frame that spikes with stat unit graph and Unreal Insights, then remove the cause (load, spawn, GC).
 NAMES: UE command stat unitgraph; UE command stat unit

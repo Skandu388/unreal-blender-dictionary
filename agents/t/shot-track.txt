@@ -1,5 +1,10 @@
-Shot Track [Unreal, core]
+Shot Track [Unreal, core, Essential]
 PLAIN: A Sequencer track that holds shots as strips, each pointing at its own sequence.
-ASK: Add a Shot Track to the master and drop the five shot sequences in it.
+DO: Add a Shot track and add one shot strip per shot, each pointing to its own sequence.
+NAMES: UE class UMovieSceneCinematicShotTrack; UE class UMovieSceneCinematicShotSection
+VERIFY: Each strip opens its own sequence; strips run back to back in order.
+AVOID: Never put several shots' camera animation into one sequence.
+NEEDS: Master Sequence
+names checked in: the installed engine
 SEE: Subsequence; Master Sequence; Level Sequence
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shot%20Track

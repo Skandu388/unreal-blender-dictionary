@@ -1,4 +1,4 @@
-Squash and stretch [General, core]
+Squash and stretch [General, core, Essential]
 PLAIN: Flattening and lengthening an object as it moves to show weight and flexibility, while keeping its volume.
 DO: Scale the object along its motion axis and the other axes inversely, so the volume stays about the same.
 NAMES: Blender constraint Stretch To; Blender prop StretchToConstraint.volume; Blender prop StretchToConstraint.bulge

@@ -1,4 +1,4 @@
-Spawn [Unreal, core]
+Spawn [Unreal, core, Essential]
 PLAIN: Creating a new Actor in the running world.
 DO: Call Spawn Actor from Class with class, transform and collision handling.
 NAMES: UE function UWorld::SpawnActor; UE struct FActorSpawnParameters; UE enum ESpawnActorCollisionHandlingMethod; UE node Spawn Actor from Class

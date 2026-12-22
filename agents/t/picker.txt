@@ -1,5 +1,10 @@
-Picker [General, pro]
+Picker [General, pro, Reference]
 PLAIN: A simple picture or layout of a character with buttons that select the matching rig controls.
-ASK: Make a picker with clickable buttons for each hand and foot control.
+DO: Add a picker UI to select controls from a face or body diagram.
+NAMES: Blender prop PoseBone.custom_shape
+VERIFY: Clicking a picker area selects the matching control bone.
+AVOID: Do not name picker areas differently from the bones.
+NEEDS: Rig UI
+names checked in: the manual
 SEE: Rig UI; Control bone; Facial rig
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Picker

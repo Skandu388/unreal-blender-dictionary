@@ -1,4 +1,4 @@
-Game State [Unreal, core]
+Game State [Unreal, core, Useful]
 PLAIN: The shared scoreboard of the match, replicated to every player: time, score, who is playing.
 DO: Subclass AGameStateBase for replicated match data and set it in the Game Mode.
 NAMES: UE class AGameStateBase; UE class AGameState; UE property AGameStateBase::PlayerArray

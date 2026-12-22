@@ -1,4 +1,4 @@
-Prime lens [General, pro]
+Prime lens [General, pro, Reference]
 PLAIN: A lens with one fixed focal length, the opposite of a zoom.
 ASK: Mimic a 50mm prime lens look.
 SEE: Zoom lens; Focal length; Aperture

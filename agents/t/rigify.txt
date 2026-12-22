@@ -1,4 +1,4 @@
-Rigify [Blender, core]
+Rigify [Blender, core, Essential]
 PLAIN: An add-on that builds a full character control rig from a template of bones (a metarig).
 ASK: Use Rigify with the human meta-rig and generate the rig.
 SEE: Armature; Bone collection; Inverse kinematics

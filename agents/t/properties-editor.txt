@@ -1,5 +1,10 @@
-Properties editor [Blender, core]
+Properties editor [Blender, core, Essential]
 PLAIN: The editor that shows all the settings of the active object, material, scene, world and more, as a column of tabs.
-ASK: Open the Output tab of the Properties editor and set the resolution to 1920 by 1080.
+DO: Use the Properties editor tabs to change object, modifier, material, world and render settings.
+NAMES: Blender editor Properties; Blender class bpy.types.SpaceProperties
+VERIFY: Check space.context shows the expected tab, and the field value reads back from the data path.
+AVOID: Do not edit values from the wrong data owner; check the pinned ID at the top of the tab.
+NEEDS: Outliner
+names checked in: both
 SEE: Outliner; Modifier; Data-block
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Properties%20editor

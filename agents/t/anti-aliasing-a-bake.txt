@@ -1,4 +1,4 @@
-Anti-aliasing a bake [General, pro]
+Anti-aliasing a bake [General, pro, Reference]
 PLAIN: Making a bake smoother by calculating more samples per pixel.
 DO: Raise the bake sample count to smooth edges in the baked image.
 NAMES: Blender prop CyclesRenderSettings.samples; Blender operator bpy.ops.object.bake

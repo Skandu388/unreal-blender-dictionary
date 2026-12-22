@@ -1,4 +1,5 @@
-Filmic [Blender, pro]
+Filmic [Blender, pro, Reference]
+USE INSTEAD: AgX
 PLAIN: An older view transform for handling very bright and dark colours in a render.
 ASK: Use Filmic only for old scenes that need the same look.
 SEE: AgX; Color management (Blender); OpenEXR

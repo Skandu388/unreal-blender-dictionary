@@ -1,4 +1,4 @@
-EULA [General, core]
+EULA [General, core, Reference]
 PLAIN: A legal contract between a software supplier and the user about how the software may be used.
 DO: Show the licence text on first start, store the accepted version, and block play until it is accepted.
 NAMES: none needed

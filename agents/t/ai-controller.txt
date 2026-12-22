@@ -1,4 +1,4 @@
-AI Controller [Unreal, core]
+AI Controller [Unreal, core, Essential]
 PLAIN: A Controller run by code instead of a person.
 DO: Make a Blueprint or C++ subclass of AAIController and set it as the Pawn's AI Controller Class.
 NAMES: UE class AAIController; UE property APawn::AIControllerClass; UE property APawn::AutoPossessAI; UE function AAIController::RunBehaviorTree

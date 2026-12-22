@@ -1,5 +1,10 @@
-Pole target [Blender, pro]
+Pole target [Blender, pro, Reference]
 PLAIN: An extra control that tells an IK chain which way to bend, for example where the elbow or knee points.
-ASK: Add a pole target in front of each knee so the legs bend forward.
+DO: Set a Pole Target and the Pole Angle on the IK constraint so the knee or elbow points at it.
+NAMES: Blender prop KinematicConstraint.pole_target; Blender prop KinematicConstraint.pole_subtarget; Blender prop KinematicConstraint.pole_angle
+VERIFY: Move the pole; the knee or elbow follows it and does not flip.
+AVOID: Do not put the pole in line with the limb; it flips.
+NEEDS: IK constraint
+names checked in: both
 SEE: Inverse kinematics; IK constraint; Pole angle
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pole%20target

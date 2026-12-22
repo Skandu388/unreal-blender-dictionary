@@ -1,4 +1,5 @@
-Typed bundle [Blender, expert]
+Typed bundle [Blender, expert, Reference]
+SAME AS: Bundles
 PLAIN: A bundle that has a Type name so nodes know what contents to expect.
 ASK: Pass the cloth settings to the solver as a typed bundle.
 SEE: Bundles; XPBD Solver; Node group

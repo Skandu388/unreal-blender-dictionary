@@ -1,4 +1,4 @@
-Distance blending [Unreal, pro]
+Distance blending [Unreal, pro, Reference]
 PLAIN: Swapping between two textures depending on how far the camera is, so close-up detail fades into a calmer look further away.
 DO: Blend a detail texture out with distance using Camera Position, World Position, Distance and a Lerp.
 NAMES: UE class UMaterialExpressionDistance; UE class UMaterialExpressionLinearInterpolate; UE class UMaterialExpressionCameraPositionWS

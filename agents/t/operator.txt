@@ -1,5 +1,10 @@
-Operator [Blender, core]
+Operator [Blender, core, Reference]
 PLAIN: An action that Blender runs the moment you start it, such as extrude or add a cube; menu entries and shortcuts call operators.
-ASK: Call the FBX export operator from a script with these settings.
+DO: Call the command by its idname through bpy.ops, with the correct context, and read its return set.
+NAMES: Blender API bpy.ops; Blender method bpy.context.temp_override; Blender menu Edit > Adjust Last Operation
+VERIFY: Print the return value; it must be {'FINISHED'}. {'CANCELLED'} means the context or poll failed.
+AVOID: Do not call an operator without checking its poll context (mode, active object, area).
+NEEDS: Python API
+names checked in: both
 SEE: Info Editor; bpy.ops; Adjust Last Operation panel
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Operator

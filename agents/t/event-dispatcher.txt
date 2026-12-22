@@ -1,4 +1,4 @@
-Event Dispatcher [Unreal, core]
+Event Dispatcher [Unreal, core, Essential]
 PLAIN: A Blueprint announcement that other Blueprints can bind events to.
 DO: Add an Event Dispatcher in My Blueprint, Call it, and Bind Event on the listener.
 NAMES: UE node Bind Event; UE node Call; UE macro DECLARE_DYNAMIC_MULTICAST_DELEGATE

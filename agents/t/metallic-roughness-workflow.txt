@@ -1,4 +1,4 @@
-Metallic/roughness workflow [General, core]
+Metallic/roughness workflow [General, core, Essential]
 PLAIN: A way to describe a material by base colour, a metal map and a roughness map.
 DO: Describe each material with Base Color, Metallic and Roughness inputs.
 NAMES: Blender node ShaderNodeBsdfPrincipled; UE material property Base Color; UE material property Metallic; UE material property Roughness

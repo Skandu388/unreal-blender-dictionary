@@ -1,4 +1,4 @@
-Niagara System [Unreal, core]
+Niagara System [Unreal, core, Essential]
 PLAIN: The finished effect asset you place in a level.
 DO: Spawn the system from gameplay with the Niagara function library and keep the returned component.
 NAMES: UE class UNiagaraSystem; UE class UNiagaraComponent; UE func SpawnSystemAtLocation; UE class UNiagaraFunctionLibrary

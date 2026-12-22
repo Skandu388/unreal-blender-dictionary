@@ -1,4 +1,4 @@
-Face Orientation [Blender, core]
+Face Orientation [Blender, core, Reference]
 PLAIN: A viewport overlay that highlights the back side of faces in red.
 DO: Turn on the Face Orientation overlay and flip every red face on the outside.
 NAMES: Blender prop View3DOverlay.show_face_orientation; Blender operator bpy.ops.mesh.normals_make_consistent

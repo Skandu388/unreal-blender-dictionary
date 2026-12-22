@@ -1,4 +1,4 @@
-Power [General, core]
+Power [General, core, Useful]
 PLAIN: A node that raises a value to an exponent, used to sharpen or soften a gradient.
 DO: Add a Power node to sharpen a 0 to 1 mask: Base is the mask, Exp above 1 narrows it.
 NAMES: UE class UMaterialExpressionPower

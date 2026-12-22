@@ -1,4 +1,4 @@
-Niagara Fluids [Unreal, pro]
+Niagara Fluids [Unreal, pro, Useful]
 PLAIN: Unreal's plugin for real-time fluid effects such as smoke, fire and gas that flow around objects, using grids.
 ASK: Use Niagara Fluids for a 3D gas simulation so the smoke curls around the player.
 SEE: Grid3D collection; Grid2D collection; Advection

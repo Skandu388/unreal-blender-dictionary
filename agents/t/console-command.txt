@@ -1,4 +1,4 @@
-Console command [Unreal, core]
+Console command [Unreal, core, Essential]
 PLAIN: A typed instruction in the in-game console that does something or shows information, such as stat fps, which shows the frame rate.
 DO: Run commands in the editor console (Tilde) or with UKismetSystemLibrary::ExecuteConsoleCommand.
 NAMES: UE function UKismetSystemLibrary::ExecuteConsoleCommand; UE class IConsoleManager

@@ -1,4 +1,4 @@
-Perlin noise [General, pro]
+Perlin noise [General, pro, Reference]
 PLAIN: A smooth cloudy random pattern invented for film in the 1980s.
 ASK: Use Perlin noise for the soft cloud mask.
 SEE: Simplex noise; fBm; Noise

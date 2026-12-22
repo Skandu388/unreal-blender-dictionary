@@ -1,4 +1,4 @@
-Substrate [Unreal, pro]
+Substrate [Unreal, pro, Useful]
 PLAIN: Epic's newer layered Material system where a surface is built from stacked, physically described layers instead of fixed shading-model switches.
 ASK: Convert this material to Substrate so I can stack a clear coat slab over the metal.
 SEE: Substrate slab; Substrate operators; Shading model

@@ -1,4 +1,4 @@
-Source radius [Unreal, core]
+Source radius [Unreal, core, Useful]
 PLAIN: The size of the glowing ball or tube of a light; a bigger source makes softer shadows and wider highlights.
 DO: Set Source Radius on the light to the size of its real bulb.
 NAMES: UE prop SourceRadius; UE prop SoftSourceRadius; UE prop SourceLength

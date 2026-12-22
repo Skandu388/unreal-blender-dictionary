@@ -1,4 +1,4 @@
-Masking [Blender, pro]
+Masking [Blender, pro, Reference]
 PLAIN: Drawing shapes that select part of an image to affect or cut out.
 ASK: Mask the actor's head.
 SEE: Roto; Matte; Compositor

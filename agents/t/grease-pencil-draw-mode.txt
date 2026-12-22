@@ -1,4 +1,4 @@
-Grease Pencil Draw mode [Blender, pro]
+Grease Pencil Draw mode [Blender, pro, Reference]
 PLAIN: The mode in which you draw strokes with brushes on a Grease Pencil object.
 ASK: Enter Draw mode and draw the face outline on a new layer.
 SEE: Grease Pencil object; Layer (Grease Pencil); Onion skinning

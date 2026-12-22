@@ -1,4 +1,4 @@
-How to brief an AI agent [General, core]
+How to brief an AI agent [General, core, Reference]
 PLAIN: A short list of habits for telling an AI agent what to do: use words it already knows, show instead of describe, and hand one AI's written spec to the next.
 DO: Brief an agent with the exact term of the thing, give an example when words fail, have one AI write the spec for the next AI to build, and check parallel agents regularly.
 NAMES: none needed

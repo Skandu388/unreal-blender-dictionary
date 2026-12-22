@@ -1,4 +1,4 @@
-Target hardware [General, core]
+Target hardware [General, core, Essential]
 PLAIN: The machines the game is meant to run well on.
 DO: List the machines the game must run on and test every build on at least the lowest one.
 NAMES: none needed

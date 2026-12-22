@@ -1,4 +1,4 @@
-Gameplay Cameras [Unreal, pro]
+Gameplay Cameras [Unreal, pro, Useful]
 PLAIN: A newer camera system where cameras are built from nodes and rigs that blend, instead of one Camera Component.
 ASK: Try the Gameplay Cameras plugin for the boss-fight camera rig.
 SEE: Camera Component; Camera Manager; Spring Arm

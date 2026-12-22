@@ -1,5 +1,11 @@
-Mirror pose [Blender, pro]
+Mirror pose [Blender, pro, Useful]
 PLAIN: Blender options for working on one side of a symmetrical armature and copying to the other, using left and right bone names.
-ASK: Turn on X-Axis Mirror, rig the left arm bones, then Symmetrize to build the right arm.
+DO: Copy the pose and paste it flipped on the opposite side.
+NAMES: Blender operator bpy.ops.pose.copy; Blender operator bpy.ops.pose.paste; Blender prop flipped
+SET: flipped = True
+VERIFY: After pasting, the .R bone transforms equal the mirrored .L transforms.
+AVOID: Do not use it with bone names that lack a side suffix.
+NEEDS: Bone naming convention
+names checked in: both
 SEE: Pose Mode; Bone; Bone naming convention
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mirror%20pose

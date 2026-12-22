@@ -1,4 +1,4 @@
-Collision response [Unreal, core]
+Collision response [Unreal, core, Essential]
 PLAIN: For each channel, whether an object blocks, overlaps or ignores it.
 DO: Set each channel's response to Block, Overlap or Ignore on the component, or pick a collision profile.
 NAMES: UE enum ECollisionResponse; UE func SetCollisionResponseToChannel; UE func SetCollisionProfileName

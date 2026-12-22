@@ -1,4 +1,4 @@
-Metaball [Blender, expert]
+Metaball [Blender, expert, Reference]
 PLAIN: A blob shape that merges smoothly with nearby metaballs.
 DO: Add a Metaball for blobby merging shapes.
 NAMES: Blender operator object.metaball_add

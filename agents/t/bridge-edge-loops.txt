@@ -1,4 +1,4 @@
-Bridge edge loops [Blender, core]
+Bridge edge loops [Blender, core, Useful]
 PLAIN: Connects two selected edge loops with a band of faces.
 DO: Select two edge loops and bridge them with new faces.
 NAMES: Blender operator mesh.bridge_edge_loops

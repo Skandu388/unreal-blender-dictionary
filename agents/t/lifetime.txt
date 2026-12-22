@@ -1,4 +1,4 @@
-Lifetime [Both, core]
+Lifetime [Both, core, Essential]
 PLAIN: How long a particle lives before it disappears.
 DO: Set particle lifetime in Initialize Particle (Unreal) or the Emission panel (Blender, in frames).
 NAMES: UE module InitializeParticle; Blender prop ParticleSettings.lifetime; Blender prop ParticleSettings.lifetime_random

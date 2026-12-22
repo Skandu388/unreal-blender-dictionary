@@ -1,4 +1,4 @@
-Draw brush [Blender, core]
+Draw brush [Blender, core, Essential]
 PLAIN: The basic brush that pushes the surface out, or in when Ctrl is held, along the surface direction.
 DO: Draw raised or cut strokes with the Draw brush asset.
 NAMES: Blender brush asset Draw; Blender brush asset Draw Sharp

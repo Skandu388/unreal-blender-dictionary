@@ -1,4 +1,4 @@
-Panner [Unreal, core]
+Panner [Unreal, core, Useful]
 PLAIN: A node that slides a texture's coordinates over time, making things flow, like water or conveyor belts.
 DO: Add a Panner node with a Speed vector and feed its output into the UV input of a texture sample.
 NAMES: UE class UMaterialExpressionPanner

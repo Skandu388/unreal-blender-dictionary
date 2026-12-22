@@ -1,5 +1,10 @@
-Telephoto lens [General, core]
+Telephoto lens [General, core, Useful]
 PLAIN: A lens with a long focal length that sees a narrow angle and magnifies distant things.
-ASK: Use a telephoto lens, 135mm, for the portrait.
+DO: Use a long focal length for a narrow view and compressed depth.
+NAMES: Blender prop Camera.lens; UE prop UCineCameraComponent.CurrentFocalLength
+VERIFY: Read the value back; a screenshot shows a narrow view with the background magnified.
+AVOID: Never use it in a space too small to place the camera far enough away.
+NEEDS: Focal length
+names checked in: both
 SEE: Wide angle lens; Focal length; Depth of field
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Telephoto%20lens

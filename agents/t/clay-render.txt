@@ -1,4 +1,4 @@
-Clay render [General, core]
+Clay render [General, core, Reference]
 PLAIN: A render with every object given one plain matte grey material, to judge light and form without material detail.
 DO: Override all materials with one grey diffuse material and render to judge light and form.
 NAMES: Blender prop ViewLayer.material_override; Blender node Diffuse BSDF; UE view mode Lit

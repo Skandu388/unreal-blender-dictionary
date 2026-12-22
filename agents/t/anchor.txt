@@ -1,4 +1,4 @@
-Anchor [Unreal, core]
+Anchor [Unreal, core, Useful]
 PLAIN: A setting that pins a widget to a part of the panel it sits in, such as the top-left corner or the whole width, so it keeps its place when the screen...
 DO: Set the widget's Anchors preset in the UMG Details panel so it keeps its place when the screen size changes.
 NAMES: UE struct FAnchors; UE class UCanvasPanelSlot

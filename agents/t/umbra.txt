@@ -1,4 +1,4 @@
-Umbra [General, core]
+Umbra [General, core, Reference]
 PLAIN: The innermost and darkest part of a shadow, where the object blocks the light source completely.
 ASK: The umbra is too dark; add some fill light.
 SEE: Penumbra; Shadow; Soft shadows

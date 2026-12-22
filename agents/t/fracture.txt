@@ -1,4 +1,4 @@
-Fracture [Unreal, pro]
+Fracture [Unreal, pro, Useful]
 PLAIN: Cutting a solid mesh into pieces ahead of time, in patterns such as cracks or shards.
 ASK: Fracture the vase with a Voronoi pattern into 25 shards.
 SEE: Geometry Collection; Clusters; Chaos Destruction

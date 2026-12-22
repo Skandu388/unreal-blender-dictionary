@@ -1,4 +1,4 @@
-Module [Unreal, core]
+Module [Unreal, core, Useful]
 PLAIN: A small reusable block of behaviour in Niagara, such as 'add gravity' or 'start with a random colour'.
 DO: Create a module with a .Build.cs file, a module class implementing IModuleInterface, and register it in the .uproject or .uplugin.
 NAMES: UE class IModuleInterface; UE macro IMPLEMENT_MODULE; UE macro IMPLEMENT_PRIMARY_GAME_MODULE; UE class ModuleRules

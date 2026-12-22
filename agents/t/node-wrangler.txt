@@ -1,4 +1,4 @@
-Node Wrangler [Blender, pro]
+Node Wrangler [Blender, pro, Useful]
 PLAIN: An add-on of shortcuts for node editors, such as merging selected nodes or previewing a node quickly.
 ASK: Enable Node Wrangler and use it to load a full PBR texture set.
 SEE: Shader Editor; Principled BSDF; Add-on

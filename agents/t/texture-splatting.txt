@@ -1,4 +1,4 @@
-Texture splatting [Unreal, core]
+Texture splatting [Unreal, core, Useful]
 PLAIN: The node that mixes the paint layers of terrain (grass, rock, sand) by the weights painted in the editor.
 DO: Add a Landscape Layer Blend node and set each Layer Name and Blend Type.
 NAMES: UE class UMaterialExpressionLandscapeLayerBlend

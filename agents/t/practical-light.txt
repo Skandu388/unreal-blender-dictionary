@@ -1,5 +1,10 @@
-Practical light [General, pro]
+Practical light [General, pro, Useful]
 PLAIN: A light that is visible in the shot, such as a lamp or a screen, and also lights things.
-ASK: Add a practical desk lamp that also lights the face.
+DO: Add a visible lamp mesh with its own emission and a real light.
+NAMES: UE class APointLight; Blender node Emission
+VERIFY: The lamp must show a glow and light its surroundings.
+AVOID: Do not leave it unlit.
+NEEDS: Motivated lighting
+names checked in: both
 SEE: Motivated lighting; Emissive light; Key light
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Practical%20light

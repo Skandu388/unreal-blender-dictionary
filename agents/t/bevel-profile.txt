@@ -1,4 +1,4 @@
-Bevel profile [Blender, pro]
+Bevel profile [Blender, pro, Reference]
 PLAIN: The shape of a bevel's cross-section: round, flat or concave.
 DO: Set the bevel profile for round or flat sections.
 NAMES: Blender modifier Bevel; Blender prop BevelModifier.profile

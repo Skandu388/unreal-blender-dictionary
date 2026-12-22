@@ -1,4 +1,4 @@
-Procedural [General, core]
+Procedural [General, core, Useful]
 PLAIN: Creating shapes from rules and settings instead of editing them by hand.
 DO: Build the shape from a node graph or script so parameters stay editable.
 NAMES: Blender modifier Nodes; Blender operator node.new_geometry_nodes_modifier

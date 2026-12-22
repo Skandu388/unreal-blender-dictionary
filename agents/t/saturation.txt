@@ -1,4 +1,4 @@
-Saturation [General, core]
+Saturation [General, core, Useful]
 PLAIN: How vivid or how washed out a colour is: fully rich at one end, grey at the other.
 ASK: Reduce the saturation of the grass by 20 percent.
 SEE: Hue; Value; Colour grading

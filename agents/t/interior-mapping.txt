@@ -1,4 +1,4 @@
-Interior mapping [General, expert]
+Interior mapping [General, expert, Reference]
 PLAIN: A trick showing a fake room behind a building's windows using a Material, without modelling any room.
 ASK: Use interior mapping for the building windows with four room variations.
 SEE: Parallax occlusion mapping; Camera vector

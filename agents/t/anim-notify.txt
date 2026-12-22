@@ -1,4 +1,4 @@
-Anim Notify [Unreal, core]
+Anim Notify [Unreal, core, Essential]
 PLAIN: A marker in an animation that triggers something at an exact frame, such as a footstep sound or a sword hit.
 DO: Add a Notify on an animation timeline at the exact frame and handle it in the Anim Blueprint or a UAnimNotify subclass.
 NAMES: UE class UAnimNotify; UE class UAnimNotifyState; UE function UAnimNotify::Notify

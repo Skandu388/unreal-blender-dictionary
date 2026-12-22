@@ -1,4 +1,4 @@
-Material (Blender) [Blender, core]
+Material (Blender) [Blender, core, Essential]
 PLAIN: A data-block that describes how a surface looks: colour, shininess, transparency.
 DO: Create a material with nodes and assign it to a slot of the object.
 NAMES: Blender API bpy.data.materials.new; Blender prop Material.use_nodes; Blender prop Object.material_slots

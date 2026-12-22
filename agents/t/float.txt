@@ -1,4 +1,4 @@
-Float [General, pro]
+Float [General, pro, Useful]
 PLAIN: A decimal-number format taking 32 bits, good for roughly 7 significant digits.
 ASK: Store positions as 32-bit floats and colours as half floats.
 SEE: Half; Double; Large World Coordinates

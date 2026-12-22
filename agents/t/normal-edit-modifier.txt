@@ -1,4 +1,4 @@
-Normal Edit modifier [Blender, expert]
+Normal Edit modifier [Blender, expert, Reference]
 PLAIN: Generates or changes the custom shading normals of a mesh with simple rules, for example pointing all of them away from a centre point or towards a target object.
 ASK: Add a Normal Edit modifier so the tree leaves shade like a sphere.
 SEE: Weighted Normal modifier; Data Transfer modifier; Smooth by Angle

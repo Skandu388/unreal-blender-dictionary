@@ -1,4 +1,5 @@
-Bake margin [Blender, pro]
+Bake margin [Blender, pro, Reference]
+SAME AS: Texture bleeding
 PLAIN: Blender's setting for how many pixels baked colours extend past each island's edge.
 DO: Set the margin in pixels around islands before baking.
 NAMES: Blender prop BakeSettings.margin; Blender prop BakeSettings.margin_type

@@ -1,4 +1,4 @@
-Debris [General, core]
+Debris [General, core, Reference]
 PLAIN: Chunks of broken material flying off a hit or blast.
 DO: Render fragments with a Niagara Mesh Renderer, add gravity, and collide them with the floor.
 NAMES: UE class UNiagaraMeshRendererProperties; UE module GravityForce; UE module SolveForcesAndVelocity; UE module CollisionQuery

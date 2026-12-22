@@ -1,4 +1,4 @@
-Alpha [General, core]
+Alpha [General, core, Useful]
 PLAIN: A greyscale picture used as the shape of a brush so each dab stamps a pattern such as skin or rock.
 DO: Enable a transparent background and save an image format that keeps the alpha channel.
 NAMES: Blender prop RenderSettings.film_transparent; Blender prop ImageFormatSettings.color_mode; Blender value color_mode RGBA

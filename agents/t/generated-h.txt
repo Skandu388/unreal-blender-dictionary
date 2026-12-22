@@ -1,4 +1,4 @@
-generated.h [Unreal, core]
+generated.h [Unreal, core, Reference]
 PLAIN: A header made by Unreal Header Tool that a reflected class's header includes, and it must be the last include in that header.
 DO: Add #include "ClassName.generated.h" as the LAST include of every header with UCLASS, USTRUCT or UENUM and GENERATED_BODY() inside.
 NAMES: UE macro GENERATED_BODY; UE macro UCLASS; UE macro USTRUCT

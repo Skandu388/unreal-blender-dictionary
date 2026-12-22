@@ -1,5 +1,10 @@
-4:3 [General, pro]
+4:3 [General, pro, Reference]
 PLAIN: The squarer shape of older television.
-ASK: Use 4:3 for the retro flashback.
+DO: Set the render resolution so width divided by height equals 4/3.
+NAMES: Blender prop RenderSettings.resolution_x; Blender prop RenderSettings.resolution_y; UE prop UCameraComponent.AspectRatio
+VERIFY: resolution_x / resolution_y is 1.3333.
+AVOID: Never stretch 16:9 footage into a 4:3 frame.
+NEEDS: Pillarbox
+names checked in: both
 SEE: Aspect ratio; 16:9
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=4%3A3

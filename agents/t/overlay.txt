@@ -1,5 +1,10 @@
-Overlay [General, core]
+Overlay [General, core, Useful]
 PLAIN: A blend that combines multiply and screen: dark areas of the base get darker, light areas get lighter, mid-grey leaves the top layer unchanged.
-ASK: Use Overlay to add the detail texture on top of the colour.
+DO: Use Overlay to add contrast to a base: mid grey leaves it unchanged, lighter values brighten, darker values darken.
+NAMES: Blender node ShaderNodeMix blend_type Overlay
+VERIFY: Overlay a flat 0.5 grey layer on an image: output equals the input.
+AVOID: Never use Overlay for masks or data maps; it distorts values.
+NEEDS: Blend modes; Multiply
+names checked in: the manual
 SEE: Multiply; Screen; Blend modes
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Overlay

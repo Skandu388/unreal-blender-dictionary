@@ -1,4 +1,4 @@
-Quartz [Unreal, expert]
+Quartz [Unreal, expert, Reference]
 PLAIN: Unreal's tool for playing audio and events in precise musical time.
 ASK: Use Quartz to start the drum loop on the beat.
 SEE: MetaSounds; Dynamic music

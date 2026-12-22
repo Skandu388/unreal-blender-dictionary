@@ -1,4 +1,4 @@
-Duplicate [Blender, core]
+Duplicate [Blender, core, Reference]
 PLAIN: Makes a copy of the selected object so you can move the copy away.
 DO: Duplicate objects, or duplicate linked to share the mesh data.
 NAMES: Blender operator object.duplicate_move; Blender operator object.duplicate_move_linked

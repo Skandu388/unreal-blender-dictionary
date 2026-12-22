@@ -1,4 +1,4 @@
-Top-facing mask [General, pro]
+Top-facing mask [General, pro, Useful]
 PLAIN: A mask that is bright where a surface faces up, used to put snow or moss on top of things.
 ASK: Make a top-facing mask for the snow from the dot product of the world normal and the up vector.
 SEE: Dot product; Vertex normal; Lerp

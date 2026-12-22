@@ -1,4 +1,4 @@
-PSO precaching [Unreal, pro]
+PSO precaching [Unreal, pro, Useful]
 PLAIN: The engine finds the combinations of graphics settings (pipeline state objects, PSOs) a mesh and material might need and compiles them in the background before they are drawn.
 ASK: Check that r.PSOPrecaching is on in the packaged build and report any object that appears late while its PSOs compile.
 SEE: PSO; PSO caching; Hitching

@@ -1,4 +1,4 @@
-Niagara Simulation Cache [Unreal, pro]
+Niagara Simulation Cache [Unreal, pro, Useful]
 PLAIN: A recording of a Niagara simulation that can be played back instead of simulated again, useful for cinematics and for repeatable results.
 ASK: Record this smoke in a Niagara simulation cache so the cinematic plays the same every take.
 SEE: Niagara Fluids; Baked simulation to flipbook; Niagara Baker

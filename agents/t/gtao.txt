@@ -1,4 +1,4 @@
-GTAO [General, pro]
+GTAO [General, pro, Reference]
 PLAIN: Ground-truth ambient occlusion, a screen-space way of darkening corners more accurately than basic SSAO.
 DO: Use GTAO as the screen-space ambient occlusion.
 NAMES: UE cvar r.AmbientOcclusionLevels; Blender node Ambient Occlusion

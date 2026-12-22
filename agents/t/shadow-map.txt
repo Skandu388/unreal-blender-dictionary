@@ -1,4 +1,4 @@
-Shadow map [General, core]
+Shadow map [General, core, Useful]
 PLAIN: The standard real-time shadow method: draw the scene's depth from the light's point of view, then compare.
 DO: Choose Virtual Shadow Maps or the older shadow maps, then raise shadow resolution where sharpness is lacking.
 NAMES: UE cvar r.Shadow.Virtual.Enable; UE cvar r.Shadow.MaxResolution; UE prop ShadowResolutionScale

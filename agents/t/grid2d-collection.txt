@@ -1,4 +1,4 @@
-Grid2D collection [Unreal, expert]
+Grid2D collection [Unreal, expert, Reference]
 PLAIN: A flat grid of cells that stores values such as height or velocity so effects can share information across space.
 ASK: Use a Grid2D collection at 256 by 256 to simulate the water ripples.
 SEE: Grid3D collection; Simulation Stage; Niagara Fluids

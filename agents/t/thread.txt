@@ -1,4 +1,4 @@
-Thread [General, pro]
+Thread [General, pro, Reference]
 PLAIN: The smallest line of instructions that the operating system can schedule on its own.
 ASK: Move the pathfinding to a worker thread so the game thread stays free.
 SEE: Core; Parallelism

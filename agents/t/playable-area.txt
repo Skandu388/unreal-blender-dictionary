@@ -1,5 +1,10 @@
-Playable area [General, core]
+Playable area [General, core, Useful]
 PLAIN: The part of a level that the player can actually reach, as opposed to scenery that is only shown in the distance.
-ASK: Mark the playable area and keep high-detail assets inside it only.
+DO: Enclose the playable area with collision and a Kill Z so the player cannot leave it.
+NAMES: UE class ABlockingVolume; UE property KillZ; UE class ALevelBounds
+VERIFY: Walk the whole border: no gap lets the pawn out; the ALevelBounds box covers the area.
+AVOID: Do not rely on the camera to hide the edge.
+NEEDS: Blocking Volume; Kill Z
+names checked in: the installed engine
 SEE: Vista; Backdrop; Blocking Volume
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Playable%20area

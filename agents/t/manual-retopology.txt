@@ -1,5 +1,10 @@
-Manual retopology [General, pro]
+Manual retopology [General, pro, Useful]
 PLAIN: Retopology done by hand: the artist draws polygons over a high-resolution model.
-ASK: Retopologise the face by hand for the best loops.
+DO: Hand-build the low-poly quads over the sculpt with snapping on, loop by loop.
+NAMES: Blender tool builtin.poly_build; Blender prop ToolSettings.use_snap; Blender prop Overlay.show_retopology
+VERIFY: Wireframe screenshot: loops follow the form and mesh sits on the sculpt surface; side view shows no gaps.
+AVOID: Never retopologize with the sculpt hidden.
+NEEDS: Quad draw; Snapping to faces
+names checked in: the manual
 SEE: Quad draw; Auto-retopology
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Manual%20retopology

@@ -1,5 +1,10 @@
-Minimap (World Partition) [Unreal, expert]
+Minimap (World Partition) [Unreal, expert, Useful]
 PLAIN: A flat overview image of the world used by the World Partition Editor.
-ASK: Rebuild the World Partition minimap after moving the town.
+DO: Run Build > World Partition > Build World Partition Editor Minimap to draw the map in the editor tab.
+NAMES: UE menu Build > World Partition > Build World Partition Editor Minimap
+VERIFY: The World Partition Editor tab shows the minimap image behind the grid.
+AVOID: Do not build it before the level is final.
+NEEDS: World Partition Editor
+names checked in: the installed engine
 SEE: World Partition Editor; Level
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Minimap%20%28World%20Partition%29

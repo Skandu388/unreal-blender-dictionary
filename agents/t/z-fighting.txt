@@ -1,4 +1,4 @@
-Z-fighting [General, core]
+Z-fighting [General, core, Useful]
 PLAIN: Flickering where two surfaces are almost the same distance from the camera, so the computer cannot decide which is in front.
 ASK: Fix the z-fighting between the floor decal and the floor by moving it slightly up or using a decal actor.
 SEE: Depth precision; Depth; Mesh decal

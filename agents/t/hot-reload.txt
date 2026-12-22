@@ -1,4 +1,6 @@
-Hot Reload [Unreal, pro]
+Hot Reload [Unreal, pro, Reference]
+SAME AS: Live Coding
+USE INSTEAD: Live Coding
 PLAIN: The older way of swapping new C++ code into a running editor.
 DO: Prefer Live Coding; the legacy Hot Reload is disabled by default in recent versions.
 NAMES: UE class ILiveCodingModule

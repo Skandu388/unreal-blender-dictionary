@@ -1,4 +1,4 @@
-Vertex Weight Proximity modifier [Blender, expert]
+Vertex Weight Proximity modifier [Blender, expert, Reference]
 PLAIN: Sets a vertex group's weights from the distance to another object or its geometry.
 ASK: Use Vertex Weight Proximity so the displace fades out away from the empty.
 SEE: Vertex Weight Mix modifier; Vertex group; Displace modifier

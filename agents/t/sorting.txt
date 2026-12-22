@@ -1,5 +1,10 @@
-Sorting [Unreal, pro]
+Sorting [Unreal, pro, Useful]
 PLAIN: Ordering particles back to front so see-through sprites overlap correctly.
-ASK: Turn on view-distance sorting on the smoke sprites so they overlap correctly.
+DO: Set the translucency sort priority on the component to order see-through objects.
+NAMES: UE property TranslucencySortPriority
+VERIFY: The object with the higher value draws in front in a test view.
+AVOID: Do not use it for opaque surfaces.
+NEEDS: Separate translucency
+names checked in: the installed engine
 SEE: Translucency; Order-independent transparency; Separate translucency
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sorting

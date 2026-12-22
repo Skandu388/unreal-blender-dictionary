@@ -1,5 +1,9 @@
-Statistics window [Unreal, pro]
+Statistics window [Unreal, pro, Reference]
 PLAIN: An editor window that lists counts, such as triangles and texture memory, for the objects in a level.
-ASK: Open the Statistics window and check the triangle count of this level.
+DO: Open the Statistics window and sort by triangles or texture memory to find the largest content.
+NAMES: none needed
+VERIFY: The sorted list shows the top entries with their counts.
+AVOID: Never fix small entries first.
+no names checked
 SEE: Audit tools; Memory budget; Draw call
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Statistics%20window

@@ -1,4 +1,4 @@
-Smoke test [General, core]
+Smoke test [General, core, Reference]
 PLAIN: A quick, shallow set of tests that checks whether the build is so broken that further testing would be pointless.
 DO: Start the build, load the first map, run 60 seconds and quit; fail on a crash, an error line or a black frame.
 NAMES: none needed

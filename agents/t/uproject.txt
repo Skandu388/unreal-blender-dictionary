@@ -1,5 +1,9 @@
-.uproject [Unreal, core]
+.uproject [Unreal, core, Essential]
 PLAIN: The small text file that defines an Unreal project: its engine version, plugins and modules.
-ASK: Open the .uproject with engine 5.8.
+DO: Read EngineAssociation, Modules and Plugins from the .uproject JSON to learn the engine version, code modules and enabled plugins.
+NAMES: UE uproject key FileVersion; UE uproject key EngineAssociation; UE uproject key Modules; UE uproject key Plugins
+VERIFY: The file parses as JSON and EngineAssociation matches the installed engine version.
+AVOID: Do not change EngineAssociation by hand; use the editor's switch-version command.
+names checked in: the installed engine
 SEE: Content Browser; .uplugin
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=.uproject

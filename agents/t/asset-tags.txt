@@ -1,5 +1,10 @@
-Asset tags [Unreal, pro]
+Asset tags [Unreal, pro, Reference]
 PLAIN: Labels stored with an asset: tags that the asset reports to the asset registry.
-ASK: Tag this asset needs LOD.
+DO: Mark the property that must be searchable with the AssetRegistrySearchable flag and read it from the registry.
+NAMES: UE specifier AssetRegistrySearchable; UE function GetAssetRegistryTags; UE function GetTagValues
+VERIFY: unreal.EditorAssetLibrary.get_tag_values(path, 'TagName') returns the stored value.
+AVOID: Do not store large data in a tag.
+NEEDS: Asset registry
+names checked in: the installed engine
 SEE: Asset registry; Asset audit
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Asset%20tags

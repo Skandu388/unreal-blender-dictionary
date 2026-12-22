@@ -1,4 +1,4 @@
-Ribbon ID [Unreal, expert]
+Ribbon ID [Unreal, expert, Reference]
 PLAIN: A number that tells which ribbon a particle belongs to, so several trails can come from one emitter.
 ASK: Give each missile its own ribbon ID so the trails do not join.
 SEE: Ribbon renderer; Trail

@@ -1,4 +1,4 @@
-Smooth Laplacian modifier [Blender, expert]
+Smooth Laplacian modifier [Blender, expert, Reference]
 PLAIN: A smoothing that removes noise from a surface while changing the shape as little as possible.
 ASK: Use a Smooth Laplacian modifier on the scan to remove noise.
 SEE: Smooth modifier; Smooth Corrective modifier; Decimate modifier

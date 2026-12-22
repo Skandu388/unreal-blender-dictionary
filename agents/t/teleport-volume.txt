@@ -1,5 +1,10 @@
-Teleport volume [General, pro]
+Teleport volume [General, pro, Reference]
 PLAIN: An area that moves the player to another place when entered.
-ASK: Add a teleport volume to the portal that moves the player to the arena.
+DO: Build a teleport from a Trigger Volume plus an overlap event that moves the pawn.
+NAMES: UE class ATriggerVolume
+VERIFY: Overlapping the volume in play moves the pawn to the destination transform.
+AVOID: Do not search for a TeleportVolume class; none exists.
+NEEDS: Blueprint actor
+names checked in: the installed engine
 SEE: Trigger Volume; Streaming Source; World Partition
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Teleport%20volume

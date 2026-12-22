@@ -1,4 +1,4 @@
-Effect Type [Unreal, pro]
+Effect Type [Unreal, pro, Essential]
 PLAIN: An asset that holds shared budget rules for a family of effects: per-platform scalability, culling, significance and what happens when an effect is culled.
 ASK: Create an Effect Type for ambient effects that culls beyond 3000 units.
 SEE: Scalability; Significance; Distance culling

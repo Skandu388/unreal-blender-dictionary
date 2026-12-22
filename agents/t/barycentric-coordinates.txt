@@ -1,4 +1,4 @@
-Barycentric coordinates [General, pro]
+Barycentric coordinates [General, pro, Reference]
 PLAIN: Three weights that say how a point inside a triangle is a mix of its three corners.
 ASK: Use barycentric coordinates to blend the three corner colours across the face.
 SEE: Attribute interpolation; Triangle

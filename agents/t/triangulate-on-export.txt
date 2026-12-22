@@ -1,5 +1,11 @@
-Triangulate on export [Blender, pro]
+Triangulate on export [Blender, pro, Useful]
 PLAIN: Splitting four-sided faces into triangles while exporting, so the receiving program does not guess how to do it.
-ASK: Triangulate on export to match the baker.
+DO: Turn on Triangulate Faces on export, or add a Triangulate modifier first, so the receiver does not split quads differently.
+NAMES: Blender prop use_triangles; Blender modifier Triangulate; Blender operator bpy.ops.mesh.quads_convert_to_tris
+SET: use_triangles = true
+VERIFY: The exported file's faces are all triangles and the shading matches the Blender view.
+AVOID: Do not triangulate before the normals are final.
+NEEDS: FBX exporter options
+names checked in: the manual
 SEE: FBX; Bake; Tangent space
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Triangulate%20on%20export

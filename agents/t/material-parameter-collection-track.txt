@@ -1,4 +1,4 @@
-Material Parameter Collection Track [Unreal, pro]
+Material Parameter Collection Track [Unreal, pro, Useful]
 PLAIN: A track that animates the values of a Material Parameter Collection, a shared set of numbers that materials read, such as a glow or a colour.
 ASK: Animate the Emissive parameter with a Material Parameter Track so the rune glows at the end.
 SEE: Track; Keyframe

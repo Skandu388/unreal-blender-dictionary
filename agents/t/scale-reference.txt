@@ -1,5 +1,10 @@
-Scale reference [General, core]
+Scale reference [General, core, Reference]
 PLAIN: An object of known size, like a person, a vehicle or a ruler, placed next to something to show how big it is.
-ASK: Put a 1.8 metre scale reference next to the model.
+DO: Place a known-size object (a 1.8 m person or a 1 m cube) beside the asset and compare before export.
+NAMES: none needed
+VERIFY: The reference and the asset together show believable relative size in a side orthographic view.
+AVOID: Do not trust the scale of a downloaded model.
+NEEDS: Orthographic views
+no names checked
 SEE: Scale and units; Blockout
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scale%20reference

@@ -1,4 +1,4 @@
-Premultiplied alpha [General, pro]
+Premultiplied alpha [General, pro, Reference]
 PLAIN: Two ways to store alpha: straight keeps colour separate from opacity; premultiplied has already multiplied colour by it.
 ASK: Use premultiplied alpha to avoid dark halos.
 SEE: Alpha; Compositing; Blend modes

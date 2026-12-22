@@ -1,4 +1,4 @@
-Material layering for characters [Unreal, pro]
+Material layering for characters [Unreal, pro, Useful]
 PLAIN: Building a character's surface from stacked layers, such as skin, dirt, wetness and cloth wear, mixed with masks.
 ASK: Use material layers for the character so mud and blood are separate layers I can mask in.
 SEE: Material Layer; Material attributes; Material Instance Dynamic

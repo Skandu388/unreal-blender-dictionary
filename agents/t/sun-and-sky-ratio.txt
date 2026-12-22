@@ -1,5 +1,10 @@
-Sun and sky ratio [General, pro]
+Sun and sky ratio [General, pro, Reference]
 PLAIN: How strong the direct sunlight is compared with the soft light from the sky.
-ASK: Keep the sun clearly stronger than the sky light, but keep the shadows blue and not pure black.
+DO: Set sun intensity against sky intensity and check shadows aren't black.
+NAMES: UE prop Intensity; UE prop BrightnessScale; Blender prop SunLight.energy
+VERIFY: Shadow side luminance must be a fraction of the lit side.
+AVOID: Do not set sky to zero.
+NEEDS: Contrast ratio
+names checked in: both
 SEE: Directional light; Sky Light; Key light
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sun%20and%20sky%20ratio

@@ -1,4 +1,4 @@
-Texture import [Unreal, core]
+Texture import [Unreal, core, Essential]
 PLAIN: Bringing an image file into Unreal so it becomes a Texture asset with its own settings.
 DO: Import the image file into the project as a Texture asset.
 NAMES: UE class UTextureFactory; UE class UTexture2D

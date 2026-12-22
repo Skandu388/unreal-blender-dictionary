@@ -1,4 +1,4 @@
-Ghosting [General, core]
+Ghosting [General, core, Reference]
 PLAIN: A streak left behind a moving thing, such as a sword swing or a bullet.
 DO: Use a Niagara Ribbon Renderer and set the width with the RibbonWidth modules.
 NAMES: UE class UNiagaraRibbonRendererProperties; UE module RibbonWidth; UE module ScaleRibbonWidth

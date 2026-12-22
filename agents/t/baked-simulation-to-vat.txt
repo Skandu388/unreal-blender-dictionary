@@ -1,4 +1,4 @@
-Baked simulation to VAT [General, expert]
+Baked simulation to VAT [General, expert, Reference]
 PLAIN: Turning a simulation such as shattering glass into a vertex animation texture to play back in game.
 ASK: Bake the rigid body fracture to VAT so it plays the same in game.
 SEE: Vertex Animation Texture; Bake; Alembic

@@ -1,4 +1,4 @@
-Asset catalog [Blender, pro]
+Asset catalog [Blender, pro, Useful]
 PLAIN: A folder-like category in Blender's Asset Browser used to organise assets, kept in a text file in the library folder.
 ASK: Create catalogs Props, Materials and Rigs in my asset library.
 SEE: Asset library; Asset Browser; Essentials

@@ -1,4 +1,4 @@
-World position offset [Unreal, core]
+World position offset [Unreal, core, Essential]
 PLAIN: A Material output that moves the vertices of a mesh in world space, often for subtle ambient animation.
 DO: Link a vector to World Position Offset to move vertices by that amount in world space.
 NAMES: UE prop UMaterial::WorldPositionOffset

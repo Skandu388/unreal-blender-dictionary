@@ -1,4 +1,4 @@
-Island [Both, core]
+Island [Both, core, Essential]
 PLAIN: One connected flat piece in the UV map, like a single piece of a sewing pattern.
 DO: Move whole UV islands, never single points, when packing or scaling.
 NAMES: Blender operator bpy.ops.uv.select_linked; Blender operator bpy.ops.uv.pack_islands; Blender operator bpy.ops.uv.average_islands_scale

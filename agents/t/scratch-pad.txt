@@ -1,4 +1,4 @@
-Scratch Pad [Unreal, pro]
+Scratch Pad [Unreal, pro, Useful]
 PLAIN: A small editor inside Niagara where you write your own module with nodes, without leaving the effect.
 ASK: Write a Scratch Pad module that spins particles faster as they age.
 SEE: Module; Niagara stack

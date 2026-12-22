@@ -1,5 +1,10 @@
-Blend time [Unreal, pro]
+Blend time [Unreal, pro, Reference]
 PLAIN: How long the engine takes to fade from one animation to another.
-ASK: Set the blend time on the jump transition to 0.1 seconds.
+DO: Set the transition's Crossfade Duration and blend option on a state machine transition.
+NAMES: UE prop CrossfadeDuration; UE class UAnimStateTransitionNode; UE struct FAlphaBlend; UE enum EAlphaBlendOption
+VERIFY: Play the transition; the pose changes over the set duration and never snaps.
+AVOID: Do not set the duration longer than the shortest clip it fades between.
+NEEDS: Animation state
+names checked in: the installed engine
 SEE: Transition; State machine; Inertialization
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blend%20time

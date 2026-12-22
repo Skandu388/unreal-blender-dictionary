@@ -1,4 +1,4 @@
-Field system [Unreal, expert]
+Field system [Unreal, expert, Reference]
 PLAIN: Invisible volumes that apply force, strain or other changes to physics objects in an area, such as an explosion that breaks a wall.
 ASK: Spawn a radial strain field at the explosion to break the wall.
 SEE: Chaos Destruction; Strain; Anchor field

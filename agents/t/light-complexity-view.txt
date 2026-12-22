@@ -1,5 +1,10 @@
-Light Complexity view [Unreal, pro]
+Light Complexity view [Unreal, pro, Useful]
 PLAIN: A view that colours the screen by how many lights hit each pixel.
-ASK: Open the Light Complexity view and find red areas.
+DO: Switch to the Light Complexity view and reduce lights where the colour turns hot.
+NAMES: UE view mode VMI_LightComplexity; UE view mode Light Complexity
+VERIFY: The view must show no red areas.
+AVOID: Do not ignore overlapping radii.
+NEEDS: Light culling
+names checked in: the installed engine
 SEE: Overlapping light complexity; Shadowed light count; Light culling
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20Complexity%20view

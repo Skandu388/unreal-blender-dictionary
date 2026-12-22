@@ -1,4 +1,4 @@
-Events [Unreal, pro]
+Events [Unreal, pro, Useful]
 PLAIN: Messages one emitter sends when something happens, such as a collision, so another emitter can react.
 ASK: Generate a collision event from the spark emitter and read it in the smoke emitter.
 SEE: Event Handler; Collision

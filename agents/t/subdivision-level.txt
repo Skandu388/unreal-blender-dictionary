@@ -1,4 +1,5 @@
-Subdivision level [Blender, core]
+Subdivision level [Blender, core, Reference]
+SAME AS: Subdivision surface
 PLAIN: How many times each face is split into smaller ones to make the surface smoother and denser (Catmull-Clark or Simple).
 DO: Set Levels Viewport and Render on the Subdivision Surface modifier.
 NAMES: Blender modifier Subdivision Surface; Blender prop SubsurfModifier.levels; Blender prop SubsurfModifier.render_levels

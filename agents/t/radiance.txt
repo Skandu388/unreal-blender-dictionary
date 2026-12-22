@@ -1,4 +1,4 @@
-Radiance [General, expert]
+Radiance [General, expert, Reference]
 PLAIN: How much light travels from a surface in one direction toward you.
 ASK: Output radiance, not irradiance, for each pixel of the render.
 SEE: Irradiance; Luminance; Nit

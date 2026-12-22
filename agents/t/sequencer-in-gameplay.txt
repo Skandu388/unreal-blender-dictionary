@@ -1,4 +1,4 @@
-Sequencer in gameplay [Unreal, pro]
+Sequencer in gameplay [Unreal, pro, Useful]
 PLAIN: Playing a Level Sequence while the game runs, so a scripted cinematic briefly takes over.
 ASK: Play the Level Sequence from Blueprint when the player reaches the bridge and let them skip.
 SEE: Cutscene; In-game cinematic; Level Sequence

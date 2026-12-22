@@ -1,4 +1,4 @@
-Soft Body modifier [Blender, expert]
+Soft Body modifier [Blender, expert, Reference]
 PLAIN: Simulates a bendy object that wobbles and sags.
 ASK: Add a Soft Body modifier to the sphere so it wobbles like jelly.
 SEE: Force field; Bake; Modifier stack

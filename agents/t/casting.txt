@@ -1,4 +1,4 @@
-Casting [Unreal, core]
+Casting [Unreal, core, Essential]
 PLAIN: Asking 'is this object really of type X?' so you can use X's own functions.
 DO: Use Cast To <Class> only where a specific class is needed and handle the failed pin.
 NAMES: UE node Cast To; UE class UK2Node_DynamicCast

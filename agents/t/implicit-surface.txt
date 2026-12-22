@@ -1,4 +1,4 @@
-Implicit surface [General, expert]
+Implicit surface [General, expert, Reference]
 PLAIN: A shape defined by a formula or a field instead of triangles, such as 'all points one metre from here'.
 ASK: Describe the blob as an implicit surface: every point 1 m from the centre.
 SEE: Signed distance field; Level set

@@ -1,5 +1,10 @@
-Previs [General, core]
+Previs [General, core, Useful]
 PLAIN: A rough early version of a scene made to plan camera angles, staging and effects before the expensive work.
-ASK: Make a previs of the chase with grey boxes and a moving camera.
+DO: Build a rough version of the scene with simple models and the real camera plan before final work.
+NAMES: none needed
+VERIFY: A preview movie renders from the planned cameras with correct shot timings.
+AVOID: Never invest in final art before the previs timing is approved.
+NEEDS: Animatic
+no names checked
 SEE: Techvis; Postvis; Animatic
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Previs

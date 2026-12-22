@@ -1,4 +1,4 @@
-Game Instance Subsystem [Unreal, core]
+Game Instance Subsystem [Unreal, core, Useful]
 PLAIN: A Subsystem that lives as long as the running game, across all level changes.
 DO: Subclass UGameInstanceSubsystem for a service with the lifetime of the Game Instance.
 NAMES: UE class UGameInstanceSubsystem; UE function USubsystem::Initialize; UE function USubsystem::Deinitialize

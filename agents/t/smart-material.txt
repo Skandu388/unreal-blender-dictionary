@@ -1,4 +1,4 @@
-Smart material [General, pro]
+Smart material [General, pro, Useful]
 PLAIN: In Substance 3D Painter, a saved layer preset that can be used anywhere in the layer stack.
 DO: Reuse a saved layer preset on new assets in the painting program.
 NAMES: none needed

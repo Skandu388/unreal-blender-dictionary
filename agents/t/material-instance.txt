@@ -1,4 +1,4 @@
-Material Instance [Unreal, core]
+Material Instance [Unreal, core, Essential]
 PLAIN: The prefix Epic's naming page gives to a Material Instance, a child of a parent material with some values changed.
 DO: Create a Material Instance from the parent and override only its parameters; name it MI_.
 NAMES: UE class UMaterialInstanceConstant

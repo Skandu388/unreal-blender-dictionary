@@ -1,4 +1,4 @@
-Toon shading [General, pro]
+Toon shading [General, pro, Useful]
 PLAIN: Lighting rendered in a few flat bands like a cartoon.
 ASK: Use toon shading with three light bands.
 SEE: Post process material; Shader to RGB

@@ -1,4 +1,4 @@
-Expand a search icon into a field [General, core]
+Expand a search icon into a field [General, core, Essential]
 PLAIN: A search icon unrolls into a field while neighbouring items slide aside and a shortcut hint appears.
 DO: Animate a round icon button's width to a full search field, slide neighbours aside with a layout animation, and show a shortcut hint at the field's right end.
 NAMES: none needed

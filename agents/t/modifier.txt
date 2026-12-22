@@ -1,4 +1,4 @@
-Modifier [Blender, core]
+Modifier [Blender, core, Essential]
 PLAIN: A non-destructive operation, such as mirror or bevel, that changes how an object looks without changing its underlying data.
 DO: Add a modifier by type and name through the modifiers collection.
 NAMES: Blender method Object.modifiers.new; Blender operator bpy.ops.object.modifier_add; Blender prop Modifier.show_viewport

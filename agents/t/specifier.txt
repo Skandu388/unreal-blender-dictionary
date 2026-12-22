@@ -1,4 +1,4 @@
-Specifier [Unreal, core]
+Specifier [Unreal, core, Reference]
 PLAIN: A keyword inside a reflection macro such as UPROPERTY that sets how the engine and editor treat it, for example EditAnywhere (editable in property windows) or BlueprintReadOnly (Blueprints can read it, not...
 DO: Add specifiers inside UPROPERTY(...) or UFUNCTION(...) to control Blueprint and editor exposure.
 NAMES: UE specifier BlueprintReadWrite; UE specifier EditAnywhere; UE specifier VisibleAnywhere; UE specifier BlueprintCallable; UE specifier Category

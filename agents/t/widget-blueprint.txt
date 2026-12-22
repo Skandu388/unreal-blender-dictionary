@@ -1,4 +1,4 @@
-Widget Blueprint [Unreal, core]
+Widget Blueprint [Unreal, core, Essential]
 PLAIN: The prefix Epic's naming page gives to a Widget Blueprint, the asset used to build interface screens.
 DO: Create via Add > User Interface > Widget Blueprint.
 NAMES: UE class UUserWidget; UE class UWidgetBlueprint

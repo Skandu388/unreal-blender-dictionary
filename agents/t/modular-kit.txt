@@ -1,4 +1,4 @@
-Modular kit [General, core]
+Modular kit [General, core, Essential]
 PLAIN: A set of reusable pieces such as walls, floors and corners that fit together in many arrangements.
 DO: Build wall, floor and corner pieces on a fixed grid so they snap.
 NAMES: Blender prop ToolSettings.use_snap

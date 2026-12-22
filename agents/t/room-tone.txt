@@ -1,4 +1,4 @@
-Room tone [General, pro]
+Room tone [General, pro, Reference]
 PLAIN: The sound of a quiet space with nobody speaking.
 ASK: Lay the room tone under the dialogue edit so there is no dead gap.
 SEE: Ambience; Foley

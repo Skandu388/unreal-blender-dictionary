@@ -1,4 +1,4 @@
-Export animation clip [Blender, core]
+Export animation clip [Blender, core, Essential]
 PLAIN: Sending an animation from Blender to another program, usually as an FBX file.
 DO: Export the armature with bake animation on, in File > Export > FBX.
 NAMES: Blender operator bpy.ops.export_scene.fbx; Blender prop bake_anim; Blender prop bake_anim_use_all_actions; Blender prop bake_anim_use_nla_strips; Blender prop bake_anim_step; Blender prop bake_anim_simplify_factor

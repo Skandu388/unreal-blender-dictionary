@@ -1,4 +1,4 @@
-Occlusion culling [General, core]
+Occlusion culling [General, core, Essential]
 PLAIN: Skipping objects hidden behind other objects.
 DO: Keep occlusion on, make big walls and floors occluders, and verify hidden objects are not drawn.
 NAMES: UE console variable r.AllowOcclusionQueries; UE console variable r.HZBOcclusion; UE console command show Bounds

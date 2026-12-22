@@ -1,4 +1,4 @@
-Mip bias [Unreal, pro]
+Mip bias [Unreal, pro, Reference]
 PLAIN: A setting that makes Unreal drop that many of the largest mip levels, so the texture uses less memory at the cost of sharpness.
 DO: Raise LODBias on the texture to drop the biggest mips.
 NAMES: UE property UTexture::LODBias

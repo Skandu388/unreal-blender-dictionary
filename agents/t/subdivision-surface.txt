@@ -1,4 +1,4 @@
-Subdivision surface [Blender, core]
+Subdivision surface [Blender, core, Essential]
 PLAIN: Splits every face into smaller ones and rounds the result, making a smooth shape from a coarse cage.
 DO: Add a Subdivision Surface modifier on a low-poly quad cage.
 NAMES: Blender modifier Subdivision Surface; Blender prop SubsurfModifier.levels

@@ -1,4 +1,4 @@
-Timeline cache [Blender, pro]
+Timeline cache [Blender, pro, Reference]
 PLAIN: The coloured bar in Blender's timeline that shows which frames of the simulation are cached.
 ASK: Check the timeline cache bar to see how many frames are baked.
 SEE: Physics cache; Bake

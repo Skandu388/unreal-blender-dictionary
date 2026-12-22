@@ -1,5 +1,10 @@
-Roughness [General, core]
+Roughness [General, core, Essential]
 PLAIN: How blurry or sharp the reflections on a surface are.
-ASK: Raise the roughness of the table so it looks matte.
+DO: Control highlight spread with roughness: low gives sharp reflections, high gives a broad, dull look.
+NAMES: UE material input Roughness; Blender node ShaderNodeBsdfPrincipled input Roughness
+VERIFY: A highlight on a sphere shrinks and sharpens as roughness goes toward 0 and spreads as it goes toward 1.
+AVOID: Never leave roughness flat across the whole surface; add variation from a map.
+NEEDS: Specular reflection; Metal vs dielectric
+names checked in: both
 SEE: Specular reflection; BRDF; Base colour
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Roughness

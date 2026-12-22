@@ -1,4 +1,4 @@
-Dyntopo [Blender, core]
+Dyntopo [Blender, core, Useful]
 PLAIN: A sculpting method that adds and removes mesh detail under the brush as you work, so you can pull out new shapes without stretching.
 DO: Enable Dynamic Topology in Sculpt Mode to add detail where brushed.
 NAMES: Blender operator sculpt.dynamic_topology_toggle

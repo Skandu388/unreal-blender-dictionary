@@ -1,5 +1,10 @@
-Physical camera units [General, pro]
+Physical camera units [General, pro, Useful]
 PLAIN: Using real camera settings, such as aperture, shutter speed and ISO, to decide how bright the image is.
-ASK: Use physical camera units with f/2.8 and ISO 100.
+DO: Use a cine camera with aperture, shutter and ISO to set exposure.
+NAMES: UE class UCineCameraComponent; UE struct FPostProcessSettings AutoExposureMethod
+VERIFY: Read the camera fields back; the exposure must follow them.
+AVOID: Do not mix with auto exposure.
+NEEDS: Auto exposure
+names checked in: the installed engine
 SEE: Exposure; EV100; Lux
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physical%20camera%20units

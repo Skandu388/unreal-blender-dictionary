@@ -1,4 +1,4 @@
-Scale over life [General, core]
+Scale over life [General, core, Essential]
 PLAIN: Changing a particle's size as it ages.
 DO: Add Scale Sprite Size to Particle Update and drive it with a curve over normalized age.
 NAMES: UE module ScaleSpriteSize; UE attr NormalizedAge

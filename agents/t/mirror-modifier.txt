@@ -1,4 +1,4 @@
-Mirror modifier [Blender, core]
+Mirror modifier [Blender, core, Essential]
 PLAIN: Reflects one half of a model across an axis so you only model half.
 DO: Add a Mirror modifier on the X axis with Clipping and Merge on.
 NAMES: Blender modifier Mirror

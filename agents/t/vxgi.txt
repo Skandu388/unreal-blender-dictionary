@@ -1,4 +1,5 @@
-VXGI [General, expert]
+VXGI [General, expert, Reference]
+USE INSTEAD: Lumen unit
 PLAIN: Lighting worked out by turning the scene into small blocks (voxels) and tracing wide cones through them to gather bounced light.
 DO: Name the technique when asked: voxel cone tracing for bounce light; not an Unreal feature.
 NAMES: none needed

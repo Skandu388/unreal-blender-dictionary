@@ -1,4 +1,4 @@
-Simulate Physics [Unreal, core]
+Simulate Physics [Unreal, core, Essential]
 PLAIN: A setting that hands an object to the physics engine so it falls, rolls and reacts instead of staying put.
 DO: Set Simulate Physics on the component whose collision is enabled, then read back the flag.
 NAMES: UE prop bSimulatePhysics; UE func SetSimulatePhysics; UE func SetCollisionEnabled

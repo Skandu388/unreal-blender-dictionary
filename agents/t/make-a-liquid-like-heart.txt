@@ -1,4 +1,4 @@
-Make a liquid like heart [General, core]
+Make a liquid like heart [General, core, Essential]
 PLAIN: The like icon fills like liquid that sloshes and then settles to a solid fill.
 DO: Clip a wave-shaped path inside a heart outline, move the wave up and sideways so the fill sloshes, then ease it to a flat solid fill as the liked end state.
 NAMES: none needed

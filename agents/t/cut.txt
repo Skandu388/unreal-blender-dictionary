@@ -1,5 +1,10 @@
-Cut [General, core]
+Cut [General, core, Useful]
 PLAIN: The change from one shot to the next.
-ASK: Cut on her turn.
+DO: Make the change from one shot to the next at a chosen frame by splitting strips or switching the camera there.
+NAMES: Blender operator bpy.ops.sequencer.split; Blender operator bpy.ops.marker.camera_bind; UE class UMovieSceneCameraCutSection
+VERIFY: The frame before the boundary shows shot A and the frame at it shows shot B.
+AVOID: Never cut between two near-identical angles of one subject.
+NEEDS: Shot
+names checked in: both
 SEE: Match cut; Jump cut; Transition
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cut

@@ -1,4 +1,4 @@
-Dynamic lighting [Unreal, core]
+Dynamic lighting [Unreal, core, Useful]
 PLAIN: Light that is calculated live every frame, so it can change while the game runs.
 DO: Set the light's Mobility to Movable and check its shadows update live.
 NAMES: UE prop Mobility; UE enum EComponentMobility; UE cvar r.Shadow.Virtual.Enable

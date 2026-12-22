@@ -1,4 +1,4 @@
-Particle Update [Unreal, core]
+Particle Update [Unreal, core, Essential]
 PLAIN: The stack group that runs every frame for every living particle.
 DO: Put per-frame behaviour (forces, colour over life, collision) in Particle Update; Solve Forces and Velocity comes last.
 NAMES: UE enum ParticleUpdateScript; UE module GravityForce; UE module DragForce; UE module ScaleColor; UE module SolveForcesAndVelocity

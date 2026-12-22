@@ -1,5 +1,10 @@
-Notify state [Unreal, pro]
+Notify state [Unreal, pro, Useful]
 PLAIN: A notify with a start and an end, used for things that last a stretch of time, such as a weapon trail or an active hitbox.
-ASK: Add a notify state for the sword trail during the swing.
+DO: Add a Notify State on the Notifies track with a start and end; handle NotifyBegin and NotifyEnd.
+NAMES: UE class UAnimNotifyState; UE function Received_NotifyBegin; UE function Received_NotifyTick; UE function Received_NotifyEnd; UE menu Add Notify State
+VERIFY: Play; Begin runs at the start, Tick during, End at the end, once each.
+AVOID: Do not forget End logic if the clip can be interrupted; End still fires.
+NEEDS: Animation Notify
+names checked in: the installed engine
 SEE: Animation Notify; Hit frame; Animation Montage
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Notify%20state

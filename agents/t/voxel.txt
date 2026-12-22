@@ -1,4 +1,4 @@
-Voxel [General, core]
+Voxel [General, core, Useful]
 PLAIN: A cube-shaped volume pixel.
 ASK: Use a voxel size of 2 centimetres for the close-up smoke.
 SEE: Remesh; Modeling Mode; Grid3D collection

@@ -1,5 +1,10 @@
-Layer brush [Blender, pro]
+Layer brush [Blender, pro, Useful]
 PLAIN: A brush like Draw but with a fixed maximum height, giving the look of a flat layer on the surface.
-ASK: Use the Layer brush to raise the armour plates to an even height.
+DO: Sculpt raised layers to a set maximum height with the Layer brush asset.
+NAMES: Blender brush asset Layer; Blender prop Brush.height; Blender prop Brush.use_persistent
+VERIFY: Test stroke raises the surface to a fixed plateau; repeated strokes do not rise higher.
+AVOID: Never expect Layer to build limitless height.
+NEEDS: Brush
+names checked in: the manual
 SEE: Draw brush; Clay Strips
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Layer%20brush

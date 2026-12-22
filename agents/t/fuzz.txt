@@ -1,4 +1,4 @@
-Fuzz [Both, pro]
+Fuzz [Both, pro, Reference]
 PLAIN: A soft glow at grazing angles seen on velvet and cloth, from tiny fibres catching light.
 DO: Raise Sheen Weight on the Principled node for cloth.
 NAMES: Blender node ShaderNodeBsdfPrincipled panel Sheen

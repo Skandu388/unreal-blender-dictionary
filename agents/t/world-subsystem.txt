@@ -1,4 +1,4 @@
-World Subsystem [Unreal, pro]
+World Subsystem [Unreal, pro, Useful]
 PLAIN: A Subsystem created fresh for each loaded world and removed when the world goes away.
 DO: Subclass UWorldSubsystem for per-world services.
 NAMES: UE class UWorldSubsystem; UE function UWorldSubsystem::ShouldCreateSubsystem

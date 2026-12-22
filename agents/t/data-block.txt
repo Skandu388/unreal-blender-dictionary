@@ -1,4 +1,4 @@
-Data-block [Blender, core]
+Data-block [Blender, core, Reference]
 PLAIN: The basic unit of saved data in Blender: an object, mesh, material, image, collection, scene, action and so on, each with a name.
 DO: Read the user count and fake-user state of a data-block before deleting or saving.
 NAMES: Blender prop ID.users; Blender prop ID.use_fake_user

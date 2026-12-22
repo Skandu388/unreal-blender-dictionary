@@ -1,4 +1,4 @@
-Shader compilation [Unreal, core]
+Shader compilation [Unreal, core, Useful]
 PLAIN: The step where Materials are turned into code the graphics card can run, taking time after a change or on first load.
 DO: Wait for shader compilation to finish before judging a material; read the count in the editor status.
 NAMES: UE class FShaderCompilingManager

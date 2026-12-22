@@ -1,4 +1,4 @@
-Geometry Script [Unreal, pro]
+Geometry Script [Unreal, pro, Useful]
 PLAIN: A library of Blueprint and Python functions that build and edit meshes by script in Unreal.
 DO: Use the Geometry Script plugin to edit meshes from Blueprint or Python.
 NAMES: UE plugin GeometryScripting; UE class UDynamicMesh

@@ -1,4 +1,4 @@
-Ray tracing [General, core]
+Ray tracing [General, core, Essential]
 PLAIN: Calculating light by shooting imaginary rays through the scene and seeing what they hit.
 DO: Enable ray tracing in project settings and restart so shaders compile.
 NAMES: UE cvar r.RayTracing; UE cvar r.Lumen.HardwareRayTracing; UE prop bEnableRayTracing

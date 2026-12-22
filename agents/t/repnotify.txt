@@ -1,4 +1,4 @@
-RepNotify [Unreal, core]
+RepNotify [Unreal, core, Useful]
 PLAIN: A function that runs on a client when a replicated variable arrives, so it can update visuals.
 DO: Use ReplicatedUsing=OnRep_Name and implement OnRep_Name; it runs on clients when the value changes.
 NAMES: UE specifier ReplicatedUsing; UE macro DOREPLIFETIME_CONDITION_NOTIFY

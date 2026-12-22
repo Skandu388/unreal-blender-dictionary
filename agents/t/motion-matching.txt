@@ -1,5 +1,10 @@
-Motion Matching [Unreal, pro]
+Motion Matching [Unreal, pro, Essential]
 PLAIN: A system that picks, every frame, the best-fitting small piece of a large animation database for what the player asks the character to do.
-ASK: Set up Motion Matching for locomotion with a database of mocap clips.
+DO: Add a Motion Matching node fed by a Pose History node, with a Pose Search Database and Schema.
+NAMES: UE struct FAnimNode_MotionMatching; UE struct FAnimNode_PoseSearchHistoryCollector; UE class UPoseSearchDatabase; UE class UPoseSearchSchema; UE cvar a.AnimNode.MotionMatching.DebugDrawQuery
+VERIFY: Set the cvar to draw the query; the selected pose's frame changes with the input trajectory.
+AVOID: Do not search a database without matching channels.
+NEEDS: Pose Search; Chooser
+names checked in: the installed engine
 SEE: Pose Search; Chooser; Inertialization
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motion%20Matching

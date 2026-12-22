@@ -1,4 +1,4 @@
-If node [Unreal, pro]
+If node [Unreal, pro, Reference]
 PLAIN: A node that picks one of three values depending on whether A is bigger than, equal to or smaller than B.
 DO: Add an If node with A, B and the three outputs to branch values by comparison.
 NAMES: UE class UMaterialExpressionIf

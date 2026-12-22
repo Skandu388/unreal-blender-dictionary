@@ -1,4 +1,5 @@
-Merge by Distance [Blender, core]
+Merge by Distance [Blender, core, Reference]
+SAME AS: Merge (vertices)
 PLAIN: A node that merges points that lie closer together than a set distance.
 ASK: Add Merge by Distance with 1 mm after Join Geometry.
 SEE: Weld modifier; Join Geometry; Mesh

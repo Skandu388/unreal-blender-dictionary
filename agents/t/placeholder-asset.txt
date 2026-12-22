@@ -1,5 +1,10 @@
-Placeholder asset [General, core]
+Placeholder asset [General, core, Reference]
 PLAIN: A temporary stand-in model or texture used until the real one exists.
-ASK: Replace the placeholder crate with the final one.
+DO: Insert a stand-in with the final name, correct scale and pivot, and tag it for replacement.
+NAMES: UE class UStaticMesh
+VERIFY: The stand-in loads in the level at the same bounds the final asset will have.
+AVOID: Do not leave a placeholder in a release build.
+NEEDS: Naming convention
+names checked in: the installed engine
 SEE: Blockout; Review
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Placeholder%20asset

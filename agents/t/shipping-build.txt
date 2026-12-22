@@ -1,4 +1,4 @@
-Shipping build [Unreal, core]
+Shipping build [Unreal, core, Essential]
 PLAIN: The final version for players: optimised for performance and release, with console commands, stats and profiling tools stripped out.
 DO: Build with the Shipping configuration; no console, no logging, no ensure.
 NAMES: UE enum value EBuildConfiguration.Shipping; UE macro UE_BUILD_SHIPPING

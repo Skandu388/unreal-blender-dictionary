@@ -1,4 +1,4 @@
-Screen space effects [General, pro]
+Screen space effects [General, pro, Reference]
 PLAIN: Effects worked out only from what is visible in the finished picture, such as screen space reflections and screen space ambient occlusion.
 ASK: Which screen space effects are active in this view?
 SEE: Screen space reflections; Ambient occlusion; Depth buffer

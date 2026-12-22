@@ -1,4 +1,4 @@
-Control Rig in Sequencer [Unreal, pro]
+Control Rig in Sequencer [Unreal, pro, Reference]
 PLAIN: Animating a Control Rig character directly on Sequencer's timeline.
 ASK: Use Control Rig in Sequencer to adjust the hand pose in shot 30.
 SEE: Animation Track; Keyframe; Sequencer

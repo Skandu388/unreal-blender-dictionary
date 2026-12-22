@@ -1,4 +1,4 @@
-Physical Animation [Unreal, pro]
+Physical Animation [Unreal, pro, Useful]
 PLAIN: A component that makes parts of an animated character follow the animation through physics, so a hit makes him stagger and then recover.
 ASK: Use a Physical Animation component on the upper body so the guard staggers when hit but keeps walking.
 SEE: Physics Control; Ragdoll; Physics Asset

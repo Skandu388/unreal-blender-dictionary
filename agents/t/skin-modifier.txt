@@ -1,4 +1,4 @@
-Skin modifier [Blender, pro]
+Skin modifier [Blender, pro, Reference]
 PLAIN: Builds a mesh around the edges and vertices of a stick skeleton.
 ASK: Add a Skin modifier to the stick figure and set the radius per vertex.
 SEE: Subdivision Surface modifier; Armature; Mesh

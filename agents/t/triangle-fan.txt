@@ -1,4 +1,4 @@
-Triangle fan [Blender, expert]
+Triangle fan [Blender, expert, Reference]
 PLAIN: Triangles that all share one central point, like pizza slices.
 DO: Replace a triangle fan with a grid fill.
 NAMES: Blender operator mesh.fill_grid

@@ -1,4 +1,5 @@
-Material Instance Constant [Unreal, pro]
+Material Instance Constant [Unreal, pro, Reference]
+SAME AS: Material Instance
 PLAIN: A saved Material Instance whose values are worked out once, before the game runs, so they cannot change during play.
 ASK: Create a Material Instance Constant for each brick colour variant of the wall.
 SEE: Material Instance; Material Instance Dynamic

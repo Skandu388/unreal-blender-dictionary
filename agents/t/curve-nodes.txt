@@ -1,4 +1,4 @@
-Curve nodes [Blender, pro]
+Curve nodes [Blender, pro, Useful]
 PLAIN: Nodes for making and changing curves: lines, circles, resampling, filleting, converting to meshes and more.
 ASK: Use Resample Curve to 32 points before bending the curve.
 SEE: Curve; Curve to Mesh; Hair curves

@@ -1,4 +1,4 @@
-NURBS [General, pro]
+NURBS [General, pro, Reference]
 PLAIN: A smooth mathematical curve or surface defined by control points and weights.
 DO: Convert NURBS surfaces to a mesh before game export.
 NAMES: Blender operator object.convert

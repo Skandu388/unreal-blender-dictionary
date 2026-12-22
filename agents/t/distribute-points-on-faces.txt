@@ -1,4 +1,4 @@
-Distribute Points on Faces [Blender, core]
+Distribute Points on Faces [Blender, core, Useful]
 PLAIN: A node that scatters points over the surface of a mesh, randomly or with a Poisson (even spacing) method.
 DO: Add a Distribute Points on Faces node on the mesh and set method and density.
 NAMES: Blender node Distribute Points on Faces; Blender enum RANDOM

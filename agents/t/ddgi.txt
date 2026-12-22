@@ -1,4 +1,4 @@
-DDGI [General, pro]
+DDGI [General, pro, Useful]
 PLAIN: Light bouncing around a scene worked out live by a grid of small sensors (probes) that keep checking how bright each place is.
 DO: Use probe-based dynamic global illumination where lights move; in Unreal choose Lumen as the method.
 NAMES: UE cvar r.DynamicGlobalIlluminationMethod

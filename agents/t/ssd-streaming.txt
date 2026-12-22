@@ -1,4 +1,4 @@
-SSD streaming [General, core]
+SSD streaming [General, core, Useful]
 PLAIN: Loading parts of the world or textures while the game runs, instead of everything at the start.
 ASK: Stream the textures from the SSD as the player moves instead of loading them all at start.
 SEE: VRAM; RAM; Texture streaming pool

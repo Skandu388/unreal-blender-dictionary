@@ -1,4 +1,4 @@
-Scene-referred [General, pro]
+Scene-referred [General, pro, Useful]
 PLAIN: Image values that stand for the real light of the scene, with no ceiling at white.
 ASK: Keep the compositing scene-referred, convert at the end.
 SEE: Display-referred; Tone mapper; View transform

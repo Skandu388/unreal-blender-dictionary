@@ -1,4 +1,4 @@
-Strength [General, core]
+Strength [General, core, Useful]
 PLAIN: How strongly each step of a brush stroke changes the surface; for sculpting brushes it sets how fast the effect builds up.
 DO: Set brush Strength low (about 0.1 to 0.3) for build-up and higher for blocking strokes.
 NAMES: Blender prop Brush.strength

@@ -1,4 +1,4 @@
-TArray [Unreal, core]
+TArray [Unreal, core, Useful]
 PLAIN: Unreal's resizable list: an ordered row of items of one type.
 DO: Use TArray<T> with Add, Remove, Find; mark UPROPERTY for Blueprint.
 NAMES: UE class TArray; UE function TArray::Add; UE function TArray::RemoveAt; UE function TArray::Find

@@ -1,5 +1,10 @@
-Two Bone IK [Unreal, pro]
+Two Bone IK [Unreal, pro, Essential]
 PLAIN: A light Unreal node for arms and legs that reaches a goal by bending only two bones.
-ASK: Add a Two Bone IK node for the left hand on the rifle grip.
+DO: Add a Two Bone IK node with the end bone, a joint target and the effector, in the AnimGraph.
+NAMES: UE struct FAnimNode_TwoBoneIK; UE class UAnimGraphNode_TwoBoneIK; UE node Two Bone IK
+VERIFY: Move the effector; the end bone reaches it and the joint stays on its target.
+AVOID: Do not use it for chains of more than two bones.
+NEEDS: Hand IK
+names checked in: the installed engine
 SEE: Inverse kinematics; Full Body IK; Pole target
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Two%20Bone%20IK

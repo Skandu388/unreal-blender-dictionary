@@ -1,4 +1,4 @@
-Light object [Both, core]
+Light object [Both, core, Useful]
 PLAIN: Objects that give off illumination, such as sun, point, spot and area lights.
 DO: Add a light of one type and set its energy.
 NAMES: Blender operator bpy.ops.object.light_add; Blender prop Light.energy; Blender prop Light.type

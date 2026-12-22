@@ -1,4 +1,4 @@
-Simplify [Unreal, pro]
+Simplify [Unreal, pro, Reference]
 PLAIN: A Modeling Mode tool that reduces the triangle count of the selected mesh while keeping its shape as far as it can.
 DO: Use the Simplify tool to reduce triangles in Modeling Mode.
 NAMES: UE plugin ModelingToolsEditorMode

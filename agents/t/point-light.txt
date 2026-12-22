@@ -1,4 +1,4 @@
-Point light [Both, core]
+Point light [Both, core, Essential]
 PLAIN: A light that glows in all directions from one spot, like a bare light bulb.
 DO: Add a point light and set its intensity, colour, attenuation radius and source radius.
 NAMES: UE class APointLight; UE class UPointLightComponent; UE prop SourceRadius; UE prop AttenuationRadius; Blender type PointLight; Blender prop PointLight.shadow_soft_size

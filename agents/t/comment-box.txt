@@ -1,4 +1,4 @@
-Comment box [Unreal, core]
+Comment box [Unreal, core, Reference]
 PLAIN: A coloured frame with a title that groups nodes in a graph.
 DO: Wrap related nodes in a Comment box with a short title so a material graph reads in blocks.
 NAMES: UE class UMaterialExpressionComment

@@ -1,10 +1,10 @@
-Plane [General, core]
+Plane [General, core, Reference]
 PLAIN: The flat areas that make up a form; the planes of the head are the surfaces that result from its bones.
-DO: Define the head or body as large flat planes before smoothing the transitions between them.
-NAMES: Blender brush asset Flatten/Contrast; Blender brush asset Clay Strips
-VERIFY: Side screenshot with matcap shows distinct plane changes at brow, cheek and jaw.
-AVOID: Never smooth planes away before the form is approved.
-NEEDS: Primary forms; Flatten
-names checked in: the manual
+DO: Make a flat surface with a plane primitive and set its normal and size deliberately.
+NAMES: Blender operator bpy.ops.mesh.primitive_plane_add; UE struct FPlane
+VERIFY: The plane's dimensions Z equals 0 and its face normal points along +Z unless rotated.
+AVOID: Never scale a plane to a huge size for the floor; tile or subdivide it instead.
+NEEDS: Face normal
+names checked in: both
 SEE: Normal; Frustum; Primitives
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Plane

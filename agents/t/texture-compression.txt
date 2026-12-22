@@ -1,4 +1,4 @@
-Texture compression [Unreal, core]
+Texture compression [Unreal, core, Essential]
 PLAIN: Shrinking textures to use much less video memory, using formats the graphics card can read directly (BC formats on PC and consoles, ASTC on phones).
 ASK: Use BC5 compression for normal maps and BC7 for hero colour textures.
 SEE: Normal map; sRGB; Channel packing

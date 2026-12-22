@@ -1,4 +1,4 @@
-Feature level switch [Unreal, expert]
+Feature level switch [Unreal, expert, Useful]
 PLAIN: A node that gives different Material parts for different hardware feature levels, such as mobile or desktop.
 ASK: Use a Feature level switch to give mobile a simpler path.
 SEE: Feature level; Quality switch

@@ -1,4 +1,5 @@
-Cascade [Unreal, core]
+Cascade [Unreal, core, Reference]
+USE INSTEAD: Niagara
 PLAIN: The older Unreal particle tool, now legacy.
 DO: Build new effects as Niagara Systems; convert an old Cascade ParticleSystem instead of extending it.
 NAMES: UE class UParticleSystem; UE class UNiagaraSystem; UE plugin CascadeToNiagaraConverter

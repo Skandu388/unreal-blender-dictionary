@@ -1,4 +1,4 @@
-Spherical harmonics [General, expert]
+Spherical harmonics [General, expert, Reference]
 PLAIN: A maths shortcut that stores smooth light arriving from all directions using only a handful of numbers.
 ASK: Store the probe light as spherical harmonics.
 SEE: Light probe; Irradiance; Volumetric Lightmap

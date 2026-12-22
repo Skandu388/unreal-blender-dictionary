@@ -1,4 +1,4 @@
-Vertical slice [General, core]
+Vertical slice [General, core, Useful]
 PLAIN: A small piece of the project that goes through every part of it at once (art, code, sound, interface), to show how the whole will work.
 DO: Finish one short section to final quality with real art, audio and UI.
 NAMES: none needed

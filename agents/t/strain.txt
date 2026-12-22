@@ -1,4 +1,4 @@
-Strain [Unreal, expert]
+Strain [Unreal, expert, Reference]
 PLAIN: The stress a destruction piece takes from force; when it passes a limit, the connection breaks.
 ASK: Apply 500000 external strain at the impact point.
 SEE: Damage threshold; Field system; Clusters

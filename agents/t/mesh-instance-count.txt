@@ -1,4 +1,4 @@
-Mesh instance count [Unreal, expert]
+Mesh instance count [Unreal, expert, Reference]
 PLAIN: How many copies of one mesh exist in a scene.
 DO: Use instances and read the instance count to keep draw calls low.
 NAMES: UE class UInstancedStaticMeshComponent; UE class UHierarchicalInstancedStaticMeshComponent

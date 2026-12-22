@@ -1,4 +1,4 @@
-Disable tick [Unreal, core]
+Disable tick [Unreal, core, Useful]
 PLAIN: Turning off per-frame updates for an actor that does not need them.
 DO: Turn tick off on each actor and component that does not need per-frame work, or raise its tick interval.
 NAMES: UE property PrimaryActorTick.bCanEverTick; UE property PrimaryActorTick.bStartWithTickEnabled; UE function AActor::SetActorTickEnabled; UE function AActor::SetActorTickInterval

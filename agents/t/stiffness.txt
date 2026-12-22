@@ -1,4 +1,4 @@
-Stiffness [General, core]
+Stiffness [General, core, Useful]
 PLAIN: How strongly a spring, constraint or fabric resists being stretched or bent.
 DO: Raise tension and bending stiffness for stiff fabric and lower them for soft; set shear and compression too.
 NAMES: Blender prop ClothSettings.tension_stiffness; Blender prop ClothSettings.bending_stiffness; Blender prop ClothSettings.compression_stiffness; Blender prop ClothSettings.shear_stiffness

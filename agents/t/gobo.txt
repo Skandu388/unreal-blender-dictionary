@@ -1,5 +1,10 @@
-Gobo [General, pro]
+Gobo [General, pro, Useful]
 PLAIN: A stencil or template placed in or in front of a light to shape its beam and make a pattern of light and shadow, like leaves or window bars.
-ASK: Put a leaf gobo in front of the key light for dappled shadows on the wall.
+DO: Use a light function or IES texture to shape the light with a pattern.
+NAMES: UE prop LightFunctionMaterial; UE prop IESTexture; Blender node IES Texture
+VERIFY: The wall must show the pattern.
+AVOID: Do not use on a Movable light with no need.
+NEEDS: Light function
+names checked in: both
 SEE: Light function; Flag; Dappled light
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Gobo

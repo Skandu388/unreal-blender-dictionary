@@ -1,4 +1,4 @@
-Light mobility [Unreal, core]
+Light mobility [Unreal, core, Essential]
 PLAIN: A setting on an actor or component that says whether it can move: Static (never moves or changes), Stationary (can change but not move) or Movable (can move, scale or be swapped...
 DO: Set Mobility to Static, Stationary or Movable according to what the light must do.
 NAMES: UE prop Mobility; UE enum EComponentMobility

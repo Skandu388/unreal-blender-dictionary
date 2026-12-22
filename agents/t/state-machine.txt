@@ -1,4 +1,4 @@
-State machine [Unreal, core]
+State machine [Unreal, core, Essential]
 PLAIN: A graph of states such as Idle, Walk and Jump where the character is in exactly one state, moving between them by rules.
 DO: Define an enum of states and a transition table; change state in one function.
 NAMES: UE macro UENUM; UE class UStateTree

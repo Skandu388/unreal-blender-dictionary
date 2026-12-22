@@ -1,4 +1,4 @@
-PIE [Unreal, core]
+PIE [Unreal, core, Useful]
 PLAIN: Play In Editor: running the game inside the editor with the Play button, for quick tests.
 DO: Run with the Play button; set Number of Players and Net Mode in Advanced Settings > Multiplayer Options.
 NAMES: UE class ULevelEditorPlaySettings; UE property ULevelEditorPlaySettings::PlayNumberOfClients

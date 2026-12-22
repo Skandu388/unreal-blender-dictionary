@@ -1,5 +1,10 @@
-utrace file [Unreal, expert]
+utrace file [Unreal, expert, Reference]
 PLAIN: The file a trace capture is saved in, with the extension .utrace.
-ASK: Save the capture as a .utrace file so I can open it in Insights.
+DO: Save the trace to a .utrace file with Trace.File or -tracefile, and open it in Unreal Insights.
+NAMES: UE console command Trace.File; UE command line -tracefile; UE tool Unreal Insights
+VERIFY: The file exists with a non-zero size and opens in Insights.
+AVOID: Never keep traces without the build id in the name.
+NEEDS: Unreal Insights
+names checked in: the installed engine
 SEE: Unreal Insights; Trace channel; Capture
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=utrace%20file

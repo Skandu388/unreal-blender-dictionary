@@ -1,4 +1,5 @@
-Octave [General, pro]
+Octave [General, pro, Reference]
+SAME AS: fBm
 PLAIN: One layer of a layered noise, with twice the frequency of the one before and, usually, half the strength.
 ASK: Reduce the noise to three octaves to keep it cheap.
 SEE: fBm; Noise

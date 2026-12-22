@@ -1,5 +1,10 @@
-Volume scatter [Blender, pro]
+Volume scatter [Blender, pro, Useful]
 PLAIN: A Blender shader that makes light bounce inside a volume such as fog or smoke.
-ASK: Use a Volume Scatter for the fog box.
+DO: Add a Volume Scatter node to the Volume output of a mesh or World.
+NAMES: Blender node Volume Scatter; Blender type ShaderNodeVolumeScatter
+VERIFY: A beam of light through the mesh must be visible.
+AVOID: Do not set density too high; the volume goes opaque.
+NEEDS: Principled Volume
+names checked in: the manual
 SEE: Volume absorption; Light shafts; Principled Volume
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volume%20scatter

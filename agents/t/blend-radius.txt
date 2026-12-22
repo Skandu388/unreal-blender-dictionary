@@ -1,5 +1,10 @@
-Blend radius [Unreal, pro]
+Blend radius [Unreal, pro, Useful]
 PLAIN: The distance over which a local volume's effect fades in as the camera approaches.
-ASK: Set a blend radius of 300 so the effect fades in smoothly.
+DO: Set the post process volume blend radius so the look fades in before the camera crosses the boundary.
+NAMES: UE class APostProcessVolume; UE property BlendRadius
+VERIFY: Move the camera across the volume edge with screenshots at steps: the look changes gradually, not in one jump.
+AVOID: Do not use a radius of 0 on volumes viewed from walking height; the edge pops.
+NEEDS: Blend weight; Unbound
+names checked in: the installed engine
 SEE: Post Process Volume; Blend weight
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blend%20radius

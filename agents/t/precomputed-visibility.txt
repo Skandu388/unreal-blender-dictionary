@@ -1,5 +1,11 @@
-Precomputed visibility [Unreal, expert]
+Precomputed visibility [Unreal, expert, Reference]
+USE INSTEAD: Occlusion culling
 PLAIN: Visibility data calculated before the game runs, telling which areas can see which.
-ASK: Use precomputed visibility for the mobile build of this indoor level.
+DO: Use precomputed visibility only where the camera is limited to known cells, and verify the hidden set in a debug view.
+NAMES: none needed
+VERIFY: In the debug view objects behind walls are not drawn and draw calls fall.
+AVOID: Never use it for free-roaming cameras.
+NEEDS: Occlusion culling
+no names checked
 SEE: Occlusion culling; Frustum culling; Draw call
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Precomputed%20visibility

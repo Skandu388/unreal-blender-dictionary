@@ -1,4 +1,4 @@
-Vertex slide [Blender, pro]
+Vertex slide [Blender, pro, Reference]
 PLAIN: Moves a vertex along one of its edges.
 DO: Slide a vertex along its edge.
 NAMES: Blender operator transform.vert_slide

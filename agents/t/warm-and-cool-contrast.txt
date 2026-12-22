@@ -1,4 +1,4 @@
-Warm and cool contrast [General, core]
+Warm and cool contrast [General, core, Useful]
 PLAIN: Putting warm (orange-yellow) light and cool (blue) light in the same picture so the two colours set each other off.
 DO: Light the key warm and the fill or sky cool, or the reverse, and verify in a colour-split screenshot.
 NAMES: UE prop bUseTemperature; UE prop Temperature; Blender prop Light.use_temperature; Blender prop Light.temperature

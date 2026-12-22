@@ -1,4 +1,4 @@
-VDB [General, pro]
+VDB [General, pro, Useful]
 PLAIN: A format and library for storing sparse 3D volumes, such as smoke, clouds or fire, efficiently.
 ASK: Export the smoke simulation as a VDB sequence.
 SEE: Sparse volume; Voxel; Heterogeneous volume

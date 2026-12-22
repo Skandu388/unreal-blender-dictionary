@@ -1,4 +1,4 @@
-Edge angle [Blender, pro]
+Edge angle [Blender, pro, Reference]
 PLAIN: The angle between two faces that meet at an edge.
 DO: Smooth by angle: edges above the threshold stay sharp.
 NAMES: Blender operator object.shade_auto_smooth

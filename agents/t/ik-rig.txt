@@ -1,4 +1,4 @@
-IK Rig [Unreal, core]
+IK Rig [Unreal, core, Essential]
 PLAIN: An Unreal asset describing a character's skeleton, IK goals and solvers; the basis of retargeting and in-engine IK.
 DO: Create an IK Rig asset for the skeletal mesh, set its retarget root, and add solvers and goals.
 NAMES: UE class UIKRigDefinition; UE class UIKRigController; UE class UIKRigSolver; UE class UIKRigFBIKSolver; UE struct FIKRigGoal

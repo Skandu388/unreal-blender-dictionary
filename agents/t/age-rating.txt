@@ -1,4 +1,4 @@
-Age rating [General, core]
+Age rating [General, core, Reference]
 PLAIN: A label that says who a game is suitable for, such as PEGI in Europe or ESRB in North America.
 DO: Write the rating submission: list content descriptors (violence, language, purchases, online chat) and map them to the target systems, PEGI and ESRB.
 NAMES: none needed

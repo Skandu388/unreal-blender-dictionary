@@ -1,4 +1,5 @@
-Holding edges [General, pro]
+Holding edges [General, pro, Reference]
+SAME AS: Support loops
 PLAIN: Another name for support loops: extra edges close to a corner that keep it tight when the mesh is smoothed.
 DO: Add support loops near edges to hold the shape under subdivision.
 NAMES: Blender operator mesh.loopcut_slide; Blender modifier Subdivision Surface

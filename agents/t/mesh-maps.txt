@@ -1,4 +1,4 @@
-Mesh maps [General, core]
+Mesh maps [General, core, Reference]
 PLAIN: Maps baked from a model that hold information about it, such as its position or its ambient occlusion.
 DO: Bake the maps named Normal, AO, Position and Curvature from the model.
 NAMES: Blender operator bpy.ops.object.bake; Blender prop CyclesRenderSettings.bake_type

@@ -1,4 +1,4 @@
-Aerial perspective [General, pro]
+Aerial perspective [General, pro, Reference]
 PLAIN: Distant things look hazier, lower in contrast and bluer because of the air between them and you.
 DO: Add haze so distant objects get lower contrast and a bluer tint.
 NAMES: UE class USkyAtmosphereComponent; UE cvar r.SkyAtmosphere.AerialPerspective; UE prop FogDensity

@@ -1,4 +1,4 @@
-Caustics [Both, pro]
+Caustics [Both, pro, Reference]
 PLAIN: Bright patterns of focused light, like the shimmer under water or through a glass.
 ASK: Fake caustics on the pool floor with an animated light texture.
 SEE: Refraction; Global illumination; Fireflies

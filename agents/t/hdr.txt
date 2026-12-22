@@ -1,5 +1,10 @@
-HDR [General, core]
+HDR [General, core, Essential]
 PLAIN: Showing images on a screen that can reach much brighter highlights than a normal one.
-ASK: Render in HDR and tone map at the end so highlights are not clipped.
+DO: Store lighting data in a float format such as OpenEXR, and enable HDR output only when the display supports it.
+NAMES: Blender prop ImageFormatSettings.file_format (OpenEXR, Radiance HDR); Blender prop ImageFormatSettings.color_depth; UE cvar r.HDR.EnableHDROutput
+VERIFY: Sample the brightest pixel of the saved file: values above 1.0 survive instead of clipping at 1.0.
+AVOID: Never save light probes or emission maps as 8-bit PNG.
+NEEDS: SDR; Tone mapping
+names checked in: both
 SEE: SDR; Dynamic range; Tone mapping
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=HDR

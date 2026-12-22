@@ -1,4 +1,4 @@
-Screen space reflections [General, core]
+Screen space reflections [General, core, Useful]
 PLAIN: Reflections made only from what is already visible on screen.
 DO: Use screen space reflections only as a cheap fill and set the quality.
 NAMES: UE cvar r.SSR.Quality; UE prop ScreenSpaceReflectionQuality; Blender prop RaytraceEEVEE.screen_trace_quality

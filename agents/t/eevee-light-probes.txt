@@ -1,4 +1,4 @@
-EEVEE light probes [Blender, pro]
+EEVEE light probes [Blender, pro, Useful]
 PLAIN: Probes used by EEVEE to store light: a volume probe for indirect light, a sphere probe for reflections, a plane probe for mirrors.
 DO: Add a volume, sphere or plane light probe, then bake it.
 NAMES: Blender type LightProbeVolume; Blender type LightProbeSphere; Blender type LightProbePlane; Blender operator bpy.ops.object.lightprobe_cache_bake

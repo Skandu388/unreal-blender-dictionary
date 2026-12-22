@@ -1,4 +1,4 @@
-Make a web page load fast [General, core]
+Make a web page load fast [General, core, Reference]
 PLAIN: Thirty-one tips, grouped into ten steps, from smaller files to faster servers and honest measuring.
 DO: Cut page load in this order: load less, load later, load from near, ask less, ask in parallel, fix the database, cache and queue, render smartly, place servers; trace and measure first.
 NAMES: none needed

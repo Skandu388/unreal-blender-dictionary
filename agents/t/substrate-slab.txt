@@ -1,4 +1,4 @@
-Substrate slab [Unreal, pro]
+Substrate slab [Unreal, pro, Useful]
 PLAIN: The basic building block of Substrate: one layer of material described by colour, roughness, metal and more.
 ASK: Add a Substrate slab for the lacquer with low roughness over the base slab.
 SEE: Substrate; Substrate operators; Clear coat

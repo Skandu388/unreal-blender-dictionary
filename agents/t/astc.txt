@@ -1,4 +1,4 @@
-ASTC [General, pro]
+ASTC [General, pro, Useful]
 PLAIN: A flexible compression format used on mobile phones and tablets where the size per pixel can be chosen.
 DO: Pick an ASTC compressed format for mobile targets.
 NAMES: UE enum TextureCompressionSettings; UE value TC_Default

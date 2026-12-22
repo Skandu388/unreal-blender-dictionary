@@ -1,4 +1,4 @@
-Houdini [General, pro]
+Houdini [General, pro, Reference]
 PLAIN: A powerful program from SideFX widely used by film and game studios to make simulations such as fire, smoke, water and destruction.
 ASK: Make the smoke in Houdini and export it as a flipbook.
 SEE: Vertex Animation Texture; Alembic; VDB

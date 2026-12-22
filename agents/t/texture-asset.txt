@@ -1,4 +1,4 @@
-Texture asset [Unreal, core]
+Texture asset [Unreal, core, Useful]
 PLAIN: The imported image in Unreal, kept with all its settings.
 DO: Import and keep an image as a Texture asset with its own settings.
 NAMES: UE class UTexture; UE class UTexture2D; UE class UTextureFactory

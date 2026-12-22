@@ -1,4 +1,4 @@
-Level [Unreal, core]
+Level [Unreal, core, Essential]
 PLAIN: The main level of a project.
 DO: Create a Level (ULevel in a world) via File > New Level; set it as default in Project Settings > Maps & Modes.
 NAMES: UE class ULevel; UE class UWorld; UE property UGameMapsSettings::GameDefaultMap

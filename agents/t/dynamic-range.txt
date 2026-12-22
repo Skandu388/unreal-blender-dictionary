@@ -1,4 +1,4 @@
-Dynamic range [General, core]
+Dynamic range [General, core, Reference]
 PLAIN: The ratio between the biggest and smallest values a system can handle, for light the brightest to the darkest.
 ASK: Keep a wide dynamic range: detail in the shadows and in the sky.
 SEE: ISO; Exposure triangle; Colour grade

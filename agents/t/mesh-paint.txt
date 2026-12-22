@@ -1,4 +1,5 @@
-Mesh paint [Unreal, pro]
+Mesh paint [Unreal, pro, Reference]
+SAME AS: Vertex painting
 PLAIN: Painting vertex colours onto meshes placed in a level, directly in the editor.
 ASK: Use Mesh paint mode to paint the red channel on the selected walls.
 SEE: Vertex painting; Vertex colour; Static Mesh

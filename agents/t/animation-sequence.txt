@@ -1,4 +1,4 @@
-Animation Sequence [Unreal, core]
+Animation Sequence [Unreal, core, Essential]
 PLAIN: An Unreal asset holding one clip of animation, such as a walk, tied to a skeleton.
 DO: Import or create an Animation Sequence on a Skeleton and play it in the Animation Sequence Editor.
 NAMES: UE class UAnimSequence; UE class USkeleton; UE class UAnimDataModel; UE prop RateScale

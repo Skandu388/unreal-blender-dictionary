@@ -1,5 +1,11 @@
-Sky sphere [Unreal, pro]
+Sky sphere [Unreal, pro, Reference]
+USE INSTEAD: Sky Atmosphere
 PLAIN: The older way of making a sky: a huge sphere with a sky picture or material around the scene.
-ASK: Use a sky sphere with a hand-painted sky for the cartoon style.
+DO: Replace the old sky sphere with Sky Atmosphere or an HDRI Backdrop.
+NAMES: UE class ASkyAtmosphere; UE plugin HDRIBackdrop
+VERIFY: No old sky sphere actor must remain.
+AVOID: Do not keep both.
+NEEDS: Sky Atmosphere
+names checked in: the installed engine
 SEE: Sky Atmosphere; HDRI; Sky Light
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sky%20sphere

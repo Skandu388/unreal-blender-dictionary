@@ -1,4 +1,4 @@
-Object tracking [Blender, expert]
+Object tracking [Blender, expert, Reference]
 PLAIN: Tracking a moving object, not the camera, to attach CG to it.
 ASK: Use object tracking on the box.
 SEE: Motion tracking; Camera solve

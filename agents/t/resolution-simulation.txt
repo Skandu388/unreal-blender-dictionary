@@ -1,4 +1,4 @@
-Resolution (simulation) [Blender, core]
+Resolution (simulation) [Blender, core, Useful]
 PLAIN: How many cells (voxels) the fluid domain is divided into.
 DO: Start with a low resolution_max to tune the motion, then raise it for the final bake.
 NAMES: Blender prop FluidDomainSettings.resolution_max

@@ -1,4 +1,4 @@
-Make a magic attack feel juicy [General, core]
+Make a magic attack feel juicy [General, core, Essential]
 PLAIN: A spell that only flies and hits feels flat.
 DO: Build the spell as eight timed layers: caster charge glow, bright core, trail, hit spark burst, target reaction, hit sound, scorch aftermath, floating damage number.
 NAMES: UE class UNiagaraSystem; UE function UNiagaraFunctionLibrary::SpawnSystemAtLocation; UE class UWidgetComponent; UE function UGameplayStatics::PlaySoundAtLocation; UE class UDecalComponent

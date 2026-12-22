@@ -1,5 +1,10 @@
-Origin [Blender, core]
+Origin [Blender, core, Essential]
 PLAIN: The reference point of an object, used to place, rotate and scale it and to define its local coordinates.
-ASK: Move the object's origin to the bottom centre so it sits on the floor when placed.
+DO: Place an object's origin at its pivot position before any rotate, scale or parent step.
+NAMES: Blender operator bpy.ops.object.origin_set; Blender prop ToolSettings.use_transform_data_origin
+VERIFY: Select the object and read obj.matrix_world.translation; it must equal the intended pivot.
+AVOID: Do not fix a misplaced origin by offsetting mesh vertices.
+NEEDS: Object origin
+names checked in: both
 SEE: Pivot point; 3D cursor; Apply transforms
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Origin

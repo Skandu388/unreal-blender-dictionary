@@ -1,4 +1,4 @@
-Animation retargeting [General, core]
+Animation retargeting [General, core, Essential]
 PLAIN: Applying an animation made for one skeleton to a different skeleton, possibly with other proportions.
 DO: Retarget an Animation Sequence to another skeleton by building an IK Rig for each and an IK Retargeter between them.
 NAMES: UE class UIKRetargeter; UE class UIKRigDefinition; UE struct FBoneChain; UE struct FIKRetargetPose; UE node Retarget Pose From Mesh

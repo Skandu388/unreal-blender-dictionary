@@ -1,5 +1,10 @@
-Insert [General, core]
+Insert [General, core, Reference]
 PLAIN: A shot of one detail of the scene, such as a clock, a letter or a hand on a lever, from another angle or lens than the master shot.
-ASK: Add an insert of his hand on the lever.
+DO: Add a close shot of a single detail, such as a clock or letter, at the moment the story needs it.
+NAMES: none needed
+VERIFY: The shot list marks the insert and its frame shows only that detail.
+AVOID: Never use an insert whose detail cannot be read at screen size.
+NEEDS: Shot list
+no names checked
 SEE: Cutaway; Close-up
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Insert

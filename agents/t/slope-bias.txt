@@ -1,5 +1,10 @@
-Slope bias [Unreal, expert]
+Slope bias [Unreal, expert, Reference]
 PLAIN: A bias that grows on surfaces that are tilted away from the light.
-ASK: Raise the slope bias to remove acne on the ramp.
+DO: Raise slope bias just enough to remove acne on tilted surfaces.
+NAMES: UE prop ShadowSlopeBias
+VERIFY: Read it back; acne must vanish on slopes.
+AVOID: Do not use for contact gaps.
+NEEDS: Shadow bias
+names checked in: the installed engine
 SEE: Shadow bias; Shadow acne; Peter-panning
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Slope%20bias

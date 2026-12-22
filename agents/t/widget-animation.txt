@@ -1,4 +1,4 @@
-Widget animation [Unreal, core]
+Widget animation [Unreal, core, Useful]
 PLAIN: A timeline inside a Widget Blueprint that animates position, colour and opacity of widgets.
 DO: Create animations in the Designer Animations panel and call Play Animation.
 NAMES: UE class UWidgetAnimation; UE function UUserWidget::PlayAnimation; UE function UUserWidget::StopAnimation

@@ -1,4 +1,4 @@
-Blend angle corrected normals [Unreal, pro]
+Blend angle corrected normals [Unreal, pro, Reference]
 PLAIN: A node that mixes two normal maps correctly so detail follows the base shape.
 DO: Call the BlendAngleCorrectedNormals Material Function with the base normal and the detail normal.
 NAMES: UE asset BlendAngleCorrectedNormals; UE class UMaterialExpressionMaterialFunctionCall

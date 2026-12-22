@@ -1,4 +1,4 @@
-Live Link Face [Unreal, pro]
+Live Link Face [Unreal, pro, Reference]
 PLAIN: Epic's free iPhone app that streams a performer's facial movement into Unreal.
 ASK: Use Live Link Face to stream my expressions to the MetaHuman.
 SEE: Live Link; MetaHuman Animator; Facial capture

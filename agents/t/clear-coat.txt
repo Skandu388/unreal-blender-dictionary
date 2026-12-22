@@ -1,4 +1,4 @@
-Clear coat [Unreal, pro]
+Clear coat [Unreal, pro, Useful]
 PLAIN: An extra thin glossy layer on top of the material, like lacquer on a car.
 DO: Set Shading Model to Clear Coat and drive the Clear Coat and Clear Coat Roughness inputs for lacquered surfaces.
 NAMES: UE enum EMaterialShadingModel MSM_ClearCoat

@@ -1,4 +1,4 @@
-Curve [Blender, core]
+Curve [Blender, core, Useful]
 PLAIN: An object defined by smooth lines shaped by control points or handles, such as Bezier or NURBS, used for paths, cables and shapes.
 DO: Create a curve object and set its bevel depth or bevel object for thickness.
 NAMES: Blender operator bpy.ops.curve.primitive_bezier_curve_add; Blender prop Curve.bevel_depth; Blender prop Curve.extrude

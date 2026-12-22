@@ -1,4 +1,5 @@
-Performance budget [General, core]
+Performance budget [General, core, Useful]
+SAME AS: Frame budget
 PLAIN: A set of agreed limits on measurable things, such as frame time or memory, that the work has to stay inside.
 DO: Write the limits as numbers (frame ms, draw calls, triangles, memory MB) and check each from a stat or report.
 NAMES: UE console command stat unit; UE console command stat scenerendering; UE console command stat memory

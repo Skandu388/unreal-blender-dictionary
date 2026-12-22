@@ -1,4 +1,4 @@
-Data Interface [Unreal, pro]
+Data Interface [Unreal, pro, Useful]
 PLAIN: A plug-in that lets Niagara read data from outside, such as a mesh surface, a texture, a curve or a physics scene.
 ASK: Use a texture sample data interface to colour the particles from this picture.
 SEE: Scratch Pad; GPU simulation; Skeletal mesh sampling

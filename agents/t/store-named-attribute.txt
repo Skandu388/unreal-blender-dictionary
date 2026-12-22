@@ -1,4 +1,4 @@
-Store Named Attribute [Blender, pro]
+Store Named Attribute [Blender, pro, Useful]
 PLAIN: A node that saves a field as an attribute with a name you choose.
 ASK: Store a random float as the attribute tint on the instance domain.
 SEE: Named Attribute; Attribute; Shader Editor

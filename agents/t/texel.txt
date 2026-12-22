@@ -1,4 +1,4 @@
-Texel [General, core]
+Texel [General, core, Useful]
 PLAIN: One pixel of a texture, to tell it apart from a pixel on screen.
 ASK: Each texel should cover about two millimetres of this wall.
 SEE: Pixel; UV space; Mipmap

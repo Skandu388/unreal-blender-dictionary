@@ -1,4 +1,4 @@
-Specular reflection [General, core]
+Specular reflection [General, core, Useful]
 PLAIN: How strongly a non-metal reflects light head-on.
 DO: Check highlights on a glossy test sphere and control them through roughness.
 NAMES: UE prop SpecularScale; Blender prop Light.specular_factor

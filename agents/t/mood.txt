@@ -1,4 +1,4 @@
-Mood [General, core]
+Mood [General, core, Useful]
 PLAIN: The feeling an image gives, such as warm and safe or cold and tense.
 DO: Pick one palette, one contrast level and one dominant light direction, and check them in a screenshot.
 NAMES: none needed

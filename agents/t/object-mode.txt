@@ -1,5 +1,10 @@
-Object mode [Blender, core]
+Object mode [Blender, core, Essential]
 PLAIN: The mode where you select and move whole objects.
-ASK: Go back to object mode and move the whole chair.
+DO: Switch to Object mode before changing whole-object transforms, parenting or adding objects.
+NAMES: Blender operator bpy.ops.object.mode_set; Blender prop Object.mode
+VERIFY: Print bpy.context.object.mode; it must be 'OBJECT'.
+AVOID: Do not call object operators while the object is in Edit mode.
+NEEDS: Selection modes
+names checked in: both
 SEE: Edit mode; Pose mode; Origin
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Object%20mode

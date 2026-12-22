@@ -1,5 +1,10 @@
-Per-object motion blur [General, pro]
+Per-object motion blur [General, pro, Useful]
 PLAIN: Blur that follows each moving thing separately, so a fast car blurs while the still background stays sharp.
-ASK: Turn on per-object motion blur for the car passing the camera.
+DO: Set the per-object blur size on the post process settings.
+NAMES: UE struct FPostProcessSettings, property MotionBlurPerObjectSize
+VERIFY: A moving object shows a streak while a static one stays sharp, with the camera fixed.
+AVOID: Do not rely on it without motion vectors.
+NEEDS: Motion vectors
+names checked in: the installed engine
 SEE: Motion blur; Motion vectors; Camera motion blur
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Per-object%20motion%20blur

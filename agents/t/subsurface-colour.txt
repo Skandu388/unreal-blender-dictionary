@@ -1,4 +1,4 @@
-Subsurface colour [Unreal, pro]
+Subsurface colour [Unreal, pro, Reference]
 PLAIN: The colour of light that has travelled inside a material, such as skin or a leaf, before coming back out.
 ASK: Set the subsurface colour to a deep red so the ear glows when backlit.
 SEE: Subsurface; Two sided foliage

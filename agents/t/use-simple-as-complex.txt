@@ -1,5 +1,10 @@
-Use simple as complex [Unreal, expert]
+Use simple as complex [Unreal, expert, Reference]
 PLAIN: The Collision Complexity value 'Use Simple Collision As Complex': only simple shapes exist and every query, even a complex one, uses them.
-ASK: Use simple as complex so traces hit the box.
+DO: Set Use Simple Collision As Complex when traces and physics should both use the simple shapes.
+NAMES: UE value CTF_UseSimpleAsComplex; UE enum ECollisionTraceFlag
+VERIFY: get_collision_complexity(mesh) returns the Use Simple Collision As Complex value and traces hit the simple shapes.
+AVOID: Do not use it when exact surface hits are needed.
+NEEDS: Collision Complexity
+names checked in: the installed engine
 SEE: Complex as simple; Simple collision
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Use%20simple%20as%20complex

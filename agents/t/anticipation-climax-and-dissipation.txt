@@ -1,4 +1,4 @@
-Anticipation, climax and dissipation [General, pro]
+Anticipation, climax and dissipation [General, pro, Useful]
 PLAIN: The three beats of an effect: a build-up, the strong moment, and a fade-out.
 ASK: Give the spell a 0.4 second anticipation, a sharp climax and a one-second dissipation.
 SEE: Readability; Impact

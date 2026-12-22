@@ -1,4 +1,4 @@
-Eyedropper [Blender, core]
+Eyedropper [Blender, core, Reference]
 PLAIN: A tool that picks a value from the screen or scene, such as a colour or an object, into a field.
 DO: Pick a value from the screen into the hovered field with the eyedropper.
 NAMES: Blender operator bpy.ops.ui.eyedropper_color; Blender operator bpy.ops.ui.eyedropper_id

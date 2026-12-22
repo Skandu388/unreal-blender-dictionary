@@ -1,4 +1,5 @@
-Diffuse map [General, core]
+Diffuse map [General, core, Reference]
+SAME AS: Albedo
 PLAIN: A texture holding a surface's base colour, the colour it shows under plain light.
 DO: Plug the colour-only texture into Base Color; strip shadows from it first.
 NAMES: Blender node ShaderNodeTexImage; Blender node ShaderNodeBsdfPrincipled input Base Color

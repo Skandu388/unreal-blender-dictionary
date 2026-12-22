@@ -1,4 +1,4 @@
-Translucency [General, core]
+Translucency [General, core, Useful]
 PLAIN: Light passing through a surface but scattered on the way, so you see a glow and not a clear view.
 ASK: Use translucency for the leaf so the sun glows through.
 SEE: Transparency; Subsurface scattering; Blend mode

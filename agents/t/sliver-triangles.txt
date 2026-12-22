@@ -1,4 +1,4 @@
-Sliver triangles [General, pro]
+Sliver triangles [General, pro, Reference]
 PLAIN: Triangles that are extremely long and thin.
 DO: Remove thin triangles with Merge by Distance or Dissolve Degenerate.
 NAMES: Blender operator mesh.dissolve_degenerate; Blender operator mesh.remove_doubles

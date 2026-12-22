@@ -1,4 +1,4 @@
-World position [Unreal, core]
+World position [Unreal, core, Useful]
 PLAIN: A node giving where each pixel is in the world, in centimetres.
 DO: Add a World Position node when a texture or mask must follow world space instead of the mesh UVs.
 NAMES: UE class UMaterialExpressionWorldPosition

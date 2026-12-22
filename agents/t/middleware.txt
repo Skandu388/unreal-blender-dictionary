@@ -1,4 +1,4 @@
-Middleware [General, pro]
+Middleware [General, pro, Reference]
 PLAIN: Audio software from a third party that sits between the game engine and the audio hardware.
 ASK: Choose an audio middleware for the project.
 SEE: Wwise; FMOD

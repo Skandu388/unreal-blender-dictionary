@@ -1,5 +1,10 @@
-Set Position [Blender, core]
+Set Position [Blender, core, Useful]
 PLAIN: A node that moves the points of a shape to new places.
-ASK: Add a Set Position node with a noise offset to roughen the surface.
+DO: Add Set Position and feed an Offset or a Position field to move points; use the Selection input to limit which.
+NAMES: Blender node Set Position; Blender input Offset
+VERIFY: Spreadsheet shows changed position values for the selected points only.
+AVOID: Do not feed Position into Position without an Offset; the shape will not move.
+NEEDS: Fields; Geometry Node Editor
+names checked in: both
 SEE: Fields; Attribute; Random Value
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Set%20Position

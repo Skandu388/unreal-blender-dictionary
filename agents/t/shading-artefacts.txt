@@ -1,4 +1,4 @@
-Shading artefacts [General, core]
+Shading artefacts [General, core, Useful]
 PLAIN: Strange dark patches, streaks or banding on a surface that the shape itself does not explain.
 DO: Fix dark streaks by adding support geometry, correcting normals or adding a Weighted Normal modifier.
 NAMES: Blender modifier Weighted Normal; Blender operator object.shade_auto_smooth; Blender operator mesh.normals_make_consistent

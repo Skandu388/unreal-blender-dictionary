@@ -1,4 +1,4 @@
-Log category [Unreal, pro]
+Log category [Unreal, pro, Useful]
 PLAIN: A named channel for log messages, such as LogMyGame, so you can filter or change it.
 ASK: Define a LogInventory category.
 SEE: UE_LOG; Console command

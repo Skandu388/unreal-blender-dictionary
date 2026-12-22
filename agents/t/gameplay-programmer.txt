@@ -1,4 +1,4 @@
-Gameplay programmer [General, core]
+Gameplay programmer [General, core, Reference]
 PLAIN: A programmer who writes the code for the rules and behaviour of the game: player control, enemies, abilities.
 DO: Hand over a gameplay feature as a ticket with trigger, rule and expected result; the programmer returns code plus a test.
 NAMES: none needed

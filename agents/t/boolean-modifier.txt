@@ -1,4 +1,4 @@
-Boolean modifier [Blender, core]
+Boolean modifier [Blender, core, Essential]
 PLAIN: Cuts or joins shapes by adding, subtracting or intersecting one object with another.
 DO: Add a Boolean modifier with an operand object and the Exact solver for the cut.
 NAMES: Blender modifier Boolean; Blender prop BooleanModifier.operation; Blender prop BooleanModifier.solver

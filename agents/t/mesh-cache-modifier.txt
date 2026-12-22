@@ -1,4 +1,4 @@
-Mesh Cache modifier [Blender, expert]
+Mesh Cache modifier [Blender, expert, Reference]
 PLAIN: Makes a mesh move by playing back animation stored in an outside file (an MDD or PC2 file).
 ASK: Add a Mesh Cache modifier with the PC2 file for the flag.
 SEE: Mesh Sequence Cache modifier; Alembic; Bake

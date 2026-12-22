@@ -1,9 +1,10 @@
-Normalise [General, core]
+Normalise [General, core, Essential]
 PLAIN: Shrinking or stretching a vector so its length becomes exactly 1 and only the direction is kept.
-DO: Add a Normalize node after any vector maths to bring its length back to 1.
-NAMES: UE class UMaterialExpressionNormalize
-VERIFY: The node's output vector length is 1 in the preview.
-AVOID: Do not normalize a colour; use it on directions only.
-names checked in: the installed engine
+DO: Rescale a vector to length 1 before using it as a direction or in a dot product.
+NAMES: UE node Normalize; UE func FVector::GetSafeNormal; Blender node ShaderNodeVectorMath operation Normalize
+VERIFY: The length of the result is 1.0 within rounding; a zero vector returns zero in the safe version.
+AVOID: Never normalise a zero vector without the safe version.
+NEEDS: Unit vector; Magnitude
+names checked in: both
 SEE: Unit vector; Dot product; Vertex normal
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Normalise

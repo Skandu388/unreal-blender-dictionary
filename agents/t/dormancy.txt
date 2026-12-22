@@ -1,4 +1,4 @@
-Dormancy [Unreal, expert]
+Dormancy [Unreal, expert, Reference]
 PLAIN: Marking an Actor as asleep for networking so it is not checked until it changes.
 DO: Set Net Dormancy to Dormant All and call FlushNetDormancy when it changes.
 NAMES: UE enum ENetDormancy; UE function AActor::SetNetDormancy; UE function AActor::FlushNetDormancy

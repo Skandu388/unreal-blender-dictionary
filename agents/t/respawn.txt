@@ -1,4 +1,4 @@
-Respawn [General, core]
+Respawn [General, core, Useful]
 PLAIN: The reappearance of a character or object after it died or was destroyed.
 DO: Call RestartPlayer on the Game Mode after destroying the Pawn.
 NAMES: UE function AGameModeBase::RestartPlayer; UE function AGameModeBase::RestartPlayerAtPlayerStart; UE function AController::UnPossess

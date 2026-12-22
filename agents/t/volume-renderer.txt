@@ -1,4 +1,4 @@
-Volume renderer [Unreal, pro]
+Volume renderer [Unreal, pro, Useful]
 PLAIN: A Niagara renderer that draws each particle as a lit volume, so smoke and clouds get depth instead of looking like flat cards.
 ASK: Add a volume renderer to the cloud emitter so it is lit like a real volume rather than flat sprites.
 SEE: Sparse volume; Heterogeneous volume; Renderer

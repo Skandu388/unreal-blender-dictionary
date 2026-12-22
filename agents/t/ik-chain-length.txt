@@ -1,5 +1,10 @@
-IK chain length [Blender, pro]
+IK chain length [Blender, pro, Reference]
 PLAIN: How many bones the IK constraint affects, counted from the constrained bone up through its parents.
-ASK: Set the IK chain length to 2 so only the forearm and upper arm bend.
+DO: Set Chain Length on the Inverse Kinematics constraint to the number of bones to solve, from the bone with the constraint upward.
+NAMES: Blender prop KinematicConstraint.chain_count; Blender constraint Inverse Kinematics
+VERIFY: Read constraint.chain_count; moving the target moves exactly that many bones.
+AVOID: Do not leave it 0; the chain is the whole hierarchy up to the root.
+NEEDS: IK constraint
+names checked in: both
 SEE: IK constraint; Inverse kinematics; Spline IK
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=IK%20chain%20length

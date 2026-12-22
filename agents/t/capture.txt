@@ -1,4 +1,4 @@
-Capture [Unreal, core]
+Capture [Unreal, core, Essential]
 PLAIN: A recording of what the game did while running, made so it can be studied afterwards.
 DO: Record the session with a profiler before changing anything, and save the capture file with the build number in its name.
 NAMES: UE console command Trace.Start; UE console command Trace.Stop; UE console command CsvProfile

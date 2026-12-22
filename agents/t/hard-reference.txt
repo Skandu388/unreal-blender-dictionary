@@ -1,4 +1,4 @@
-Hard reference [Unreal, core]
+Hard reference [Unreal, core, Essential]
 PLAIN: A link where object A refers to object B directly, so B is loaded whenever A is loaded.
 DO: Reference the asset directly only where it must always be loaded; use TSoftObjectPtr otherwise.
 NAMES: UE class TObjectPtr; UE class TSoftObjectPtr

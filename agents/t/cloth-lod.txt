@@ -1,4 +1,4 @@
-Cloth LOD [Unreal, expert]
+Cloth LOD [Unreal, expert, Reference]
 PLAIN: Cheaper cloth for distant characters, with a simpler setup or none.
 ASK: Disable the cloth simulation beyond 2000 units.
 SEE: LOD; Chaos Cloth

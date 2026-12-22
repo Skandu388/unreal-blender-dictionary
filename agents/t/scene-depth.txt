@@ -1,4 +1,4 @@
-Scene depth [Unreal, pro]
+Scene depth [Unreal, pro, Useful]
 PLAIN: A node giving how far away the drawn scene is at that pixel.
 DO: Add a Scene Depth node to read the depth behind a Translucent pixel.
 NAMES: UE class UMaterialExpressionSceneDepth

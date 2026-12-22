@@ -1,4 +1,4 @@
-Scene Component [Unreal, core]
+Scene Component [Unreal, core, Useful]
 PLAIN: A Component that has a position, rotation and scale, so it can be attached to other Components in a tree.
 DO: Use USceneComponent for a transform-only component; attach children to it.
 NAMES: UE class USceneComponent; UE function USceneComponent::SetupAttachment; UE function USceneComponent::AttachToComponent

@@ -1,4 +1,4 @@
-Landscape [Unreal, core]
+Landscape [Unreal, core, Essential]
 PLAIN: Unreal's terrain system for hills, valleys and ground, built from a grid of height values.
 DO: Create a Landscape actor in Landscape mode with component size, sections and scale set before creation.
 NAMES: UE class ALandscape; UE class ALandscapeStreamingProxy; UE property ComponentSizeQuads; UE property SubsectionSizeQuads; UE property NumSubsections; UE menu Modes > Landscape > Manage

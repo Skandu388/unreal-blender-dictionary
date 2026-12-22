@@ -1,4 +1,4 @@
-Raycast [Unreal, core]
+Raycast [Unreal, core, Useful]
 PLAIN: Shooting an invisible ray and asking what it hits first.
 DO: Call Line Trace By Channel with start, end and channel, then use the Hit Result.
 NAMES: UE function UWorld::LineTraceSingleByChannel; UE function UKismetSystemLibrary::LineTraceSingle; UE struct FHitResult; UE struct FCollisionQueryParams

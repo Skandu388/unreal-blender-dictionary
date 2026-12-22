@@ -1,4 +1,4 @@
-Occlusion [Unreal, pro]
+Occlusion [Unreal, pro, Useful]
 PLAIN: Muffling a sound when something solid is between the source and the listener.
 ASK: Enable occlusion so the music is muffled through walls.
 SEE: Attenuation; Reverb; Audio Volume

@@ -1,5 +1,10 @@
-View mode [Unreal, core]
+View mode [Unreal, core, Useful]
 PLAIN: The editor viewport's display setting: lit, unlit, wireframe and several debugging views.
-ASK: Switch the view mode to Lighting Only.
+DO: Switch the viewport view mode with the viewmode console command to inspect one aspect.
+NAMES: UE console command viewmode (Lit, Unlit, Wireframe, LightingOnly, LightComplexity, ShaderComplexity, ReflectionOverride, QuadOverdraw, PathTracing)
+VERIFY: The label in the viewport corner changes and the picture shows only that aspect.
+AVOID: Do not leave a debug view mode on when taking a final screenshot.
+NEEDS: Lit; Wireframe
+names checked in: the installed engine
 SEE: Lit; Unlit; Wireframe
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=View%20mode

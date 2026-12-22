@@ -1,4 +1,4 @@
-Sprite [General, core]
+Sprite [General, core, Useful]
 PLAIN: A flat picture, usually a square, drawn in 3D space.
 DO: Render a flat camera-facing quad per particle with a Niagara Sprite Renderer and a translucent or additive material.
 NAMES: UE class UNiagaraSpriteRendererProperties; UE enum ENiagaraSpriteFacingMode

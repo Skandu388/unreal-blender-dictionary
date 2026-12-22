@@ -1,5 +1,10 @@
-Blend mask [General, pro]
+Blend mask [General, pro, Reference]
 PLAIN: A grey map or vertex colour that tells a material where to show one layer instead of another.
-ASK: Use a blend mask to mix mud into the grass.
+DO: Paint or author the blend mask in a texture or vertex colour and use it to lerp two layers.
+NAMES: Blender prop Mesh.color_attributes
+VERIFY: The blend shows the second layer exactly where the mask is white.
+AVOID: Do not store the mask in an sRGB texture.
+NEEDS: Color attribute
+names checked in: the manual
 SEE: Vertex colour; Channel packing
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blend%20mask

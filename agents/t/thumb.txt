@@ -1,5 +1,10 @@
-Thumb [Blender, pro]
+Thumb [Blender, pro, Reference]
 PLAIN: A brush like Grab but it moves vertices along the surface direction, which keeps specific surface shapes.
-ASK: Use the Thumb brush to smear a soft fold into the cheek.
+DO: Push and smear surface detail with the Thumb brush asset.
+NAMES: Blender brush asset Thumb
+VERIFY: Test stroke dents and smears the surface along the stroke direction.
+AVOID: Never use Thumb for large volume changes.
+NEEDS: Brush
+names checked in: the manual
 SEE: Nudge; Elastic Deform
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Thumb

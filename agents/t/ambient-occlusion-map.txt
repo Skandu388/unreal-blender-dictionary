@@ -1,4 +1,4 @@
-Ambient occlusion map [General, core]
+Ambient occlusion map [General, core, Useful]
 PLAIN: A baked map showing which parts of the surface are sheltered from ambient light; sheltered areas are darker.
 DO: Bake an ambient occlusion map from the high-poly onto the low-poly UVs.
 NAMES: Blender operator bpy.ops.object.bake; Blender prop BakeSettings.use_selected_to_active; Blender prop BakeSettings.max_ray_distance

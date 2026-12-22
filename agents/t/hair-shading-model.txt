@@ -1,4 +1,4 @@
-Hair shading model [Unreal, pro]
+Hair shading model [Unreal, pro, Reference]
 PLAIN: A shading model made for strands of hair, with two highlights as in real hair.
 ASK: Use the Hair shading model on the hair cards.
 SEE: Shading model; Masked; Hair cards

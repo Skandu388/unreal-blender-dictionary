@@ -1,5 +1,10 @@
-Near and far clip planes [General, core]
+Near and far clip planes [General, core, Useful]
 PLAIN: The closest and furthest distances at which the camera draws things.
-ASK: Move the near clip to 10 cm to stop the walls cutting away.
+DO: Set the near plane as far out as the scene allows and the far plane only as far as needed.
+NAMES: Blender prop Camera.clip_start; Blender prop Camera.clip_end; UE cvar r.SetNearClipPlane; UE prop FMinimalViewInfo::OrthoNearClipPlane
+VERIFY: Move the camera close to a wall: geometry vanishes at the near distance; distant surfaces show no flicker (z-fighting).
+AVOID: Never set near to a tiny value and far to a huge one; depth precision is lost.
+NEEDS: Z-fighting; Depth precision
+names checked in: both
 SEE: Depth precision; Z-fighting; Frustum
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Near%20and%20far%20clip%20planes

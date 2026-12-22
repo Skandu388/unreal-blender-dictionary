@@ -1,4 +1,4 @@
-Make a tab pill glide [General, core]
+Make a tab pill glide [General, core, Essential]
 PLAIN: The highlight under the active tab moves by its front edge first while the back edge catches up, so it stretches and then settles.
 DO: Draw one highlight pill behind the tabs and animate its leading and trailing edges with different delays so it stretches across, then settles on the new tab.
 NAMES: none needed

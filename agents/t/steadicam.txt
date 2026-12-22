@@ -1,4 +1,4 @@
-Steadicam [General, pro]
+Steadicam [General, pro, Reference]
 PLAIN: A rig worn by the operator that keeps the camera steady while they walk.
 ASK: Follow her with a steadicam look.
 SEE: Handheld; Camera move

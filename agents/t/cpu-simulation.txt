@@ -1,4 +1,4 @@
-CPU simulation [Unreal, pro]
+CPU simulation [Unreal, pro, Useful]
 PLAIN: Particles calculated by the main processor.
 ASK: Keep this impact effect on CPU simulation, because it needs events and only has 30 particles.
 SEE: GPU simulation; Fixed bounds; Particle count budget

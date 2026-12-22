@@ -1,5 +1,10 @@
-Core [General, core]
+Core [General, core, Reference]
 PLAIN: One complete processor unit on a multi-core chip.
-ASK: Spread the work across more cores.
+DO: Count physical cores and size parallel work to them rather than to a fixed number.
+NAMES: UE func FPlatformMisc::NumberOfCores; UE func FPlatformMisc::NumberOfCoresIncludingHyperthreads; UE func FPlatformMisc::NumberOfWorkerThreadsToSpawn
+VERIFY: Print the three values: physical cores are not larger than the hyperthreaded count, and the worker count stays below it.
+AVOID: Never treat hyperthreads as full cores.
+NEEDS: CPU; Thread
+names checked in: the installed engine
 SEE: Thread; CPU
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Core

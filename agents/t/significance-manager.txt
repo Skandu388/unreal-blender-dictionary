@@ -1,4 +1,4 @@
-Significance Manager [Unreal, expert]
+Significance Manager [Unreal, expert, Reference]
 PLAIN: Unreal's tool that ranks objects such as effects by importance and lets the game lower the quality of the least important.
 ASK: Use the Significance Manager to keep only the closest eight torches fully active.
 SEE: Significance; Scalability; Tick groups

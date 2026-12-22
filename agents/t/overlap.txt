@@ -1,4 +1,4 @@
-Overlap [Unreal, core]
+Overlap [Unreal, core, Essential]
 PLAIN: A collision response where objects pass through each other but still report that they touched.
 DO: Enable Generate Overlap Events and bind OnComponentBeginOverlap and EndOverlap.
 NAMES: UE property UPrimitiveComponent::OnComponentBeginOverlap; UE property UPrimitiveComponent::OnComponentEndOverlap; UE function UPrimitiveComponent::SetGenerateOverlapEvents

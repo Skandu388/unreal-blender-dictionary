@@ -1,5 +1,10 @@
-Storytelling props [General, pro]
+Storytelling props [General, pro, Useful]
 PLAIN: Props placed to hint at what happened in a place, such as a toppled chair and a broken window.
-ASK: Add storytelling props in the cabin: a half-packed bag and a toppled chair.
+DO: Place props that hint at an event, grouped in one scene area.
+NAMES: none needed
+VERIFY: The props form a readable cluster; a screenshot gives the event without text.
+AVOID: Do not scatter story props randomly.
+NEEDS: Set dressing
+no names checked
 SEE: Set dressing; Composition; Focal point
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Storytelling%20props

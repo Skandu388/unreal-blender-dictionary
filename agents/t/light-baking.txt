@@ -1,4 +1,5 @@
-Light baking [General, core]
+Light baking [General, core, Useful]
+SAME AS: Baked lighting
 PLAIN: The act of calculating and saving lighting into textures or probes.
 DO: Run the bake once all static light and lightmap UVs are final.
 NAMES: UE menu Build > Build Lighting Only; UE class UStaticMeshComponent; Blender operator bpy.ops.object.bake

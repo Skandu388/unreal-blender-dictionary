@@ -1,4 +1,4 @@
-Development build [Unreal, core]
+Development build [Unreal, core, Essential]
 PLAIN: A build that enables all but the most time-consuming optimisations, with debugging help, console and logging.
 DO: Use the Development configuration for daily testing and keep the console available.
 NAMES: UE UAT argument -clientconfig=Development; UE build configuration Development

@@ -1,4 +1,4 @@
-Spin [Blender, pro]
+Spin [Blender, pro, Reference]
 PLAIN: Rotates a profile around an axis to make a round shape.
 DO: Spin an outline around an axis to build a lathe shape.
 NAMES: Blender operator mesh.spin

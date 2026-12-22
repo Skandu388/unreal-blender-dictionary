@@ -1,4 +1,4 @@
-Bevel segments [Blender, core]
+Bevel segments [Blender, core, Reference]
 PLAIN: The number of strips in a bevel.
 DO: Set the Bevel segment count: 1 for a chamfer, more for a round.
 NAMES: Blender modifier Bevel; Blender prop BevelModifier.segments; Blender operator mesh.bevel

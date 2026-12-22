@@ -1,4 +1,4 @@
-Working colour space [General, pro]
+Working colour space [General, pro, Useful]
 PLAIN: The colour space all rendering and compositing maths happens in for a Blender file.
 ASK: Use ACEScg as the working colour space.
 SEE: ACEScg; Linear colour; OpenColorIO

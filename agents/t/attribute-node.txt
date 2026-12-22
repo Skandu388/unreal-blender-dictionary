@@ -1,4 +1,4 @@
-Attribute node [Blender, pro]
+Attribute node [Blender, pro, Reference]
 PLAIN: A Blender shader input reading mesh data such as colour attributes.
 DO: Add an Attribute node, type the attribute name and read it as a Fac or Color output (for example a vertex colour layer).
 NAMES: Blender node ShaderNodeAttribute

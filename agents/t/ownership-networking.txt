@@ -1,4 +1,4 @@
-Ownership (networking) [Unreal, pro]
+Ownership (networking) [Unreal, pro, Useful]
 PLAIN: The link from an Actor to the connection that controls it, which decides whose RPCs it may send.
 DO: SetOwner to the controller so a client may call Server RPCs on the Actor.
 NAMES: UE function AActor::SetOwner; UE function AActor::GetNetOwner

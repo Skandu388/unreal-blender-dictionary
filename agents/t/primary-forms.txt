@@ -1,4 +1,4 @@
-Primary forms [General, core]
+Primary forms [General, core, Essential]
 PLAIN: The largest shapes of a model.
 DO: Block the largest masses first (head, torso, limbs) with Clay and Grab at a large radius.
 NAMES: Blender brush asset Clay; Blender brush asset Grab

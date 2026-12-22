@@ -1,4 +1,4 @@
-Clustered forward [General, expert]
+Clustered forward [General, expert, Reference]
 PLAIN: A way of drawing where the lights are first sorted into a grid of cells in front of the camera, so each pixel only checks the lights in its own cell.
 ASK: Does the mobile path use clustered forward for many lights?
 SEE: Forward shading; Deferred shading

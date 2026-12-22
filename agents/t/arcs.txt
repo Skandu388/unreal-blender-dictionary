@@ -1,4 +1,4 @@
-Arcs [General, core]
+Arcs [General, core, Reference]
 PLAIN: The curved paths living things and thrown objects tend to move along, rather than straight lines.
 DO: Make the path of a hand, foot or thrown object a smooth curve, not a straight line.
 NAMES: Blender operator bpy.ops.pose.paths_calculate; Blender operator bpy.ops.object.paths_calculate

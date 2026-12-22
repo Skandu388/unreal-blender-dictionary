@@ -1,5 +1,10 @@
-Orphan data [Blender, core]
+Orphan data [Blender, core, Reference]
 PLAIN: Data-blocks with no users (or only a protecting fake user) that sit in the file until you save and reload.
-ASK: Show me the orphan data in this file before we purge it.
+DO: List data-blocks with zero users and purge them before saving or exporting.
+NAMES: Blender operator bpy.ops.outliner.orphans_purge; Blender menu File > Clean Up > Purge Unused Data; Blender view Outliner Orphan Data
+VERIFY: Run the purge, then list [b for b in bpy.data.meshes if b.users == 0]; it must be empty.
+AVOID: Never purge before giving needed unused blocks a fake user.
+NEEDS: Users and fake user
+names checked in: both
 SEE: Purge; Users and fake user; Data-block
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Orphan%20data

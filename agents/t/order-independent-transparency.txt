@@ -1,4 +1,4 @@
-Order-independent transparency [General, expert]
+Order-independent transparency [General, expert, Reference]
 PLAIN: A family of methods that draw see-through surfaces correctly without having to sort them from far to near first.
 ASK: Does the engine support order-independent transparency for the hair?
 SEE: Translucency; Sorting

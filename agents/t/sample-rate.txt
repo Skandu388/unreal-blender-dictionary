@@ -1,5 +1,10 @@
-Sample rate [General, core]
+Sample rate [General, core, Useful]
 PLAIN: How many sound samples are taken every second when sound is turned into numbers.
-ASK: Use a sample rate of 48000 for all audio.
+DO: Choose one project sample rate and import all audio at it.
+NAMES: UE prop USoundWave.SampleRate
+VERIFY: Read SampleRate on each imported sound: all equal the project rate.
+AVOID: Never mix sounds of different rates without resampling.
+NEEDS: Bit depth
+names checked in: the installed engine
 SEE: Bit depth; WAV; OGG
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sample%20rate

@@ -1,4 +1,4 @@
-Mover [Unreal, pro]
+Mover [Unreal, pro, Useful]
 PLAIN: A newer plugin-based movement framework built for networked prediction with rollback, meant to eventually succeed the Character Movement Component.
 ASK: Evaluate the Mover plugin for a networked vehicle, knowing it is experimental.
 SEE: Character Movement Component; Prediction and reconciliation; Rollback

@@ -1,5 +1,10 @@
-Animation Modifier [Unreal, expert]
+Animation Modifier [Unreal, expert, Reference]
 PLAIN: A small class (Blueprint or C++) that runs on an animation asset in the editor to add curves, notifies or fix settings automatically.
-ASK: Apply an animation modifier that adds foot lock curves to all walk clips.
+DO: Subclass UAnimationModifier, write OnApply and OnRevert, and add it in the Animation Modifiers panel of the sequence.
+NAMES: UE class UAnimationModifier; UE function OnApply; UE function OnRevert
+VERIFY: Apply it; the sequence shows the change (curve or notify) and Revert removes it.
+AVOID: Do not edit data in OnApply that OnRevert does not undo.
+NEEDS: Animation Notify
+names checked in: the installed engine
 SEE: Animation Notify; Animation Curve; Animation Sequence
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20Modifier

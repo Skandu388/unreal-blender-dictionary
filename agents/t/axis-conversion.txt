@@ -1,4 +1,4 @@
-Axis conversion [General, core]
+Axis conversion [General, core, Useful]
 PLAIN: Turning the directions of one program's coordinate system into another's so the model stands upright and faces the right way.
 ASK: In the Blender export settings set Forward and Up to match Unreal so the character is not rotated 90 degrees.
 SEE: Up axis; Forward axis; Handedness

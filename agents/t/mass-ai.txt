@@ -1,4 +1,4 @@
-Mass AI [Unreal, expert]
+Mass AI [Unreal, expert, Reference]
 PLAIN: The behaviour side of the Mass framework: crowd and traffic agents that move and choose in huge groups.
 ASK: Drive the city crowd with Mass AI, not individual AI Controllers.
 SEE: Mass entity framework; State Tree; Smart Object

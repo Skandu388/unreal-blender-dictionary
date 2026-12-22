@@ -1,4 +1,4 @@
-Cook [Unreal, core]
+Cook [Unreal, core, Essential]
 PLAIN: The step where Unreal converts the project's assets into the form a chosen platform needs, and where chunks and their pak files are produced.
 DO: Cook the project for the target platform and check that every map and asset is listed in the cooked output.
 NAMES: UE UAT argument -cook; UE UAT argument -targetplatform; UE class UCookCommandlet

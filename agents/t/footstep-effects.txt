@@ -1,4 +1,4 @@
-Footstep effects [Unreal, core]
+Footstep effects [Unreal, core, Reference]
 PLAIN: Dust or splash puffs that appear under feet, chosen by the kind of ground.
 DO: Give each floor a Physical Material with a Surface Type and spawn the matching effect from an anim notify at the foot.
 NAMES: UE class UPhysicalMaterial; UE enum EPhysicalSurface; UE class UAnimNotify; UE prop SurfaceType

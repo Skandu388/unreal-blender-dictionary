@@ -1,5 +1,10 @@
-One-shot [General, core]
+One-shot [General, core, Useful]
 PLAIN: A sound that plays once from start to finish and does not repeat.
-ASK: Make the pickup chime a one-shot, not a loop.
+DO: Make the sound play once: switch looping off.
+NAMES: UE prop USoundWave.bLooping
+VERIFY: bLooping reads false; the sound ends after its own length.
+AVOID: Never leave looping on for effects such as a door slam.
+NEEDS: Loop
+names checked in: the installed engine
 SEE: Loop; Stinger
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=One-shot

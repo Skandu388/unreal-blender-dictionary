@@ -1,5 +1,10 @@
-Screen tearing [General, core]
+Screen tearing [General, core, Reference]
 PLAIN: A visible horizontal split in the picture where part shows the new frame and part still shows the old one.
-ASK: I see screen tearing when turning fast; enable vsync or variable refresh.
+DO: Turn vertical sync on or cap the frame rate when tearing shows in a fast pan.
+NAMES: UE cvar r.VSync; UE cvar t.MaxFPS
+VERIFY: Console commands r.VSync and t.MaxFPS print the set values; a fast horizontal pan recording shows no split frames.
+AVOID: Do not fix tearing by lowering quality settings.
+NEEDS: Real-time rendering
+names checked in: the installed engine
 SEE: Vsync; Swap chain; Back buffer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Screen%20tearing

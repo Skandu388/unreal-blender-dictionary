@@ -1,5 +1,10 @@
-Overshoot [General, pro]
+Overshoot [General, pro, Useful]
 PLAIN: When a motion goes past its target and then comes back.
-ASK: Add a small overshoot on the head turn.
+DO: Let the curve go slightly past the target and return, using a handle type or a key.
+NAMES: Blender prop Keyframe.handle_left_type; Blender operator bpy.ops.graph.handle_type
+VERIFY: The curve exceeds the final value, then settles at it at the end key.
+AVOID: Do not use Auto handles on the final key; it overshoots by accident.
+NEEDS: Bezier handle
+names checked in: the manual
 SEE: Follow-through; Tangent; Graph editor
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Overshoot

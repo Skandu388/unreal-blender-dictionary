@@ -1,5 +1,10 @@
-Shadow acne [General, pro]
+Shadow acne [General, pro, Useful]
 PLAIN: Speckled or striped dark patterns on a lit surface caused by the surface wrongly shadowing itself.
-ASK: There is shadow acne on the wall; raise the bias a bit.
+DO: Raise the slope bias slightly until stripes go.
+NAMES: UE prop ShadowSlopeBias; UE prop ShadowBias; Blender prop Light.shadow_jitter_overblur
+VERIFY: The lit surface must show no stripes.
+AVOID: Do not overshoot into peter-panning.
+NEEDS: Shadow bias
+names checked in: the installed engine
 SEE: Shadow bias; Peter-panning; Self-shadowing
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadow%20acne

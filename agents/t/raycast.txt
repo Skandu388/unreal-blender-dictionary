@@ -1,4 +1,4 @@
-Raycast [Blender, pro]
+Raycast [Blender, pro, Useful]
 PLAIN: A node that shoots rays from each element at a target shape and tells whether and where they hit.
 ASK: Raycast downwards from each point onto the terrain to place the houses.
 SEE: Geometry Proximity; Sample nodes; Instance on Points

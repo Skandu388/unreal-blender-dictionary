@@ -1,4 +1,4 @@
-Cycles material settings [Blender, pro]
+Cycles material settings [Blender, pro, Reference]
 PLAIN: The options on a Blender Material that only the path tracer Cycles uses: how displacement is applied, whether the surface counts as a light, and how volumes are sampled.
 ASK: In the Cycles material settings set Displacement to Displacement and Bump and Emission Sampling to Auto for the lava.
 SEE: Displacement; Eevee material settings

@@ -1,4 +1,4 @@
-Material Parameter Collection [Unreal, pro]
+Material Parameter Collection [Unreal, pro, Useful]
 PLAIN: A shared list of values (numbers and colours) that many Materials read from at once, for example wind strength or global wetness.
 DO: Create a Material Parameter Collection asset and read it with a Collection Parameter node.
 NAMES: UE class UMaterialParameterCollection; UE class UMaterialExpressionCollectionParameter

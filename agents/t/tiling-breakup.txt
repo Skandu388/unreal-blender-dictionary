@@ -1,4 +1,4 @@
-Tiling breakup [General, pro]
+Tiling breakup [General, pro, Useful]
 PLAIN: Methods to hide the visible repeating pattern of a tiled texture.
 ASK: Add tiling breakup to the floor by blending the texture at two scales.
 SEE: Macro variation; Detail texturing; Texture coordinate

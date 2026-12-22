@@ -1,5 +1,9 @@
-Output resolution [Blender, core]
+Output resolution [Blender, core, Useful]
 PLAIN: The width and height of the rendered image, plus a percentage scale.
-ASK: Set output resolution 1920 by 1080 at 100 percent.
+DO: Set width, height and percentage of the render output.
+NAMES: Blender prop scene.render.resolution_x; Blender prop scene.render.resolution_y; Blender prop scene.render.resolution_percentage
+VERIFY: The saved image has pixel size resolution_x * percentage / 100 by resolution_y * percentage / 100.
+AVOID: Do not leave percentage below 100 on a final render.
+names checked in: the manual
 SEE: Resolution; Aspect ratio; Frame range
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Output%20resolution

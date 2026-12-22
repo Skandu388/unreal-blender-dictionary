@@ -1,4 +1,4 @@
-Extrapolation [General, pro]
+Extrapolation [General, pro, Reference]
 PLAIN: Guessing values beyond the known ones, by continuing the trend.
 ASK: Set the animation curve's extrapolation to constant so the value holds after the last keyframe.
 SEE: Interpolation

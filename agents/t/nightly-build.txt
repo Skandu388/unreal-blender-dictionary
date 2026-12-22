@@ -1,4 +1,4 @@
-Nightly build [General, core]
+Nightly build [General, core, Reference]
 PLAIN: A build made automatically on a schedule, once a day, usually overnight, so a fresh version is ready each morning.
 DO: Schedule a build and the smoke test every night on the build machine, and report the result with the commit id.
 NAMES: none needed

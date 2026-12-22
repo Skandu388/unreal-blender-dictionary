@@ -1,4 +1,4 @@
-Texture seam [General, pro]
+Texture seam [General, pro, Useful]
 PLAIN: A visible line on the finished model where the texture does not match across a UV seam.
 DO: Hide seams by placing them where the model is hidden and by adding margin.
 NAMES: Blender operator bpy.ops.uv.mark_seam; Blender prop BakeSettings.margin

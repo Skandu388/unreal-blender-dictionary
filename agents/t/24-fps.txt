@@ -1,4 +1,4 @@
-24 fps [General, core]
+24 fps [General, core, Useful]
 PLAIN: Twenty-four pictures per second, the standard frame rate of film.
 DO: Set the project frame rate to 24 frames per second.
 NAMES: Blender prop RenderSettings.fps; Blender prop RenderSettings.fps_base; UE struct FFrameRate

@@ -1,5 +1,10 @@
-False Color [Blender, pro]
+False Color [Blender, pro, Useful]
 PLAIN: A view that paints the image in heat-map colours by brightness.
-ASK: Switch the view to False Color to check that the face is not over-exposed.
+DO: Switch the view transform to False Color to read exposure as a heat map.
+NAMES: Blender prop scene.view_settings.view_transform = 'False Color'
+VERIFY: The render is a colour map: blue marks the darkest areas, red the burnt ones.
+AVOID: Do not export with it on.
+NEEDS: View transform; Exposure and gamma
+names checked in: the manual
 SEE: View transform; Exposure; Dynamic range
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=False%20Color

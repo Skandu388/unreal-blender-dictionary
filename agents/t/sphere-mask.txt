@@ -1,4 +1,4 @@
-Sphere mask [Unreal, pro]
+Sphere mask [Unreal, pro, Reference]
 PLAIN: A node giving a soft round mask based on distance to a point, for reveals and local effects.
 DO: Add a Sphere Mask node with A, B, Radius and Hardness to build a round falloff.
 NAMES: UE class UMaterialExpressionSphereMask

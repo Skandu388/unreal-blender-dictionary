@@ -1,4 +1,4 @@
-BC6H [General, pro]
+BC6H [General, pro, Reference]
 PLAIN: A compression format for HDR floating-point colour images such as sky maps.
 DO: Use BC6H for HDR colour such as environment images.
 NAMES: UE value TC_HDR_Compressed; UE value TC_HDR

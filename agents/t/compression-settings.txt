@@ -1,4 +1,4 @@
-Compression Settings [Unreal, core]
+Compression Settings [Unreal, core, Essential]
 PLAIN: Unreal's per-texture dropdown that decides the compression format and what the data means.
 DO: Set the compression of a Texture asset to match the kind of data it holds.
 NAMES: UE property UTexture::CompressionSettings; UE enum TextureCompressionSettings; UE value TC_Default; UE value TC_Normalmap; UE value TC_Masks; UE value TC_Grayscale; UE value TC_HDR

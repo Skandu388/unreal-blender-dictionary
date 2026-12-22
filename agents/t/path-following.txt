@@ -1,4 +1,4 @@
-Path following [Unreal, core]
+Path following [Unreal, core, Useful]
 PLAIN: An AI character moving along a computed route, step by step, until it reaches its goal.
 DO: Call MoveToActor or MoveToLocation on the AI Controller; read the result in OnMoveCompleted.
 NAMES: UE function AAIController::MoveToActor; UE function AAIController::MoveToLocation; UE class UPathFollowingComponent; UE function AAIController::OnMoveCompleted

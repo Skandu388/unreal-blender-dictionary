@@ -1,4 +1,4 @@
-Vector [General, core]
+Vector [General, core, Useful]
 PLAIN: A set of numbers describing a direction and a distance, like 'three steps forward and one up'.
 ASK: Return the direction as a vector from the player to the enemy.
 SEE: Magnitude; Normalise; Unit vector

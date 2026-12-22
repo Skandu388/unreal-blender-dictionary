@@ -1,4 +1,4 @@
-LOD for effects [Unreal, pro]
+LOD for effects [Unreal, pro, Useful]
 PLAIN: Cheaper versions of an effect used at a distance.
 ASK: Add effect LODs: full detail near, half the particles at 1500 units, only the glow at 4000.
 SEE: Scalability; Distance culling; LOD

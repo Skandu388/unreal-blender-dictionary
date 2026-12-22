@@ -1,4 +1,4 @@
-Info Editor [Blender, pro]
+Info Editor [Blender, pro, Reference]
 PLAIN: An editor that prints a log of the operators you run, as Python-like lines.
 ASK: Check the Info Editor for the exact operator my last click ran.
 SEE: Operator; Python API; Python Console

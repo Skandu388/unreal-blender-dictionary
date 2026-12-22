@@ -1,4 +1,4 @@
-Collision modifier [Blender, pro]
+Collision modifier [Blender, pro, Reference]
 PLAIN: Makes an object solid so that cloth, soft bodies and particles bounce off it.
 ASK: Add a Collision modifier to the body so the cloth does not pass through.
 SEE: Force field; Bake; Modifier stack

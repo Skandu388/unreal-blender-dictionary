@@ -1,4 +1,4 @@
-Virtual Camera [Unreal, pro]
+Virtual Camera [Unreal, pro, Useful]
 PLAIN: A real handheld device, such as a tablet or phone, whose movement and screen control a camera in Unreal.
 ASK: Use a Virtual Camera on a tablet to shoot handheld moves in the level.
 SEE: Virtual scouting; Live Link

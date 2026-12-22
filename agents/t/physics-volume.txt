@@ -1,5 +1,10 @@
-Physics volume [Unreal, pro]
+Physics volume [Unreal, pro, Reference]
 PLAIN: A box that changes physics inside it, such as gravity or water-like movement.
-ASK: Add a physics volume with low gravity in the moon room.
+DO: Place a Physics Volume and set its terminal velocity, fluid friction and water flag for the zone.
+NAMES: UE class APhysicsVolume; UE property TerminalVelocity; UE property FluidFriction; UE property bWaterVolume
+VERIFY: A pawn inside moves with the changed friction; read the volume's values back.
+AVOID: Do not stack volumes without setting Priority.
+NEEDS: Place Actors panel
+names checked in: the installed engine
 SEE: Pain-causing volume; Buoyancy; Kill Z
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physics%20volume

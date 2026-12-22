@@ -1,4 +1,4 @@
-Visual effect (VFX) [General, core]
+Visual effect (VFX) [General, core, Essential]
 PLAIN: Fire, sparks, smoke, magic and similar effects that are added on top of the scene to look spectacular.
 DO: Build the effect in layers by role (flash, core, smoke, sparks) as emitters in one Niagara System.
 NAMES: UE class UNiagaraSystem; UE class UNiagaraEmitter

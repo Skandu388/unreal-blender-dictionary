@@ -1,4 +1,4 @@
-Grid [Both, core]
+Grid [Both, core, Reference]
 PLAIN: A regular pattern of equal cells that divides a space.
 DO: Set the editor grid size to the module of the kit and keep every piece on grid multiples.
 NAMES: Blender menu 3D Viewport header > Snapping

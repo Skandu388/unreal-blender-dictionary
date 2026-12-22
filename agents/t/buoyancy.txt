@@ -1,5 +1,10 @@
-Buoyancy [Unreal, pro]
+Buoyancy [Unreal, pro, Reference]
 PLAIN: The floating force from water that holds up objects like boats and crates.
-ASK: Give the rowing boat buoyancy so it bobs on the lake.
+DO: Add a Buoyancy Component and set its pontoons so the actor floats on a water body.
+NAMES: UE class UBuoyancyComponent; UE struct FBuoyancyData; UE property Pontoons; UE property BuoyancyCoefficient; UE cvar r.Water.DebugBuoyancy
+VERIFY: In play, the actor rises and settles at the surface; r.Water.DebugBuoyancy 1 draws the pontoons.
+AVOID: Do not float actors that have Simulate Physics off.
+NEEDS: Water body
+names checked in: the installed engine
 SEE: Water plugin; Water body; Physics volume
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Buoyancy

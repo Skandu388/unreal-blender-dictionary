@@ -1,4 +1,4 @@
-Ray traced reflections [General, pro]
+Ray traced reflections [General, pro, Useful]
 PLAIN: Reflections found by sending rays from a surface to see what it mirrors.
 ASK: Use ray traced reflections for the chrome car.
 SEE: Hardware ray tracing; Screen space reflections

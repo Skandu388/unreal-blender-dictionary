@@ -1,4 +1,4 @@
-Set up a motion matching character in Unreal [Unreal, pro]
+Set up a motion matching character in Unreal [Unreal, pro, Essential]
 PLAIN: Motion matching picks the best animation frame from a big library every frame, so starts, stops and turns show real footwork instead of sliding.
 DO: Create a Pose Search Database from a large mocap clip library, give it a Pose Search Schema, and play it in the character's Animation Blueprint with a Motion Matching node.
 NAMES: UE class UPoseSearchDatabase; UE class UPoseSearchSchema; UE class FAnimNode_MotionMatching; UE class UAnimBlueprint

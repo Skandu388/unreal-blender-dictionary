@@ -1,4 +1,4 @@
-Cache [Both, core]
+Cache [Both, core, Useful]
 PLAIN: A saved record of a simulation so it can be played back without calculating it again.
 DO: Bake the simulation to its cache before rendering or exporting, so playback does not recompute it.
 NAMES: Blender op bpy.ops.ptcache.bake; Blender prop PointCache.is_baked; UE plugin NiagaraSimCaching; UE class UNiagaraSimCache

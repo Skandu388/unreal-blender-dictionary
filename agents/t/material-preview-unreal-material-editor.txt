@@ -1,4 +1,4 @@
-Material preview (Unreal Material editor) [Unreal, core]
+Material preview (Unreal Material editor) [Unreal, core, Reference]
 PLAIN: The viewport inside Unreal's Material editor that shows the Material you are editing on a preview mesh.
 DO: Set the preview mesh and lighting in the Material Editor to the shape the material will be used on.
 NAMES: UE class FMaterialEditor

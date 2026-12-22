@@ -1,4 +1,4 @@
-Hotfix [General, core]
+Hotfix [General, core, Reference]
 PLAIN: A software update released outside the normal update schedule, usually to fix a bug.
 DO: Make the smallest change that fixes the live bug, build and test it, and ship it as its own patch outside the normal schedule.
 NAMES: none needed

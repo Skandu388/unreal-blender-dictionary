@@ -1,4 +1,4 @@
-Box modelling [General, core]
+Box modelling [General, core, Useful]
 PLAIN: Starting from a simple box and building the form by splitting it into more pieces and pulling faces outward.
 DO: Start from a primitive and shape it by extruding faces and adding loop cuts.
 NAMES: Blender operator mesh.extrude_region_move; Blender operator mesh.loopcut_slide; Blender operator mesh.primitive_cube_add

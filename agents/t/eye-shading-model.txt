@@ -1,4 +1,4 @@
-Eye shading model [Unreal, expert]
+Eye shading model [Unreal, expert, Useful]
 PLAIN: A shading model made for eyeballs, with separate handling for the iris and the cornea.
 ASK: Use the Eye shading model so the cornea and iris have separate depth.
 SEE: Shading model; Subsurface profile

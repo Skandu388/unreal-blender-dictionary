@@ -1,4 +1,4 @@
-Hardware ray tracing [Both, core]
+Hardware ray tracing [Both, core, Useful]
 PLAIN: Using the graphics card's dedicated ray tracing units to shoot rays, for more exact shadows, reflections and bounce light.
 DO: Turn on Hardware Ray Tracing for Lumen.
 NAMES: UE prop bUseHardwareRayTracingForLumen; UE cvar r.Lumen.HardwareRayTracing; UE prop bEnableRayTracing

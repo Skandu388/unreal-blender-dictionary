@@ -1,4 +1,4 @@
-Turntable [General, core]
+Turntable [General, core, Useful]
 PLAIN: A short looping video in which a 3D model spins through a full circle, or the camera circles it, so you see it from all sides.
 DO: Rotate the model one full turn over a looping frame range and render from one camera.
 NAMES: Blender prop RenderSettings.film_transparent; Blender prop RenderSettings.resolution_x

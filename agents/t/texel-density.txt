@@ -1,5 +1,10 @@
-Texel density [General, core]
+Texel density [General, core, Essential]
 PLAIN: How many texture pixels cover each metre of the model's surface.
-ASK: Keep the texel density the same across all props at 10 pixels per centimetre.
+DO: Scale UV islands so a checker texture shows equal squares across neighbouring parts.
+NAMES: Blender operator bpy.ops.uv.average_islands_scale; Blender operator bpy.ops.uv.pack_islands
+VERIFY: A checker texture on the model shows squares of equal size on every part.
+AVOID: Do not give small hidden parts the same density as visible ones.
+NEEDS: UV seam
+names checked in: the manual
 SEE: Texture budget; UV channel; UV split
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texel%20density

@@ -1,4 +1,4 @@
-Trajectory [General, core]
+Trajectory [General, core, Useful]
 PLAIN: The curved or straight path a thrown or shot object follows through the air.
 DO: Set the projectile's initial speed and gravity scale to shape its arc; a gravity scale of 0 gives a straight line.
 NAMES: UE class UProjectileMovementComponent; UE property InitialSpeed; UE property ProjectileGravityScale

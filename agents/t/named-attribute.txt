@@ -1,4 +1,4 @@
-Named Attribute [Blender, pro]
+Named Attribute [Blender, pro, Useful]
 PLAIN: A node that reads an attribute by its name.
 ASK: Read the attribute named wetness with a Named Attribute node.
 SEE: Attribute; Store Named Attribute; Shader Editor

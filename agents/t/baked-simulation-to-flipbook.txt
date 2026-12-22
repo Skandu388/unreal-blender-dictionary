@@ -1,4 +1,4 @@
-Baked simulation to flipbook [General, pro]
+Baked simulation to flipbook [General, pro, Useful]
 PLAIN: Rendering a simulation, such as a smoke puff, as a grid of frames that can be replayed cheaply in game.
 ASK: Bake this smoke simulation to a 64-frame flipbook with lighting included.
 SEE: Flipbook; EmberGen; Houdini

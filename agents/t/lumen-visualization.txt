@@ -1,5 +1,10 @@
-Lumen visualization [Unreal, pro]
+Lumen visualization [Unreal, pro, Useful]
 PLAIN: View modes showing Lumen's internal data, such as its scene representation and reflection and GI sources.
-ASK: Check the Lumen visualization for the dark room.
+DO: Use the Lumen visualize command to inspect scene, probe and reflection data.
+NAMES: UE cvar r.Lumen.Visualize; UE console command viewmode VisualizeLumen
+VERIFY: The viewport shows the chosen Lumen debug image rather than the final picture.
+AVOID: Do not judge final lighting in this mode.
+NEEDS: View mode
+names checked in: the installed engine
 SEE: Lumen; Global illumination; View mode
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lumen%20visualization

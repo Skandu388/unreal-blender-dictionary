@@ -1,4 +1,4 @@
-Parallax occlusion mapping [Unreal, pro]
+Parallax occlusion mapping [Unreal, pro, Useful]
 PLAIN: A trick that makes a flat surface look deep by shifting the texture according to the view angle and a height map.
 ASK: Use parallax occlusion mapping on the cobblestone for depth at medium distance.
 SEE: Bump offset; Height map; Displacement

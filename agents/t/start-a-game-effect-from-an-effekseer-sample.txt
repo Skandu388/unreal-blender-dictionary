@@ -1,4 +1,4 @@
-Start a game effect from an Effekseer sample [General, core]
+Start a game effect from an Effekseer sample [General, core, Essential]
 PLAIN: Effekseer is a free tool for game effects such as fire, magic and hit sparks.
 DO: Pick the closest free Effekseer sample for the effect family, edit colour, size and timing in the Effect Editor, export it, and play it with the runtime of the engine in use.
 NAMES: none needed

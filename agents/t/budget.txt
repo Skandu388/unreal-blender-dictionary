@@ -1,4 +1,4 @@
-Budget [General, core]
+Budget [General, core, Essential]
 PLAIN: The agreed limit of triangles, textures or memory allowed for an asset.
 DO: Set a triangle budget per asset class and compare the measured count against it.
 NAMES: Blender menu Overlays > Statistics; UE console stat unit

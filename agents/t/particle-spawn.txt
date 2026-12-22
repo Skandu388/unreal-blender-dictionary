@@ -1,4 +1,4 @@
-Particle Spawn [Unreal, core]
+Particle Spawn [Unreal, core, Essential]
 PLAIN: The stack group that runs once for each new particle at its birth.
 DO: Put initial values (lifetime, size, colour, start velocity) into the Particle Spawn group, which runs once per particle.
 NAMES: UE module InitializeParticle; UE enum ParticleSpawnScript

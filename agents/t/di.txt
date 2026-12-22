@@ -1,4 +1,4 @@
-DI [General, pro]
+DI [General, pro, Reference]
 PLAIN: Digital Intermediate: the finishing stage where a film is turned into digital files and its colour and other image qualities are worked on.
 ASK: Send the film to DI for the final grade.
 SEE: Colour grade; Conform

@@ -1,4 +1,4 @@
-Overlapping geometry [General, pro]
+Overlapping geometry [General, pro, Useful]
 PLAIN: Parts of a model that pass through each other instead of being joined.
 DO: Remove or merge overlapping duplicate faces.
 NAMES: Blender operator mesh.remove_doubles; Blender operator mesh.select_interior_faces

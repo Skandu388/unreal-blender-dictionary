@@ -1,4 +1,4 @@
-Megascans [General, core]
+Megascans [General, core, Reference]
 PLAIN: A large library of scanned real-world surfaces and objects, now offered through Fab.
 DO: Import a scanned asset through Bridge or Fab and check its triangle count before use.
 NAMES: UE plugin Bridge; UE plugin Fab

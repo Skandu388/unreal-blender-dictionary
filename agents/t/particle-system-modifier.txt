@@ -1,4 +1,5 @@
-Particle System modifier [Blender, pro]
+Particle System modifier [Blender, pro, Reference]
+USE INSTEAD: Hair curves
 PLAIN: The container that runs a particle system (such as emitted particles or hair) on an object.
 ASK: Add a Particle System modifier set to emit 1000 particles.
 SEE: Force field; Bake; Modifier stack

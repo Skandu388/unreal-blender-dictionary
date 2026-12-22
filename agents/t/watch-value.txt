@@ -1,4 +1,4 @@
-Watch value [Unreal, core]
+Watch value [Unreal, core, Reference]
 PLAIN: A value you pin to the watch list to see it live while the Blueprint runs or is paused.
 DO: Right-click a pin and choose Watch This Value to see values during PIE.
 NAMES: UE menu Watch This Value

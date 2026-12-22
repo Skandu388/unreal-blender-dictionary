@@ -1,5 +1,10 @@
-Editor loading [Unreal, pro]
+Editor loading [Unreal, pro, Reference]
 PLAIN: Choosing which World Partition regions are loaded in the editor so it stays fast.
-ASK: Load only the region around the castle in the editor.
+DO: Load only the World Partition regions being edited, using Load Region From Selection.
+NAMES: UE menu World Partition Editor > Load Region From Selection; UE menu Unload Actors
+VERIFY: The World Partition Editor shows only the chosen cells loaded; the Outliner lists only their actors.
+AVOID: Do not load the whole world in the editor.
+NEEDS: World Partition Editor; Cell
+names checked in: the installed engine
 SEE: World Partition Editor; World Partition
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Editor%20loading

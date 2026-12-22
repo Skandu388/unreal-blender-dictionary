@@ -1,4 +1,4 @@
-Critical path [General, core]
+Critical path [General, core, Useful]
 PLAIN: The main route a player is meant to take to finish the level.
 DO: Mark the shortest route from start to goal and keep every required step on it.
 NAMES: none needed

@@ -1,4 +1,4 @@
-Volume Displace modifier [Blender, expert]
+Volume Displace modifier [Blender, expert, Reference]
 PLAIN: Pushes the cells of a 3D volume (smoke, cloud) in different directions, using the colours of a 3D texture to decide how far and which way.
 ASK: Add a Volume Displace modifier with a noise texture to the cloud.
 SEE: Volume object; Displace modifier; Volume to Mesh modifier

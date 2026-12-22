@@ -1,5 +1,11 @@
-Tangent space [General, pro]
+Tangent space [General, pro, Essential]
 PLAIN: A small coordinate system on every point of a surface (tangent, bitangent, normal) used to interpret normal maps.
-ASK: Bake the normal map in tangent space so it still works when the character bends.
+DO: Use the same tangent space for bake and engine, and flip the normal green channel only if the target engine needs it.
+NAMES: Blender prop BakeSettings.normal_space; Blender operator bpy.ops.object.bake; UE prop UTexture.bFlipGreenChannel
+SET: normal_space = TANGENT
+VERIFY: Normal map on a test sphere in the engine shows light from the same side as the high-poly.
+AVOID: Never mix a normal map baked in one tangent space with another engine's setup.
+NEEDS: Normal map
+names checked in: both
 SEE: Normal; Tangent; Bitangent
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tangent%20space

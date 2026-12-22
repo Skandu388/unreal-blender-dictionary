@@ -1,4 +1,4 @@
-Character [Unreal, core]
+Character [Unreal, core, Essential]
 PLAIN: A Pawn made for walking humanoids, with a capsule, a mesh and built-in walking, jumping and swimming.
 DO: Subclass ACharacter for a walking Pawn with a capsule, skeletal mesh and movement component.
 NAMES: UE class ACharacter; UE function ACharacter::Jump; UE property ACharacter::CharacterMovement

@@ -1,4 +1,4 @@
-VFX artist [General, core]
+VFX artist [General, core, Reference]
 PLAIN: An artist who makes visual effects for a game.
 DO: Order each effect with a trigger, a duration, a particle count limit and a platform.
 NAMES: UE class UNiagaraSystem

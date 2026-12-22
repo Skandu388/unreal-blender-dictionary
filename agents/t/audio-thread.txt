@@ -1,4 +1,4 @@
-Audio thread [Unreal, expert]
+Audio thread [Unreal, expert, Reference]
 PLAIN: A processing thread in the engine dedicated to audio, with a separate audio render thread that mixes the sound.
 ASK: Check the audio thread for dropouts.
 SEE: Max Channels; Audio Insights

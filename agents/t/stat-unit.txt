@@ -1,4 +1,4 @@
-stat unit [Unreal, core]
+stat unit [Unreal, core, Essential]
 PLAIN: A console command that shows the overall frame time plus the game thread, render thread and GPU times.
 DO: Run the console command stat unit and read the Game, Draw, GPU and Frame lines in ms.
 NAMES: UE console command stat unit; UE console command stat unitgraph

@@ -1,4 +1,4 @@
-PCG [Unreal, core]
+PCG [Unreal, core, Essential]
 PLAIN: Procedural Content Generation: a node-graph system in Unreal that places or builds things in the world by rules rather than by hand.
 DO: Enable the PCG plugin, create a PCG Graph asset, and run it through a PCG Component or PCG Volume.
 NAMES: UE plugin Procedural Content Generation Framework (PCG); UE class UPCGGraph; UE class UPCGComponent; UE class APCGVolume

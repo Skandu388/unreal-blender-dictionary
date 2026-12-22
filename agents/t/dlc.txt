@@ -1,4 +1,4 @@
-DLC [General, core]
+DLC [General, core, Reference]
 PLAIN: Extra content for a game that is already released, delivered online by the publisher.
 DO: Plan DLC as a separate content package that the base game can detect and load, with its own version number.
 NAMES: none needed

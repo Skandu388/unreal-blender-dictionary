@@ -1,4 +1,4 @@
-Displace modifier [Blender, pro]
+Displace modifier [Blender, pro, Reference]
 PLAIN: Moves vertices along their normals by an image or texture.
 ASK: Add a Displace modifier with the heightmap texture and strength 0.5.
 SEE: Subdivision Surface modifier; Remesh modifier; Texture node

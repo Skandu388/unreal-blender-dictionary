@@ -1,4 +1,4 @@
-Spline [Unreal, core]
+Spline [Unreal, core, Useful]
 PLAIN: A curve made of connected smooth pieces through or near control points.
 ASK: Draw a spline along the path and put fence segments along it.
 SEE: Bezier; Curve; Spline component

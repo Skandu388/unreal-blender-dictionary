@@ -1,4 +1,4 @@
-Particle system (Blender) [Blender, core]
+Particle system (Blender) [Blender, core, Useful]
 PLAIN: Blender's older system for particles, either emitting from an object or growing hair.
 DO: Add a particle system to the emitter mesh and set count, frame start and end, and lifetime.
 NAMES: Blender op bpy.ops.object.particle_system_add; Blender prop ParticleSettings.count; Blender prop ParticleSettings.frame_start; Blender prop ParticleSettings.frame_end; Blender prop ParticleSettings.lifetime

@@ -1,4 +1,4 @@
-Boolean difference [Blender, core]
+Boolean difference [Blender, core, Reference]
 PLAIN: Cuts the shape of one object out of another, like a cookie cutter.
 DO: Set the Boolean modifier operation to Difference to cut the cutter out of the target.
 NAMES: Blender modifier Boolean; Blender prop BooleanModifier.operation

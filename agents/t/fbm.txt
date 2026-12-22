@@ -1,4 +1,4 @@
-fBm [General, pro]
+fBm [General, pro, Useful]
 PLAIN: Layering several noises of growing detail on top of each other, so you get large shapes and small ones together.
 ASK: Use fBm noise with five octaves for the terrain.
 SEE: Noise; Octave; Perlin noise

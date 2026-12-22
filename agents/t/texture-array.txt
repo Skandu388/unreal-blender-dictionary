@@ -1,4 +1,4 @@
-Texture array [General, expert]
+Texture array [General, expert, Useful]
 PLAIN: A stack of same-size textures stored together and chosen by number in the shader.
 DO: Make a Texture2DArray and read it with a 2D array sample node.
 NAMES: UE class UTexture2DArray; UE class UMaterialExpressionTextureSampleParameter2DArray

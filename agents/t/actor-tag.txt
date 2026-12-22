@@ -1,4 +1,4 @@
-Actor tag [Unreal, core]
+Actor tag [Unreal, core, Useful]
 PLAIN: A simple text label on an Actor, such as Enemy, that code and Blueprints can search for.
 DO: Add a string to AActor::Tags and test it with ActorHasTag.
 NAMES: UE property AActor::Tags; UE function AActor::ActorHasTag; UE function UGameplayStatics::GetAllActorsWithTag

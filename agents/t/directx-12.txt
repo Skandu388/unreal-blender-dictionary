@@ -1,5 +1,10 @@
-DirectX 12 [General, core]
+DirectX 12 [General, core, Useful]
 PLAIN: Microsoft's low-level graphics system for Windows and Xbox.
-ASK: Switch the project to DirectX 12 so hardware ray tracing works.
+DO: Set DirectX 12 as the default Windows RHI and confirm the running RHI.
+NAMES: UE property UWindowsTargetSettings::DefaultGraphicsRHI; UE enum value DefaultGraphicsRHI_DX12
+VERIFY: After an editor restart the log names the D3D12 RHI; the setting reads back DefaultGraphicsRHI_DX12.
+AVOID: Do not forget the restart; the setting is marked as needing one.
+NEEDS: Vulkan; RHI
+names checked in: the installed engine
 SEE: RHI; Shader model; Vulkan
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=DirectX%2012

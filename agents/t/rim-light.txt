@@ -1,4 +1,4 @@
-Rim light [General, core]
+Rim light [General, core, Essential]
 PLAIN: A light from behind a subject that outlines it with a bright edge to separate it from the background.
 DO: Add a light behind the subject, aimed at its edge, to draw a bright outline.
 NAMES: UE class ASpotLight; UE class ARectLight; Blender type AreaLight

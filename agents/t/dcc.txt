@@ -1,5 +1,10 @@
-DCC [General, core]
+DCC [General, core, Reference]
 PLAIN: Short for digital content creation: programs such as 3ds Max, Maya or Blender in which artists make 3D assets.
-ASK: Export the model from our DCC tool, Blender, and import it into Unreal.
+DO: Export from the DCC tool in a format the engine imports (FBX or glTF) and keep the source file.
+NAMES: Blender operator bpy.ops.export_scene.fbx; Blender operator bpy.ops.export_scene.gltf
+VERIFY: The exported file imports into the engine and the mesh appears with the right scale.
+AVOID: Do not ship the DCC source file as the game asset.
+NEEDS: Source asset
+names checked in: the manual
 SEE: Asset pipeline; Source asset; Game asset
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=DCC

@@ -1,4 +1,4 @@
-Hair curves [Blender, pro]
+Hair curves [Blender, pro, Useful]
 PLAIN: Blender's newer hair system, where each strand is a curve edited with sculpt-like brushes and driven by Geometry Nodes.
 ASK: Add a hair curves object on the scalp and comb it with the curve sculpt tools.
 SEE: Geometry Nodes; Particle System modifier; Curve

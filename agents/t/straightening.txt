@@ -1,4 +1,4 @@
-Straightening [Blender, pro]
+Straightening [Blender, pro, Reference]
 PLAIN: Moving selected UV points onto a straight line, along the horizontal or the vertical.
 DO: Straighten selected UV edges with the Align operator.
 NAMES: Blender operator bpy.ops.uv.align

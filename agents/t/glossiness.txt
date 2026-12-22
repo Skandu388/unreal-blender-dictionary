@@ -1,4 +1,4 @@
-Glossiness [General, core]
+Glossiness [General, core, Reference]
 PLAIN: The opposite of roughness: how mirror-like a surface is.
 DO: Convert a glossiness map with Invert before it drives roughness.
 NAMES: Blender node ShaderNodeBsdfPrincipled input Roughness; UE material property Roughness

@@ -1,4 +1,4 @@
-Restitution [Both, core]
+Restitution [Both, core, Useful]
 PLAIN: How much speed an object keeps when it bounces.
 DO: Set Restitution on the Physical Material (0 to 1) or the rigid body bounciness.
 NAMES: UE class UPhysicalMaterial; UE prop Restitution; UE prop RestitutionCombineMode; Blender prop RigidBodyObject.restitution

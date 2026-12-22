@@ -1,4 +1,4 @@
-Lock [General, core]
+Lock [General, core, Reference]
 PLAIN: Marking a file as being edited so nobody else can change it at the same time.
 DO: Take the file lock before editing a binary asset and release it by submitting or reverting.
 NAMES: git lfs lock; p4 edit

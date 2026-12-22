@@ -1,4 +1,4 @@
-Spot light [Both, core]
+Spot light [Both, core, Essential]
 PLAIN: A light that shines in a cone from one spot, like a torch or a stage spotlight.
 DO: Add a spot light and set its inner and outer cone angle and attenuation radius.
 NAMES: UE class ASpotLight; UE class USpotLightComponent; UE prop InnerConeAngle; UE prop OuterConeAngle; Blender type SpotLight; Blender prop SpotLight.spot_size; Blender prop SpotLight.spot_blend

@@ -1,4 +1,4 @@
-bpy.context [Blender, core]
+bpy.context [Blender, core, Useful]
 PLAIN: The part of Blender's Python scripting interface that tells a script what the interface is currently showing, such as preferences, the window manager and what is active.
 DO: Read the active object and mode from bpy.context, and override it for operators that need another area.
 NAMES: Blender API bpy.context.active_object; Blender API bpy.context.temp_override

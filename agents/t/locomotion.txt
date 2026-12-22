@@ -1,4 +1,4 @@
-Locomotion [Unreal, core]
+Locomotion [Unreal, core, Essential]
 PLAIN: Everything that moves a character around: its walk, run, turn and stop animations plus the systems that match them to movement.
 DO: Build locomotion with a state machine or Blend Space for idle, walk and run, driven by speed and direction.
 NAMES: UE class UBlendSpace; UE struct FAnimNode_StateMachine; UE class UCharacterMovementComponent; UE class UAnimInstance

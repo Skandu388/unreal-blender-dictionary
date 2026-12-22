@@ -1,5 +1,10 @@
-Stationary Light Overlap view [Unreal, pro]
+Stationary Light Overlap view [Unreal, pro, Reference]
 PLAIN: A viewport view mode that marks places where too many Stationary lights overlap, because only four can overlap and be baked properly.
-ASK: Open the Stationary Light Overlap view and fix the marked areas.
+DO: Open the view and fix red overlaps.
+NAMES: UE view mode VMI_StationaryLightOverlap; UE view mode Stationary Light Overlap
+VERIFY: The view must show no red areas.
+AVOID: Do not overlap more than four.
+NEEDS: Stationary light
+names checked in: the installed engine
 SEE: Stationary light; Light Complexity view; Baked lighting
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stationary%20Light%20Overlap%20view

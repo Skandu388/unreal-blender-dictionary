@@ -1,4 +1,4 @@
-Make a menu grow from its button [General, core]
+Make a menu grow from its button [General, core, Essential]
 PLAIN: A menu that grows out of the button that opened it, not from the screen centre, tells the eye where it came from.
 DO: Set the menu's transform origin to the trigger's position and scale it from small to full on open and back into the button on close, with a divider before the destructive item.
 NAMES: none needed

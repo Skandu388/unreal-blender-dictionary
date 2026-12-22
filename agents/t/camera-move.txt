@@ -1,5 +1,10 @@
-Camera move [General, core]
+Camera move [General, core, Useful]
 PLAIN: Any change of the camera's position or direction during a shot.
-ASK: Plan a slow camera move toward the door.
+DO: Keyframe the camera's transform at the start and end of the move and set smooth interpolation between them.
+NAMES: Blender operator bpy.ops.anim.keyframe_insert; Blender prop Keyframe.interpolation; UE class UMovieScene3DTransformTrack
+VERIFY: Scrub the timeline: the camera position changes smoothly between the keys, with no jump.
+AVOID: Never key rotation and position at different frames unless the move needs it.
+NEEDS: Interpolation
+names checked in: both
 SEE: Pan; Tilt; Dolly
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20move

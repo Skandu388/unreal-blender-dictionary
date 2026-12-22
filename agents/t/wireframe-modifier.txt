@@ -1,4 +1,4 @@
-Wireframe modifier [Blender, pro]
+Wireframe modifier [Blender, pro, Reference]
 PLAIN: Turns edges into thin bars to make a wire-like frame.
 ASK: Add a Wireframe modifier with thickness 0.02 to make the frame.
 SEE: Solidify modifier; Skin modifier; Mesh

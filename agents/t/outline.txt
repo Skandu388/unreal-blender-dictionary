@@ -1,5 +1,10 @@
-Outline [General, pro]
+Outline [General, pro, Useful]
 PLAIN: A line drawn around the edge of an object.
-ASK: Add a thick white outline when the player looks at an item.
+DO: Draw outlines with Freestyle in Blender or custom depth and stencil in Unreal.
+NAMES: Blender prop scene.render.use_freestyle; Blender prop view_layer.use_freestyle; UE property bRenderCustomDepth; UE property CustomDepthStencilValue
+VERIFY: A line appears around the object in the render, and only that object has it.
+AVOID: Do not use an outline to replace missing shape definition.
+NEEDS: Custom depth and stencil
+names checked in: both
 SEE: Custom depth and stencil; Post process material; Stencil buffer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Outline

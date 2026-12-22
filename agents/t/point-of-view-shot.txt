@@ -1,4 +1,4 @@
-Point of view shot [General, pro]
+Point of view shot [General, pro, Reference]
 PLAIN: A shot that shows what a character sees, as if through their eyes.
 ASK: Do a point of view shot through the visor.
 SEE: Camera angle; Shot size

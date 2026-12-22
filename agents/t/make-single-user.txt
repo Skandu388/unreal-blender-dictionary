@@ -1,4 +1,4 @@
-Make single user [Blender, core]
+Make single user [Blender, core, Reference]
 PLAIN: A command that turns shared data into a private copy, so changing one object no longer changes the others that shared it.
 ASK: Make this barrel single user so I can dent it without changing the other barrels.
 SEE: Duplicate vs linked duplicate; Users and fake user; Library override

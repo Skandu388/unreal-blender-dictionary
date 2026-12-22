@@ -1,4 +1,4 @@
-Camera position [Unreal, pro]
+Camera position [Unreal, pro, Reference]
 PLAIN: A node giving where the camera is in the world.
 DO: Add a Camera Position node when distance to the camera drives the effect.
 NAMES: UE class UMaterialExpressionCameraPositionWS

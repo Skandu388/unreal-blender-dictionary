@@ -1,4 +1,4 @@
-Gradient and curve [Unreal, core]
+Gradient and curve [Unreal, core, Useful]
 PLAIN: A line or colour ramp that describes how a value changes over time.
 DO: Drive a value over normalized age with a Curve or Color Curve data interface.
 NAMES: UE class UNiagaraDataInterfaceCurve; UE class UNiagaraDataInterfaceColorCurve; UE attr NormalizedAge

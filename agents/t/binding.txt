@@ -1,10 +1,10 @@
-Binding [Unreal, core]
+Binding [Unreal, core, Essential]
 PLAIN: A UMG feature where a widget property, such as a text or a bar fill, is linked to a function that supplies the value instead of a fixed value.
-DO: Bind a widget property to a function in the UMG Details panel; use Field Notify for events instead.
-NAMES: UE macro PROPERTY_BINDING; UE class UWidget
-VERIFY: The widget value follows the bound function each frame.
-AVOID: Do not bind heavy functions; they run every frame.
-NEEDS: MVVM
+DO: Bind the sequence's track to the actor or component it controls, and read the binding back.
+NAMES: UE struct FMovieSceneBinding; UE struct FMovieScenePossessable; UE struct FMovieSceneSpawnable; UE class UMovieSceneBindingExtensions
+VERIFY: The binding lists its object; scrubbing moves exactly that object.
+AVOID: Never bind two tracks of different purpose to one actor by name only.
+NEEDS: Possessable; Spawnable
 names checked in: the installed engine
 SEE: Possessable; Spawnable; Sequencer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Binding

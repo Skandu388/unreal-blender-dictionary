@@ -1,4 +1,4 @@
-Make a dash feel fast [General, core]
+Make a dash feel fast [General, core, Essential]
 PLAIN: A dash that only moves the character looks like sliding on ice.
 DO: Add to the dash move six layers: wind-up lean, squash and stretch, whoosh and skid sounds, fading afterimages, speed lines with a dust kick, and a camera that leads.
 NAMES: UE function ACharacter::LaunchCharacter; UE class UPoseableMeshComponent; UE class UNiagaraSystem; UE function UNiagaraFunctionLibrary::SpawnSystemAtLocation; UE class USpringArmComponent; UE property CameraLagSpeed

@@ -1,4 +1,4 @@
-Single layer water [Unreal, pro]
+Single layer water [Unreal, pro, Useful]
 PLAIN: A material setting for water that combines see-through, refraction, reflection and fog in one cheap shader.
 ASK: Use Single layer water for the pond with a deep teal absorption colour.
 SEE: Shading model; Refraction; Depth fade

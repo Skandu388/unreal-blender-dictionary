@@ -1,5 +1,10 @@
-Twist bone [General, pro]
+Twist bone [General, pro, Useful]
 PLAIN: An extra bone along the forearm or upper arm that takes a share of the rotation so the skin twists smoothly.
-ASK: Add two twist bones in the forearm that each take half the wrist rotation.
+DO: Add a twist bone between a joint and its next and give it a part of the rotation with a Copy Rotation constraint.
+NAMES: Blender constraint Copy Rotation; Blender prop CopyRotationConstraint.use_x; Blender prop CopyRotationConstraint.influence
+VERIFY: Twist the wrist 90 degrees; the forearm twist bone shows a part of it (for example 50 percent).
+AVOID: Do not copy all axes; copy only the twist axis.
+NEEDS: Candy-wrapper artefact
+names checked in: both
 SEE: Candy-wrapper artefact; Deform bone; Copy Rotation
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Twist%20bone

@@ -1,4 +1,4 @@
-Channel packing [General, core]
+Channel packing [General, core, Essential]
 PLAIN: Putting three or four greyscale maps into the red, green, blue and alpha channels of one image to save memory and texture reads.
 DO: Pack roughness, metallic and ambient occlusion into the R, G and B channels of one texture and read each with a Component Mask.
 NAMES: UE class UMaterialExpressionComponentMask; UE prop UTexture::SRGB

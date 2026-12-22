@@ -1,4 +1,4 @@
-glTF [Both, core]
+glTF [Both, core, Essential]
 PLAIN: An open format from Khronos for transferring 3D models with PBR materials, often called the JPEG of 3D.
 DO: Export a glTF binary with the glTF exporter and the right format option.
 NAMES: Blender operator bpy.ops.export_scene.gltf; Blender prop export_format

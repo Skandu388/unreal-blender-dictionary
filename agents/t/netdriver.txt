@@ -1,4 +1,4 @@
-NetDriver [Unreal, expert]
+NetDriver [Unreal, expert, Reference]
 PLAIN: The engine layer that sends and receives game data over a connection.
 DO: Configure UNetDriver in DefaultEngine.ini under [/Script/Engine.Engine] NetDriverDefinitions.
 NAMES: UE class UNetDriver; UE class UIpNetDriver; UE variable NetDriverDefinitions

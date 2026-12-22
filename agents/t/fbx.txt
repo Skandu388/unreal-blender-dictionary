@@ -1,4 +1,4 @@
-FBX [Blender, core]
+FBX [Blender, core, Essential]
 PLAIN: A file format from Autodesk that holds meshes, skeletons, animation, materials and cameras; the long-time standard for getting art into game engines.
 DO: Export with the FBX exporter for a game engine, with scale and axes set for that engine.
 NAMES: Blender operator bpy.ops.export_scene.fbx; Blender prop global_scale; Blender prop axis_forward

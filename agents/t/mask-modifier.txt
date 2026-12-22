@@ -1,4 +1,4 @@
-Mask modifier [Blender, pro]
+Mask modifier [Blender, pro, Reference]
 PLAIN: Hides parts of a mesh based on a vertex group or an armature's bones.
 ASK: Add a Mask modifier using the vertex group Torso so the body does not poke through the shirt.
 SEE: Vertex group; Armature modifier; Build modifier

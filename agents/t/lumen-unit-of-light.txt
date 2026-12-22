@@ -1,4 +1,4 @@
-Lumen (unit of light) [General, pro]
+Lumen (unit of light) [General, pro, Useful]
 PLAIN: A unit for the total amount of light a lamp gives out, as a person sees it.
 ASK: Use a 800 lumen bulb for the lamp.
 SEE: Candela; Lux; Intensity

@@ -1,4 +1,4 @@
-Material Instance Dynamic [Unreal, pro]
+Material Instance Dynamic [Unreal, pro, Essential]
 PLAIN: A Material Instance created while the game runs, so Blueprints or code can change its settings live, for example a hit flash or a dissolve.
 DO: Create a Material Instance Dynamic with CreateDynamicMaterialInstance and set parameters by name at runtime.
 NAMES: UE class UMaterialInstanceDynamic; UE func CreateDynamicMaterialInstance; UE func SetScalarParameterValue

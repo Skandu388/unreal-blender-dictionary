@@ -1,4 +1,4 @@
-Tick interval [Unreal, pro]
+Tick interval [Unreal, pro, Useful]
 PLAIN: How long an Actor or Component waits between ticks; zero means every frame.
 DO: Set the interval on the Actor so Tick runs less often.
 NAMES: UE function AActor::SetActorTickInterval; UE property FTickFunction::TickInterval

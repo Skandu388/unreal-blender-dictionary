@@ -1,5 +1,10 @@
-Light spill [General, pro]
+Light spill [General, pro, Reference]
 PLAIN: Light falling where you do not want it, such as a key light hitting the background.
-ASK: Cut the light spill on the wall with a flag.
+DO: Cut the light with a spot cone, a flag or a lighting channel.
+NAMES: UE prop LightingChannels; UE prop OuterConeAngle; Blender prop Object.light_linking
+VERIFY: The neighbouring surface must stay dark.
+AVOID: Do not lower exposure instead.
+NEEDS: Lighting channels
+names checked in: both
 SEE: Flag; Barn doors; Light linking
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20spill

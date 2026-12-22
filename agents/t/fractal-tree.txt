@@ -1,5 +1,10 @@
-Fractal tree [General, pro]
+Fractal tree [General, pro, Reference]
 PLAIN: A tree made by a rule that repeats itself: a trunk splits into branches, each branch splits again in the same way, so small parts look like the whole.
-ASK: Generate a fractal tree with an L-system style rule in Geometry Nodes: depth 5, branch angle 25 degrees, each branch 70 percent as long as its parent.
+DO: Build a tree by recursive branching in Geometry Nodes or a tree add-on, then bake it to a mesh.
+NAMES: Blender editor Geometry Nodes; Blender operator bpy.ops.object.convert
+VERIFY: The result is one mesh with branches at several scales; vertex count is stated and within the asset budget.
+AVOID: Do not export an unbaked procedural tree to the engine.
+NEEDS: Budget per scene
+names checked in: the manual
 SEE: Procedural Foliage Spawner; PCG; Procedural
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fractal%20tree

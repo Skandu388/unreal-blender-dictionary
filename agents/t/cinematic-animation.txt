@@ -1,5 +1,10 @@
-Cinematic animation [General, pro]
+Cinematic animation [General, pro, Reference]
 PLAIN: Animation for scenes where the player does not control the character, such as cutscenes.
-ASK: Do cinematic animation for the intro scene with facial polish.
+DO: Animate the cutscene in a Level Sequence with skeletal animation and Control Rig tracks.
+NAMES: UE class ULevelSequence; UE class UMovieSceneSkeletalAnimationTrack; UE class UMovieSceneControlRigParameterTrack
+VERIFY: Scrub the Level Sequence; the actors play the keyed animation and the camera cuts hit the planned frames.
+AVOID: Do not animate cutscene motion in gameplay blueprints; keep it in the sequence.
+NEEDS: Sequencer animation
+names checked in: the installed engine
 SEE: Sequencer animation; Polish; Playblast
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cinematic%20animation

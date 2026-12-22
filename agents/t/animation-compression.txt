@@ -1,5 +1,10 @@
-Animation compression [Unreal, pro]
+Animation compression [Unreal, pro, Essential]
 PLAIN: Shrinking animation data in memory by removing keys not needed or storing values with less precision.
-ASK: Lower the compression error on the hand bones, they jitter.
+DO: Assign Bone and Curve Compression Settings assets to the clip and run Apply Compression.
+NAMES: UE class UAnimBoneCompressionSettings; UE class UAnimCurveCompressionSettings; UE menu Apply Compression
+VERIFY: Open the asset details; the compressed size drops and the preview shows no visible pop of the end pose.
+AVOID: Do not compress a clip whose root motion needs exact values without checking the error.
+NEEDS: Animation Sequence
+names checked in: the installed engine
 SEE: Animation Sequence; Skeletal Mesh; LOD for skeletal meshes
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20compression

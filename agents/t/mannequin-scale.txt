@@ -1,4 +1,4 @@
-Mannequin scale [General, core]
+Mannequin scale [General, core, Useful]
 PLAIN: Placing a human-sized figure in the scene to check that sizes feel right.
 DO: Place a mannequin next to the asset to check scale.
 NAMES: none needed

@@ -1,5 +1,10 @@
-Timing Insights [Unreal, pro]
+Timing Insights [Unreal, pro, Useful]
 PLAIN: The Unreal Insights window that shows frames, threads and function (timer) times along a timeline, with Frames, Timing and Log panels and Timers and Counters tabs.
-ASK: Open Timing Insights and find what runs on the game thread during the hitch.
+DO: Open the trace in Timing Insights and read the longest frames, then the thread bars under them.
+NAMES: UE tool Unreal Insights; UE trace channel cpu
+VERIFY: The Frames track shows the long frame and its thread work.
+AVOID: Never record all channels for long; record the ones needed.
+NEEDS: Unreal Insights; Trace channel
+names checked in: the installed engine
 SEE: Unreal Insights; Hitch; Game thread
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Timing%20Insights

@@ -1,4 +1,4 @@
-Cubemap [Unreal, core]
+Cubemap [Unreal, core, Useful]
 PLAIN: A texture made of six square images forming the inside of a cube, used for sky and reflection data.
 DO: Use a texture cube for sky or reflection and verify it captures all six sides.
 NAMES: UE class UTextureCube; UE prop SourceCubemap; UE class USkyLightComponent

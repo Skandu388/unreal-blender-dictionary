@@ -1,4 +1,4 @@
-Garbage collection [Unreal, core]
+Garbage collection [Unreal, core, Useful]
 PLAIN: The engine's automatic cleanup: it destroys UObjects that nothing still references.
 DO: Keep UObject references in UPROPERTY or TObjectPtr so the collector sees them; check with obj gc and stat memory.
 NAMES: UE macro UPROPERTY; UE class FGCObject; UE function UObject::IsValidLowLevel; UE function UObject::MarkAsGarbage

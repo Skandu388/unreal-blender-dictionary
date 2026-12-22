@@ -1,5 +1,10 @@
-Auto-Masking [Blender, pro]
+Auto-Masking [Blender, pro, Useful]
 PLAIN: Settings that mask parts of the model automatically for each stroke: only the connected part, only the same face set, away from boundaries, only cavities, only faces looking at you, and similar.
-ASK: Turn on Face Sets auto-masking so my strokes stay inside the armour plate I start on.
+DO: Turn on the auto-masking mode that fits the task (Topology, Face Sets, Cavity, Boundary) before sculpting.
+NAMES: Blender prop Sculpt.use_automasking_topology; Blender prop Sculpt.use_automasking_face_sets; Blender prop Sculpt.use_automasking_cavity; Blender prop Sculpt.use_automasking_boundary_edges
+VERIFY: Read back the use_automasking_* flags; a test stroke affects only the intended region.
+AVOID: Never leave auto-masking on after the task; later strokes silently skip areas.
+NEEDS: Mask; Face Sets
+names checked in: the manual
 SEE: Mask; Face Sets; Front Faces Only
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Auto-Masking

@@ -1,4 +1,4 @@
-Texture painting [General, core]
+Texture painting [General, core, Essential]
 PLAIN: Painting colours and surface properties directly on the model in 3D.
 DO: Paint onto the model in a paint mode with a target image bound to the material.
 NAMES: Blender node ShaderNodeTexImage; Blender operator bpy.ops.image.save

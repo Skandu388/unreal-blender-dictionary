@@ -1,4 +1,5 @@
-Alpha test vs alpha blend [General, pro]
+Alpha test vs alpha blend [General, pro, Reference]
+SAME AS: Masked vs translucent for foliage
 PLAIN: Two ways to make part of a surface see-through.
 DO: Choose Masked (alpha test) for hard edges and Translucent (alpha blend) only for soft see-through.
 NAMES: UE enum EBlendMode BLEND_Masked; UE enum EBlendMode BLEND_Translucent

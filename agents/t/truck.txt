@@ -1,5 +1,10 @@
-Truck [General, core]
+Truck [General, core, Useful]
 PLAIN: Moving the whole camera sideways, left or right.
-ASK: Truck left alongside her as she walks.
+DO: Move the camera sideways without rotating it.
+NAMES: UE class ACameraRig_Rail
+VERIFY: Over the move the camera's X in its own space changes while its rotation stays constant.
+AVOID: Never confuse it with a pan; the rotation must not change.
+NEEDS: Dolly
+names checked in: the installed engine
 SEE: Dolly; Pan; Pedestal
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Truck

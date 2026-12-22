@@ -1,4 +1,4 @@
-Explode modifier [Blender, expert]
+Explode modifier [Blender, expert, Reference]
 PLAIN: Breaks a mesh into pieces that follow the particles emitted by the same object.
 ASK: Add an Explode modifier after the particle system to shatter the vase.
 SEE: Force field; Bake; Modifier stack

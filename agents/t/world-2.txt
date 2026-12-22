@@ -1,4 +1,4 @@
-World [Unreal, core]
+World [Unreal, core, Useful]
 PLAIN: The running copy of a map, holding all spawned Actors and the physics scene.
 ASK: Change the world settings so the game starts with my own game mode.
 SEE: Level; Actor; Game Mode

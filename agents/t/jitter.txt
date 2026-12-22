@@ -1,5 +1,10 @@
-Jitter [General, pro]
+Jitter [General, pro, Reference]
 PLAIN: A tiny deliberate shift of the picture each frame, smaller than a pixel, so that successive frames sample different spots inside each pixel.
-ASK: My custom shader flickers because it ignores the TAA jitter.
+DO: Change the camera sub-pixel offset per frame through the temporal sample settings; do not add it by hand.
+NAMES: UE cvar r.TemporalAASamples; UE cvar r.TemporalAAFilterSize
+VERIFY: Capture two consecutive stills of a static scene; edge pixels differ by sub-pixel offsets, not by content.
+AVOID: Do not freeze the jitter for a screenshot and expect the same quality.
+NEEDS: TAA; Temporal accumulation
+names checked in: the installed engine
 SEE: TAA; TSR; Motion vectors
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Jitter

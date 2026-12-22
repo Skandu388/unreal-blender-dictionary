@@ -1,4 +1,4 @@
-Asset list [General, core]
+Asset list [General, core, Reference]
 PLAIN: A complete list of every visual element a game or area needs, one entry per item.
 DO: Produce a table of every asset the scene needs with name, category, size class and status.
 NAMES: none needed

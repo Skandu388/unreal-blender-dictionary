@@ -1,4 +1,4 @@
-Make a heavy landing feel heavy [General, pro]
+Make a heavy landing feel heavy [General, pro, Essential]
 PLAIN: The same model looks far heavier when the landing is directed in exact beats: shadow, fall, impact, dust, ripple and a slow recovery.
 DO: On the landing hit frame only, squash the body, freeze and shake the screen, then roll a dust ring and hold the crouch.
 NAMES: UE event OnLanded; UE function UGameplayStatics::SetGlobalTimeDilation; UE class UCameraShakeBase

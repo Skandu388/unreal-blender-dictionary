@@ -1,5 +1,10 @@
-Sublevel [Unreal, core]
+Sublevel [Unreal, core, Useful]
 PLAIN: A smaller level added to the main one so it can be loaded permanently or streamed in, and shown or hidden in the editor separately.
-ASK: Add a sublevel for the castle interior so I can hide it while I work on the outside.
+DO: Add sublevels in the Levels window and put each area's content in its own sublevel.
+NAMES: UE window Levels; UE class ULevelStreamingDynamic; UE class ULevelStreamingAlwaysLoaded; UE function SetShouldBeLoaded
+VERIFY: Levels window lists each sublevel; toggling visibility hides exactly its content.
+AVOID: Do not mix sublevels with areas that World Partition streams.
+NEEDS: Persistent Level; Levels window
+names checked in: the installed engine
 SEE: Level Streaming; Levels window; Persistent Level
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sublevel

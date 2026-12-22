@@ -1,4 +1,4 @@
-Loop cut [Blender, core]
+Loop cut [Blender, core, Essential]
 PLAIN: A chain of edges running through consecutive quads; it ends at a pole or a boundary, otherwise it closes into a ring.
 DO: Add a loop cut at an edge with a number of cuts, then slide it.
 NAMES: Blender operator bpy.ops.mesh.loopcut_slide; Blender prop number_cuts

@@ -1,5 +1,11 @@
-Embed media [Blender, pro]
+Embed media [Blender, pro, Reference]
 PLAIN: An FBX export option that packs texture files inside the FBX file.
-ASK: Do not embed media in the FBX; keep the textures as loose files.
+DO: Turn on Embed Textures with Path Mode Copy when the FBX must carry its textures.
+NAMES: Blender prop embed_textures; Blender prop path_mode
+SET: path_mode = COPY; embed_textures = true
+VERIFY: The FBX file size grows by about the size of the textures.
+AVOID: Do not embed when the engine imports textures separately.
+NEEDS: Path mode
+names checked in: the manual
 SEE: FBX; Path mode; Packing files
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Embed%20media

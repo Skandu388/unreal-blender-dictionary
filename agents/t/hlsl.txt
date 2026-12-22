@@ -1,4 +1,4 @@
-HLSL [General, pro]
+HLSL [General, pro, Useful]
 PLAIN: The programming language Unreal shaders are written in.
 DO: Write HLSL only inside a Custom node, with named inputs, and return a value from it.
 NAMES: UE class UMaterialExpressionCustom

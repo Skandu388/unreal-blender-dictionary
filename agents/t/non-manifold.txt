@@ -1,4 +1,4 @@
-Non-manifold [Blender, core]
+Non-manifold [Blender, core, Useful]
 PLAIN: A mesh with structure that could not exist as a real solid, such as holes, loose edges or edges shared by three faces.
 ASK: Select the non-manifold edges and fix them before exporting.
 SEE: Topology; Normals; Manifold

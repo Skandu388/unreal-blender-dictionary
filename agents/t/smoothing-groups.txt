@@ -1,4 +1,5 @@
-Smoothing groups [General, pro]
+Smoothing groups [General, pro, Reference]
+USE INSTEAD: Sharp edge
 PLAIN: An older way of marking which sets of faces are shaded smoothly together, used by some file formats.
 DO: Use sharp edges in Blender; export maps them to smoothing.
 NAMES: Blender operator mesh.mark_sharp

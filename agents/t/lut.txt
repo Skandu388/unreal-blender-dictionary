@@ -1,5 +1,10 @@
-LUT [General, core]
+LUT [General, core, Useful]
 PLAIN: Look-up table: a table of numbers that turns each input colour into a fixed output colour.
-ASK: Apply a film-print LUT to the preview but do not bake it into the files.
+DO: Apply a look-up table to the final picture and set its strength.
+NAMES: UE prop FPostProcessSettings.ColorGradingLUT; UE prop FPostProcessSettings.ColorGradingIntensity; Blender prop ColorManagedViewSettings.look
+VERIFY: Toggling the LUT changes the picture; with intensity 0 the picture matches the unlutted frame.
+AVOID: Never apply a LUT made for another colour space.
+NEEDS: Colour grade
+names checked in: both
 SEE: Colour grade; Colour correction; Colour grading
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=LUT

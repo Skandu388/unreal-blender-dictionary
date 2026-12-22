@@ -1,4 +1,4 @@
-Material function library [Unreal, pro]
+Material function library [Unreal, pro, Useful]
 PLAIN: A shared collection of reusable Material Functions that a team keeps in one place.
 ASK: Put the new function in the material function library with a clear name.
 SEE: Material Function

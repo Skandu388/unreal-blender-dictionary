@@ -1,5 +1,10 @@
-Light [General, core]
+Light [General, core, Reference]
 PLAIN: Energy that travels as electromagnetic waves, which the eyes turn into brightness and colour.
-ASK: Add a warm light above the table.
+DO: Choose the light type by role: directional for sun, point for bulbs, spot for beams, sky for fill.
+NAMES: UE class UDirectionalLightComponent; UE class UPointLightComponent; UE class USpotLightComponent; UE class USkyLightComponent; Blender operator bpy.ops.object.light_add
+VERIFY: Read back the light type and its intensity unit; the shadow direction on the floor matches the light's position.
+AVOID: Never use many point lights where one directional light fits.
+NEEDS: Intensity; Shadow
+names checked in: both
 SEE: Photon; Wavelength; Intensity
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light

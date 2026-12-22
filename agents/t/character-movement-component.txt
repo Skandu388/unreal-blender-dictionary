@@ -1,4 +1,4 @@
-Character Movement Component [Unreal, core]
+Character Movement Component [Unreal, core, Essential]
 PLAIN: The Component that makes a Character walk, run, jump, fall, swim and fly, handling slopes and steps.
 DO: Set speed and jump values on UCharacterMovementComponent, never move the Actor manually.
 NAMES: UE class UCharacterMovementComponent; UE property UCharacterMovementComponent::MaxWalkSpeed; UE property UCharacterMovementComponent::JumpZVelocity; UE function UCharacterMovementComponent::SetMovementMode

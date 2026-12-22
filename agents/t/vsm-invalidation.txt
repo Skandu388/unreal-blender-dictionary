@@ -1,5 +1,10 @@
-VSM invalidation [Unreal, expert]
+VSM invalidation [Unreal, expert, Reference]
 PLAIN: When saved shadow tiles are thrown away because a light or a shadow-casting object moved or a material moves its vertices.
-ASK: Find objects with world position offset causing VSM invalidation.
+DO: Avoid moving shadow casters needlessly so cache pages stay valid.
+NAMES: UE cvar r.Shadow.Virtual.Cache; UE cvar r.Shadow.Virtual.Visualize
+VERIFY: Visualize must show fewer invalidated pages.
+AVOID: Do not animate vertex positions of far objects.
+NEEDS: Cached shadows
+names checked in: the installed engine
 SEE: Cached shadows; Virtual Shadow Maps; World position offset
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=VSM%20invalidation

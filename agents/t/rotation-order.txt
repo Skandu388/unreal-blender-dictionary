@@ -1,4 +1,4 @@
-Rotation order [Blender, pro]
+Rotation order [Blender, pro, Reference]
 PLAIN: The order in which the three Euler turns are applied.
 ASK: Set the rotation order to ZYX to match the imported animation.
 SEE: Euler angles; Gimbal lock; Quaternion

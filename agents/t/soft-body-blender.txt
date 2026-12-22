@@ -1,4 +1,4 @@
-Soft Body (Blender) [Blender, core]
+Soft Body (Blender) [Blender, core, Useful]
 PLAIN: Blender's physics type that makes a mesh bend and wobble as if it were soft.
 DO: Add Soft Body physics, set goal weights in a vertex group, and bake the cache.
 NAMES: Blender modifier Soft Body; Blender prop SoftBodySettings.use_goal; Blender prop SoftBodySettings.vertex_group_goal

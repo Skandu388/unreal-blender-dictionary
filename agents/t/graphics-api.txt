@@ -1,5 +1,10 @@
-Graphics API [General, pro]
+Graphics API [General, pro, Reference]
 PLAIN: A library of commands a program uses to draw graphics and talk to the GPU, such as DirectX, Vulkan, Metal and OpenGL.
-ASK: Use Metal as the GPU device for Cycles on the Apple Silicon laptop.
+DO: Name Metal only as the Apple graphics API; do not mix it with the shader material term.
+NAMES: none needed
+VERIFY: The target platform setting lists the correct graphics API.
+AVOID: Do not set Metal-only options on Windows targets.
+NEEDS: Vulkan; DirectX 12
+no names checked
 SEE: GPU; Driver; Shader
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Graphics%20API

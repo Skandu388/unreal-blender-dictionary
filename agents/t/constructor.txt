@@ -1,4 +1,4 @@
-Constructor [Unreal, pro]
+Constructor [Unreal, pro, Reference]
 PLAIN: In C++, the function that runs when an object of a class is made.
 DO: Create components with CreateDefaultSubobject in the constructor only.
 NAMES: UE function UObject::CreateDefaultSubobject; UE macro GENERATED_BODY

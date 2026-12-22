@@ -1,4 +1,4 @@
-Follow-through [General, core]
+Follow-through [General, core, Essential]
 PLAIN: Loose parts of a body that keep moving after the main body has stopped, then settle, such as a ponytail or coat.
 DO: Let loose parts (hair, tail, cloth) keep moving a few frames after the body stops, then settle.
 NAMES: UE struct FAnimNode_AnimDynamics; UE struct FAnimNode_SpringBone

@@ -1,4 +1,4 @@
-LOD chain [General, core]
+LOD chain [General, core, Essential]
 PLAIN: A set of versions of one model, each with fewer triangles, used as it gets farther from the camera.
 DO: Create each lower LOD with a lower triangle target and check that the silhouette holds.
 NAMES: UE class UStaticMesh; UE struct FMeshReductionSettings; UE prop FMeshReductionSettings.PercentTriangles; UE cvar r.ForceLOD

@@ -1,4 +1,4 @@
-Sun light [Blender, core]
+Sun light [Blender, core, Essential]
 PLAIN: Blender's light for the sun: parallel rays from infinitely far away.
 DO: Add a Blender sun light, aim it, and set strength and angle.
 NAMES: Blender type SunLight; Blender prop SunLight.energy; Blender prop SunLight.angle; Blender prop Light.color

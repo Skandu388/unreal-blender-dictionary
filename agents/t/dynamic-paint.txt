@@ -1,4 +1,4 @@
-Dynamic Paint [Blender, pro]
+Dynamic Paint [Blender, pro, Reference]
 PLAIN: A Blender physics type that lets objects leave marks or ripples on a surface.
 ASK: Use Dynamic Paint so the ball leaves a wet trail on the floor.
 SEE: Cache; Physics cache

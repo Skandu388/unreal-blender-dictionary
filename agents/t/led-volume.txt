@@ -1,4 +1,4 @@
-LED volume [General, pro]
+LED volume [General, pro, Reference]
 PLAIN: A stage surrounded by large LED screens that show a computer-made world behind the actors.
 ASK: Plan a LED volume stage with a curved wall and ceiling panels.
 SEE: ICVFX; nDisplay; Inner frustum

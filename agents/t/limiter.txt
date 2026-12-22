@@ -1,4 +1,4 @@
-Limiter [General, pro]
+Limiter [General, pro, Reference]
 PLAIN: A compressor that stops a signal passing a chosen level, while quieter signals pass through unchanged.
 ASK: Put a limiter at -1 dB on the master to stop clipping.
 SEE: Compression; LUFS

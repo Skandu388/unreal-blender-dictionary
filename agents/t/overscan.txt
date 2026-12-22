@@ -1,4 +1,4 @@
-Overscan [General, pro]
+Overscan [General, pro, Reference]
 PLAIN: Rendering extra picture beyond the visible frame, or on a TV, the edge of the picture being cut off by the screen.
 ASK: Render with 10 percent overscan for the lens distortion.
 SEE: Lens distortion; Safe area; Stabilisation

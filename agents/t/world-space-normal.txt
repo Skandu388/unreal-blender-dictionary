@@ -1,4 +1,4 @@
-World space normal [Both, expert]
+World space normal [Both, expert, Reference]
 PLAIN: Normal directions stored in the scene's own coordinates, so a colour tells which way a surface faces in the world.
 DO: Bake normals in world space for static lighting effects.
 NAMES: Blender prop BakeSettings.normal_space; Blender prop CyclesRenderSettings.bake_type

@@ -1,4 +1,4 @@
-Live Coding [Unreal, core]
+Live Coding [Unreal, core, Essential]
 PLAIN: A feature that recompiles changed C++ while the editor runs and patches it in, so you do not restart.
 DO: Press Ctrl+Alt+F11 or the Compile button to patch C++ without a restart; use only for function-body changes.
 NAMES: UE menu Enable Live Coding; UE class ILiveCodingModule

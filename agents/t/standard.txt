@@ -1,5 +1,10 @@
-Standard [Blender, core]
+Standard [Blender, core, Useful]
 PLAIN: A plain view transform with no tone mapping, applying only the sRGB conversion.
-ASK: Use the Standard view transform for flat texture renders.
+DO: Set the view transform to Standard when colours must reach the screen without a tone curve.
+NAMES: Blender prop scene.view_settings.view_transform = 'Standard'
+VERIFY: Read the property back; a pure sRGB red value renders as the same red in the saved image.
+AVOID: Do not use it for bright high-dynamic-range scenes; highlights clip.
+NEEDS: View transform; Tone mapper
+names checked in: the manual
 SEE: View transform; AgX; sRGB
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Standard

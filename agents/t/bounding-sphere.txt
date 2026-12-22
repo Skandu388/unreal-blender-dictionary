@@ -1,4 +1,4 @@
-Bounding sphere [General, pro]
+Bounding sphere [General, pro, Reference]
 PLAIN: The smallest ball that contains an object.
 ASK: Use a bounding sphere for the quick distance check.
 SEE: Bounding box; Frustum

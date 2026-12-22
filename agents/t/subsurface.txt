@@ -1,4 +1,4 @@
-Subsurface [Unreal, pro]
+Subsurface [Unreal, pro, Useful]
 PLAIN: A shading model for materials where light enters and scatters inside, like wax or jade, using a simple glow.
 ASK: Use the Subsurface shading model on the candle with a pale yellow subsurface colour.
 SEE: Subsurface scattering; Subsurface profile; Shading model

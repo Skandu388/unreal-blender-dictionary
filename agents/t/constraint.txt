@@ -1,4 +1,4 @@
-Constraint [Blender, core]
+Constraint [Blender, core, Useful]
 PLAIN: A rule that controls an object or bone, such as follow another object or track a target.
 DO: Add a constraint to the object or pose bone and set its target and influence.
 NAMES: Blender operator bpy.ops.object.constraint_add; Blender prop Object.constraints; Blender prop Constraint.influence

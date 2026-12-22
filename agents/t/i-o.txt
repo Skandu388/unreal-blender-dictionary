@@ -1,5 +1,10 @@
-I/O [General, pro]
+I/O [General, pro, Reference]
 PLAIN: Reading from and writing to storage.
-ASK: Check if I/O is the limit when this level loads.
+DO: Measure load time and disk reads with Insights and reduce file count or size at the largest reads.
+NAMES: UE tool Unreal Insights; UE tool Asset Loading Insights
+VERIFY: The load timeline shows read time per package before and after.
+AVOID: Never test only on a fast SSD when the target is slower.
+NEEDS: Loading time
+names checked in: the installed engine
 SEE: Streaming; Loading time
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=I%2FO

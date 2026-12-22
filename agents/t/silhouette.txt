@@ -1,4 +1,4 @@
-Silhouette [General, core]
+Silhouette [General, core, Useful]
 PLAIN: The outline of an object seen as a flat solid shape, usually black, with no interior detail.
 DO: Check the silhouette in a flat black fill from the main camera angles.
 NAMES: Blender prop View3DShading.light

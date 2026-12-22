@@ -1,4 +1,4 @@
-Reference Viewer [Unreal, pro]
+Reference Viewer [Unreal, pro, Useful]
 PLAIN: A graph tool that shows which assets a chosen asset references and which assets reference it.
 ASK: Open the Reference Viewer to see why this asset pulls in so much.
 SEE: Hard reference; Size Map; Soft reference

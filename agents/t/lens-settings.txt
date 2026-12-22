@@ -1,4 +1,4 @@
-Lens settings [Unreal, pro]
+Lens settings [Unreal, pro, Useful]
 PLAIN: The Cine Camera's lens group: focal-length and f-stop limits, closest focus distance, anamorphic squeeze and blade count; the current focal length and aperture are set on the camera.
 ASK: Set Lens settings to 35mm at f/2.8.
 SEE: Cine Camera Actor; Focal length; Aperture

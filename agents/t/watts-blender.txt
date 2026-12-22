@@ -1,4 +1,4 @@
-Watts (Blender) [Blender, core]
+Watts (Blender) [Blender, core, Reference]
 PLAIN: Blender's unit for lamp power.
 DO: Enter Blender lamp power in watts and judge by test render, since watts are radiant power.
 NAMES: Blender prop PointLight.energy; Blender prop AreaLight.energy; Blender prop SunLight.energy

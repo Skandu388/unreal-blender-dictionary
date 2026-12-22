@@ -1,4 +1,4 @@
-Recommended spec [General, core]
+Recommended spec [General, core, Reference]
 PLAIN: The machine on which the game is meant to run well at normal settings.
 DO: State the machine for the normal settings and prove it by running the benchmark scene there at the Epic or High preset.
 NAMES: UE console command stat unit

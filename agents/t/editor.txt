@@ -1,4 +1,4 @@
-Editor [Blender, core]
+Editor [Blender, core, Reference]
 PLAIN: One kind of window inside Blender, for example the 3D Viewport, the Timeline or the Shader Editor.
 DO: Switch an area to another editor by setting its ui_type.
 NAMES: Blender prop Area.ui_type; Blender prop Area.type

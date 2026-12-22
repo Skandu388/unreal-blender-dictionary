@@ -1,4 +1,4 @@
-Runtime virtual texture sample [Unreal, expert]
+Runtime virtual texture sample [Unreal, expert, Reference]
 PLAIN: A node that reads a cached blend of terrain or meshes at runtime so objects can pick up the ground colour.
 ASK: Use a runtime virtual texture sample so the rocks pick up the ground colour.
 SEE: Runtime virtual texturing; Landscape layer blend; Virtual texture streaming

@@ -1,4 +1,4 @@
-ID map [General, pro]
+ID map [General, pro, Useful]
 PLAIN: A flat-coloured image where each colour marks a different part of a model, so a tool can pick out and paint or tint that part alone.
 ASK: Use an ID map so the player can tint the jacket separately from the trousers.
 SEE: Channel packing; Texture sample; Mask

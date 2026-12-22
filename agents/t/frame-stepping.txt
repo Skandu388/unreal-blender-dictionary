@@ -1,5 +1,9 @@
-Frame stepping [Blender, core]
+Frame stepping [Blender, core, Reference]
 PLAIN: Moving through the animation one frame at a time.
-ASK: Frame step to check the contact pose.
+DO: Move the playhead one frame at a time and read the frame number to check an action.
+NAMES: Blender prop Scene.frame_current; Blender prop Scene.frame_step; Blender operator bpy.ops.screen.frame_jump
+VERIFY: Read scene.frame_current before and after a step: it changes by exactly 1.
+AVOID: Never judge fast action only in real-time playback.
+names checked in: the manual
 SEE: Timeline; Playback sync
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame%20stepping

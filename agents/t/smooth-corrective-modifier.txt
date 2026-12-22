@@ -1,4 +1,4 @@
-Smooth Corrective modifier [Blender, pro]
+Smooth Corrective modifier [Blender, pro, Reference]
 PLAIN: Smooths the mesh while trying to keep the original shape, and fixes bad bends after deformation.
 ASK: Add a Smooth Corrective modifier after the Armature modifier to fix the knee.
 SEE: Armature modifier; Smooth modifier; Weight paint mode

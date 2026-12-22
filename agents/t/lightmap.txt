@@ -1,4 +1,4 @@
-Lightmap [General, core]
+Lightmap [General, core, Essential]
 PLAIN: A texture stored on an object that holds its pre-calculated light and shadows.
 DO: Give each static mesh a lightmap UV and resolution, then build lighting.
 NAMES: UE prop LightMapResolution; UE prop LightMapCoordinateIndex; UE prop bOverrideLightMapRes; UE prop OverriddenLightMapRes

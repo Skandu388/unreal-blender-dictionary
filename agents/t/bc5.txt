@@ -1,4 +1,4 @@
-BC5 [General, pro]
+BC5 [General, pro, Useful]
 PLAIN: A compression format for two channels, the standard for normal maps (the third direction is calculated).
 DO: Use BC5 for normal maps.
 NAMES: UE value TC_Normalmap

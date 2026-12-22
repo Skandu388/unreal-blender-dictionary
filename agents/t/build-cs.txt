@@ -1,4 +1,4 @@
-Build.cs [Unreal, core]
+Build.cs [Unreal, core, Useful]
 PLAIN: A small C# file next to a module that lists the other modules and settings it depends on.
 DO: Edit ModuleName.Build.cs and add each dependency to PublicDependencyModuleNames or PrivateDependencyModuleNames.
 NAMES: UE class ModuleRules; UE property ModuleRules.PublicDependencyModuleNames; UE property ModuleRules.PrivateDependencyModuleNames

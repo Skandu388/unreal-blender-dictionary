@@ -1,5 +1,10 @@
-Pacing [General, core]
+Pacing [General, core, Useful]
 PLAIN: The speed at which a story is told.
-ASK: Add a quiet courtyard after the fight to fix the pacing.
+DO: Set the length of shots and beats to match the wanted speed and compare to the plan.
+NAMES: none needed
+VERIFY: The average shot length across the film equals the plan within a second.
+AVOID: Never judge pacing from the script; judge it from the played animatic.
+NEEDS: Animatic
+no names checked
 SEE: Beat; Cut; Animatic
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pacing

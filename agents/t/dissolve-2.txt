@@ -1,4 +1,4 @@
-Dissolve [General, pro]
+Dissolve [General, pro, Reference]
 PLAIN: Making a shape burn or fade away by cutting its edges with a noise pattern: each pixel is dropped once a rising cut-off value passes its noise value.
 ASK: Dissolve the portal edge with an erosion mask and a bright orange rim.
 SEE: Transition; Cut; Distortion

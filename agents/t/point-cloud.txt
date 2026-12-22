@@ -1,4 +1,4 @@
-Point cloud [Blender, pro]
+Point cloud [Blender, pro, Reference]
 PLAIN: An object made of individual points with no edges or faces, each able to carry attributes such as position and colour.
 ASK: Turn the scatter result into a point cloud and render it as small spheres.
 SEE: Distribute Points on Faces; Instance on Points; Attribute

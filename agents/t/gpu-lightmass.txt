@@ -1,4 +1,4 @@
-GPU Lightmass [Unreal, pro]
+GPU Lightmass [Unreal, pro, Useful]
 PLAIN: A Beta plugin that bakes lighting using the graphics card's ray tracing (DXR), much faster than the old CPU Lightmass.
 DO: Enable the GPU Lightmass plugin and bake with it.
 NAMES: UE plugin GPULightmass; UE menu Build > Build Lighting Only

@@ -1,4 +1,4 @@
-Foot sliding [Unreal, core]
+Foot sliding [Unreal, core, Essential]
 PLAIN: The error where a planted foot slides over the ground because the animation does not match how fast the character really moves.
 DO: Match the playback speed to the movement speed, or add a Stride Warping node, so a planted foot stays fixed.
 NAMES: UE struct FAnimNode_StrideWarping; UE node Stride Warping; UE node Foot Placement; UE class UAnimationWarpingLibrary

@@ -1,5 +1,10 @@
-Lumen scene [Unreal, pro]
+Lumen scene [Unreal, pro, Essential]
 PLAIN: A simplified copy of the world that Lumen keeps for tracing rays, made from simple mesh cards and distance fields rather than full detail.
-ASK: Open the Lumen Scene view to see why the corridor looks dark.
+DO: Open the Lumen Scene visualization and fix meshes that show black.
+NAMES: UE cvar r.Lumen.Visualize; UE cvar r.LumenScene.SurfaceCache.Freeze
+VERIFY: Visualized scene must match the geometry.
+AVOID: Do not ignore thin walls.
+NEEDS: Mesh cards
+names checked in: the installed engine
 SEE: Surface cache; Mesh cards; Software ray tracing
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lumen%20scene

@@ -1,4 +1,4 @@
-Frame budget [General, core]
+Frame budget [General, core, Essential]
 PLAIN: The most time one picture may take to hit the target speed: about 16.6 ms per frame at 60 frames per second.
 DO: Convert the target frame rate to milliseconds (1000 divided by fps) and compare each stat unit line against it.
 NAMES: UE console command stat unit

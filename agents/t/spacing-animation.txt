@@ -1,4 +1,4 @@
-Spacing (animation) [General, core]
+Spacing (animation) [General, core, Reference]
 PLAIN: In animation, the gaps between an object's positions on successive frames.
 DO: Set the distance between positions on successive frames: small gaps near the ease, larger in the fast part.
 NAMES: Blender operator bpy.ops.pose.paths_calculate

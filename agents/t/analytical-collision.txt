@@ -1,4 +1,4 @@
-Analytical collision [Unreal, pro]
+Analytical collision [Unreal, pro, Useful]
 PLAIN: Collision against simple shapes such as a plane, box or sphere that you describe with numbers.
 ASK: Use an analytical plane collision at height zero for the spark bounce.
 SEE: Depth buffer collision; Distance field collision; Collision

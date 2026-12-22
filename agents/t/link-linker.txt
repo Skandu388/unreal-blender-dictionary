@@ -1,5 +1,10 @@
-Link (linker) [General, pro]
+Link (linker) [General, pro, Useful]
 PLAIN: The last step of a program build, where a linker combines the compiled pieces (object files and libraries) into one program or library and matches up the names they use from each...
-ASK: The link step fails; check the missing module.
+DO: On a link error, read the unresolved symbol name, find its module in the .Build.cs dependencies and add the module.
+NAMES: UE file <Module>.Build.cs; UE property PublicDependencyModuleNames; UE property PrivateDependencyModuleNames
+VERIFY: The rebuild finishes without LNK2019 or LNK2001 lines.
+AVOID: Never add modules blindly; add the one that owns the symbol.
+NEEDS: Build
+names checked in: the installed engine
 SEE: Compile; Build; Incremental build
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Link%20%28linker%29

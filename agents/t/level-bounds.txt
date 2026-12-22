@@ -1,5 +1,10 @@
-Level bounds [Unreal, pro]
+Level bounds [Unreal, pro, Essential]
 PLAIN: The box that surrounds all actors in a level.
-ASK: Find the stray actor that makes the level bounds huge.
+DO: Place or read the Level Bounds actor so it encloses the whole playable level.
+NAMES: UE class ALevelBounds
+VERIFY: The actor's box in the viewport encloses all gameplay actors.
+AVOID: Do not size the bounds to include distant backdrop.
+NEEDS: Playable area
+names checked in: the installed engine
 SEE: World Partition; Large World Coordinates; Lightmass Importance Volume
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Level%20bounds

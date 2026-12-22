@@ -1,4 +1,4 @@
-Build settings [Unreal, pro]
+Build settings [Unreal, pro, Useful]
 PLAIN: A group of static mesh options that control how the engine builds the mesh from the source file, such as recompute normals, lightmap generation and removing degenerate triangles.
 DO: Set Build Settings on the Static Mesh: recompute normals and tangents, lightmap UVs, build scale.
 NAMES: UE struct FMeshBuildSettings; UE prop bRecomputeNormals; UE prop bRecomputeTangents; UE prop bGenerateLightmapUVs; UE prop BuildScale3D

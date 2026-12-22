@@ -1,4 +1,4 @@
-Global shader parameter [Unreal, expert]
+Global shader parameter [Unreal, expert, Reference]
 PLAIN: A value kept once for the whole scene that any shader can read.
 ASK: Share the time-of-day value with every Material through a Material Parameter Collection.
 SEE: Material Parameter Collection; Parameter

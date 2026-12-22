@@ -1,4 +1,4 @@
-Widget Component [Unreal, pro]
+Widget Component [Unreal, pro, Useful]
 PLAIN: A Component that shows a UI widget inside the 3D world, such as a health bar above an enemy.
 DO: Add UWidgetComponent to an Actor, set Widget Class and Space (World or Screen).
 NAMES: UE class UWidgetComponent; UE function UWidgetComponent::SetWidgetClass; UE property UWidgetComponent::DrawSize

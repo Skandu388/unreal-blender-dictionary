@@ -1,4 +1,4 @@
-Chaos Visual Debugger [Unreal, pro]
+Chaos Visual Debugger [Unreal, pro, Reference]
 PLAIN: A tool inside the editor and also a separate program that records a Chaos physics simulation so you can replay it frame by frame and see bodies, contacts and forces.
 ASK: Record the jitter with the Chaos Visual Debugger so we can see the contacts.
 SEE: Chaos Physics; Sub-stepping; Collision

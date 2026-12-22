@@ -1,4 +1,4 @@
-Index [Blender, pro]
+Index [Blender, pro, Reference]
 PLAIN: A node that gives each element its position number in the list, starting from zero.
 ASK: Use Index modulo 2 to select every second point.
 SEE: Fields; Attribute; Domain

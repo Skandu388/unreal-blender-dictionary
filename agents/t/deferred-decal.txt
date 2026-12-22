@@ -1,4 +1,4 @@
-Deferred decal [Unreal, pro]
+Deferred decal [Unreal, pro, Useful]
 PLAIN: A Material projected like a stamp onto surfaces in the scene, used for bullet holes, blood, dirt and signs.
 DO: Set Material Domain to Deferred Decal and place a decal actor over the surface.
 NAMES: UE enum EMaterialDomain MD_DeferredDecal

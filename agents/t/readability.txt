@@ -1,4 +1,4 @@
-Readability [General, core]
+Readability [General, core, Useful]
 PLAIN: How easily you can tell the important shapes and objects apart in an image.
 DO: Check silhouettes and key shapes with a grey-scale screenshot at small size.
 NAMES: none needed

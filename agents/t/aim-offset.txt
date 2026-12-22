@@ -1,5 +1,10 @@
-Aim Offset [Unreal, pro]
+Aim Offset [Unreal, pro, Essential]
 PLAIN: A special additive blend space that turns the body toward where the player is aiming, using pitch and yaw.
-ASK: Create an Aim Offset with pitch and yaw so the rifle follows the camera.
+DO: Create an Aim Offset asset with aim poses at the axis extremes and add it with a Rotation Offset Blend Space node, fed by yaw and pitch.
+NAMES: UE class UAimOffsetBlendSpace; UE struct FAnimNode_RotationOffsetBlendSpace; UE class UAnimGraphNode_RotationOffsetBlendSpace
+VERIFY: Set yaw and pitch in the preview; the upper body turns toward the aim and the legs stay.
+AVOID: Do not build the poses from non-additive clips.
+NEEDS: Additive animation; Blend Space
+names checked in: the installed engine
 SEE: Blend Space; Additive animation; Reference pose
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Aim%20Offset

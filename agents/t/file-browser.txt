@@ -1,4 +1,4 @@
-File Browser [Blender, core]
+File Browser [Blender, core, Reference]
 PLAIN: The editor for opening, saving, importing and exporting files, with folders, bookmarks and previews.
 DO: Pass explicit file paths to the file operators; the browser only picks them.
 NAMES: Blender API bpy.types.SpaceFileBrowser

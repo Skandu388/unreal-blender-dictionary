@@ -1,4 +1,4 @@
-Player Start [Unreal, core]
+Player Start [Unreal, core, Useful]
 PLAIN: A marker Actor in the level showing where a player may appear.
 DO: Place APlayerStart actors in the level; the Game Mode picks one on spawn.
 NAMES: UE class APlayerStart; UE function AGameModeBase::FindPlayerStart; UE function AGameModeBase::ChoosePlayerStart

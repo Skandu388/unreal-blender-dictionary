@@ -1,5 +1,10 @@
-Filmback [Both, core]
+Filmback [Both, core, Useful]
 PLAIN: The sensor size of a Cine Camera, in millimetres, such as Super 35 or full frame.
-ASK: Set the Filmback to Super 35 so the lens behaves like a cinema camera.
+DO: Set the camera's sensor width and height to the real camera's, so lens numbers act like the real ones.
+NAMES: Blender prop Camera.sensor_width; Blender prop Camera.sensor_height; UE struct FCameraFilmbackSettings
+VERIFY: Read the sensor values back; the field of view for a given focal length matches the real camera's published value.
+AVOID: Never change sensor size to zoom; change focal length.
+NEEDS: Focal length
+names checked in: both
 SEE: Focal length; Crop factor; Field of view
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Filmback

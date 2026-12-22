@@ -1,4 +1,5 @@
-Edge falloff [General, core]
+Edge falloff [General, core, Useful]
+SAME AS: Fresnel effect
 PLAIN: A fade that is strongest or weakest at the outline of a shape, used for glow, rim light and soft ghostly edges.
 DO: Drive opacity or emission with a Fresnel so it is strongest or weakest at the silhouette.
 NAMES: UE class UMaterialExpressionFresnel; Blender node Layer Weight; Blender node Fresnel

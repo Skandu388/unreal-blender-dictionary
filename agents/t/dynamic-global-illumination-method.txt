@@ -1,4 +1,4 @@
-Dynamic Global Illumination Method [Unreal, core]
+Dynamic Global Illumination Method [Unreal, core, Essential]
 PLAIN: The project setting that picks how bounced light is done (None, Lumen, Screen Space or a plugin).
 DO: Set the project's Dynamic Global Illumination Method to Lumen, or None when baked.
 NAMES: UE prop DynamicGlobalIlluminationMethod; UE cvar r.DynamicGlobalIlluminationMethod

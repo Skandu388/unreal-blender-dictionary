@@ -1,5 +1,10 @@
-Object pooling [Unreal, pro]
+Object pooling [Unreal, pro, Useful]
 PLAIN: Keeping a set of ready objects, such as bullets, and reusing them instead of creating and destroying them each time.
-ASK: Turn on pooling for the bullet impact effect so a machine gun does not cause hitches.
+DO: Create the objects once, deactivate instead of destroy, and reuse them from the pool.
+NAMES: UE class UNiagaraComponent
+VERIFY: stat game shows no spawn spikes and object counts stay flat during play.
+AVOID: Never forget to reset the state when reusing.
+NEEDS: Disable tick
+names checked in: the installed engine
 SEE: Spawn; Garbage collection; Hitch
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Object%20pooling

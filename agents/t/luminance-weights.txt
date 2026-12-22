@@ -1,4 +1,4 @@
-Luminance weights [General, pro]
+Luminance weights [General, pro, Reference]
 PLAIN: The factors used to turn red, green and blue into one grey value; for Rec.
 ASK: Convert to greyscale using the standard luminance weights 0.2126, 0.7152, 0.0722.
 SEE: Luminance; RGB

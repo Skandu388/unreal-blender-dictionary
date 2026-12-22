@@ -1,4 +1,4 @@
-Custom node [Unreal, pro]
+Custom node [Unreal, pro, Useful]
 PLAIN: A node where you write a few lines of shader code yourself.
 DO: Add a Custom node with an HLSL snippet only when no existing node does the maths.
 NAMES: UE class UMaterialExpressionCustom

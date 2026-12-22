@@ -1,4 +1,5 @@
-Spatial denoising [General, expert]
+Spatial denoising [General, expert, Reference]
+SAME AS: Denoising
 PLAIN: Reducing noise in a picture using the neighbouring pixels of the same frame.
 ASK: Use spatial denoising on the reflections only.
 SEE: Denoiser; Temporal accumulation

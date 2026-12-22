@@ -1,5 +1,10 @@
-Physics cost [General, pro]
+Physics cost [General, pro, Reference]
 PLAIN: Simulating physical objects and checking collisions costs processing time, more so for exact shapes.
-ASK: Check the physics cost of the 300 crates and use simple collision.
+DO: Count simulated bodies and check collision complexity; simplify collision shapes and let far bodies sleep.
+NAMES: UE console command stat physics; UE console command stat game
+VERIFY: stat physics: time falls after fewer bodies or simpler shapes.
+AVOID: Never use per-polygon collision for moving objects.
+NEEDS: stat game
+names checked in: the installed engine
 SEE: Game thread; Tick; Draw call
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Physics%20cost

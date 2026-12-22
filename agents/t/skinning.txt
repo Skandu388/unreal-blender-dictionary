@@ -1,5 +1,10 @@
-Skinning [General, core]
+Skinning [General, core, Essential]
 PLAIN: Attaching a model's surface to the bones so it follows them when they move.
-ASK: Skin the mesh to the armature with automatic weights, then fix the shoulders.
+DO: Assign vertex weights per bone and normalize them so every vertex sums to 1 over at most four influences.
+NAMES: Blender operator bpy.ops.object.vertex_group_normalize_all; Blender operator bpy.ops.object.parent_set; Blender prop use_deform
+VERIFY: Posing the armature in Blender bends the mesh with no vertex left behind.
+AVOID: Do not leave unweighted vertices.
+NEEDS: Skeleton
+names checked in: the manual
 SEE: Armature; Skeletal Mesh; Skin weights
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Skinning

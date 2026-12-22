@@ -1,4 +1,4 @@
-Detail texturing [General, pro]
+Detail texturing [General, pro, Useful]
 PLAIN: Adding a small, tiling texture on top of a larger one so close-up views have fine grain.
 ASK: Add a detail texture to the concrete so it stays sharp when the camera is close.
 SEE: Tiling breakup; Macro variation; Texture sample

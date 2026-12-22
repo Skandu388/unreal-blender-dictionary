@@ -1,4 +1,4 @@
-DXT [General, pro]
+DXT [General, pro, Reference]
 PLAIN: The old family name for block compression formats DXT1, DXT3 and DXT5, now called BC1, BC2 and BC3.
 DO: Treat DXT1/DXT3/DXT5 as the older names of BC1/BC2/BC3 formats.
 NAMES: UE value TC_Default

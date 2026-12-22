@@ -1,4 +1,4 @@
-Damage threshold [Unreal, expert]
+Damage threshold [Unreal, expert, Reference]
 PLAIN: The amount of strain a cluster can take before it breaks.
 ASK: Lower the damage threshold so the wall breaks from one rocket.
 SEE: Strain; Clusters; Chaos Destruction

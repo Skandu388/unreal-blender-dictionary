@@ -1,5 +1,10 @@
-Connected bones [Blender, pro]
+Connected bones [Blender, pro, Reference]
 PLAIN: A bone whose head sits exactly at its parent's tail, so the two are joined.
-ASK: Connect the bones of the leg chain so IK works properly.
+DO: Enable Connected on a child bone so its head sits at the parent's tail.
+NAMES: Blender prop EditBone.use_connect
+VERIFY: Read edit_bone.use_connect; it is True and the child's head equals the parent's tail.
+AVOID: Do not connect bones that need to slide on their own.
+NEEDS: Parent bone
+names checked in: both
 SEE: Bone; Hierarchy; Inverse kinematics
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Connected%20bones

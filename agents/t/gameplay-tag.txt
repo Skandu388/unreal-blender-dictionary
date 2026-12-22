@@ -1,4 +1,4 @@
-Gameplay Tag [Unreal, core]
+Gameplay Tag [Unreal, core, Essential]
 PLAIN: A hierarchical label such as Damage.Fire or State.Stunned that you attach to things to describe them.
 DO: Add tags in Project Settings > GameplayTags or .ini and use FGameplayTag variables.
 NAMES: UE struct FGameplayTag; UE struct FGameplayTagContainer; UE function FGameplayTag::RequestGameplayTag; UE class UGameplayTagsManager

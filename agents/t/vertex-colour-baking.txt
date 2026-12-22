@@ -1,4 +1,4 @@
-Vertex colour baking [Blender, pro]
+Vertex colour baking [Blender, pro, Reference]
 PLAIN: Storing a baked result as colours on the model's points instead of in an image.
 DO: Set the bake target to Active Color Attribute.
 NAMES: Blender prop BakeSettings.target; Blender node ShaderNodeVertexColor; Blender operator bpy.ops.object.bake

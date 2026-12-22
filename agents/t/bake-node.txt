@@ -1,4 +1,4 @@
-Bake node [Blender, pro]
+Bake node [Blender, pro, Useful]
 PLAIN: A Geometry Nodes node that saves its input result to disk or memory so it is not recalculated.
 ASK: Add a Bake node after the simulation zone and bake it to disk.
 SEE: Simulation zone; Bake; Geometry Nodes

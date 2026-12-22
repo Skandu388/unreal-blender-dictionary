@@ -1,4 +1,4 @@
-Fill light [General, core]
+Fill light [General, core, Essential]
 PLAIN: A dimmer light, opposite the key, that softens the dark shadows the key makes.
 DO: Add a dimmer light opposite the key so shadows keep detail.
 NAMES: UE class ARectLight; Blender type AreaLight; UE prop Intensity

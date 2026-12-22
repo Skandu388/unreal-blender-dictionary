@@ -1,4 +1,4 @@
-Pedestal [General, pro]
+Pedestal [General, pro, Reference]
 PLAIN: Moving the whole camera straight up or down while the lens stays pointed the same way.
 ASK: Pedestal up to show the crowd.
 SEE: Tilt; Crane shot; Truck

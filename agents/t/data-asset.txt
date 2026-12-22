@@ -1,4 +1,4 @@
-Data Asset [Unreal, core]
+Data Asset [Unreal, core, Essential]
 PLAIN: A project file that holds a set of values (numbers, names, asset links) with no behaviour of its own, defined by a class.
 DO: Subclass UDataAsset or UPrimaryDataAsset and create instances in the Content Browser.
 NAMES: UE class UDataAsset; UE class UPrimaryDataAsset

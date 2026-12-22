@@ -1,4 +1,4 @@
-Match cut [General, pro]
+Match cut [General, pro, Reference]
 PLAIN: A cut between two shots linked because their composition matches through the action or subject.
 ASK: Do a match cut from the moon to the lamp.
 SEE: Cut; Continuity

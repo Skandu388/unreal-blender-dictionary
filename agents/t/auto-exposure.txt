@@ -1,4 +1,4 @@
-Auto exposure [Unreal, core]
+Auto exposure [Unreal, core, Essential]
 PLAIN: A feature that adjusts the picture's brightness automatically, like eyes entering a dark room (eye adaptation).
 DO: Choose the auto exposure method and set the minimum and maximum brightness, or lock them equal for fixed exposure.
 NAMES: UE struct FPostProcessSettings AutoExposureMethod; UE prop AutoExposureMinBrightness; UE prop AutoExposureMaxBrightness; UE prop AutoExposureBias; UE cvar r.DefaultFeature.AutoExposure

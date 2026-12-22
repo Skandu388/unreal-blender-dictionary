@@ -1,4 +1,4 @@
-In-between [General, core]
+In-between [General, core, Reference]
 PLAIN: A frame made between two keyframes to create the illusion of smooth movement.
 DO: Fill the frames between two keys by hand or by interpolation until the move reads smooth.
 NAMES: Blender operator bpy.ops.graph.interpolation_type; Blender prop Keyframe.interpolation

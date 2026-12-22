@@ -1,4 +1,5 @@
-Bump offset [Unreal, pro]
+Bump offset [Unreal, pro, Reference]
+USE INSTEAD: Parallax occlusion mapping
 PLAIN: A cheap parallax node that shifts UVs by a height texture to fake depth.
 DO: Add a Bump Offset node with a height texture and feed its output as the UV of other texture samples.
 NAMES: UE class UMaterialExpressionBumpOffset

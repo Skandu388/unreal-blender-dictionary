@@ -1,4 +1,4 @@
-Quality preset [Unreal, core]
+Quality preset [Unreal, core, Useful]
 PLAIN: A named bundle of graphics settings the player chooses from.
 DO: Define each preset (Low to Epic) as a set of scalability levels, expose it in a menu and store the choice.
 NAMES: UE class UGameUserSettings; UE function UGameUserSettings::SetOverallScalabilityLevel; UE console command sg.ResolutionQuality

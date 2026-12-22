@@ -1,4 +1,5 @@
-Distance field shadows [Unreal, pro]
+Distance field shadows [Unreal, pro, Reference]
+USE INSTEAD: Virtual Shadow Maps
 PLAIN: Shadows made from distance fields, giving long soft shadows cheaply, mostly for far distances.
 DO: Enable distance field shadows on the light and ensure meshes have fields.
 NAMES: UE prop bUseRayTracedDistanceFieldShadows; UE cvar r.DistanceFieldShadowing; UE prop bAffectDistanceFieldLighting

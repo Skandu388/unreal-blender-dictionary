@@ -1,4 +1,4 @@
-Specular/glossiness workflow [General, pro]
+Specular/glossiness workflow [General, pro, Reference]
 PLAIN: A way to describe a material by diffuse colour, a specular (reflection) colour map and a gloss map.
 DO: Convert specular/glossiness maps to Base Color, Metallic and Roughness before use.
 NAMES: Blender node ShaderNodeBsdfPrincipled; UE material property Roughness

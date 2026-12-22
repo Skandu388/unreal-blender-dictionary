@@ -1,4 +1,4 @@
-Instance [Blender, core]
+Instance [Blender, core, Useful]
 PLAIN: Instances are copies that all point at one shape without storing it again; realised geometry is real, separate copies that can each be changed.
 DO: Use instances, not copies, for repeats, and only realize when each must differ.
 NAMES: Blender operator bpy.ops.object.duplicate_move_linked; Blender prop Object.instance_type

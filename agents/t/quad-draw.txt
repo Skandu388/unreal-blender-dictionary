@@ -1,4 +1,4 @@
-Quad draw [General, core]
+Quad draw [General, core, Essential]
 PLAIN: The Maya name for hand retopology by clicking out quads on a sculpt.
 DO: Build clean quad retopology over the sculpt with Poly Build and face snapping.
 NAMES: Blender tool builtin.poly_build; Blender prop ToolSettings.use_snap; Blender prop ToolSettings.snap_elements; Blender prop Overlay.show_retopology

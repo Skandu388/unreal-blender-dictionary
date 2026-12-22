@@ -1,4 +1,4 @@
-Mesh Deform modifier [Blender, expert]
+Mesh Deform modifier [Blender, expert, Reference]
 PLAIN: Deforms a mesh using another cage mesh around it.
 ASK: Bind the hair mesh to a low-poly cage with a Mesh Deform modifier.
 SEE: Lattice modifier; Surface Deform modifier; Armature modifier

@@ -1,4 +1,4 @@
-Mip bleeding [General, pro]
+Mip bleeding [General, pro, Reference]
 PLAIN: Colour from a neighbouring island creeping in at small mip levels, where pixels are averaged.
 DO: Add padding between islands so lower mips do not mix neighbours.
 NAMES: Blender prop BakeSettings.margin; Blender operator bpy.ops.uv.pack_islands

@@ -1,5 +1,10 @@
-Damped Track [Blender, pro]
+Damped Track [Blender, pro, Reference]
 PLAIN: Constraints that make a bone or object point at a target, used for eyes, heads and turrets.
-ASK: Add a Damped Track on each eye bone aimed at one look-at control.
+DO: Add a Damped Track constraint to the bone, pick the target and track axis so the bone aims at it.
+NAMES: Blender constraint Damped Track; Blender prop DampedTrackConstraint.track_axis
+VERIFY: Move the target; the bone's chosen axis points at it without twisting around that axis.
+AVOID: Do not choose an axis that does not run along the bone.
+NEEDS: Eye rig
+names checked in: both
 SEE: Constraint; Eye rig; Aim Offset
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Damped%20Track

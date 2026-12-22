@@ -1,4 +1,4 @@
-UV0 Settings [Unreal, expert]
+UV0 Settings [Unreal, expert, Reference]
 PLAIN: The Ribbon renderer's settings for how a texture is laid along the first set of texture coordinates of a ribbon.
 ASK: Turn on UV0 Tiling Distance so the stripe texture does not stretch on the trail.
 SEE: Ribbon renderer; Ribbon Width; Panner

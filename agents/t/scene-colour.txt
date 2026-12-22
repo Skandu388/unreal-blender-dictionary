@@ -1,4 +1,4 @@
-Scene colour [Unreal, pro]
+Scene colour [Unreal, pro, Useful]
 PLAIN: A node that reads the picture drawn so far, used for glass, distortion and heat haze.
 DO: Add a Scene Color node on a Translucent material to read what is behind it.
 NAMES: UE class UMaterialExpressionSceneColor

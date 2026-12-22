@@ -1,4 +1,4 @@
-Possessable [Unreal, pro]
+Possessable [Unreal, pro, Useful]
 PLAIN: An actor that already exists in the level and Sequencer takes control of it.
 ASK: Make the door a Possessable so Sequencer animates the one in the level.
 SEE: Spawnable; Binding; Sequencer

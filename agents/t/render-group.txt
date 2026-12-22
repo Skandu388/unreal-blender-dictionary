@@ -1,4 +1,4 @@
-Render group [Unreal, core]
+Render group [Unreal, core, Essential]
 PLAIN: The last stack group, where you choose how particles are drawn on screen.
 DO: Add renderers in the emitter's Render group; an emitter with no renderer draws nothing.
 NAMES: UE class UNiagaraRendererProperties

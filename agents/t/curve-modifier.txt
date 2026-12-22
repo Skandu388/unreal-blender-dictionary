@@ -1,4 +1,4 @@
-Curve modifier [Blender, pro]
+Curve modifier [Blender, pro, Reference]
 PLAIN: A modifier that bends an object along a curve.
 ASK: Add an array and a curve modifier so the fence follows the path.
 SEE: Curve; Array modifier; Lattice modifier

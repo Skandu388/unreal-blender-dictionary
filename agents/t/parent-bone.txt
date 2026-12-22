@@ -1,4 +1,4 @@
-Parent bone [Blender, core]
+Parent bone [Blender, core, Essential]
 PLAIN: The bone directly above another one in the hierarchy, whose movement the other follows.
 DO: Set each bone's parent so the bone follows it.
 NAMES: Blender prop EditBone.parent; Blender operator bpy.ops.armature.parent_set; Blender operator bpy.ops.armature.parent_clear

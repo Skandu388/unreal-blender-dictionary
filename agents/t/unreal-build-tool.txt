@@ -1,4 +1,4 @@
-Unreal Build Tool [Unreal, core]
+Unreal Build Tool [Unreal, core, Useful]
 PLAIN: The program that works out what C++ must be compiled and how, using your .Build.cs and .Target.cs files.
 DO: Run Engine/Build/BatchFiles/Build.bat <Target> <Platform> <Config> -Project=...; read the log.
 NAMES: UE file Build.bat; UE class TargetRules

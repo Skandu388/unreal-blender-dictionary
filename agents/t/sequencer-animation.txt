@@ -1,4 +1,4 @@
-Sequencer animation [Unreal, core]
+Sequencer animation [Unreal, core, Useful]
 PLAIN: Animating inside Unreal's Sequencer: putting characters, cameras and other things on tracks along a timeline.
 DO: Add a Skeletal Animation track for the actor in a Level Sequence and set the clip on it.
 NAMES: UE class UMovieSceneSkeletalAnimationTrack; UE class UMovieSceneControlRigParameterTrack

@@ -1,5 +1,10 @@
-Networking Insights [Unreal, expert]
+Networking Insights [Unreal, expert, Reference]
 PLAIN: The part of Unreal Insights that shows network traffic per object and per type.
-ASK: Use Networking Insights to find which actors send the most data.
+DO: Record a trace with the net channel and open Networking Insights to see bytes per object and per packet.
+NAMES: UE tool Unreal Insights; UE command line -trace=
+VERIFY: The packet view lists bytes per actor and per property.
+AVOID: Never judge traffic from one idle client.
+NEEDS: Unreal Insights
+names checked in: the installed engine
 SEE: Unreal Insights; Timing Insights; Telemetry
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Networking%20Insights

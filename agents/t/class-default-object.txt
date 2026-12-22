@@ -1,4 +1,4 @@
-Class Default Object [Unreal, pro]
+Class Default Object [Unreal, pro, Reference]
 PLAIN: The one template object each class keeps.
 DO: Set defaults in the constructor or Class Defaults; read with GetDefault<T>().
 NAMES: UE function GetDefault; UE function UClass::GetDefaultObject

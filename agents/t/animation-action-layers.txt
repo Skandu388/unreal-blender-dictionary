@@ -1,4 +1,4 @@
-Animation (action) layers [Blender, pro]
+Animation (action) layers [Blender, pro, Useful]
 PLAIN: Inside an action, animation is organised into layers and strips, but Blender does not show them in the interface yet.
 ASK: Check which layer and slot the keyframes are in.
 SEE: Action; Action slot; NLA Editor

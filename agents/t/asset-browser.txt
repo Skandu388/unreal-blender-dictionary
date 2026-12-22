@@ -1,4 +1,4 @@
-Asset Browser [Blender, core]
+Asset Browser [Blender, core, Useful]
 PLAIN: A Blender editor that shows saved assets such as objects, materials, poses and node groups, which you can drag into a scene.
 DO: Switch an area to the Asset Browser and pick the library to browse.
 NAMES: Blender API bpy.types.SpaceFileBrowser

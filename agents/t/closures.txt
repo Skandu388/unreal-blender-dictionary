@@ -1,4 +1,4 @@
-Closures [Blender, expert]
+Closures [Blender, expert, Reference]
 PLAIN: A zone that wraps a small piece of node logic as a reusable function, which can be passed to other node groups and run there.
 ASK: Use a Closure so the caller can pass the falloff function into the group.
 SEE: Bundles; Node group; Geometry Nodes

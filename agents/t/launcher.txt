@@ -1,4 +1,4 @@
-Launcher [General, core]
+Launcher [General, core, Reference]
 PLAIN: A program on a computer that starts one or more games instead of the game being started directly.
 DO: Provide a launcher entry that starts the game with its default arguments and shows the build version.
 NAMES: none needed

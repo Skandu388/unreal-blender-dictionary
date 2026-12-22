@@ -1,5 +1,10 @@
-Final gather [Unreal, expert]
+Final gather [Unreal, expert, Reference]
 PLAIN: The step where Lumen collects light for each pixel to make the final smooth diffuse bounce light, including colour bleed.
-ASK: Lower the Lumen final gather quality for the console target.
+DO: Tune Lumen Final Gather Quality and screen traces.
+NAMES: UE prop LumenFinalGatherQuality; UE cvar r.Lumen.ScreenProbeGather.ScreenTraces
+VERIFY: Noise must reduce as quality rises.
+AVOID: Do not raise too far.
+NEEDS: Lumen quality settings
+names checked in: the installed engine
 SEE: Lumen; Denoising; Screen space global illumination
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Final%20gather

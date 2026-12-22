@@ -1,4 +1,4 @@
-Crane shot [General, pro]
+Crane shot [General, pro, Reference]
 PLAIN: A shot taken by a camera mounted on a moving crane or jib arm.
 ASK: End with a crane shot rising over the town.
 SEE: Camera Rig Crane; Pedestal; Camera move

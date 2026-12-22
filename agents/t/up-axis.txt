@@ -1,5 +1,10 @@
-Up axis [General, core]
+Up axis [General, core, Useful]
 PLAIN: A convention where the vertical direction is the Z axis.
-ASK: Export the model with Z as the up axis so it does not arrive lying on its back in Unreal.
+DO: Export with the axis settings that make Z up in Unreal and check the orientation after import.
+NAMES: Blender prop axis_forward; Blender prop axis_up; Blender prop bake_space_transform
+VERIFY: A cube with a marked top face stands upright and faces the right way in the engine.
+AVOID: Do not rotate the object in the engine to fix the export.
+NEEDS: Scale and units
+names checked in: the manual
 SEE: X, Y and Z; Handedness; Forward axis
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Up%20axis

@@ -1,4 +1,4 @@
-Material Instance Editor [Unreal, core]
+Material Instance Editor [Unreal, core, Useful]
 PLAIN: The simpler window for a Material Instance, which shows the parent Material's exposed settings instead of a node graph.
 DO: Open a Material Instance to tick and edit its parameter overrides in the Details panel.
 NAMES: UE class UMaterialInstanceConstant

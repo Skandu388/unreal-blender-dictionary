@@ -1,4 +1,4 @@
-Checkpoint [General, core]
+Checkpoint [General, core, Useful]
 PLAIN: A place in a level where the player starts again if they die, instead of from the beginning.
 DO: Save a checkpoint record (level, position, state) at defined triggers and restore it on respawn.
 NAMES: UE class USaveGame; UE function AGameModeBase::RestartPlayerAtPlayerStart

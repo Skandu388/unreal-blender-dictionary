@@ -1,4 +1,4 @@
-Annotate tool [Blender, core]
+Annotate tool [Blender, core, Reference]
 PLAIN: A tool for drawing quick notes on the screen that are not part of the model.
 DO: Draw review notes with the Annotate tool so they stay out of the model data.
 NAMES: Blender operator bpy.ops.gpencil.annotate; Blender tool builtin.annotate

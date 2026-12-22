@@ -1,4 +1,4 @@
-Cloth shading model [Unreal, pro]
+Cloth shading model [Unreal, pro, Useful]
 PLAIN: A shading model that adds a soft fuzzy edge glow for fabrics like velvet.
 DO: Set Shading Model to Cloth and use the Fuzz Color and Cloth inputs for woven fabric.
 NAMES: UE enum EMaterialShadingModel MSM_Cloth

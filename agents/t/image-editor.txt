@@ -1,4 +1,4 @@
-Image Editor [Blender, core]
+Image Editor [Blender, core, Useful]
 PLAIN: The editor that shows and edits images, such as textures and render results.
 DO: Open an image in the Image Editor and save or pack it before closing.
 NAMES: Blender operator bpy.ops.image.save_all_modified; Blender operator bpy.ops.image.pack

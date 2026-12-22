@@ -1,4 +1,4 @@
-Post-mortem [General, core]
+Post-mortem [General, core, Reference]
 PLAIN: A review after a project to find the causes of what went wrong, so they can be prevented next time.
 DO: Write what went well, what went wrong and the cause of each, with one action per cause.
 NAMES: none needed

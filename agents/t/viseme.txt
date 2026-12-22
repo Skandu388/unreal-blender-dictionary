@@ -1,5 +1,10 @@
-Viseme [General, pro]
+Viseme [General, pro, Reference]
 PLAIN: A mouth shape shared by several speech sounds that look alike on the face.
-ASK: Create 12 visemes as blend shapes for lip sync.
+DO: Make a shape for each viseme group and key or drive them from the audio.
+NAMES: Blender operator bpy.ops.object.shape_key_add
+VERIFY: A line of audio shows the matching mouth shape at each syllable.
+AVOID: Do not make a shape for each letter; group them.
+NEEDS: Facial rig
+names checked in: the manual
 SEE: Lip sync; Facial rig; Blend shape
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Viseme

@@ -1,4 +1,4 @@
-Poly modelling [General, core]
+Poly modelling [General, core, Useful]
 PLAIN: Building a model from polygons, shaping its surface face by face.
 DO: Shape the mesh vertex by vertex and loop by loop, keeping quads.
 NAMES: Blender operator mesh.loopcut_slide; Blender operator mesh.extrude_region_move

@@ -1,5 +1,10 @@
-MetaSounds [Unreal, core]
+MetaSounds [Unreal, core, Essential]
 PLAIN: Unreal's audio-graph system: you build a sound source from nodes that generate and process audio and respond to game events.
-ASK: Build an engine MetaSound driven by the RPM parameter.
+DO: Build the sound as a node graph in a MetaSound asset; reuse parts as Patches.
+NAMES: UE class UMetaSoundSource; UE class UMetaSoundPatch
+VERIFY: The graph compiles without errors and its output node is wired.
+AVOID: Never use a Sound Cue when sample-accurate synthesis is needed.
+NEEDS: Sound Wave
+names checked in: the installed engine
 SEE: MetaSound Source; MetaSound Patch; Audio modulation
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=MetaSounds

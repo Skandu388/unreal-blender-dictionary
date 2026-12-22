@@ -1,4 +1,4 @@
-Add Shader [Blender, pro]
+Add Shader [Blender, pro, Reference]
 PLAIN: A Blender node that adds two shaders' light together.
 DO: Add an Add Shader node and link two shaders into it to sum their light.
 NAMES: Blender node ShaderNodeAddShader

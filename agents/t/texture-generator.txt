@@ -1,4 +1,4 @@
-Texture generator [General, pro]
+Texture generator [General, pro, Reference]
 PLAIN: A tool that creates new images or masks, often using extra baked textures, such as masks for wear and dirt.
 DO: Use a generator to create masks or noise rather than painting them.
 NAMES: Blender node ShaderNodeTexNoise; Blender node ShaderNodeTexMagic

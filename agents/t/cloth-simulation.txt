@@ -1,5 +1,10 @@
-Cloth simulation [Unreal, core]
+Cloth simulation [Unreal, core, Useful]
 PLAIN: Unreal's system that makes fabric on characters, such as capes and skirts, move with physics.
-ASK: Set up cloth simulation on the cape and paint the max distance at the neck.
+DO: Create a Chaos Cloth asset for the garment mesh, paint its Max Distance, and apply it to the skeletal mesh.
+NAMES: UE class UChaosClothAsset; UE class UClothingAssetCommon; UE plugin Chaos Cloth
+VERIFY: Play with movement; the cloth swings and stays within its paint limits with no mesh crossing.
+AVOID: Do not simulate cloth with no collision on the body.
+NEEDS: Skeletal Mesh Editor
+names checked in: the installed engine
 SEE: Skeletal Mesh; Physics Asset; Vertex group
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cloth%20simulation

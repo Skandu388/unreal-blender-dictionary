@@ -1,4 +1,4 @@
-Hair for games (strand hair route) [General, pro]
+Hair for games (strand hair route) [General, pro, Useful]
 PLAIN: How realistic hair gets into a game.
 ASK: Take the hair curves from Blender as Alembic into a Groom, bind it to the head, and set the lower LODs to hair cards for weak hardware.
 SEE: Groom; Hair strands; Hair cards

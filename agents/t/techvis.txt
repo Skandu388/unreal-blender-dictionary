@@ -1,4 +1,4 @@
-Techvis [General, expert]
+Techvis [General, expert, Reference]
 PLAIN: A technical plan of how a shot could actually be filmed: camera position, lens, set size and equipment.
 ASK: Do techvis for the crane shot to check the lens and distance.
 SEE: Previs; Postvis

@@ -1,5 +1,10 @@
-Floor [General, core]
+Floor [General, core, Reference]
 PLAIN: Rounding a number down to the whole number below it.
-ASK: Use Floor of the UV times 8 to get grid cells.
+DO: Round a value down to the whole number below it, for example to find a grid cell.
+NAMES: UE node Floor; UE func FMath::FloorToInt; Blender node ShaderNodeMath operation Floor
+VERIFY: Feed 2.9: the output is 2; feed -0.1: the output is -1.
+AVOID: Never confuse with Truncate on negative values.
+NEEDS: Ceil; Frac
+names checked in: both
 SEE: Ceil; Frac
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Floor

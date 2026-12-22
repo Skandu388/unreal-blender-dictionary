@@ -1,4 +1,4 @@
-Reflections view [Unreal, pro]
+Reflections view [Unreal, pro, Reference]
 PLAIN: View mode showing only reflections with all surfaces made mirror-like.
 ASK: Use the Reflections view to check captures.
 SEE: Reflection capture; Lumen reflections; View mode

@@ -1,5 +1,10 @@
-Extract [Blender, pro]
+Extract [Blender, pro, Useful]
 PLAIN: A tool that copies a masked area (or a face set) into a new mesh object.
-ASK: Mask the jacket area and Extract it as a separate shell with some thickness.
+DO: Extract the masked or face-set region into its own mesh.
+NAMES: Blender operator bpy.ops.sculpt.paint_mask_extract; Blender operator bpy.ops.sculpt.face_set_extract
+VERIFY: New object exists with only the extracted region; original mesh remains intact.
+AVOID: Never extract before setting the thickness if the result needs one.
+NEEDS: Mask; Face Sets
+names checked in: the manual
 SEE: Mask; Face Sets
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Extract

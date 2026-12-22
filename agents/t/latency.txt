@@ -1,5 +1,10 @@
-Latency [General, core]
+Latency [General, core, Useful]
 PLAIN: The time delay between a cause and its effect.
-ASK: Cut the input latency of the controls to under 50 ms.
+DO: Measure the time between cause and visible effect, and list each queued stage.
+NAMES: UE cvar r.OneFrameThreadLag; UE cvar r.GTSyncType; UE command stat unit
+VERIFY: Timestamp the input and the first changed frame: the difference in milliseconds is below the planned limit.
+AVOID: Never judge latency by frame rate alone.
+NEEDS: Input lag; Frame time
+names checked in: the installed engine
 SEE: Input lag; Frame time; Vsync
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Latency

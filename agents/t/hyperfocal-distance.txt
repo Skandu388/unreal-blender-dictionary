@@ -1,4 +1,4 @@
-Hyperfocal distance [General, expert]
+Hyperfocal distance [General, expert, Reference]
 PLAIN: The focus distance at which everything from half that distance out to infinity is acceptably sharp.
 ASK: Focus at the hyperfocal distance so everything is sharp.
 SEE: Depth of field; Aperture

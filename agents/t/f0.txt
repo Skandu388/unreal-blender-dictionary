@@ -1,4 +1,4 @@
-F0 [General, pro]
+F0 [General, pro, Useful]
 PLAIN: How much light a surface reflects when seen straight on.
 DO: Set the specular level so non-metals reflect about the physical base amount.
 NAMES: Blender node ShaderNodeBsdfPrincipled input IOR; Blender node ShaderNodeBsdfPrincipled input IOR Level

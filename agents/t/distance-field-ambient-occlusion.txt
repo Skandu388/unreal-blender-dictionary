@@ -1,5 +1,11 @@
-Distance field ambient occlusion [Unreal, expert]
+Distance field ambient occlusion [Unreal, expert, Reference]
+USE INSTEAD: Lumen unit
 PLAIN: Soft darkening in crevices calculated from distance fields, covering large areas cheaply.
-ASK: Disable distance field ambient occlusion because Lumen does it already.
+DO: Enable distance field AO and set the occlusion distance.
+NAMES: UE cvar r.DistanceFieldAO; UE cvar r.AOQuality; UE prop bGenerateMeshDistanceFields
+VERIFY: Soft occlusion must appear in a screenshot.
+AVOID: Do not use without distance fields.
+NEEDS: Distance field
+names checked in: the installed engine
 SEE: Ambient occlusion; Distance field shadows; Distance field
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Distance%20field%20ambient%20occlusion

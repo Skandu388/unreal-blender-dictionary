@@ -1,4 +1,4 @@
-EEVEE shadows [Blender, pro]
+EEVEE shadows [Blender, pro, Useful]
 PLAIN: EEVEE's shadows use Virtual Shadow Mapping plus Shadow Map Raytracing: shadow detail only where needed, with soft shadows from tracing a few rays per light.
 DO: Enable shadows in EEVEE and adjust Shadow Pool Size and Resolution Scale.
 NAMES: Blender prop SceneEEVEE.use_shadows; Blender prop SceneEEVEE.shadow_ray_count; Blender prop SceneEEVEE.shadow_step_count; Blender prop SceneEEVEE.shadow_resolution_scale

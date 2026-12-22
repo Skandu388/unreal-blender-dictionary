@@ -1,4 +1,4 @@
-Blueprint breakpoint [Unreal, core]
+Blueprint breakpoint [Unreal, core, Useful]
 PLAIN: A marker on a node that pauses the game when execution reaches it, so you can look at values.
 DO: Select a node and press F9 to set a breakpoint, run PIE and step with F10.
 NAMES: UE menu Toggle Breakpoint; UE node Branch

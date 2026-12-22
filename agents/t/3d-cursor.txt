@@ -1,4 +1,4 @@
-3D cursor [Blender, core]
+3D cursor [Blender, core, Useful]
 PLAIN: A crosshair marker in the 3D viewport that sets where new objects appear and can act as a pivot point.
 DO: Set the 3D cursor to the wanted spot before adding objects, or snap it back to the world origin.
 NAMES: Blender operator bpy.ops.view3d.snap_cursor_to_center; Blender operator bpy.ops.view3d.snap_cursor_to_selected; Blender API Scene.cursor

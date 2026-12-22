@@ -1,4 +1,4 @@
-Vector field [General, pro]
+Vector field [General, pro, Reference]
 PLAIN: A 3D block of arrows that tells particles which way to move at each point in space.
 ASK: Use an imported vector field to make the leaves spiral around the tree.
 SEE: Curl noise; Force; VDB

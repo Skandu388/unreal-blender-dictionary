@@ -1,5 +1,10 @@
-Feature complete [General, pro]
+Feature complete [General, pro, Reference]
 PLAIN: A version that has all its planned or primary features implemented, but is not final because of bugs, performance or stability problems.
-ASK: Declare feature complete when every planned feature is in.
+DO: Check that every planned feature is implemented and tested once, and move the project to beta.
+NAMES: none needed
+VERIFY: The feature list has no open item; known bugs are listed.
+AVOID: Never call a feature complete when it has no test.
+NEEDS: Content complete
+no names checked
 SEE: Content complete; Alpha; Code freeze
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Feature%20complete

@@ -1,4 +1,4 @@
-Smooth brush [General, core]
+Smooth brush [General, core, Essential]
 PLAIN: A brush that evens out irregularities by averaging vertex positions, which also shrinks volume a little.
 DO: Relax noise and bumps with the Smooth brush asset, or hold Shift with any brush.
 NAMES: Blender brush asset Smooth

@@ -1,4 +1,4 @@
-Bisect [Blender, pro]
+Bisect [Blender, pro, Reference]
 PLAIN: Cuts a mesh along a plane you define, optionally removing one side.
 DO: Cut the mesh with a plane and remove one half or keep both.
 NAMES: Blender operator mesh.bisect

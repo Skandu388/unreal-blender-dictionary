@@ -1,5 +1,10 @@
-Nanite cost [Unreal, pro]
+Nanite cost [Unreal, pro, Essential]
 PLAIN: Nanite makes the cost of geometry depend mostly on pixels on screen, not on triangles in the scene.
-ASK: Check the Nanite cost of this level against the 60 FPS budget.
+DO: Check Nanite cost in pixels and clusters on screen; enable Nanite on dense static meshes and keep masked or translucent material costs in mind.
+NAMES: UE console variable r.Nanite.MaxPixelsPerEdge; UE console command ProfileGPU; UE console variable r.Nanite.Streaming
+VERIFY: ProfileGPU shows the Nanite passes; their time depends on screen resolution, not the triangle count.
+AVOID: Never enable Nanite on skinned or tiny meshes without measuring.
+NEEDS: GPU time
+names checked in: the installed engine
 SEE: Overdraw; LOD; Draw call
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nanite%20cost

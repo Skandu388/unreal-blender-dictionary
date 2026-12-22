@@ -1,4 +1,4 @@
-Enhanced Input [Unreal, core]
+Enhanced Input [Unreal, core, Essential]
 PLAIN: Unreal's current input system, where you describe what a player means (jump, aim) separately from which key does it.
 DO: Enable the EnhancedInput plugin, set Default Player Input Class to UEnhancedPlayerInput, add a mapping context in the local player subsystem.
 NAMES: UE class UEnhancedInputComponent; UE class UEnhancedPlayerInput; UE class UEnhancedInputLocalPlayerSubsystem; UE function UEnhancedInputLocalPlayerSubsystem::AddMappingContext

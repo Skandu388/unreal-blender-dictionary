@@ -1,4 +1,4 @@
-Shader model [General, pro]
+Shader model [General, pro, Reference]
 PLAIN: A version number for the set of shader features a graphics card and driver support.
 ASK: Use Shader Model 6 for the PC build, because Nanite is enabled for it on Windows.
 SEE: Feature level; Nanite; RHI

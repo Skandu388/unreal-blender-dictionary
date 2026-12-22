@@ -1,7 +1,7 @@
-Event Graph (Animation) [Unreal, core]
+Event Graph (Animation) [Unreal, core, Reference]
 PLAIN: The part of an Animation Blueprint that collects game information each frame, such as speed, and stores it in variables for the AnimGraph.
 DO: Put variable updates for the Animation Blueprint in its Event Graph, in the event Event Blueprint Update Animation.
-NAMES: UE event Event Blueprint Update Animation; UE function NativeThreadSafeUpdateAnimation; UE function BlueprintThreadSafeUpdateAnimation
+NAMES: UE function BlueprintUpdateAnimation; UE function NativeThreadSafeUpdateAnimation; UE function BlueprintThreadSafeUpdateAnimation
 VERIFY: Compile the Animation Blueprint; the variables in the AnimGraph change at play time (Debug the values).
 AVOID: Do not do heavy work there; prefer thread-safe update.
 NEEDS: AnimGraph; Thread-safe update

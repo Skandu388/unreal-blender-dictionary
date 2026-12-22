@@ -1,4 +1,4 @@
-Direct lighting [General, core]
+Direct lighting [General, core, Essential]
 PLAIN: Light that travels straight from a lamp to a surface, with no bounce in between.
 DO: Judge direct light alone by turning indirect and bounce off.
 NAMES: UE prop IndirectLightingIntensity; Blender prop ViewLayer.use_pass_diffuse_direct; Blender prop CyclesRenderSettings.diffuse_bounces

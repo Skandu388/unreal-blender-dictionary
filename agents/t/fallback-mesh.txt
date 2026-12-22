@@ -1,5 +1,10 @@
-Fallback mesh [Unreal, pro]
+Fallback mesh [Unreal, pro, Useful]
 PLAIN: A simplified normal mesh that Unreal keeps for a Nanite mesh, used where Nanite itself is not used, such as ray tracing or unsupported platforms.
-ASK: Check the Nanite fallback mesh is close to the real shape so ray-traced shadows look right.
+DO: Set the Fallback Relative Error (or Fallback Percent Triangles) so the non-Nanite fallback stays light.
+NAMES: UE property FallbackRelativeError; UE property FallbackPercentTriangles; UE property FallbackTarget
+VERIFY: The Static Mesh Editor shows the fallback triangle count at the intended value.
+AVOID: Do not set a heavy fallback by default.
+NEEDS: Enable Nanite
+names checked in: the installed engine
 SEE: Nanite; Auto LOD; Ray tracing
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Fallback%20mesh

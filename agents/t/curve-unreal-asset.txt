@@ -1,4 +1,4 @@
-Curve (Unreal asset) [Unreal, core]
+Curve (Unreal asset) [Unreal, core, Essential]
 PLAIN: An Unreal asset that stores a graph of how a value changes along an axis, such as time or distance.
 DO: Create a Curve asset (float, vector or linear color) and sample it with GetFloatValue.
 NAMES: UE class UCurveFloat; UE class UCurveVector; UE class UCurveLinearColor; UE function UCurveFloat::GetFloatValue

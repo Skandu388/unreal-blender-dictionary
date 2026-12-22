@@ -1,4 +1,4 @@
-Blueprint Debugger [Unreal, pro]
+Blueprint Debugger [Unreal, pro, Useful]
 PLAIN: The set of tools for stepping through, watching and tracing a running Blueprint.
 DO: Pick the instance in the Debug Object dropdown, then step with breakpoints and watches.
 NAMES: UE menu Debug Object; UE menu Toggle Breakpoint

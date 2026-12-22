@@ -1,5 +1,10 @@
-Combine meshes [Unreal, pro]
+Combine meshes [Unreal, pro, Useful]
 PLAIN: An import option that merges all meshes in an FBX into one static mesh instead of one asset for each.
-ASK: Combine meshes on import for the lamp.
+DO: Turn off Combine Static Meshes when each mesh must stay its own asset.
+NAMES: UE property bCombineMeshes; UE display name Combine Static Meshes
+VERIFY: The import creates one static mesh per mesh in the file when off, one in total when on.
+AVOID: Do not combine meshes that need separate pivots.
+NEEDS: Import settings
+names checked in: the installed engine
 SEE: Static Mesh; Import settings
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Combine%20meshes

@@ -1,4 +1,4 @@
-APIC [General, expert]
+APIC [General, expert, Reference]
 PLAIN: A newer particle-and-grid liquid method that keeps swirls better than FLIP.
 ASK: Switch the liquid to APIC to keep the swirling motion.
 SEE: FLIP; Particles vs grids

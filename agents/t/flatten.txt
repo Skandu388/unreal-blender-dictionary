@@ -1,4 +1,4 @@
-Flatten [General, core]
+Flatten [General, core, Useful]
 PLAIN: A brush that pushes vertices to an average height to make a flat surface; the 'Contrast' direction pushes them away instead.
 DO: Flatten a region toward its average plane with the Flatten/Contrast brush asset.
 NAMES: Blender brush asset Flatten/Contrast; Blender brush asset Plateau; Blender brush asset Fill/Deepen

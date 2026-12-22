@@ -1,4 +1,4 @@
-Subdivide [Blender, core]
+Subdivide [Blender, core, Useful]
 PLAIN: Cuts selected edges or faces into smaller pieces.
 DO: Subdivide selected edges or faces with the cut count set.
 NAMES: Blender operator mesh.subdivide

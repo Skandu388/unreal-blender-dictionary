@@ -1,4 +1,4 @@
-Join [Blender, core]
+Join [Blender, core, Reference]
 PLAIN: Combines multiple objects into one mesh.
 DO: Join the selected objects into the active object.
 NAMES: Blender operator object.join

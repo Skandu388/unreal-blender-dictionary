@@ -1,4 +1,4 @@
-Bump node [Blender, core]
+Bump node [Blender, core, Reference]
 PLAIN: A Blender node that turns a height map into a fake bumpy normal.
 DO: Add a Bump node, feed it a height texture and link its Normal output to the BSDF Normal input.
 NAMES: Blender node ShaderNodeBump

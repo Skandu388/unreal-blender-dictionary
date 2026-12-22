@@ -1,5 +1,10 @@
-Level Instance [Unreal, pro]
+Level Instance [Unreal, pro, Useful]
 PLAIN: A group of actors saved as its own level file that you place into another level like a stamp.
-ASK: Turn this farmhouse into a Level Instance and place it five times along the road.
+DO: Place a Level Instance to reuse a level piece, and edit the source level once.
+NAMES: UE class ALevelInstance; UE class ULevelInstanceSubsystem
+VERIFY: Changing the source level changes every placed instance.
+AVOID: Do not copy the level piece by hand.
+NEEDS: Packed Level Actor
+names checked in: the installed engine
 SEE: Packed Level Actor; One file per actor; Prefab
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Level%20Instance

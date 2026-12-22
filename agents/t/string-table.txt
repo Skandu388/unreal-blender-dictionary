@@ -1,4 +1,4 @@
-String table [Unreal, pro]
+String table [Unreal, pro, Useful]
 PLAIN: An asset listing text strings by key, so text is stored in one place and referenced by key.
 ASK: Move the menu text into a String table.
 SEE: FText; Localisation

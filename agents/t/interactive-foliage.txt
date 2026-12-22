@@ -1,5 +1,10 @@
-Interactive foliage [Unreal, pro]
+Interactive foliage [Unreal, pro, Useful]
 PLAIN: Plants that bend and spring back when something touches them.
-ASK: Make the tall grass interactive so it bends as the player walks.
+DO: Place an Interactive Foliage Actor and tune stiffness, damping and impulse scale for the reaction.
+NAMES: UE class AInteractiveFoliageActor; UE property FoliageStiffness; UE property FoliageDamping; UE property FoliageTouchImpulseScale; UE property FoliageDamageImpulseScale
+VERIFY: Walk into the actor: it bends and springs back; reading the stiffness value back gives the set number.
+AVOID: Do not use interactive actors for whole forests.
+NEEDS: Foliage type
+names checked in: the installed engine
 SEE: Foliage wind; Foliage mode; Runtime Virtual Texture
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Interactive%20foliage

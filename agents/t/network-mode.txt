@@ -1,4 +1,4 @@
-Network mode [Unreal, pro]
+Network mode [Unreal, pro, Useful]
 PLAIN: Whether this running copy of the game is standalone, a listen server, a dedicated server or a client.
 DO: Read GetNetMode to branch behaviour.
 NAMES: UE enum ENetMode; UE function AActor::GetNetMode; UE enum value NM_Standalone

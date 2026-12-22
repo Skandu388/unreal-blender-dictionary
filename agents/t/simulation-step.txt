@@ -1,4 +1,5 @@
-Simulation step [General, pro]
+Simulation step [General, pro, Reference]
+SAME AS: Fixed time step
 PLAIN: One slice of time that a physics or other simulation advances by.
 ASK: Use four simulation substeps per frame so the stack of boxes stays stable.
 SEE: Fixed time step; Tick

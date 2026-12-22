@@ -1,4 +1,4 @@
-Genlock [General, pro]
+Genlock [General, pro, Reference]
 PLAIN: A reference signal that locks several cameras and screens to the same frame timing.
 ASK: Genlock the camera and the render nodes to stop flicker.
 SEE: Timecode; nDisplay; ICVFX

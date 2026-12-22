@@ -1,4 +1,4 @@
-Mesh cleaning [Blender, core]
+Mesh cleaning [Blender, core, Useful]
 PLAIN: Tidying a mesh: merging points that sit on top of each other, deleting loose pieces and removing tiny faces.
 DO: Run the Clean up operators in order: loose, doubles, degenerate, holes.
 NAMES: Blender operator mesh.delete_loose; Blender operator mesh.remove_doubles; Blender operator mesh.dissolve_degenerate; Blender operator mesh.fill_holes

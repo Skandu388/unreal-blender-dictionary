@@ -1,4 +1,4 @@
-Cover a large area with one tiling texture [General, core]
+Cover a large area with one tiling texture [General, core, Essential]
 PLAIN: One well made texture that repeats without a visible seam can dress a whole courtyard floor or wall, so a big level does not need a unique picture for every surface.
 DO: Make a seamless texture, test it on a sphere and a cylinder, scale its coordinates to a believable real size, and break repeats with a larger second-scale layer or decals.
 NAMES: UE class UMaterialExpressionTextureCoordinate; UE class UMaterialExpressionScalarParameter; UE class UMaterialInstanceConstant

@@ -1,4 +1,4 @@
-Merge [Blender, core]
+Merge [Blender, core, Useful]
 PLAIN: Joins selected vertices into one at a chosen location.
 DO: Merge selected vertices at the centre, first, last or cursor.
 NAMES: Blender operator mesh.merge; Blender operator mesh.remove_doubles

@@ -1,4 +1,4 @@
-Hit stop [General, pro]
+Hit stop [General, pro, Useful]
 PLAIN: A very short freeze of the characters when an attack connects, so the hit feels heavy.
 ASK: Add hit stop to the sword hit by briefly setting the attacker's Custom Time Dilation near zero.
 SEE: Game feel; Camera shake; I-frames

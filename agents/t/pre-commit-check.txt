@@ -1,5 +1,10 @@
-Pre-commit check [General, expert]
+Pre-commit check [General, expert, Reference]
 PLAIN: An automatic test that runs before work is saved into version control, and can stop the save if it fails.
-ASK: Add a pre-commit check for missing collision.
+DO: Run the asset checks in a pre-commit hook and block the commit on a failure.
+NAMES: none needed
+VERIFY: A commit with a wrong asset name is rejected with the rule text.
+AVOID: Do not run only a subset of the checks.
+NEEDS: Asset audit
+no names checked
 SEE: Data Validation; Changelist; Asset audit
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pre-commit%20check

@@ -1,4 +1,4 @@
-Material attributes [Unreal, pro]
+Material attributes [Unreal, pro, Useful]
 PLAIN: A way to pass the entire set of Material outputs (colour, roughness, normal and the rest) as one bundle through the graph.
 DO: Use Make Material Attributes and Break Material Attributes to pass whole material outputs through one wire.
 NAMES: UE class UMaterialExpressionMakeMaterialAttributes; UE prop UMaterial::bUseMaterialAttributes

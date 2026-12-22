@@ -1,4 +1,4 @@
-Remesh modifier [Blender, pro]
+Remesh modifier [Blender, pro, Reference]
 PLAIN: A modifier that regenerates the topology of an object non-destructively, in Blocks, Smooth, Sharp or Voxel mode.
 ASK: Add a Remesh modifier in Voxel mode to blend these shapes into one blob.
 SEE: Retopology; Decimate modifier; Sculpt mode

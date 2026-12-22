@@ -1,4 +1,4 @@
-Grunge map [General, pro]
+Grunge map [General, pro, Useful]
 PLAIN: A dirty, splotchy greyscale image used as a mask to put dirt, dust and wear onto a surface.
 DO: Multiply a grunge mask over roughness or colour to break up flat surfaces.
 NAMES: Blender node ShaderNodeTexImage; Blender node ShaderNodeValToRGB

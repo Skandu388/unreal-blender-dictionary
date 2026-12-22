@@ -1,4 +1,4 @@
-Socket [Unreal, core]
+Socket [Unreal, core, Useful]
 PLAIN: A named attachment point on a static mesh or on a bone, where things such as a weapon or a hat can be attached.
 DO: Add a socket to the static mesh for attachments.
 NAMES: UE class UStaticMeshSocket

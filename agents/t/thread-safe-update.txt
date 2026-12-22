@@ -1,5 +1,10 @@
-Thread-safe update [Unreal, expert]
+Thread-safe update [Unreal, expert, Reference]
 PLAIN: Updating Animation Blueprint variables on a worker thread instead of the game thread to save time on many characters.
-ASK: Move the speed calculation to a thread-safe update function.
+DO: Enable Use Multi Threaded Animation Update on the Animation Blueprint, and use the Blueprint Thread Safe Update Animation function.
+NAMES: UE cvar a.ParallelAnimUpdate; UE prop bUseMultiThreadedAnimationUpdate; UE function BlueprintThreadSafeUpdateAnimation
+VERIFY: The Anim Blueprint compile has no thread safety warnings and the update runs on a worker thread.
+AVOID: Do not call game objects from the thread-safe update.
+NEEDS: AnimGraph
+names checked in: the installed engine
 SEE: Animation Blueprint; Event Graph (Animation); Animation Budget Allocator
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Thread-safe%20update

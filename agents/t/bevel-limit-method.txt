@@ -1,4 +1,4 @@
-Bevel limit method [Blender, pro]
+Bevel limit method [Blender, pro, Reference]
 PLAIN: Chooses which edges a Bevel modifier affects: none, angle, weight or vertex group.
 DO: Limit the bevel by angle or weight.
 NAMES: Blender modifier Bevel

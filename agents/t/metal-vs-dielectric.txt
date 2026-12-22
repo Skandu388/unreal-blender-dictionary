@@ -1,11 +1,10 @@
-Metal vs dielectric [General, core]
+Metal vs dielectric [General, core, Essential]
 PLAIN: Anything that is not a metal: plastic, wood, skin, stone.
-DO: Set Metallic to 0 for non-metals and 1 for bare metal, with almost no values in between.
-NAMES: UE prop UMaterial::Metallic; Blender node ShaderNodeBsdfPrincipled
-SET: Metallic = 0 or 1 (binary)
-VERIFY: Read the Metallic pin or texture; a sampled mask contains values near 0 or 1 only, except at edges.
-AVOID: Do not use mid-grey metallic to look worn; paint dirt on the base colour and roughness.
-NEEDS: PBR
+DO: Mark each surface part as metal or non-metal, and avoid in-between metalness except at transitions.
+NAMES: Blender node ShaderNodeBsdfPrincipled input Metallic; UE material input Metallic; UE material input BaseColor
+VERIFY: Read the metallic map: clean surfaces sit near 0 or near 1, and only worn edges or dirt show middle values.
+AVOID: Never colour a non-metal with a bright base colour to look shiny; raise smoothness instead.
+NEEDS: Albedo; Roughness
 names checked in: both
 SEE: Albedo; Fresnel effect; Roughness
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Metal%20vs%20dielectric

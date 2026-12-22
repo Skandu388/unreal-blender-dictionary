@@ -1,4 +1,4 @@
-Dedicated server [Unreal, core]
+Dedicated server [Unreal, core, Useful]
 PLAIN: A program that runs the game world for several players with no screen of its own.
 DO: Build a Server target and start it with -server or the Net Mode Play As Client option.
 NAMES: UE enum ENetMode; UE enum value NM_DedicatedServer; UE variable TargetType.Server

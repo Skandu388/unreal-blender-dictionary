@@ -1,4 +1,4 @@
-Ambience [General, core]
+Ambience [General, core, Essential]
 PLAIN: The background sound of a place: wind, distant traffic, rustling leaves and so on.
 DO: Add a quiet looping background sound under the scene on its own volume group.
 NAMES: UE class USoundWave; UE prop USoundWave.bLooping; UE class USoundClass; UE cvar au.Debug.Sounds

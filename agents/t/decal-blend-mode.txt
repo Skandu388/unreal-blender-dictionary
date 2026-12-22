@@ -1,4 +1,4 @@
-Decal blend mode [Unreal, pro]
+Decal blend mode [Unreal, pro, Useful]
 PLAIN: Settings for a decal Material that choose which outputs it writes: colour, normal, roughness, emissive.
 DO: Set the Decal Blend Mode on the Deferred Decal material to choose which surface outputs it writes.
 NAMES: UE prop UMaterial::DecalBlendMode; UE enum EDecalBlendMode DBM_Translucent

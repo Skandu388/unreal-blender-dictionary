@@ -1,4 +1,4 @@
-Barn doors [Both, pro]
+Barn doors [Both, pro, Reference]
 PLAIN: Hinged flaps on the front of a studio light that you open or close to trim where its light falls.
 DO: Mask the light's edges to cut spill.
 NAMES: UE prop OuterConeAngle; UE prop LightFunctionMaterial

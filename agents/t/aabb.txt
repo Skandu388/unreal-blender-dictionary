@@ -1,4 +1,5 @@
-AABB [General, pro]
+AABB [General, pro, Reference]
+SAME AS: Bounding box
 PLAIN: A bounding box that always lines up with the world axes, even if the object is tilted.
 ASK: Use an AABB for the quick overlap test.
 SEE: OBB; Bounding box

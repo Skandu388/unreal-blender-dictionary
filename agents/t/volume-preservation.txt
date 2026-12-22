@@ -1,5 +1,11 @@
-Volume preservation [General, pro]
+Volume preservation [General, pro, Reference]
+SAME AS: Preserve Volume
 PLAIN: Keeping the apparent size of a body part when it bends, squashes or twists, so it does not collapse.
-ASK: Preserve volume at the elbow so the arm does not shrink when bent.
+DO: Keep the volume of a limb when it bends, with dual quaternion skinning, corrective shapes or a stretch volume.
+NAMES: Blender prop ArmatureModifier.use_deform_preserve_volume; Blender prop StretchToConstraint.volume
+VERIFY: A bend of 90 degrees shows no pinch at the joint.
+AVOID: Do not expect it from linear skinning alone.
+NEEDS: Preserve Volume
+names checked in: the manual
 SEE: Squash and stretch; Candy-wrapper artefact; Preserve Volume
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Volume%20preservation

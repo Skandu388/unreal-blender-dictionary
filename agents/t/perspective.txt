@@ -1,5 +1,10 @@
-Perspective [Both, core]
+Perspective [Both, core, Useful]
 PLAIN: The way real cameras and eyes see: far things look smaller and parallel lines meet in the distance.
-ASK: Use a perspective camera with a 35 mm lens.
+DO: Set a perspective camera by field of view or focal length and keep it consistent per shot.
+NAMES: Blender prop Camera.type (PERSP); Blender prop Camera.lens; Blender prop Camera.sensor_width; UE prop FMinimalViewInfo::FieldOfView; UE class UCameraComponent
+VERIFY: Move an object away from the camera: its size on screen shrinks, and parallel lines converge toward a vanishing point.
+AVOID: Never use a very wide field of view to fit more in; edges stretch.
+NEEDS: Orthographic; Projection
+names checked in: both
 SEE: Orthographic; Field of view
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Perspective

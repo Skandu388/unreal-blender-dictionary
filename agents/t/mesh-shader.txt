@@ -1,4 +1,4 @@
-Mesh shader [General, expert]
+Mesh shader [General, expert, Reference]
 PLAIN: A modern graphics-card stage where a small program builds the vertices and triangles of a chunk of geometry itself.
 ASK: Does the target GPU support mesh shaders for the cluster path?
 SEE: Nanite cluster; Culling

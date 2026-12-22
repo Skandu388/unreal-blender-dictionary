@@ -1,4 +1,4 @@
-ACEScg [Both, expert]
+ACEScg [Both, expert, Reference]
 PLAIN: A colour space from the ACES system meant for CG work: linear values with wide primaries.
 ASK: Render in ACEScg.
 SEE: ACES; Working colour space; OpenColorIO

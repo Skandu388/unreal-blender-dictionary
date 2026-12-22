@@ -1,4 +1,4 @@
-Ring distortion [Unreal, pro]
+Ring distortion [Unreal, pro, Reference]
 PLAIN: A circular ripple in the picture, made by bending what is behind it.
 ASK: Add a ring distortion that expands and fades in 0.4 seconds.
 SEE: Shockwave; Distortion

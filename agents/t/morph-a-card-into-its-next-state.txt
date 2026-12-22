@@ -1,4 +1,4 @@
-Morph a card into its next state [General, core]
+Morph a card into its next state [General, core, Essential]
 PLAIN: Cutting instantly from one view to the next makes the eye lose where things went.
 DO: Give each shared part the same view-transition-name in both states and run the change inside document.startViewTransition(); in Unreal animate one widget's parts with a Widget Animation instead of switching widgets.
 NAMES: UE class UWidgetAnimation; UE class UUserWidget

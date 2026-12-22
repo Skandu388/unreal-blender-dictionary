@@ -1,4 +1,4 @@
-Hold to confirm a delete [General, core]
+Hold to confirm a delete [General, core, Essential]
 PLAIN: A destructive button that fills while held and drains back if let go early.
 DO: Start a timed fill on pointer down, run it backwards on early release, and run the delete action only when the fill completes.
 NAMES: none needed

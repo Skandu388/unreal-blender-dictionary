@@ -1,4 +1,4 @@
-Curvature bake [General, pro]
+Curvature bake [General, pro, Useful]
 PLAIN: Baking a map of how much the surface curves outward (convex) or inward (concave).
 DO: Bake the surface curvature into a map with convex and concave areas.
 NAMES: Blender operator bpy.ops.object.bake; Blender node ShaderNodeBevel; Blender node ShaderNodeAmbientOcclusion

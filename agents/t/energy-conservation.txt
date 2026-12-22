@@ -1,5 +1,10 @@
-Energy conservation [General, core]
+Energy conservation [General, core, Essential]
 PLAIN: A surface cannot give back more light than it received.
-ASK: Make the material energy-conserving so it never reflects more light than it receives.
+DO: Keep reflected light at or below incoming light: when raising specular or metalness, lower diffuse colour to match.
+NAMES: Blender node ShaderNodeBsdfPrincipled; UE material input BaseColor; UE material input Specular; UE material input Metallic
+VERIFY: Render a white furnace test (uniform white world): the object never appears brighter than the background.
+AVOID: Never stack a full diffuse and a full specular on top of each other.
+NEEDS: Albedo; Fresnel effect
+names checked in: both
 SEE: BRDF; Albedo; PBR
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Energy%20conservation

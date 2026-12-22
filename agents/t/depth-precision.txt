@@ -1,4 +1,4 @@
-Depth precision [General, pro]
+Depth precision [General, pro, Reference]
 PLAIN: How finely the depth buffer can tell two nearby distances apart.
 ASK: Move the near clip plane out a little to improve depth precision at distance.
 SEE: Z-fighting; Near and far clip planes

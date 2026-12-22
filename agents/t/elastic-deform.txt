@@ -1,5 +1,10 @@
-Elastic Deform [Blender, pro]
+Elastic Deform [Blender, pro, Reference]
 PLAIN: Brushes that deform the surface as if it were an elastic object, so nearby areas follow smoothly.
-ASK: Use Elastic Deform to gently move the jaw without creating a crease.
+DO: Move forms with soft, volume-preserving pulls using Elastic Grab or Elastic Snake Hook.
+NAMES: Blender brush asset Elastic Grab; Blender brush asset Elastic Snake Hook
+VERIFY: Dragging moves a region while keeping its volume and shape instead of pinching.
+AVOID: Never use Elastic on thin, sharp features.
+NEEDS: Grab
+names checked in: the manual
 SEE: Grab; Snake Hook
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Elastic%20Deform

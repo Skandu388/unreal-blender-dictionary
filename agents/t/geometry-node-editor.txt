@@ -1,4 +1,4 @@
-Geometry Node Editor [Blender, core]
+Geometry Node Editor [Blender, core, Useful]
 PLAIN: The node editor used to build geometry node trees that make or change geometry.
 DO: Open the Geometry Node Editor to build and edit the node tree of the modifier.
 NAMES: Blender API bpy.types.GeometryNodeTree

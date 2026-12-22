@@ -1,4 +1,4 @@
-Trigger volume [Unreal, core]
+Trigger volume [Unreal, core, Useful]
 PLAIN: An invisible box that fires an event when something enters or leaves it.
 DO: Place a Trigger Volume or Box Trigger and bind its overlap events.
 NAMES: UE class ATriggerVolume; UE class ATriggerBox; UE class UBoxComponent

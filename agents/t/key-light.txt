@@ -1,4 +1,4 @@
-Key light [General, core]
+Key light [General, core, Essential]
 PLAIN: The main and strongest light on a subject, setting the main shadows and look.
 DO: Place the strongest light first and set its direction and colour before any other light.
 NAMES: UE class ASpotLight; UE class ARectLight; Blender type AreaLight

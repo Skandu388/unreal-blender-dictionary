@@ -1,4 +1,4 @@
-Texture sample [Unreal, core]
+Texture sample [Unreal, core, Useful]
 PLAIN: The Unreal material node that reads a texture and outputs its channels.
 DO: Add a Texture Sample node, assign the texture and link the RGB or a single channel to a pin.
 NAMES: UE class UMaterialExpressionTextureSample

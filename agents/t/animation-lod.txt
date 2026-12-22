@@ -1,5 +1,10 @@
-Animation LOD [Unreal, pro]
+Animation LOD [Unreal, pro, Reference]
 PLAIN: Making the animation of a character cheaper when it is far away or small on screen, by skipping some of the animation work.
-ASK: Set the LOD Threshold on the IK node to 1 so it stops running on far LODs, and enable update rate optimizations on the crowd characters.
+DO: Turn on update rate optimisation on skeletal mesh components so distant characters update less often.
+NAMES: UE property USkinnedMeshComponent::bEnableUpdateRateOptimizations; UE console variable a.URO.Enable
+VERIFY: Far characters show fewer animation updates and stat game animation time falls.
+AVOID: Never apply it to the player's own character.
+NEEDS: Update rate optimisation
+names checked in: the installed engine
 SEE: Update rate optimisation; LOD; Animation budget
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Animation%20LOD

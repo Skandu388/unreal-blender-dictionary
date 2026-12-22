@@ -1,5 +1,10 @@
-VO [General, core]
+VO [General, core, Useful]
 PLAIN: Voice over: a voice that tells or explains something, not shown speaking on screen.
-ASK: Record VO for the narrator and put it over the opening shot.
+DO: Record the voice over, import it as a Sound Wave in the dialogue group, and place it on an audio track.
+NAMES: UE class USoundWave; UE class USoundClass; UE class UMovieSceneAudioTrack
+VERIFY: The voice plays on cue and is the loudest group.
+AVOID: Never process the voice with room reverb unless it is meant to be in the room.
+NEEDS: Audio Track
+names checked in: the installed engine
 SEE: Dialogue; Lip sync; Subtitles
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=VO

@@ -1,4 +1,4 @@
-Producer [General, core]
+Producer [General, core, Reference]
 PLAIN: The person in charge of overseeing development of a game; an internal producer handles contracts, schedules, budgets, milestones and testing.
 DO: Report status as milestone, done, blocked, next and the build number, in that order.
 NAMES: none needed

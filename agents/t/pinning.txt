@@ -1,4 +1,4 @@
-Pinning [Blender, pro]
+Pinning [Blender, pro, Reference]
 PLAIN: Locking chosen UV points in place so a later unwrap does not move them.
 DO: Pin chosen UV points before re-unwrapping.
 NAMES: Blender operator bpy.ops.uv.pin; Blender operator bpy.ops.uv.unwrap

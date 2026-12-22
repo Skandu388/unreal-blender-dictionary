@@ -1,5 +1,10 @@
-Primary asset [Unreal, expert]
+Primary asset [Unreal, expert, Reference]
 PLAIN: An asset that the Asset Manager knows by a type and name and can load or unload on its own, such as a level, a character or an item.
-ASK: Make each level a primary asset.
+DO: Give the asset a Primary Asset Id (type and name) and load it through the Asset Manager.
+NAMES: UE struct FPrimaryAssetId; UE class UAssetManager; UE class UPrimaryDataAsset; UE class UPrimaryAssetLabel
+VERIFY: The Asset Manager lists the type and name and loads the asset by id.
+AVOID: Do not use a hard reference where the id suffices.
+NEEDS: Asset bundle
+names checked in: the installed engine
 SEE: Asset Manager; Asset bundle; Data asset
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Primary%20asset

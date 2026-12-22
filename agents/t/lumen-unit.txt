@@ -1,4 +1,4 @@
-Lumen unit [Unreal, core]
+Lumen unit [Unreal, core, Reference]
 PLAIN: Unreal Engine 5's live system for bounced light and reflections, with no baking: move a light or open a door and the lighting updates.
 DO: Turn on Lumen for both global illumination and reflections, then test with a moving light.
 NAMES: UE prop DynamicGlobalIlluminationMethod; UE prop ReflectionMethod; UE cvar r.DynamicGlobalIlluminationMethod; UE cvar r.ReflectionMethod; UE cvar r.Lumen.DiffuseIndirect.Allow

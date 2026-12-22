@@ -1,4 +1,4 @@
-F-Curve [Blender, core]
+F-Curve [Blender, core, Useful]
 PLAIN: The curve that records how one animated value changes over time.
 DO: Read or edit the F-curve of a property by its data path and array index.
 NAMES: Blender API bpy.types.FCurve; Blender prop FCurve.data_path; Blender prop FCurve.keyframe_points

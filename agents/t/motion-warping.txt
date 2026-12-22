@@ -1,5 +1,10 @@
-Motion Warping [Unreal, pro]
+Motion Warping [Unreal, pro, Useful]
 PLAIN: A system that stretches or bends a root motion animation so it ends exactly on a target, such as a vault over a specific wall.
-ASK: Use Motion Warping so the vault lands on the marker on top of the wall.
+DO: Add a Motion Warping Component, add a warp notify state to the montage, and set the warp target at run time.
+NAMES: UE class UMotionWarpingComponent; UE class URootMotionModifier_SkewWarp; UE function AddOrUpdateWarpTarget; UE plugin Motion Warping
+VERIFY: Trigger the montage near the target; the character ends on the target location and rotation.
+AVOID: Do not warp a montage without root motion.
+NEEDS: Root motion; Animation Montage
+names checked in: the installed engine
 SEE: Root motion; Animation Montage; Foot sliding
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Motion%20Warping

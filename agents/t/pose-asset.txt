@@ -1,5 +1,10 @@
-Pose asset [Blender, pro]
+Pose asset [Blender, pro, Useful]
 PLAIN: A saved pose of bones stored in Blender's Asset Browser, which you can apply, blend or mirror onto the rig.
-ASK: Save this hand pose as a pose asset called fist.
+DO: Mark a pose as an asset and apply or blend it later from the Asset Browser.
+NAMES: Blender operator bpy.ops.poselib.create_pose_asset; Blender operator bpy.ops.poselib.apply_pose_asset; Blender operator bpy.ops.poselib.blend_pose_asset
+VERIFY: The Asset Browser lists the pose and applying it sets the bone transforms stored in it.
+AVOID: Do not create it with all bones selected when only some are meant.
+NEEDS: Pose Asset (Unreal)
+names checked in: both
 SEE: Asset Browser; Action; Pose Mode
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pose%20asset

@@ -1,4 +1,4 @@
-Append [Blender, core]
+Append [Blender, core, Useful]
 PLAIN: Bringing data from another .blend file as an independent copy that you can freely edit.
 DO: Append the named data-block from the library file, then check it exists locally without a library link.
 NAMES: Blender operator bpy.ops.wm.append; Blender API bpy.data.libraries.load

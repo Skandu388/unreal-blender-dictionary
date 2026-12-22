@@ -1,10 +1,10 @@
-Photogrammetry [General, core]
+Photogrammetry [General, core, Useful]
 PLAIN: A 3D copy of a real thing, captured by laser, camera or similar; the raw output is a point cloud.
-DO: Import scan data as a reference or source mesh, then retopologize it; never use raw scan topology as the game mesh.
-NAMES: Blender operator bpy.ops.object.quadriflow_remesh; Blender operator bpy.ops.object.voxel_remesh
-VERIFY: Statistics shows the scan face count before and the clean mesh count after; no scan holes remain.
-AVOID: Never rig or animate raw scan topology.
-NEEDS: Retopology overlay; Triangle count
+DO: Clean a scan before use: reduce triangles, retopologise, bake maps and set a real scale.
+NAMES: Blender modifier Decimate; Blender operator bpy.ops.object.bake
+VERIFY: The cleaned mesh is under the triangle budget and its baked maps match the scan in a lit view.
+AVOID: Do not import the raw scan as the game mesh.
+NEEDS: High poly; Low poly
 names checked in: the manual
 SEE: High poly; Low poly; PLY
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Photogrammetry

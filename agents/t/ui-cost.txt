@@ -1,5 +1,10 @@
-UI cost [Unreal, pro]
+UI cost [Unreal, pro, Reference]
 PLAIN: Menus and HUDs cost time every frame to update and draw.
-ASK: Reduce the UI cost of the HUD by hiding what is off-screen.
+DO: Find the costly widgets with Slate Insights, then cache static ones in invalidation boxes and hide what is not seen.
+NAMES: UE class UInvalidationBox; UE tool Slate Insights
+VERIFY: The UI time per frame falls in the Slate stats after the change.
+AVOID: Never bind text or visibility to a function that runs every frame.
+NEEDS: Invalidation
+names checked in: the installed engine
 SEE: Invalidation; Game thread; Draw call
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=UI%20cost

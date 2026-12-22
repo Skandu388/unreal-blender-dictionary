@@ -1,4 +1,5 @@
-Grain jitter [Unreal, expert]
+Grain jitter [Unreal, expert, Reference]
+USE INSTEAD: Film grain
 PLAIN: The old Unreal setting that randomised film grain each frame.
 ASK: Which Film Grain settings replace the old Grain Jitter in 5.8?
 SEE: Film grain; Post-processing

@@ -1,4 +1,4 @@
-Static Mesh Editor [Unreal, core]
+Static Mesh Editor [Unreal, core, Useful]
 PLAIN: The window for inspecting one static mesh: its LODs, collision, sockets, UV channels, material slots and build settings.
 DO: Open the Static Mesh asset to check LODs, collision, sockets and build settings.
 NAMES: UE class UStaticMesh

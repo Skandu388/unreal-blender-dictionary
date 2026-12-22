@@ -1,4 +1,4 @@
-Depth staging [General, pro]
+Depth staging [General, pro, Reference]
 PLAIN: Arranging what is in a shot so that it reads as having depth.
 ASK: Add foreground branches for depth staging.
 SEE: Parallax; Composition; Blocking

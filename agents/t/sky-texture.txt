@@ -1,4 +1,4 @@
-Sky Texture [Blender, core]
+Sky Texture [Blender, core, Useful]
 PLAIN: A Blender node that makes a physically based sky.
 DO: Add a Sky Texture node into the World background and set its sun position.
 NAMES: Blender node Sky Texture; Blender type ShaderNodeTexSky; Blender node Background

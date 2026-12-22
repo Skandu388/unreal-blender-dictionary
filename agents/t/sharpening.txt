@@ -1,5 +1,10 @@
-Sharpening [General, core]
+Sharpening [General, core, Reference]
 PLAIN: Boosting contrast along edges to make an image look crisper.
-ASK: Lower the sharpening, it is making halos.
+DO: Add sharpening after upscaling or soft anti-aliasing, and check for halos around edges.
+NAMES: UE struct FPostProcessSettings, property Sharpen; UE cvar r.Tonemapper.Sharpen
+VERIFY: A zoomed screenshot of a high-contrast edge shows crisper pixels and no light rim.
+AVOID: Do not raise it to fix a low render resolution.
+NEEDS: Sharpen filter; Upscaling
+names checked in: the installed engine
 SEE: TSR; Upscaling
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sharpening

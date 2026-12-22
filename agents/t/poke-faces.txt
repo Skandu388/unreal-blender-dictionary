@@ -1,4 +1,4 @@
-Poke faces [Blender, pro]
+Poke faces [Blender, pro, Reference]
 PLAIN: Adds a vertex in the centre of each selected face and joins it to the corners.
 DO: Poke faces to add a centre vertex.
 NAMES: Blender operator mesh.poke

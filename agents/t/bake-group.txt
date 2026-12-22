@@ -1,4 +1,4 @@
-Bake group [General, pro]
+Bake group [General, pro, Reference]
 PLAIN: A set of low-poly and high-poly parts that belong together, so the baker only matches parts of the same group.
 DO: Bake each group of parts separately so unrelated parts never bleed into each other.
 NAMES: Blender prop BakeSettings.use_selected_to_active

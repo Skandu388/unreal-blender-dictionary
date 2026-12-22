@@ -1,4 +1,4 @@
-Blueprint class [Unreal, core]
+Blueprint class [Unreal, core, Essential]
 PLAIN: An asset that adds functionality on top of an existing gameplay class, built visually by connecting nodes instead of typing code.
 DO: Create a Blueprint class from a C++ or Blueprint parent via Content Browser > Add > Blueprint Class.
 NAMES: UE class UBlueprint; UE class UBlueprintGeneratedClass

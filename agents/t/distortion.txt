@@ -1,4 +1,4 @@
-Distortion [General, pro]
+Distortion [General, pro, Useful]
 PLAIN: Bending the picture behind an effect, like heat shimmer above a fire or a ripple through the air.
 ASK: Add a faint distortion above the fire to look like heat.
 SEE: Shockwave; Refraction; Post-process effect

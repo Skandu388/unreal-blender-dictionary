@@ -1,4 +1,4 @@
-Rotator [Unreal, core]
+Rotator [Unreal, core, Reference]
 PLAIN: A node that spins texture coordinates around a centre, used for spinning dials or swirls.
 DO: Add a Rotator node with a Time input and use its output as the UV of a texture sample to spin it.
 NAMES: UE class UMaterialExpressionRotator

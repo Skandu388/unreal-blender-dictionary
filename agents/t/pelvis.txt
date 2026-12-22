@@ -1,4 +1,4 @@
-Pelvis [General, core]
+Pelvis [General, core, Useful]
 PLAIN: The hip bone of a humanoid skeleton, where the spine and the legs attach.
 DO: Name the hip bone pelvis, parent the spine and thighs to it, and use it as the IK Rig Retarget Root.
 NAMES: UE struct FBoneChain; UE class UIKRigDefinition

@@ -1,4 +1,4 @@
-Layer a sword slash sound [General, core]
+Layer a sword slash sound [General, core, Essential]
 PLAIN: One sound file rarely carries a strike.
 DO: Build the slash as six layers (swing, fire, hit, boom, growl, embers) in one Sound Cue through a Mixer node, with a Modulator giving a small pitch range on a layer.
 NAMES: UE class USoundCue; UE class USoundNodeMixer; UE property InputVolume; UE class USoundNodeModulator; UE property PitchMin; UE property PitchMax

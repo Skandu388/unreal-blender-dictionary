@@ -1,4 +1,4 @@
-Mask [General, core]
+Mask [General, core, Essential]
 PLAIN: A painted area on the model that protects it from sculpt changes; masked points cannot be edited.
 DO: Paint a mask on the area to protect, then sculpt, move or extract only the unmasked part.
 NAMES: Blender operator bpy.ops.sculpt.mask_filter; Blender operator bpy.ops.paint.mask_flood_fill; Blender brush asset Mask

@@ -1,4 +1,4 @@
-Node tools [Blender, pro]
+Node tools [Blender, pro, Reference]
 PLAIN: Geometry node groups that run as one-off commands from a menu, instead of as a modifier.
 ASK: Make a node tool that randomises the selected vertices once.
 SEE: Geometry Nodes; Asset Browser; Operator

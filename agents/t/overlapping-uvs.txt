@@ -1,4 +1,4 @@
-Overlapping UVs [General, core]
+Overlapping UVs [General, core, Essential]
 PLAIN: Two surface areas sharing the same spot in the UV map, so they use the same bit of texture.
 DO: Find and remove unintended overlap between different islands.
 NAMES: Blender operator bpy.ops.uv.select_overlap; Blender operator bpy.ops.uv.pack_islands

@@ -1,5 +1,10 @@
-Batching [General, pro]
+Batching [General, pro, Essential]
 PLAIN: Combining many objects so the computer can draw them in fewer, bigger steps.
-ASK: Batch the small props that share one material so they cost fewer draw calls.
+DO: Merge many small meshes into fewer, or instance them, so fewer draw calls are issued.
+NAMES: UE console command stat scenerendering; UE class UInstancedStaticMeshComponent
+VERIFY: stat scenerendering: Mesh draw calls fall after the change.
+AVOID: Never merge objects that must be culled separately.
+NEEDS: Instancing
+names checked in: the installed engine
 SEE: Draw call; Instancing; Material instance
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Batching

@@ -1,4 +1,4 @@
-Real-world scale [General, core]
+Real-world scale [General, core, Essential]
 PLAIN: Making objects the size they would be in real life.
 ASK: Model the chair at real-world scale, with a seat height of a real chair, in centimetres.
 SEE: Units; Greybox; Mannequin scale

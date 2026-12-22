@@ -1,4 +1,4 @@
-Contact pose [General, core]
+Contact pose [General, core, Reference]
 PLAIN: The pose at the moment a foot first touches the ground in a walk or run; one of the main poses of a walk cycle.
 DO: Key the pose where the foot first touches the ground, on the first frame of the walk or run step.
 NAMES: none needed

@@ -1,5 +1,10 @@
-PNG [General, core]
+PNG [General, core, Useful]
 PLAIN: A common lossless image format that can carry transparency.
-ASK: Export the icons as PNG with transparency.
+DO: Export or import PNG for lossless images; use it when an alpha channel must be kept.
+NAMES: Blender operator bpy.ops.image.save_as
+VERIFY: Opening the saved file shows the alpha channel where expected.
+AVOID: Do not use PNG for HDR data; use EXR.
+NEEDS: EXR
+names checked in: the manual
 SEE: TGA; TIFF; EXR
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=PNG

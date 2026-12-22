@@ -1,4 +1,4 @@
-HDRI Backdrop [Unreal, pro]
+HDRI Backdrop [Unreal, pro, Useful]
 PLAIN: An Unreal actor, from the HDRI Backdrop plugin, that shows an HDRI as a sky and floor and lights the scene.
 DO: Add the HDRI Backdrop actor from the plugin and assign an HDR cubemap.
 NAMES: UE plugin HDRIBackdrop; UE asset HDRIBackdrop Blueprint

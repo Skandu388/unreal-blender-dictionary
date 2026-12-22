@@ -1,4 +1,4 @@
-Frame time [General, core]
+Frame time [General, core, Essential]
 PLAIN: How long one picture takes to make, in milliseconds (thousandths of a second).
 ASK: Show me the frame time in milliseconds, not just FPS, for this scene.
 SEE: Frame rate; Bottleneck; Game thread

@@ -1,4 +1,4 @@
-Face area [General, expert]
+Face area [General, expert, Reference]
 PLAIN: How big a face is.
 DO: Set Weighted Normal's weighting mode to Face Area.
 NAMES: Blender modifier Weighted Normal; Blender prop WeightedNormalModifier.mode

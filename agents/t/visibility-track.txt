@@ -1,4 +1,4 @@
-Visibility Track [Unreal, pro]
+Visibility Track [Unreal, pro, Useful]
 PLAIN: A track that shows or hides an object at chosen times.
 ASK: Use a Visibility Track to hide the sword in shot 20.
 SEE: Transform Track; Track; Continuity

@@ -1,4 +1,4 @@
-Optimisation pass [General, core]
+Optimisation pass [General, core, Essential]
 PLAIN: A planned stretch of work spent making the game run faster or use less memory.
 DO: Run a pass as: measure, change one thing, measure again, keep it only if the number improved.
 NAMES: UE console command stat unit

@@ -1,4 +1,4 @@
-Nanite software rasteriser [Unreal, expert]
+Nanite software rasteriser [Unreal, expert, Reference]
 PLAIN: Nanite's own triangle-drawing code, run on the graphics card's general-purpose compute units instead of its fixed drawing hardware.
 ASK: Why does Nanite use a software rasteriser for pixel-sized triangles?
 SEE: Nanite; Rasterisation; Mesh shader

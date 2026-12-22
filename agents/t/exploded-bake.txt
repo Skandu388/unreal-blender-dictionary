@@ -1,5 +1,10 @@
-Exploded bake [General, pro]
+Exploded bake [General, pro, Useful]
 PLAIN: Baking with the parts of a model moved apart (in Marmoset, by moving bake groups aside), so one part does not cast ambient-occlusion shadow onto its neighbour.
-ASK: Explode the mesh before the AO bake so the parts do not shadow each other.
+DO: Move each high-poly and low-poly pair apart so bake rays do not hit neighbours.
+NAMES: Blender operator bpy.ops.object.bake; Blender prop BakeSettings.cage_extrusion
+VERIFY: Baked normal map shows no stripes or bleed from adjacent parts.
+AVOID: Never bake overlapping parts in one pass without cages or separation.
+NEEDS: High to low
+names checked in: the manual
 SEE: Bake; Cage; Floaters
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Exploded%20bake

@@ -1,5 +1,10 @@
-Mesh Filter [Blender, pro]
+Mesh Filter [Blender, pro, Useful]
 PLAIN: A tool that deforms all visible, unmasked vertices at once by dragging left or right: Smooth, Scale, Inflate, Sphere, Random, Relax, Surface Smooth, Sharpen, Enhance Details and more.
-ASK: Use the Mesh Filter with Surface Smooth on the unmasked part to clean up the voxel remesh.
+DO: Apply a global filter (Smooth, Inflate, Relax, Sharpen and others) to the whole unmasked surface.
+NAMES: Blender operator bpy.ops.sculpt.mesh_filter; Blender tool builtin.mesh_filter
+VERIFY: Dragging the filter changes all unmasked vertices; masked areas stay fixed.
+AVOID: Never run Mesh Filter without masking parts that must stay.
+NEEDS: Mask
+names checked in: the manual
 SEE: Mask; Voxel remesh; Smooth brush
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20Filter

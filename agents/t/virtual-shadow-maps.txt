@@ -1,4 +1,4 @@
-Virtual Shadow Maps [Unreal, core]
+Virtual Shadow Maps [Unreal, core, Essential]
 PLAIN: Unreal 5's very high detail shadow maps, split into small tiles that are only made for what you can see.
 DO: Set the project's Shadow Map Method to Virtual Shadow Maps, then check the view.
 NAMES: UE cvar r.Shadow.Virtual.Enable; UE prop ShadowMapMethod; UE cvar r.Shadow.Virtual.MaxPhysicalPages; UE cvar r.Shadow.Virtual.Cache

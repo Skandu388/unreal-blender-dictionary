@@ -1,4 +1,4 @@
-Knife project [Blender, pro]
+Knife project [Blender, pro, Reference]
 PLAIN: Cuts the outline of another object into a mesh as seen from the view.
 DO: Project an outline from another object onto the mesh and cut.
 NAMES: Blender operator mesh.knife_project

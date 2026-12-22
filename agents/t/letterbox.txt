@@ -1,5 +1,10 @@
-Letterbox [General, core]
+Letterbox [General, core, Reference]
 PLAIN: Empty bars above and below a wide picture that is shown on a narrower screen.
-ASK: Add letterbox bars during the cutscene.
+DO: Constrain the camera to a wide aspect ratio so black bars appear above and below.
+NAMES: UE prop UCameraComponent.bConstrainAspectRatio; UE prop UCameraComponent.AspectRatio; Blender prop Camera.show_passepartout
+VERIFY: In play the viewport shows black bars of equal height at top and bottom.
+AVOID: Never letterbox by drawing bars; constrain the camera.
+NEEDS: Aspect ratio
+names checked in: both
 SEE: Aspect ratio; 2.39:1; Pillarbox
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Letterbox

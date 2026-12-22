@@ -1,4 +1,4 @@
-Vertex normal [Unreal, core]
+Vertex normal [Unreal, core, Useful]
 PLAIN: A node giving the smooth surface direction of the mesh at each point, before normal maps.
 ASK: Use the vertex normal for the moss mask so normal-map detail does not affect it.
 SEE: Pixel normal; Dot product; Normal map

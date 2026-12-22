@@ -1,5 +1,10 @@
-Cell [Unreal, pro]
+Cell [Unreal, pro, Useful]
 PLAIN: One square piece of the World Partition grid.
-ASK: Find which World Partition cell the big bridge sits in, since it loads late.
+DO: Choose the World Partition grid cell size so a cell holds a streamable chunk of the world.
+NAMES: UE property CellSize; UE class UWorldPartitionRuntimeSpatialHash; UE menu World Settings > World Partition Setup
+VERIFY: World Partition Editor shows cells of the chosen size; streaming loads whole cells.
+AVOID: Do not pick a tiny cell size for sparse worlds.
+NEEDS: Runtime Grid; World Partition Editor
+names checked in: the installed engine
 SEE: World Partition; Runtime Grid; Loading Range
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cell

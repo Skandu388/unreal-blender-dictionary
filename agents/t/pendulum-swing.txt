@@ -1,4 +1,4 @@
-Pendulum swing [General, core]
+Pendulum swing [General, core, Reference]
 PLAIN: A weight hanging from a point that swings back and forth, slowing down a little each time until it stops.
 DO: Animate the angle as a damped spring from a pivot point so the swing shrinks each cycle and settles.
 NAMES: none needed

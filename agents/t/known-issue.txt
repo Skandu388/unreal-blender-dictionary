@@ -1,4 +1,4 @@
-Known issue [General, core]
+Known issue [General, core, Reference]
 PLAIN: A bug the team knows about and has decided to release with, for now.
 DO: List each accepted bug in the release notes with its symptom, a workaround and the ticket id.
 NAMES: none needed

@@ -1,4 +1,4 @@
-Frame dropping [Blender, pro]
+Frame dropping [Blender, pro, Reference]
 PLAIN: Skipping frames during playback to keep time when the computer is too slow.
 ASK: Turn off frame dropping to see every frame.
 SEE: Playback sync; Proxy

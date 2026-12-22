@@ -1,4 +1,4 @@
-Memory budget [General, core]
+Memory budget [General, core, Essential]
 PLAIN: The amount of memory a game, level or kind of asset is allowed to use.
 DO: Write a per-category memory limit (textures, meshes, audio) and compare the memory report against each limit.
 NAMES: UE console command memreport; UE console command stat memory; UE console command obj list

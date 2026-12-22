@@ -1,4 +1,4 @@
-Chaos Destruction [Unreal, pro]
+Chaos Destruction [Unreal, pro, Useful]
 PLAIN: Unreal's system to break objects into pieces in a believable way, using physics.
 ASK: Use Chaos Destruction so the wall breaks into chunks when the rocket hits.
 SEE: Geometry Collection; Fracture; Clusters

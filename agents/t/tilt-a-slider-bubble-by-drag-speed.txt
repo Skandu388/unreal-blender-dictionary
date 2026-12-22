@@ -1,4 +1,4 @@
-Tilt a slider bubble by drag speed [General, core]
+Tilt a slider bubble by drag speed [General, core, Essential]
 PLAIN: The value bubble of a slider swings with how fast you drag: faster means a stronger tilt.
 DO: Measure the pointer's horizontal speed while dragging, rotate the value bubble about its pivot by that speed, damp it back upright with a spring, and cap the angle so the number stays readable.
 NAMES: none needed

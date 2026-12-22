@@ -1,4 +1,4 @@
-Expression (driver) [Blender, pro]
+Expression (driver) [Blender, pro, Useful]
 PLAIN: A short formula, for example var * 2, that a driver uses to compute its value from its variables.
 ASK: Set the driver expression to var * 0.5 so the shape key moves half as much.
 SEE: Driver; Driver variable; Python API

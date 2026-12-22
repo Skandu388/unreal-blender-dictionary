@@ -1,4 +1,4 @@
-Timeline (Blueprint node) [Unreal, core]
+Timeline (Blueprint node) [Unreal, core, Essential]
 PLAIN: A Blueprint node that holds keyframed values (numbers, vectors or colours) and events along a stretch of time and plays them, so a value changes smoothly, for example for a door opening...
 DO: Add a Timeline node, edit its tracks and drive properties from the Update pin.
 NAMES: UE class UTimelineComponent; UE class UTimelineTemplate; UE function UTimelineComponent::PlayFromStart

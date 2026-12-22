@@ -1,5 +1,10 @@
-Metrics sheet [General, pro]
+Metrics sheet [General, pro, Reference]
 PLAIN: A shared page listing the standard sizes the team builds to, such as hallway width, cover height or ceiling height.
-ASK: Write a metrics sheet with door width, step height and ceiling height for the kit.
+DO: Record player size and speed numbers once in a sheet and size every door, step and gap from it.
+NAMES: none needed
+VERIFY: The sheet lists named numbers with units; a check script or pawn test passes every door.
+AVOID: Do not keep the numbers only in a designer's head.
+NEEDS: Player metrics
+no names checked
 SEE: Player metrics; Modular kit; Grid snapping
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Metrics%20sheet

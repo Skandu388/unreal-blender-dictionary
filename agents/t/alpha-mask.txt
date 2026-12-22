@@ -1,4 +1,4 @@
-Alpha mask [Unreal, core]
+Alpha mask [Unreal, core, Reference]
 PLAIN: A black-and-white picture (or a picture's alpha channel) that says which parts of a surface are visible and which are cut away, used for leaves, fences and hair strips.
 DO: Drive the Opacity Mask input from a grayscale mask texture and set the Material Blend Mode to Masked.
 NAMES: UE prop UMaterial::BlendMode; UE enum EBlendMode BLEND_Masked; UE prop UMaterial::OpacityMaskClipValue; Blender node ShaderNodeBsdfPrincipled

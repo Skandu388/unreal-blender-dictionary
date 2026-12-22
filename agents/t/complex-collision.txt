@@ -1,5 +1,10 @@
-Complex collision [Unreal, pro]
+Complex collision [Unreal, pro, Useful]
 PLAIN: Collision that uses the visible mesh's own triangles, exact but slow.
-ASK: Use complex collision for the exact line trace.
+DO: Use the mesh's own triangles for exact traces only; keep simple shapes for movement.
+NAMES: UE value CTF_UseSimpleAndComplex; UE function LineTraceSingleByChannel
+VERIFY: A line trace with complex tracing set returns a hit on the visible triangle.
+AVOID: Do not make physics use per-triangle collision.
+NEEDS: Collision Complexity
+names checked in: the installed engine
 SEE: Simple collision; Complex as simple; Collision presets
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Complex%20collision

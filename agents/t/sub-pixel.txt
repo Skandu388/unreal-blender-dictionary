@@ -1,4 +1,4 @@
-Sub-pixel [General, pro]
+Sub-pixel [General, pro, Reference]
 PLAIN: Detail smaller than one pixel.
 ASK: Thin wires flicker because they are sub-pixel, so thicken them.
 SEE: Pixel; Aliasing

@@ -1,4 +1,4 @@
-Lens breathing [General, expert]
+Lens breathing [General, expert, Reference]
 PLAIN: The picture changing size slightly when you change focus.
 ASK: Add lens breathing when focus pulls.
 SEE: Focus pull; Focal length; Lens distortion

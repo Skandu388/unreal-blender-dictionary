@@ -1,4 +1,4 @@
-GPU simulation cost [Unreal, pro]
+GPU simulation cost [Unreal, pro, Useful]
 PLAIN: The time the graphics card spends moving particles, on top of the time it spends drawing them.
 ASK: Profile the GPU simulation cost of the rain and cut it under 0.3 milliseconds.
 SEE: GPU simulation; Niagara Debugger; Fill rate

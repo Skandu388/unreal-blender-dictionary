@@ -1,5 +1,10 @@
-Texture paint mode [Blender, core]
+Texture paint mode [Blender, core, Useful]
 PLAIN: The mode where you paint directly on the model surface into an image texture.
-ASK: Enter texture paint mode and paint dirt on the wall into a new image.
+DO: Create an image texture, assign it to the material, enter Texture Paint mode and paint into it.
+NAMES: Blender operator bpy.ops.image.new; Blender operator bpy.ops.object.mode_set
+VERIFY: After painting, image.is_dirty is True; save the image or pack it.
+AVOID: Do not paint without a UV map; strokes cannot be stored.
+NEEDS: UV unwrap; Shader Editor
+names checked in: both
 SEE: UV Editor; Image Editor; Vertex paint mode
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Texture%20paint%20mode

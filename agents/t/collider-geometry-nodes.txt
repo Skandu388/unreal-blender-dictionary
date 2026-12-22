@@ -1,4 +1,4 @@
-Collider (Geometry Nodes) [Blender, pro]
+Collider (Geometry Nodes) [Blender, pro, Reference]
 PLAIN: A Geometry Nodes node that turns a mesh into a solid obstacle for node-based simulations.
 ASK: Use a Collider node on the table with Edge Contacts on so the cloth cannot slip through its edge.
 SEE: Cloth Dynamics; Collision (Blender); Set Effector

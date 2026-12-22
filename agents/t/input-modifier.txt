@@ -1,4 +1,4 @@
-Input Modifier [Unreal, pro]
+Input Modifier [Unreal, pro, Useful]
 PLAIN: A step that changes the raw input value before use, such as a dead zone, swizzle or negate.
 DO: Add UInputModifier items on a mapping such as Negate or Dead Zone.
 NAMES: UE class UInputModifier; UE class UInputModifierNegate; UE class UInputModifierDeadZone

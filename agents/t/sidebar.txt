@@ -1,5 +1,10 @@
-Sidebar [Blender, core]
+Sidebar [Blender, core, Reference]
 PLAIN: A panel that slides out on the right of an editor when you press N.
-ASK: Open the sidebar and type exact location values in the Item tab.
+DO: Open the Sidebar with N to read exact location, rotation, scale and dimensions of the selection.
+NAMES: Blender operator bpy.ops.wm.context_toggle space_data.show_region_ui
+VERIFY: Read space.show_region_ui; the Item tab shows values matching obj.location.
+AVOID: Do not type transforms in the Sidebar for several objects; it edits the active one.
+NEEDS: 3D Viewport
+names checked in: both
 SEE: Toolbar; Properties editor; Add-on
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sidebar

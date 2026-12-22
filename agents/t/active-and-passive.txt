@@ -1,4 +1,4 @@
-Active and Passive [Blender, core]
+Active and Passive [Blender, core, Reference]
 PLAIN: Blender's two rigid body types: Active objects move by physics; Passive ones stay put but can be hit.
 DO: Set falling or pushed objects to rigid body type ACTIVE and the floor and walls to PASSIVE.
 NAMES: Blender op bpy.ops.rigidbody.object_add; Blender prop RigidBodyObject.type; Blender prop RigidBodyObject.kinematic

@@ -1,4 +1,4 @@
-For Each Element zone [Blender, pro]
+For Each Element zone [Blender, pro, Useful]
 PLAIN: A zone that runs its nodes once for every element of a shape, for example every face, point or instance.
 ASK: Use a For Each Element zone on faces to build a window for each face.
 SEE: Repeat zone; Simulation zone; Geometry Nodes

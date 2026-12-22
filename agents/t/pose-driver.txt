@@ -1,5 +1,10 @@
-Pose Driver [Unreal, expert]
+Pose Driver [Unreal, expert, Reference]
 PLAIN: An Unreal node that works out how strongly to apply a corrective shape or curve from how close the pose is to poses you defined.
-ASK: Use a Pose Driver node to blend the shoulder corrective morph by arm pose.
+DO: Add a Pose Driver node with a driver bone and the target poses, to drive curves (corrective shapes) by the bone's pose.
+NAMES: UE struct FAnimNode_PoseDriver; UE node Pose Driver
+VERIFY: Rotate the driver bone; the target curves rise as the pose gets close to each target.
+AVOID: Do not set a radius of 0 on a target.
+NEEDS: Pose Asset (Unreal)
+names checked in: the installed engine
 SEE: Corrective shape; AnimGraph; Morph target
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Pose%20Driver

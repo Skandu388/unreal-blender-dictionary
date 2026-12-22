@@ -1,4 +1,4 @@
-Listen server [Unreal, core]
+Listen server [Unreal, core, Useful]
 PLAIN: A game where one player's machine acts as both server and player.
 DO: Start PIE with Net Mode Play As Listen Server; the host is both server and a client.
 NAMES: UE enum ENetMode; UE enum value NM_ListenServer; UE function AActor::GetNetMode

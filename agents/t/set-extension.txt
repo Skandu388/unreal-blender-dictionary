@@ -1,4 +1,4 @@
-Set extension [General, pro]
+Set extension [General, pro, Reference]
 PLAIN: Making a partly built real set look bigger by adding the missing parts digitally.
 ASK: Do a set extension above the street so the building looks ten floors tall.
 SEE: Matte painting; Plate; Compositing

@@ -1,4 +1,4 @@
-UV Project modifier [Blender, expert]
+UV Project modifier [Blender, expert, Reference]
 PLAIN: Throws a UV map onto a mesh like a slide projector, from one or more controller objects (an empty or a camera).
 ASK: Use a UV Project modifier with a camera as the projector.
 SEE: UV Warp modifier; UV Editor; Empty

@@ -1,4 +1,4 @@
-Emission shader [Blender, core]
+Emission shader [Blender, core, Reference]
 PLAIN: A Blender shader that makes the surface glow with a colour and strength.
 DO: Add an Emission shader node with a colour and strength and link it to the Material Output Surface input.
 NAMES: Blender node ShaderNodeEmission

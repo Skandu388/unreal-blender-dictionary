@@ -1,4 +1,4 @@
-Density [General, core]
+Density [General, core, Useful]
 PLAIN: How many polygons (faces) cover an area of the model; more faces in an area means a finer, more detailed surface there.
 DO: Match target polygon density to the surface detail: more faces where form changes, fewer on flat areas.
 NAMES: Blender operator bpy.ops.object.quadriflow_remesh; Blender prop Mesh.remesh_voxel_size

@@ -1,4 +1,4 @@
-Subsequence [Unreal, pro]
+Subsequence [Unreal, pro, Useful]
 PLAIN: A sequence placed inside another sequence, so a big timeline is built from smaller ones.
 ASK: Put the explosion in its own Subsequence so I can reuse it in two shots.
 SEE: Subsequence Track; Master Sequence; Shot Track

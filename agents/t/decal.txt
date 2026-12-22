@@ -1,4 +1,4 @@
-Decal [Unreal, core]
+Decal [Unreal, core, Useful]
 PLAIN: A picture projected onto surfaces to add marks such as bullet holes, scorches and blood.
 DO: Place a decal actor to project a material onto surfaces.
 NAMES: UE class ADecalActor

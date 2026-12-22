@@ -1,5 +1,10 @@
-NS_ [Unreal, core]
+NS_ [Unreal, core, Reference]
 PLAIN: A common team choice of prefix for a Niagara System, the finished particle effect, as in NS_Sparks.
-ASK: Name the effect NS_Sparks.
+DO: Name Niagara System assets NS_<Name>.
+NAMES: none needed
+VERIFY: Every asset whose class is Niagara System starts with NS_.
+AVOID: Do not use NS_ for Niagara Emitters.
+NEEDS: Naming convention
+no names checked
 SEE: Naming convention; Niagara
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=NS_

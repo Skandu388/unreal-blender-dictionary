@@ -1,4 +1,4 @@
-From an idea to an effect in the game [Unreal, core]
+From an idea to an effect in the game [Unreal, core, Essential]
 PLAIN: A game effect (a hit, a spell, a pickup, smoke) is not just a particle system: it starts as a job to do for the player, is timed from reference, built in...
 DO: Write the effect's job and timing chart, build a Niagara System with one emitter per layer, expose parameters, spawn it from gameplay, measure.
 NAMES: UE class UNiagaraSystem; UE class UNiagaraRibbonRendererProperties; UE class UNiagaraSpriteRendererProperties; UE class UMaterialExpressionParticleSubUV; UE class UNiagaraEffectType; UE function UNiagaraFunctionLibrary::SpawnSystemAtLocation

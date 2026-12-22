@@ -1,4 +1,4 @@
-Tertiary forms [General, core]
+Tertiary forms [General, core, Useful]
 PLAIN: The smallest details of a model, added last.
 DO: Add the finest forms (pores, wrinkles, scratches) last, on the highest level.
 NAMES: Blender prop MultiresModifier.sculpt_levels

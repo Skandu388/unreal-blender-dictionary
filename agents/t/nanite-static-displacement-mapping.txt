@@ -1,5 +1,11 @@
-Nanite Static Displacement Mapping [Unreal, pro]
+Nanite Static Displacement Mapping [Unreal, pro, Useful]
 PLAIN: A Static Mesh Editor feature that uses an offline adaptive tessellator to bake displacement maps into a Nanite mesh.
-ASK: Use Nanite static displacement mapping in the Static Mesh Editor to add detail to the rock mesh.
+DO: Enable Nanite on the static mesh, assign a displacement map with magnitude and center, and keep tessellation on.
+NAMES: UE struct FMeshNaniteSettings; UE struct FMeshDisplacementMap; UE prop FMeshNaniteSettings.DisplacementMaps; UE prop FMeshNaniteSettings.bEnabled; UE cvar r.Nanite.Tessellation
+SET: r.Nanite.Tessellation = 1
+VERIFY: Console r.Nanite.Tessellation reads 1; silhouette of the displaced mesh changes in a lit screenshot.
+AVOID: Never expect displacement with r.Nanite.Tessellation 0 or Nanite off.
+NEEDS: Displacement map
+names checked in: the installed engine
 SEE: Nanite tessellation; Displacement map
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nanite%20Static%20Displacement%20Mapping

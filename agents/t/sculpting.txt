@@ -1,8 +1,8 @@
-Sculpting [Blender, core]
+Sculpting [Blender, core, Essential]
 PLAIN: Shaping a 3D model by pushing, pulling and smoothing its surface with brushes, like working with digital clay.
 DO: Switch to Sculpt Mode on the object and sculpt from large to small forms.
-NAMES: Blender operator bpy.ops.object.mode_set; Blender prop Object.mode
-VERIFY: Read back bpy.context.object.mode equals 'SCULPT' before any brush stroke.
+NAMES: Blender operator bpy.ops.object.mode_set
+VERIFY: Sculpt Mode active (the viewport header shows Sculpt Mode) before any brush stroke.
 AVOID: Never sculpt a mesh with unapplied non-uniform scale.
 NEEDS: Primary forms; Brush
 names checked in: the manual

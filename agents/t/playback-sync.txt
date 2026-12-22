@@ -1,4 +1,4 @@
-Playback sync [Blender, pro]
+Playback sync [Blender, pro, Reference]
 PLAIN: How playback decides whether to drop frames to keep time with the sound.
 ASK: Set playback sync to sync to audio.
 SEE: Frame dropping; Audio scrubbing; Timeline

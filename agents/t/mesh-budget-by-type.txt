@@ -1,5 +1,10 @@
-Mesh budget by type [General, pro]
+Mesh budget by type [General, pro, Reference]
 PLAIN: Agreed limits on triangles for each kind of asset, such as props or characters.
-ASK: Check the mesh budget by type for a hero prop.
+DO: Write the triangle limit per asset type in the sheet and check each asset against it by script.
+NAMES: UE function GetNumberVerts
+VERIFY: A script prints the vertex count of each asset and flags any above its limit.
+AVOID: Do not set one budget for all types.
+NEEDS: Naming and budget sheet
+names checked in: the installed engine
 SEE: Triangle budget; Naming and budget sheet
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Mesh%20budget%20by%20type

@@ -1,4 +1,4 @@
-Simple Deform modifier [Blender, expert]
+Simple Deform modifier [Blender, expert, Reference]
 PLAIN: Twists, bends, tapers or stretches an object along an axis.
 ASK: Add a Simple Deform modifier in Twist mode with 90 degrees.
 SEE: Cast modifier; Lattice modifier; Curve modifier

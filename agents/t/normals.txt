@@ -1,5 +1,10 @@
-Normals [Blender, core]
+Normals [Blender, core, Essential]
 PLAIN: An arrow that points straight out of a surface and tells the renderer which way it faces.
-ASK: Recalculate the normals outward so the walls are not dark.
+DO: Make normals consistent and outward before shading or export: recalculate, then check the face orientation overlay.
+NAMES: Blender operator bpy.ops.mesh.normals_make_consistent; Blender operator bpy.ops.mesh.flip_normals; Blender prop Overlay.show_face_orientation
+VERIFY: Turn on the Face Orientation overlay: every outside face must be blue, none red.
+AVOID: Do not flip normals by hand when Recalculate Outside fixes them.
+NEEDS: Topology
+names checked in: both
 SEE: Face Orientation; Normal Edit modifier; Weighted Normal modifier
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Normals

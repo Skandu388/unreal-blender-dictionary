@@ -1,4 +1,4 @@
-Render region [Blender, pro]
+Render region [Blender, pro, Reference]
 PLAIN: A rectangle that limits rendering to part of the image, to save time while tweaking.
 ASK: Set a render region around the face to test the skin material.
 SEE: Camera view; Frame range; Scene statistics

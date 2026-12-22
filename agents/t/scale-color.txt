@@ -1,4 +1,4 @@
-Scale Color [Unreal, core]
+Scale Color [Unreal, core, Essential]
 PLAIN: A module that changes a particle's colour and see-through amount over its life.
 DO: Add Scale Color to Particle Update; set RGB and alpha multipliers, with curves over normalized age.
 NAMES: UE module ScaleColor

@@ -1,4 +1,4 @@
-Unreal Header Tool [Unreal, core]
+Unreal Header Tool [Unreal, core, Reference]
 PLAIN: A tool that reads your headers, finds the reflection macros (UCLASS, UPROPERTY...) and generates extra code before the normal compiler runs.
 DO: Let UBT run UHT automatically; fix errors in the headers named in the log.
 NAMES: UE macro GENERATED_BODY; UE macro UCLASS

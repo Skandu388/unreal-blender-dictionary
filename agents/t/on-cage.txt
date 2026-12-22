@@ -1,4 +1,4 @@
-On cage [Blender, pro]
+On cage [Blender, pro, Useful]
 PLAIN: A modifier option to show its result in edit mode and let you edit the shape the modifier produces.
 ASK: Enable on cage for the subdivision so I select points on the smooth surface.
 SEE: Modifier stack; Edit mode; Subdivision Surface modifier

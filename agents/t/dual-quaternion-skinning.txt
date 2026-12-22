@@ -1,5 +1,11 @@
-Dual quaternion skinning [General, expert]
+Dual quaternion skinning [General, expert, Reference]
 PLAIN: A skinning method that blends bone rotations as quaternion pairs, so twisting limbs keep their thickness better than with the usual linear blend.
-ASK: Turn on dual quaternion skinning to stop the forearm from collapsing when twisted.
+DO: Turn on Preserve Volume on the Armature modifier to skin with dual quaternions.
+NAMES: Blender modifier Armature; Blender prop ArmatureModifier.use_deform_preserve_volume
+SET: use_deform_preserve_volume = True
+VERIFY: Twist a limb; the mesh keeps its shape with no candy wrap but may bulge at bends.
+AVOID: Do not expect the same look in Unreal; it skins linearly.
+NEEDS: Preserve Volume
+names checked in: the manual
 SEE: Smooth skinning; Candy-wrapper artefact; Preserve Volume
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Dual%20quaternion%20skinning

@@ -1,4 +1,4 @@
-T-stop [General, expert]
+T-stop [General, expert, Reference]
 PLAIN: Like an f-stop, but corrected for the light the lens actually lets through.
 ASK: Set the lens to T2.0.
 SEE: F-stop; Aperture

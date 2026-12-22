@@ -1,4 +1,4 @@
-Delete [Blender, core]
+Delete [Blender, core, Reference]
 PLAIN: Removes the selected points, lines or faces of a model, which can leave a hole.
 DO: Delete the selected vertices, edges or faces, or the selected objects.
 NAMES: Blender operator mesh.delete; Blender operator object.delete

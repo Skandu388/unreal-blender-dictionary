@@ -1,4 +1,4 @@
-Utility AI [General, expert]
+Utility AI [General, expert, Reference]
 PLAIN: An AI method where each possible action gets a score from the situation, and the best score wins.
 ASK: Use utility AI so the NPC weighs hunger, danger and tiredness.
 SEE: Behavior Tree; State Tree; Environment Query System

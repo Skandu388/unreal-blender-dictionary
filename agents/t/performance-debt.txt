@@ -1,5 +1,10 @@
-Performance debt [General, pro]
+Performance debt [General, pro, Reference]
 PLAIN: Slow things knowingly left in to save time now, which will cost effort to fix later.
-ASK: List the performance debt before the beta.
+DO: Record each slow thing left in with its cost in ms or MB and a ticket to fix it.
+NAMES: none needed
+VERIFY: Every known slowness has a ticket with a number.
+AVOID: Never leave a slowness unrecorded.
+NEEDS: Backlog
+no names checked
 SEE: Optimisation pass; Regression; Performance budget
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Performance%20debt

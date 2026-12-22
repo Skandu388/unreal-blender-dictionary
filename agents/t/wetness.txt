@@ -1,4 +1,4 @@
-Wetness [General, pro]
+Wetness [General, pro, Useful]
 PLAIN: Making a surface look wet, as after rain.
 ASK: Add a wetness effect with a puddle mask that darkens the base colour and lowers roughness.
 SEE: Roughness; Base colour; Height lerp

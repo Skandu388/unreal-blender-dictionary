@@ -1,4 +1,4 @@
-UFUNCTION [Unreal, core]
+UFUNCTION [Unreal, core, Essential]
 PLAIN: The macro placed above a function so Blueprints, the network, timers or delegates can call it.
 DO: Annotate a function with UFUNCTION(BlueprintCallable, Category="X").
 NAMES: UE macro UFUNCTION; UE specifier BlueprintCallable; UE specifier BlueprintImplementableEvent; UE specifier BlueprintNativeEvent

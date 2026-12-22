@@ -1,4 +1,4 @@
-Art bible [General, core]
+Art bible [General, core, Reference]
 PLAIN: A short document that collects the visual rules of a game, so every artist makes matching work.
 DO: Write one document with palette hex values, shape rules, material rules and reference images, then check all new assets against it.
 NAMES: none needed

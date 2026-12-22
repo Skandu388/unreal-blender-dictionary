@@ -1,4 +1,4 @@
-Skewing [General, pro]
+Skewing [General, pro, Reference]
 PLAIN: A bake error where details come out slanted or stretched because the rays did not hit the surface in the right direction.
 DO: Fix baking skew by adjusting cage and ray distance and matching normals.
 NAMES: Blender prop BakeSettings.use_cage; Blender prop BakeSettings.max_ray_distance; Blender prop BakeSettings.cage_extrusion

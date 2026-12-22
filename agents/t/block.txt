@@ -1,4 +1,4 @@
-Block [Unreal, core]
+Block [Unreal, core, Essential]
 PLAIN: A collision response where objects stop each other, so one cannot pass through the other.
 DO: Set the collision response to Block on both bodies for each other's channel so they stop and report hits.
 NAMES: UE enum ECR_Block; UE class UPrimitiveComponent; UE func SetCollisionResponseToChannel; UE enum ECC_WorldStatic

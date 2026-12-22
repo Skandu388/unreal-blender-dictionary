@@ -1,4 +1,4 @@
-Autosave [Blender, core]
+Autosave [Blender, core, Reference]
 PLAIN: Blender automatically saves a temporary copy of your work every few minutes so you can recover after a crash.
 DO: Read the autosave interval and location from the preferences before relying on recovery.
 NAMES: Blender prop PreferencesFilePaths.use_auto_save_temporary_files; Blender prop PreferencesFilePaths.auto_save_time

@@ -1,4 +1,4 @@
-Production [General, core]
+Production [General, core, Reference]
 PLAIN: The main stage of development, in which the assets and source code of the game are produced.
 DO: Work from the backlog in priority order, build every day and keep a playable build at all times.
 NAMES: none needed

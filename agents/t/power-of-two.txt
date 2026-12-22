@@ -1,5 +1,11 @@
-Power of two [General, core]
+Power of two [General, core, Reference]
 PLAIN: Texture sizes that are 2, 4, 8 ...
-ASK: Resize the texture to 2048 by 1024 so it is a power of two.
+DO: Resize textures to powers of two (256, 512, 1024, 2048, 4096) before import when mips or streaming are needed.
+NAMES: UE class UTexture2D
+SET: width and height in {256,512,1024,2048,4096}
+VERIFY: Texture width and height printed by the editor are both powers of two.
+AVOID: Do not resize by stretching an unrelated aspect ratio.
+NEEDS: Texture budget
+names checked in: the installed engine
 SEE: Mipmaps; Texture streaming; Texture compression
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Power%20of%20two

@@ -1,4 +1,4 @@
-Playtest [General, core]
+Playtest [General, core, Useful]
 PLAIN: Letting people from the intended audience play the game in development so the team can find bugs and design flaws.
 DO: Give a build to target players, record what they do without help, and list each stuck point with its time.
 NAMES: none needed

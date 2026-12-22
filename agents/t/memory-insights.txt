@@ -1,5 +1,10 @@
-Memory Insights [Unreal, expert]
+Memory Insights [Unreal, expert, Reference]
 PLAIN: The part of Unreal Insights that tracks memory allocations over time.
-ASK: Use Memory Insights to see what allocates most during loading.
+DO: Record a trace with the memory channel and open Memory Insights to see allocations by tag over time.
+NAMES: UE tool Unreal Insights; UE command line -trace=; UE command line -trace=default,memory
+VERIFY: The memory view shows allocations per tag with a growth line.
+AVOID: Never trace memory in a build that cannot afford the overhead.
+NEEDS: Unreal Insights
+names checked in: the installed engine
 SEE: Unreal Insights; Memory leak; memreport
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Memory%20Insights

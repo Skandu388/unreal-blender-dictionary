@@ -1,4 +1,4 @@
-Detail normal [Unreal, pro]
+Detail normal [Unreal, pro, Useful]
 PLAIN: A small tiling normal map laid over the main one to add fine close-up grain such as fabric weave or skin pores.
 DO: Blend a small tiling normal over the main normal map with the DetailTexturing function.
 NAMES: UE function DetailTexturing; UE function FlattenNormal

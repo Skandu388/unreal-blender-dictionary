@@ -1,4 +1,4 @@
-Blueprint actor [Unreal, core]
+Blueprint actor [Unreal, core, Useful]
 PLAIN: A Blueprint whose parent is Actor: an object you build in the Blueprint editor and place into levels as many instances.
 DO: Create a Blueprint Class with parent class Actor and add the needed components in its Components panel.
 NAMES: UE class AActor; UE menu Content Browser > Add > Blueprint Class

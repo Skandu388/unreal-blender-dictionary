@@ -1,4 +1,4 @@
-Curve table [Unreal, pro]
+Curve table [Unreal, pro, Useful]
 PLAIN: A table of curves keyed by name, often used with levels, such as health at level 1 to 50.
 DO: Create a Curve Table from CSV and read with FindCurve.
 NAMES: UE class UCurveTable; UE function UCurveTable::FindCurve; UE struct FRealCurve

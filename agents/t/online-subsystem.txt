@@ -1,4 +1,4 @@
-Online Subsystem [Unreal, pro]
+Online Subsystem [Unreal, pro, Useful]
 PLAIN: A common layer that lets game code use online services such as Steam or Xbox Live through one set of calls, for login, sessions and friends.
 ASK: Use the Online Subsystem session interface so the same code creates a lobby on Steam and on other platforms.
 SEE: Online Services; EOS; Session

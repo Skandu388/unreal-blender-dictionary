@@ -1,4 +1,4 @@
-Local view [Blender, core]
+Local view [Blender, core, Reference]
 PLAIN: A view that shows only the selected objects and hides everything else, without changing the scene.
 DO: Isolate the selected objects with Local View and leave it before rendering or exporting.
 NAMES: Blender operator bpy.ops.view3d.localview

@@ -1,4 +1,4 @@
-Emitter and source [Both, core]
+Emitter and source [Both, core, Useful]
 PLAIN: The object or point that adds new material, such as smoke, fire or water, into a simulation.
 DO: Add a Flow object inside the Domain and set flow_type, flow_source and flow_behavior. Unreal: add a Niagara emitter.
 NAMES: Blender prop FluidFlowSettings.flow_type; Blender prop FluidFlowSettings.flow_source; Blender prop FluidFlowSettings.flow_behavior; UE class UNiagaraEmitter

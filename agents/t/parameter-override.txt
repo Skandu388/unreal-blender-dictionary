@@ -1,4 +1,4 @@
-Parameter override [Unreal, core]
+Parameter override [Unreal, core, Useful]
 PLAIN: Ticking a parameter in a Material Instance so it uses its own value instead of the parent's.
 DO: Tick the override box next to a parameter in the Material Instance and enter the new value.
 NAMES: UE class UMaterialInstanceConstant

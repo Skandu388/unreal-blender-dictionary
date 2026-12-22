@@ -1,4 +1,4 @@
-Smooth by Angle [Blender, pro]
+Smooth by Angle [Blender, pro, Useful]
 PLAIN: Adds a Smooth By Angle modifier that sets edge sharpness from the angle between neighbouring faces, so flat areas stay crisp and curved ones look smooth.
 DO: Use Shade Auto Smooth to smooth by angle.
 NAMES: Blender operator object.shade_auto_smooth

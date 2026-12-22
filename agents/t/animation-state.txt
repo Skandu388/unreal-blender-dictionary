@@ -1,4 +1,4 @@
-Animation state [Unreal, core]
+Animation state [Unreal, core, Essential]
 PLAIN: A named situation of a character, such as idle or run, each with its own animation logic.
 DO: Add a state to a State Machine in the AnimGraph and give it the animation for that situation (idle, run).
 NAMES: UE class UAnimStateNode; UE struct FAnimNode_StateMachine; UE class UAnimBlueprint

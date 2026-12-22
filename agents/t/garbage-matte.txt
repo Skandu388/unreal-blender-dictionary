@@ -1,4 +1,4 @@
-Garbage matte [General, pro]
+Garbage matte [General, pro, Reference]
 PLAIN: A rough, quickly drawn mask that throws away parts of the picture that a keying process would not remove.
 ASK: Add a garbage matte to cut out the lighting grid above the green screen.
 SEE: Matte; Chroma key

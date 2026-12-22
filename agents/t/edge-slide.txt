@@ -1,4 +1,4 @@
-Edge slide [Blender, core]
+Edge slide [Blender, core, Reference]
 PLAIN: Moves an edge along its neighbouring edges without changing the surface shape.
 DO: Slide the selected edge along its neighbouring edges to refine the flow.
 NAMES: Blender operator transform.edge_slide

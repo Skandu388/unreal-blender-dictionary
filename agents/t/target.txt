@@ -1,5 +1,10 @@
-Target [Unreal, pro]
+Target [Unreal, pro, Useful]
 PLAIN: What kind of program a build makes: Editor, Game, Client or Server.
-ASK: Build the Server target for Linux.
+DO: Pick the target type by the program: Editor to work, Game for a standalone game, Client or Server for networked builds.
+NAMES: UE target type Editor; UE target type Game; UE target type Client; UE target type Server; UE file <Project>.Target.cs
+VERIFY: The build output name matches the target type.
+AVOID: Never build Editor target for a shipping package.
+NEEDS: Build
+names checked in: the installed engine
 SEE: Build configuration; Dedicated server; Unreal Automation Tool
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Target

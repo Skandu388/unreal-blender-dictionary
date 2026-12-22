@@ -1,4 +1,4 @@
-Live Unwrap [Blender, pro]
+Live Unwrap [Blender, pro, Reference]
 PLAIN: A Blender option where the UV map updates instantly as you move pinned points.
 DO: Switch on Live Unwrap in the UV Editor to see pinned changes update.
 NAMES: Blender prop SpaceUVEditor.use_live_unwrap

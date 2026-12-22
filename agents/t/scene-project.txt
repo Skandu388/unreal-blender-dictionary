@@ -1,5 +1,10 @@
-Scene Project [Blender, expert]
+Scene Project [Blender, expert, Reference]
 PLAIN: A brush that projects the active object's vertices onto other visible meshes in the scene, as a local alternative to the Shrinkwrap modifier.
-ASK: Use the Scene Project brush to push the retopo patch onto the sculpt.
+DO: Project strokes onto other objects in the scene with the Scene Project brush asset.
+NAMES: Blender brush asset Scene Project
+VERIFY: A stroke pulls the surface toward the other object's surface.
+AVOID: Never forget to hide objects you do not want to project to.
+NEEDS: Brush
+names checked in: the manual
 SEE: Shrinkwrap; Retopology
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Scene%20Project

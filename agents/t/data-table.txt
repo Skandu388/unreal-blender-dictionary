@@ -1,4 +1,4 @@
-Data Table [Unreal, core]
+Data Table [Unreal, core, Essential]
 PLAIN: An asset holding rows of values like a spreadsheet, filled from a CSV or JSON file.
 DO: Create a Data Table from a row struct deriving FTableRowBase and import CSV or JSON.
 NAMES: UE class UDataTable; UE struct FTableRowBase; UE function UDataTable::FindRow; UE node Get Data Table Row

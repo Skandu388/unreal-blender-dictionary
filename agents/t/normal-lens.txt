@@ -1,4 +1,4 @@
-Normal lens [General, pro]
+Normal lens [General, pro, Reference]
 PLAIN: A lens whose view is natural looking: its focal length roughly equals the diagonal of the sensor or film.
 ASK: Use a normal lens, about 50mm.
 SEE: Wide angle lens; Telephoto lens; Focal length

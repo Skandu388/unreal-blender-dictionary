@@ -1,4 +1,4 @@
-Closed captions [General, pro]
+Closed captions [General, pro, Reference]
 PLAIN: Text of the speech and other important sounds that the viewer can switch on or off.
 ASK: Add closed captions that include [door slams] and [music swells].
 SEE: Subtitles; Dialogue

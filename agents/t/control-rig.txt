@@ -1,4 +1,4 @@
-Control Rig [Unreal, core]
+Control Rig [Unreal, core, Essential]
 PLAIN: Unreal's built-in system for building rigs and animating inside the engine with a graph of nodes.
 DO: Create a Control Rig asset for the skeletal mesh and build its graph in the Control Rig editor.
 NAMES: UE class UControlRig; UE class UControlRigBlueprint; UE class URigHierarchy; UE struct FRigControlElement; UE struct FRigBoneElement

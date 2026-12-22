@@ -1,4 +1,4 @@
-Base mesh [General, core]
+Base mesh [General, core, Essential]
 PLAIN: A simple starting model, often a plain body, that you quickly create and then refine with sculpting tools into the final character or object.
 DO: Create a low-poly quad base mesh with edge loops at joints, then add a Multiresolution modifier for sculpting.
 NAMES: Blender modifier Multiresolution; Blender operator bpy.ops.object.multires_subdivide

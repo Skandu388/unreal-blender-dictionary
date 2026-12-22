@@ -1,4 +1,4 @@
-UV Warp modifier [Blender, expert]
+UV Warp modifier [Blender, expert, Reference]
 PLAIN: Moves, rotates and scales the UV coordinates of a mesh from the 3D viewport, using set values or a controller object or bone.
 ASK: Add a UV Warp modifier driven by an empty to scroll the texture.
 SEE: UV Project modifier; UV Editor; Empty

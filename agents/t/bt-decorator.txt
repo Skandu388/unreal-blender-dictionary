@@ -1,4 +1,4 @@
-BT Decorator [Unreal, core]
+BT Decorator [Unreal, core, Useful]
 PLAIN: A condition attached to a Behavior Tree node that decides whether it may run.
 DO: Add a Decorator to a Behavior Tree node to gate it on a condition such as a Blackboard value.
 NAMES: UE class UBTDecorator; UE class UBTDecorator_Blackboard; UE function UBTDecorator::CalculateRawConditionValue

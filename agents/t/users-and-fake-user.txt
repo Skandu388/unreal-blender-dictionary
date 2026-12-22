@@ -1,4 +1,4 @@
-Users and fake user [Blender, core]
+Users and fake user [Blender, core, Reference]
 PLAIN: A data-block's user count is how many things use it.
 DO: Set a fake user on data that must survive saving while nothing uses it.
 NAMES: Blender prop ID.use_fake_user

@@ -1,4 +1,4 @@
-EV100 [Unreal, core]
+EV100 [Unreal, core, Useful]
 PLAIN: A single number that describes how bright a scene is, on a log scale in which each step (one stop) doubles or halves the light.
 DO: Convert between scene brightness and exposure value and write limits in EV100.
 NAMES: UE prop AutoExposureMinBrightness; UE prop AutoExposureMaxBrightness; UE cvar r.DefaultFeature.AutoExposure.ExtendDefaultLuminanceRange

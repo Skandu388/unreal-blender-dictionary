@@ -1,4 +1,4 @@
-Beta [General, core]
+Beta [General, core, Reference]
 PLAIN: A test stage that generally begins when the software is feature complete but still contains known or unknown bugs.
 DO: Declare beta only when every planned feature exists; from then on accept bug fixes only, and open known issues for what remains.
 NAMES: none needed

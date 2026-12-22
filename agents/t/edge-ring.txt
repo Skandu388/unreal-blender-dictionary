@@ -1,4 +1,4 @@
-Edge ring [General, pro]
+Edge ring [General, pro, Reference]
 PLAIN: A set of parallel edges that sit side by side across a row of quads, like the rungs of a ladder.
 DO: Select an edge ring to pick parallel edges across faces.
 NAMES: Blender operator mesh.loop_multi_select

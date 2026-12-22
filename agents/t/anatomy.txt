@@ -1,4 +1,4 @@
-Anatomy [General, core]
+Anatomy [General, core, Useful]
 PLAIN: The structure of the body (bones, muscles, skin) as artists study it to shape characters.
 DO: Block out bone and muscle landmarks on the base mesh before adding surface detail.
 NAMES: none needed

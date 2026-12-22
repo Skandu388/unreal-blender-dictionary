@@ -1,4 +1,4 @@
-Game Features plugin [Unreal, expert]
+Game Features plugin [Unreal, expert, Reference]
 PLAIN: A plugin that adds a whole feature to a game at runtime (a mode, a season, a weapon pack) without changing the base game.
 ASK: Ship the winter event as a Game Features plugin we can enable remotely.
 SEE: Modular gameplay; Plugin; Component

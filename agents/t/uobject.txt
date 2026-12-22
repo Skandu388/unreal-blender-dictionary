@@ -1,4 +1,4 @@
-UObject [Unreal, core]
+UObject [Unreal, core, Useful]
 PLAIN: The base building block of almost everything in Unreal's code.
 DO: Create with NewObject<T>(Outer) and keep references in UPROPERTY.
 NAMES: UE class UObject; UE function NewObject; UE function UObject::GetOuter

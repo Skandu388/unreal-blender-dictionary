@@ -1,4 +1,4 @@
-Parameter [Unreal, core]
+Parameter [Unreal, core, Essential]
 PLAIN: A named value in a Material that is left open so an instance can change it.
 DO: Replace a fixed value by a named parameter node so a Material Instance can change it.
 NAMES: UE class UMaterialExpressionScalarParameter; UE class UMaterialExpressionVectorParameter; UE class UMaterialExpressionTextureSampleParameter2D

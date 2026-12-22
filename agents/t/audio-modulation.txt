@@ -1,4 +1,4 @@
-Audio modulation [Unreal, expert]
+Audio modulation [Unreal, expert, Reference]
 PLAIN: A system of control buses that change many audio values at once.
 ASK: Use audio modulation to fade the music on pause.
 SEE: Submix; MetaSounds

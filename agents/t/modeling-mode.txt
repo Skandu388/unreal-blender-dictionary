@@ -1,4 +1,4 @@
-Modeling Mode [Unreal, core]
+Modeling Mode [Unreal, core, Useful]
 PLAIN: An Unreal Editor mode with tools to create, sculpt and edit 3D geometry directly in the editor.
 DO: Switch the editor to Modeling mode to edit meshes in the level.
 NAMES: UE plugin ModelingToolsEditorMode

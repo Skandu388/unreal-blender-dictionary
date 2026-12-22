@@ -1,4 +1,4 @@
-Driver variable [Blender, pro]
+Driver variable [Blender, pro, Useful]
 PLAIN: A named input of a driver, such as a property, a bone's transform or the distance between two objects, which the driver's formula can use by name.
 ASK: Add a Transform Channel driver variable reading the elbow bone X rotation.
 SEE: Driver; Expression (driver); Custom property

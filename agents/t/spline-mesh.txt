@@ -1,5 +1,10 @@
-Spline mesh [Unreal, pro]
+Spline mesh [Unreal, pro, Useful]
 PLAIN: A model that is bent between a start and an end point.
-ASK: Use spline meshes to lay the pipe along the path.
+DO: Use a Spline Mesh Component and set start and end position, tangent and scale to bend a mesh along a curve.
+NAMES: UE class USplineMeshComponent; UE function SetStartAndEnd; UE property ForwardAxis
+VERIFY: The mesh bends from start to end; read SplineParams back.
+AVOID: Do not stretch one spline mesh over a very long span.
+NEEDS: Landscape Spline
+names checked in: the installed engine
 SEE: Spline; Construction Script; Curve modifier
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Spline%20mesh

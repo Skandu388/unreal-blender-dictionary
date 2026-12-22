@@ -1,4 +1,4 @@
-Manifold [Blender, core]
+Manifold [Blender, core, Useful]
 PLAIN: A mesh with no holes, so it forms a fully closed volume (what Blender's glossary calls a manifold mesh).
 DO: Make the mesh closed with every edge shared by exactly two faces.
 NAMES: Blender operator mesh.select_non_manifold

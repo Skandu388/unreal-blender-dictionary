@@ -1,4 +1,4 @@
-BC7 [General, pro]
+BC7 [General, pro, Useful]
 PLAIN: A high-quality compression format for colour with or without alpha, 8 bits per pixel, better than BC1 and BC3 but slower to encode.
 DO: Use BC7 for high-quality colour with or without alpha.
 NAMES: UE value TC_BC7

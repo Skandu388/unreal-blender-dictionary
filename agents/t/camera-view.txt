@@ -1,4 +1,4 @@
-Camera view [Blender, core]
+Camera view [Blender, core, Useful]
 PLAIN: The viewport seen through the active camera, showing exactly what will render.
 DO: Switch the viewport to camera view and lock the camera to the view when framing.
 NAMES: Blender operator bpy.ops.view3d.view_camera; Blender prop SpaceView3D.lock_camera

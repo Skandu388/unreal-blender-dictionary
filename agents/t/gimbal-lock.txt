@@ -1,4 +1,4 @@
-Gimbal lock [Blender, pro]
+Gimbal lock [Blender, pro, Reference]
 PLAIN: A rotation problem where two rotation axes line up and one direction of rotation is lost, typical with Euler rotation.
 ASK: The camera rig hits gimbal lock when it looks straight up; switch to quaternion rotation.
 SEE: Keyframe; F-Curve; Euler angles

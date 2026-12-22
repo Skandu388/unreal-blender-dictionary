@@ -1,4 +1,4 @@
-Attribute Set [Unreal, pro]
+Attribute Set [Unreal, pro, Useful]
 PLAIN: A class holding the numeric stats of a character, such as health and mana, that effects modify.
 DO: Subclass UAttributeSet, declare FGameplayAttributeData with ATTRIBUTE_ACCESSORS and replicate.
 NAMES: UE class UAttributeSet; UE struct FGameplayAttributeData; UE macro ATTRIBUTE_ACCESSORS; UE function UAttributeSet::PostGameplayEffectExecute

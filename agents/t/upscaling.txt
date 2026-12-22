@@ -1,5 +1,11 @@
-Upscaling [General, core]
+Upscaling [General, core, Essential]
 PLAIN: Rendering at lower resolution and enlarging to the screen's size.
-ASK: Use upscaling from 1440p to 4K to hit 60 fps.
+DO: Render below output size and upscale with a temporal method; set the screen percentage explicitly.
+NAMES: UE cvar r.ScreenPercentage; UE cvar r.AntiAliasingMethod (AAM_TSR); UE cvar r.SecondaryScreenPercentage.GameViewport
+SET: r.ScreenPercentage: >0 and <=100 in percent; <=0 uses the default cvars (help text)
+VERIFY: Console command r.ScreenPercentage prints the value; a screenshot is at output size with finer detail than the lower internal size.
+AVOID: Do not upscale below about the point where thin lines break up.
+NEEDS: TAA; Sharpening
+names checked in: the installed engine
 SEE: Screen percentage; TSR; Dynamic resolution
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Upscaling

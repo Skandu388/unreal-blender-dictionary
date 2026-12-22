@@ -1,4 +1,4 @@
-Sharp vs smooth normals on bevels [Blender, pro]
+Sharp vs smooth normals on bevels [Blender, pro, Useful]
 PLAIN: On a bevelled hard-surface model, the narrow bevel strips are shaded smooth and the large faces stay flat-looking.
 DO: Smooth the bevel and keep the face normals flat with Harden Normals or Weighted Normal.
 NAMES: Blender modifier Bevel; Blender modifier Weighted Normal

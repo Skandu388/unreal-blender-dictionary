@@ -1,4 +1,4 @@
-Warm-up [Unreal, pro]
+Warm-up [Unreal, pro, Useful]
 PLAIN: Running an effect for a few seconds in advance so it is already full when it appears.
 ASK: Set a warm-up of 3 seconds so the chimney smoke is full when the level loads.
 SEE: Determinism; Lifetime; Niagara System

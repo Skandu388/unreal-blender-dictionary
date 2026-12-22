@@ -1,4 +1,4 @@
-Doppler effect [General, pro]
+Doppler effect [General, pro, Reference]
 PLAIN: The change in pitch of a sound when its source moves toward or away from you.
 ASK: Add Doppler to the passing train.
 SEE: Attenuation; Spatialisation

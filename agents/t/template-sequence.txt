@@ -1,4 +1,4 @@
-Template Sequence [Unreal, expert]
+Template Sequence [Unreal, expert, Reference]
 PLAIN: A reusable sequence used as a model for many actors or events, with the target filled in at play time.
 ASK: Make a Template Sequence for the pickup animation that works on any item.
 SEE: Level Sequence; Binding

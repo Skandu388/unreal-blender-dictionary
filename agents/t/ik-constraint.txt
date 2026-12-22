@@ -1,5 +1,10 @@
-IK constraint [Blender, pro]
+IK constraint [Blender, pro, Essential]
 PLAIN: Blender's bone constraint that makes a chain of bones reach a target using inverse kinematics.
-ASK: Add an IK constraint to the shin bone targeting the foot control.
+DO: Add an Inverse Kinematics constraint to the end bone with a target, a chain length and an optional pole target.
+NAMES: Blender operator bpy.ops.pose.ik_add; Blender operator bpy.ops.pose.ik_clear; Blender constraint Inverse Kinematics; Blender prop KinematicConstraint.chain_count; Blender prop KinematicConstraint.use_tail
+VERIFY: The bone's constraints list holds one Inverse Kinematics; moving the target moves the chain.
+AVOID: Do not forget the pole target on legs and arms; the knee may flip.
+NEEDS: Pole target; IK chain length
+names checked in: both
 SEE: Inverse kinematics; Constraint; Pole target
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=IK%20constraint

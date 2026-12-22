@@ -1,4 +1,4 @@
-Component renderer [Unreal, expert]
+Component renderer [Unreal, expert, Reference]
 PLAIN: Makes each particle drive a real Unreal component, such as a light or sound, instead of drawing it.
 ASK: Use a component renderer so each firefly particle drives a point light component.
 SEE: Renderer; Light renderer

@@ -1,5 +1,10 @@
-Offline rendering [General, core]
+Offline rendering [General, core, Useful]
 PLAIN: Making each picture slowly and carefully for later viewing, with no need to run live.
-ASK: Use offline rendering for the trailer shots and accept a few minutes per frame.
+DO: Render final frames offline with Cycles or the Movie Render Queue, not the live viewport.
+NAMES: Blender operator bpy.ops.render.render; UE plugin MovieRenderPipeline
+VERIFY: The output folder holds one image per frame; their pixel size equals the set output resolution.
+AVOID: Do not capture the viewport for final quality.
+NEEDS: Command-line rendering; Output resolution
+names checked in: both
 SEE: Real-time rendering; Path tracing; Cycles
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Offline%20rendering

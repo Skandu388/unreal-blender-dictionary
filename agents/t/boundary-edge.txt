@@ -1,4 +1,4 @@
-Boundary edge [General, pro]
+Boundary edge [General, pro, Reference]
 PLAIN: An edge that belongs to only one face, found on the rim of a hole or the edge of an open sheet.
 DO: Select boundary edges to find holes.
 NAMES: Blender operator mesh.region_to_loop; Blender operator mesh.select_non_manifold

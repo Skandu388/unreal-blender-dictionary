@@ -1,4 +1,4 @@
-Hotspot [Unreal, pro]
+Hotspot [Unreal, pro, Reference]
 PLAIN: The very bright spot in the centre of a light's beam.
 DO: Reduce the inner cone or lower intensity so the beam centre is not harsh.
 NAMES: UE prop InnerConeAngle; UE prop OuterConeAngle

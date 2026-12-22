@@ -1,9 +1,10 @@
-Reference image [Blender, core]
+Reference image [Blender, core, Useful]
 PLAIN: A picture placed in the 3D Viewport to model from, such as a front and side drawing.
-DO: Collect front, side and 3/4 reference images and place them in the viewport at matching scale.
-NAMES: Blender operator bpy.ops.object.empty_image_add
-VERIFY: Orthographic front and side views show the model and reference overlapping at the same scale.
-AVOID: Never mix references with different proportions without noting which one rules.
-no names checked
+DO: Add a reference image as an Empty (Image) aligned to the front or side view and lock its depth.
+NAMES: Blender operator bpy.ops.object.empty_image_add; Blender prop Object.empty_display_type = IMAGE; Blender prop Object.empty_image_depth
+VERIFY: Check obj.type == 'EMPTY' with obj.data an image, and the image is aligned in the matching orthographic view.
+AVOID: Do not model from a perspective view with the reference; use orthographic.
+NEEDS: Orthographic view
+names checked in: both
 SEE: Empty; Orthographic view; Collection
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reference%20image

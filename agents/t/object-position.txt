@@ -1,4 +1,4 @@
-Object position [Unreal, pro]
+Object position [Unreal, pro, Reference]
 PLAIN: A node giving where the object's pivot sits in the world.
 DO: Add an Object Position node to get the pivot in world space for per-object variation.
 NAMES: UE class UMaterialExpressionObjectPositionWS

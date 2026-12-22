@@ -1,4 +1,4 @@
-Exponential Height Fog [Unreal, core]
+Exponential Height Fog [Unreal, core, Essential]
 PLAIN: Fog that is thick near the ground and thinner with height, giving natural haze and depth.
 DO: Place one Exponential Height Fog actor and set its density, height falloff and colour.
 NAMES: UE class AExponentialHeightFog; UE class UExponentialHeightFogComponent; UE prop FogDensity; UE prop FogHeightFalloff; UE prop FogMaxOpacity; UE prop StartDistance

@@ -1,5 +1,10 @@
-Batch export [Blender, pro]
+Batch export [Blender, pro, Useful]
 PLAIN: Exporting many objects or groups in one go, each to its own file, instead of selecting and exporting by hand.
-ASK: Batch export every collection to its own FBX file.
+DO: Add a collection exporter per collection and run Export All to write one file per collection.
+NAMES: Blender operator bpy.ops.collection.exporter_add; Blender operator bpy.ops.wm.collection_export_all; Blender operator bpy.ops.collection.export_all
+VERIFY: One output file per exporter exists after the run.
+AVOID: Do not rely on selection; set the exporter on the collection.
+NEEDS: FBX exporter options
+names checked in: the manual
 SEE: Collection exporter; Automation; Export preset
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Batch%20export

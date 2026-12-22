@@ -1,4 +1,4 @@
-Image object [Blender, core]
+Image object [Blender, core, Reference]
 PLAIN: An empty that shows a picture in the viewport.
 DO: Add a reference image empty and set its size and depth.
 NAMES: Blender operator bpy.ops.object.empty_image_add; Blender prop Object.empty_image_depth

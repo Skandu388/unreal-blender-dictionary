@@ -1,4 +1,4 @@
-Opaque [Unreal, core]
+Opaque [Unreal, core, Essential]
 PLAIN: A blend mode for fully solid surfaces that hide whatever is behind them.
 DO: Keep Blend Mode on Opaque for every solid surface.
 NAMES: UE enum EBlendMode BLEND_Opaque; UE prop UMaterial::BlendMode

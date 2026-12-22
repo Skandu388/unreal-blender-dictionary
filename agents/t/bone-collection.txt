@@ -1,4 +1,4 @@
-Bone collection [Blender, core]
+Bone collection [Blender, core, Useful]
 PLAIN: A named set of bones that can be shown, hidden or coloured together.
 DO: Put bones into named bone collections and hide the deform collection from animators.
 NAMES: Blender prop Armature.collections; Blender prop BoneCollection.is_visible

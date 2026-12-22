@@ -1,4 +1,4 @@
-Crushed blacks [General, pro]
+Crushed blacks [General, pro, Reference]
 PLAIN: Dark areas that have gone pure black and lost all their detail.
 DO: Raise the shadows or fill so dark detail stays above zero.
 NAMES: UE struct FPostProcessSettings AutoExposureBias; Blender prop ColorManagedViewSettings.exposure

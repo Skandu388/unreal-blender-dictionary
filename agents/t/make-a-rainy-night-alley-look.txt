@@ -1,4 +1,4 @@
-Make a rainy night alley look [Unreal, pro]
+Make a rainy night alley look [Unreal, pro, Essential]
 PLAIN: A rainy night scene is built in layers: shape and light the alley, make the ground wet and shiny, add haze, then rain in the air and splashes on the ground, and...
 DO: Build the alley in layers: dark ambient with warm lamps and one cool edge light, wet low-roughness ground with puddles, cool fog, Niagara rain streaks and ground splashes, then the post-process pass last.
 NAMES: UE class AExponentialHeightFog; UE class UNiagaraSystem; UE class APostProcessVolume; UE property BloomIntensity; UE property ColorContrast

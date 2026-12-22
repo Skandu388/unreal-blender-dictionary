@@ -1,5 +1,10 @@
-Strands [Unreal, pro]
+Strands [Unreal, pro, Useful]
 PLAIN: Individual curves that make up a groomed hair or fur.
-ASK: Use hair strands for the close-up and cards for the crowd.
+DO: Author hair strands as a groom asset rather than as polygon geometry.
+NAMES: UE class UGroomAsset; UE class UGroomComponent
+VERIFY: Groom component renders hair strands in viewport; mesh LOD is untouched.
+AVOID: Never model strand hair as geometry.
+NEEDS: Grooming
+names checked in: the installed engine
 SEE: Grooming; Hair cards; Groom
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Strands

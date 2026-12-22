@@ -1,4 +1,4 @@
-UV space [General, core]
+UV space [General, core, Essential]
 PLAIN: A flat two-axis map (U across, V up) laid over a 3D surface, telling each point which spot of a picture it shows.
 ASK: Lay the UVs out in UV space without overlaps so the texture does not smear.
 SEE: Texel; Vertex attributes; UDIM

@@ -1,5 +1,10 @@
-Cinematic Viewport [Unreal, pro]
+Cinematic Viewport [Unreal, pro, Useful]
 PLAIN: A viewport mode that shows only what the camera sees, with film markings.
-ASK: Switch to the Cinematic Viewport to check framing and safe areas.
+DO: Switch the viewport to cinematic mode to see only what the camera sees, without editor overlays.
+NAMES: UE label Cinematic Viewport
+VERIFY: The viewport shows the camera frame with no editor overlays.
+AVOID: Never judge framing in a viewport with game view off and gizmos on.
+NEEDS: Cine Camera Actor
+names checked in: the installed engine
 SEE: Safe area; Aspect ratio; Cine Camera Actor
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Cinematic%20Viewport

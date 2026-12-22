@@ -1,5 +1,10 @@
-Continuity [General, core]
+Continuity [General, core, Useful]
 PLAIN: Keeping details such as props, costumes and positions the same from one shot to the next.
-ASK: Check continuity: his cup is in the other hand.
+DO: Keep prop, costume and position values identical between shots of one scene; compare frames at each cut.
+NAMES: none needed
+VERIFY: Overlaid screenshots of the last frame of one shot and the first of the next show the same prop and actor positions.
+AVOID: Never reposition an actor between shots of one beat without a reason.
+NEEDS: Coverage
+no names checked
 SEE: 180-degree line; Match cut; Visibility Track
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Continuity

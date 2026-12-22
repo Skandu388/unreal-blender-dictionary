@@ -1,4 +1,4 @@
-UCLASS [Unreal, core]
+UCLASS [Unreal, core, Essential]
 PLAIN: The macro placed above a class so Unreal knows it exists and can create, save and show it.
 DO: Annotate a class with UCLASS(Blueprintable) and put GENERATED_BODY() in it.
 NAMES: UE macro UCLASS; UE macro GENERATED_BODY; UE specifier Blueprintable; UE specifier BlueprintType; UE specifier Abstract

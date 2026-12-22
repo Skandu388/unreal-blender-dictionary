@@ -1,4 +1,4 @@
-Asset Manager [Unreal, expert]
+Asset Manager [Unreal, expert, Reference]
 PLAIN: The engine's service for finding, loading and organising large groups of assets by type and Primary Asset ID.
 DO: Configure Primary Asset Types in Project Settings > Asset Manager and load by FPrimaryAssetId.
 NAMES: UE class UAssetManager; UE function UAssetManager::LoadPrimaryAsset; UE struct FPrimaryAssetId

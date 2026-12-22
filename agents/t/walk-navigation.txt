@@ -1,4 +1,4 @@
-Walk navigation [Blender, pro]
+Walk navigation [Blender, pro, Reference]
 PLAIN: Moving through the viewport like in a game, using the mouse to look and WASD keys to walk or fly.
 ASK: Use walk navigation at eye height to check the corridor feels the right size.
 SEE: 3D Viewport; Camera view; Local view

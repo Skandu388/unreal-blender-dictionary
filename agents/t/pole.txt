@@ -1,4 +1,4 @@
-Pole [General, core]
+Pole [General, core, Essential]
 PLAIN: A vertex where three, five or more edges meet instead of four (a vertex with one, two or four edges is not a pole).
 DO: Move poles off curved focal areas to flat or low-curvature areas.
 NAMES: Blender operator mesh.dissolve_verts

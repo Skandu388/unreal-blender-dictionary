@@ -1,5 +1,10 @@
-IoStore [Unreal, expert]
+IoStore [Unreal, expert, Reference]
 PLAIN: Unreal's packaging format built for fast loading: .ucas files hold the data and .utoc files hold the table of contents.
-ASK: Use IoStore so loading is faster on SSDs.
+DO: Enable IoStore for the package and check the staged output holds .utoc and .ucas files.
+NAMES: UE UAT argument -iostore; UE UAT argument -zenstore; UE property UProjectPackagingSettings::bUseIoStore
+VERIFY: The staged Paks folder holds .utoc and .ucas files for the build.
+AVOID: Never mix IoStore with old pak outputs.
+NEEDS: Pak file
+names checked in: the installed engine
 SEE: Pak file; I/O; Chunk
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=IoStore

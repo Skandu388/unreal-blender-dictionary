@@ -1,4 +1,4 @@
-FLIP [General, expert]
+FLIP [General, expert, Reference]
 PLAIN: A liquid method that mixes moving particles with a grid.
 ASK: Use FLIP for the water so it splashes lively.
 SEE: APIC; Particles vs grids; Liquid

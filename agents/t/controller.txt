@@ -1,4 +1,4 @@
-Controller [Unreal, core]
+Controller [Unreal, core, Essential]
 PLAIN: A bone the animator selects and moves; it drives the bones that deform the mesh and does not have to deform anything itself.
 DO: Possess a Pawn with AController; use APlayerController for people and AAIController for AI.
 NAMES: UE class AController; UE function AController::Possess; UE function AController::GetControlRotation

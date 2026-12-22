@@ -1,4 +1,4 @@
-Renderer [Unreal, core]
+Renderer [Unreal, core, Essential]
 PLAIN: The part of an emitter that turns particle data into pictures: flat cards, meshes, ribbons, lights, decals, volumes and so on.
 DO: Pick the renderer by look: Sprite for flat, Mesh for 3D chunks, Ribbon for trails, Light for lighting.
 NAMES: UE class UNiagaraSpriteRendererProperties; UE class UNiagaraMeshRendererProperties; UE class UNiagaraRibbonRendererProperties; UE class UNiagaraLightRendererProperties

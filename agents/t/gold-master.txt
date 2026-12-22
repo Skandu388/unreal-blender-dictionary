@@ -1,4 +1,4 @@
-Gold master [General, core]
+Gold master [General, core, Reference]
 PLAIN: The final version of a product that is approved to be released.
 DO: Freeze the release candidate, run the final smoke test, and keep the exact build and its symbols as the master.
 NAMES: none needed

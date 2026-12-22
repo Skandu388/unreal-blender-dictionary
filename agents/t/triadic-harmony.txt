@@ -1,4 +1,4 @@
-Triadic harmony [General, pro]
+Triadic harmony [General, pro, Reference]
 PLAIN: A colour scheme of three colours equally spaced around the colour wheel.
 ASK: Use a triadic palette: red, yellow and blue, with one as the main colour.
 SEE: Colour wheel

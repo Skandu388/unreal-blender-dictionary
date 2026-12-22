@@ -1,4 +1,4 @@
-Cap [Blender, core]
+Cap [Blender, core, Reference]
 PLAIN: A flat face that closes the open end of a tube or a hole.
 DO: Close an open end by selecting its boundary loop and filling it.
 NAMES: Blender operator mesh.fill; Blender operator mesh.edge_face_add

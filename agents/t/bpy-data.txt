@@ -1,4 +1,4 @@
-bpy.data [Blender, core]
+bpy.data [Blender, core, Useful]
 PLAIN: The part of Blender's Python scripting interface through which a script reaches the data stored in the file, such as meshes and screens.
 DO: Reach data-blocks by name through bpy.data collections, never through the interface.
 NAMES: Blender API bpy.data.objects; Blender API bpy.data.meshes; Blender API bpy.data.materials

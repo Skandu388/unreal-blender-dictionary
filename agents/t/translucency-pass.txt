@@ -1,5 +1,10 @@
-Translucency pass [Unreal, pro]
+Translucency pass [Unreal, pro, Reference]
 PLAIN: A Material setting that picks when a see-through surface is drawn relative to the camera effects: before depth of field, after it, or after motion blur.
-ASK: Set the Translucency Pass of the glass Material to After DOF so depth of field does not blur it.
+DO: Check the translucency render setting when see-through surfaces blur or sort wrongly.
+NAMES: UE cvar r.SeparateTranslucency
+VERIFY: Console command r.SeparateTranslucency prints the value; translucent surfaces behave differently when toggled.
+AVOID: Do not change it project-wide to fix one material.
+NEEDS: Sorting
+names checked in: the installed engine
 SEE: Translucent; Translucency sorting; Translucency
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Translucency%20pass

@@ -1,4 +1,5 @@
-Blueprint nativization [Unreal, expert]
+Blueprint nativization [Unreal, expert, Reference]
+USE INSTEAD: Blueprint vs C++ split
 PLAIN: A removed legacy feature of Unreal Engine: the engine headers mark it as no longer supported since 5.0.
 ASK: Nativization is gone, so move the hot loop to C++ by hand.
 SEE: Blueprint vs C++ split; Blueprint class; Packaging

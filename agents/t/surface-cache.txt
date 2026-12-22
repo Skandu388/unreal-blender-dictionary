@@ -1,5 +1,10 @@
-Surface cache [Unreal, pro]
+Surface cache [Unreal, pro, Useful]
 PLAIN: The small stored picture of each surface's material and lighting that Lumen reads when a ray hits it, instead of running the full material.
-ASK: Check the surface cache view; the bookshelf looks black there.
+DO: Check the Lumen surface cache in the Lumen Visualization and fix meshes that show black or stretched.
+NAMES: UE view mode VMI_VisualizeLumen; UE prop LumenSurfaceCacheResolution; UE cvar r.LumenScene.SurfaceCache.Freeze
+VERIFY: The visualization must show lit, even cards on all meshes.
+AVOID: Do not use thin or overlapping walls.
+NEEDS: Mesh cards
+names checked in: the installed engine
 SEE: Mesh cards; Lumen scene; Lumen
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Surface%20cache

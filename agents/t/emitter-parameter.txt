@@ -1,4 +1,4 @@
-Emitter parameter [Unreal, pro]
+Emitter parameter [Unreal, pro, Useful]
 PLAIN: A value that belongs to one emitter and is shared by its particles, such as its spawn rate.
 ASK: Keep the spawn rate as an Emitter parameter so I can change it per layer.
 SEE: Parameter namespace; Particle attribute

@@ -1,4 +1,4 @@
-Cutter object [Blender, pro]
+Cutter object [Blender, pro, Reference]
 PLAIN: A helper shape used to cut into another with a boolean operation.
 DO: Use a separate object as the Boolean cutter and keep it hidden in render.
 NAMES: Blender modifier Boolean; Blender prop BooleanModifier.object

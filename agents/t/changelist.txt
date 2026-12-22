@@ -1,5 +1,10 @@
-Changelist [General, pro]
+Changelist [General, pro, Reference]
 PLAIN: In Perforce, a numbered group of files you are working on, submitted together.
-ASK: Put the mesh and its textures in one changelist with a clear description.
+DO: Group the files of one task in one numbered changelist with a clear description, and submit only that list.
+NAMES: p4 change; p4 submit -c
+VERIFY: p4 describe <number> lists only the intended files.
+AVOID: Never submit the default changelist.
+NEEDS: Perforce
+names checked in: the manual
 SEE: Commit; Shelve; Perforce
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Changelist

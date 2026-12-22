@@ -1,4 +1,4 @@
-Domain (attribute) [Blender, core]
+Domain (attribute) [Blender, core, Useful]
 PLAIN: The kind of element an attribute belongs to: point, edge, face, face corner, spline, instance or (for Grease Pencil) layer.
 DO: Name the domain explicitly when creating or capturing an attribute.
 NAMES: Blender enum POINT; Blender enum FACE; Blender enum CORNER; Blender prop Attribute.domain

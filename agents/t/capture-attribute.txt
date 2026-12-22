@@ -1,4 +1,4 @@
-Capture Attribute [Blender, pro]
+Capture Attribute [Blender, pro, Useful]
 PLAIN: A node that stores a field on a shape at that moment and gives it back later, so you can still use the original values after the shape changed.
 ASK: Capture the original position before the Extrude node and use it after.
 SEE: Fields; Attribute; Domain

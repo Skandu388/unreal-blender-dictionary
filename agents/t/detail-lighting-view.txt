@@ -1,4 +1,4 @@
-Detail Lighting view [Unreal, core]
+Detail Lighting view [Unreal, core, Useful]
 PLAIN: A view that shows only the light, with flat gray surfaces and normal detail.
 DO: Switch the viewport to Detail Lighting to judge light on grey surfaces with normal maps.
 NAMES: UE view mode VMI_Lit_DetailLighting

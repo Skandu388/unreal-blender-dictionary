@@ -1,4 +1,4 @@
-Quad [General, core]
+Quad [General, core, Essential]
 PLAIN: Faces with four corners, preferred for models that will be subdivided or animated.
 DO: Make faces four-sided with even size.
 NAMES: Blender operator mesh.tris_convert_to_quads; Blender operator mesh.select_face_by_sides

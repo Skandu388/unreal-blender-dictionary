@@ -1,4 +1,4 @@
-Backlog [General, core]
+Backlog [General, core, Reference]
 PLAIN: An ordered list of all the work still to be done: features, bug fixes and so on.
 DO: Keep one ordered list of work items; add each new task with a title, a priority and a size, and keep the top items detailed.
 NAMES: none needed

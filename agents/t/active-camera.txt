@@ -1,4 +1,4 @@
-Active camera [Blender, core]
+Active camera [Blender, core, Reference]
 PLAIN: The camera used for the render and shown in camera view.
 DO: Make the wanted camera the scene's active camera before rendering or opening camera view.
 NAMES: Blender prop Scene.camera; Blender operator bpy.ops.view3d.object_as_camera; Blender operator bpy.ops.marker.camera_bind

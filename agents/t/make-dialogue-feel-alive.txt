@@ -1,4 +1,4 @@
-Make dialogue feel alive [General, core]
+Make dialogue feel alive [General, core, Essential]
 PLAIN: Dialogue that pops onto the screen reads as a document.
 DO: Reveal dialogue text letter by letter with pauses at commas and full stops, a blip sound per letter, waving or shaking words by mood, and a bobbing speaker.
 NAMES: UE class URichTextBlock; UE class UTextBlock; UE class UWidgetAnimation; UE function UGameplayStatics::PlaySoundAtLocation; UE function SetTimer

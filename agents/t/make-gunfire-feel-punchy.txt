@@ -1,4 +1,4 @@
-Make gunfire feel punchy [General, core]
+Make gunfire feel punchy [General, core, Essential]
 PLAIN: A shot that only spawns a bullet feels weak.
 DO: Layer gunfire: barrel flash and gun kick, spread bullets with trail and sparks, target flash and knockback, camera recoil, shells and blood, layered sound, a frame freeze on the kill.
 NAMES: UE function APlayerController::ClientStartCameraShake; UE class UCameraShakeBase; UE class UNiagaraSystem; UE class USoundNodeModulator; UE function UGameplayStatics::SetGlobalTimeDilation

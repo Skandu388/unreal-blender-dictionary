@@ -1,4 +1,4 @@
-Sleep [General, pro]
+Sleep [General, pro, Reference]
 PLAIN: When a still physics object is switched off until something touches it, to save work.
 ASK: Raise the sleep threshold so resting rubble stops costing time.
 SEE: Rigid body; Damping; Chaos Physics

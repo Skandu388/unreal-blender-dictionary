@@ -1,4 +1,4 @@
-Blocking Volume [Unreal, core]
+Blocking Volume [Unreal, core, Useful]
 PLAIN: An invisible solid box that stops the player and objects.
 DO: Place a Blocking Volume where invisible collision is needed and size it to the walkable limit.
 NAMES: UE class ABlockingVolume; UE menu Place Actors panel > Volumes

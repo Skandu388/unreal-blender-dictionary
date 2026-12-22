@@ -1,4 +1,5 @@
-Custom data [Unreal, expert]
+Custom data [Unreal, expert, Reference]
+SAME AS: Per-instance custom data
 PLAIN: Extra numbers attached to a single object or to each copy of an instanced mesh that a Material can read, for variation or masks.
 ASK: Read custom data in the material to tint each tree differently.
 SEE: Per-instance custom data; Custom primitive data

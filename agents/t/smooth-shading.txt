@@ -1,4 +1,4 @@
-Smooth shading [Both, core]
+Smooth shading [Both, core, Essential]
 PLAIN: Lighting that blends across a face using vertex normals so curved things look curved without extra triangles.
 ASK: Apply smooth shading and mark hard edges only where the corners are sharp.
 SEE: Flat shading; Vertex normal; Hard edges

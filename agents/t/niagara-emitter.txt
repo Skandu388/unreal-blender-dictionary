@@ -1,4 +1,4 @@
-Niagara Emitter [Unreal, core]
+Niagara Emitter [Unreal, core, Essential]
 PLAIN: A part of an effect that makes and controls one kind of particle, for example the sparks or the smoke.
 DO: Save one behaviour as its own emitter asset and add it to several systems instead of copying it.
 NAMES: UE class UNiagaraEmitter

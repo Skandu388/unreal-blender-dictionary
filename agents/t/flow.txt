@@ -1,4 +1,4 @@
-Flow [General, core]
+Flow [General, core, Useful]
 PLAIN: How a player is led through a level, in direction and rhythm.
 DO: Order the spaces so the player moves along the intended route without backtracking, and mark the route as a polyline.
 NAMES: none needed

@@ -1,5 +1,10 @@
-Resave [Unreal, pro]
+Resave [Unreal, pro, Reference]
 PLAIN: Opening and saving assets again so they are written in the current engine's format.
-ASK: Resave all assets in the folder after the engine upgrade.
+DO: Resave packages with the ResavePackages commandlet so every asset is written in the current format.
+NAMES: UE commandlet -run=ResavePackages; UE class UResavePackagesCommandlet; UE commandlet switch -AutoCheckOut; UE commandlet switch -OnlySaveDirtyPackages; UE commandlet switch -FixupRedirects
+VERIFY: The log lists each saved package and the run ends with exit code 0.
+AVOID: Do not run it on assets that are not checked out.
+NEEDS: Fix up redirectors
+names checked in: the installed engine
 SEE: Fix up redirectors; Commandlet; Redirector
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Resave

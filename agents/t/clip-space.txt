@@ -1,4 +1,4 @@
-Clip space [General, expert]
+Clip space [General, expert, Reference]
 PLAIN: The space a vertex lands in after the camera projection, where the GPU decides what is inside the view.
 ASK: In the custom vertex shader, output the position in clip space.
 SEE: Projection; Frustum; Homogeneous coordinates

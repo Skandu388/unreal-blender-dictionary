@@ -1,4 +1,4 @@
-Texture object [Unreal, pro]
+Texture object [Unreal, pro, Reference]
 PLAIN: A node that passes a texture itself (not a colour) into a Material Function so the function can sample it.
 ASK: Use a texture object input in the function so any texture can be given.
 SEE: Material Function; Texture sample

@@ -1,4 +1,4 @@
-Print String [Unreal, core]
+Print String [Unreal, core, Reference]
 PLAIN: A node that writes a message to the screen and/or the log: the Blueprint debug print.
 DO: Use Print String for quick debug text; it prints on screen and the log.
 NAMES: UE function UKismetSystemLibrary::PrintString; UE function UKismetSystemLibrary::PrintText

@@ -1,4 +1,4 @@
-Commit [General, core]
+Commit [General, core, Useful]
 PLAIN: Recording a set of changes into version control together with a message.
 DO: Commit by explicit file path with a message that says what changed and why.
 NAMES: git add <path>; git commit -m

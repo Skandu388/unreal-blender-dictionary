@@ -1,4 +1,4 @@
-Dynamic Paint canvas and brush [Blender, pro]
+Dynamic Paint canvas and brush [Blender, pro, Reference]
 PLAIN: In Dynamic Paint, the canvas is the surface that receives marks and the brush is the object that makes them.
 ASK: Make the ground a Dynamic Paint canvas and the sphere a brush so it leaves wet tracks.
 SEE: Dynamic Paint; Physics cache

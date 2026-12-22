@@ -1,4 +1,4 @@
-GPU time [General, core]
+GPU time [General, core, Essential]
 PLAIN: How long the graphics card needs for one picture.
 DO: Read the GPU line of stat unit, then capture one frame with ProfileGPU to see which pass costs most.
 NAMES: UE console command stat unit; UE console command ProfileGPU; UE console command stat gpu

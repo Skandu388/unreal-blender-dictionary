@@ -1,4 +1,4 @@
-PSO caching [Unreal, pro]
+PSO caching [Unreal, pro, Useful]
 PLAIN: Preparing the graphics pipeline states a game needs ahead of time, instead of when they are first drawn.
 DO: Enable PSO precaching and ship a pipeline state cache so first-use hitches vanish.
 NAMES: UE cvar r.PSOPrecaching

@@ -1,4 +1,4 @@
-Turnaround [General, core]
+Turnaround [General, core, Useful]
 PLAIN: Drawings of a character from several angles (front, side, back) at the same scale.
 DO: Render the model from front, side, 3/4 and back at fixed camera angles to check it matches the reference.
 NAMES: Blender operator bpy.ops.render.render; Blender prop Object.rotation_euler

@@ -1,4 +1,4 @@
-Asset [Blender, core]
+Asset [Blender, core, Useful]
 PLAIN: A data-block set up for reuse, kept in an asset library, such as a material, pose or node group.
 DO: Mark the data-block as an asset and give it a catalog and a name.
 NAMES: Blender operator bpy.ops.asset.mark; Blender prop ID.asset_data; Blender prop AssetMetaData.catalog_id

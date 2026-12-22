@@ -1,4 +1,4 @@
-Spawn rate [Unreal, core]
+Spawn rate [Unreal, core, Essential]
 PLAIN: How many particles an emitter makes per second.
 DO: Add Spawn Rate to Emitter Update and set the rate in particles per second.
 NAMES: UE module SpawnRate

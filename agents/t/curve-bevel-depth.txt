@@ -1,4 +1,4 @@
-Curve bevel depth [Blender, pro]
+Curve bevel depth [Blender, pro, Reference]
 PLAIN: A setting that gives a curve a round cross-section.
 DO: Set Bevel Depth on a curve to give it thickness.
 NAMES: Blender prop Curve.bevel_depth; Blender prop Curve.resolution_u

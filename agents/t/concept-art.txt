@@ -1,5 +1,10 @@
-Concept art [General, core]
+Concept art [General, core, Reference]
 PLAIN: Drawings or paintings that show an idea before it is built, used as a guide for the 3D work that follows.
-ASK: Use this concept art as the reference for the blockout.
+DO: Collect the concept images that define shape, colour and mood and link them to the asset's entry before modelling.
+NAMES: none needed
+VERIFY: The asset record lists at least one concept image that a reviewer can open.
+AVOID: Do not model from memory of an image that is not attached.
+NEEDS: Reference sheet
+no names checked
 SEE: Blockout; Reference sheet; Turnaround
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Concept%20art

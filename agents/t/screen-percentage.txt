@@ -1,4 +1,4 @@
-Screen percentage [Unreal, core]
+Screen percentage [Unreal, core, Essential]
 PLAIN: The share of the target resolution the game actually renders at, before scaling up.
 DO: Lower the render resolution with r.ScreenPercentage and keep the UI at full size.
 NAMES: UE console variable r.ScreenPercentage; UE console variable r.ScreenPercentage.Mode; UE console variable r.TSR.History.ScreenPercentage

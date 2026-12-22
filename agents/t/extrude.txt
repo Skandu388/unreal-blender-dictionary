@@ -1,4 +1,4 @@
-Extrude [Blender, core]
+Extrude [Blender, core, Essential]
 PLAIN: Pushes selected vertices, edges or faces outward and creates new connected geometry along the way.
 DO: Extrude the selected faces by a distance along their normal.
 NAMES: Blender operator bpy.ops.mesh.extrude_region_move; Blender operator bpy.ops.mesh.extrude_region_shrink_fatten

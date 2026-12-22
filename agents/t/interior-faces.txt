@@ -1,4 +1,4 @@
-Interior faces [General, pro]
+Interior faces [General, pro, Reference]
 PLAIN: Faces that sit inside a solid model where no camera can ever see them.
 DO: Delete faces hidden inside the object.
 NAMES: Blender operator mesh.select_interior_faces; Blender operator mesh.delete

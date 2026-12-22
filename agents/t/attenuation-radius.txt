@@ -1,4 +1,4 @@
-Attenuation radius [Unreal, core]
+Attenuation radius [Unreal, core, Useful]
 PLAIN: The distance where a point or spot light stops lighting anything, so the engine can skip it beyond that.
 DO: Set AttenuationRadius on the point or spot light so it just reaches the objects it must light and no further.
 NAMES: UE class ULocalLightComponent; UE prop AttenuationRadius

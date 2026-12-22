@@ -1,5 +1,10 @@
-Packing external files [Blender, core]
+Packing external files [Blender, core, Reference]
 PLAIN: Saving outside files, such as textures, inside the .blend so you can send a single file.
-ASK: Pack all resources so I can send one file to my friend.
+DO: Pack external textures into the .blend, or unpack to a folder, before sharing a single file.
+NAMES: Blender operator bpy.ops.file.pack_all; Blender operator bpy.ops.file.unpack_all; Blender menu File > External Data > Automatically Pack Resources
+VERIFY: Print [i.packed_file is not None for i in bpy.data.images]; all must be True.
+AVOID: Packing grows the file; do not pack huge image sequences.
+NEEDS: Relative path
+names checked in: both
 SEE: Relative path; Link; Image Editor
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Packing%20external%20files

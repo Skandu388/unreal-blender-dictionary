@@ -1,4 +1,4 @@
-Material (Unreal) [Unreal, core]
+Material (Unreal) [Unreal, core, Essential]
 PLAIN: The definition of an object's surface in Unreal: like paint applied to a mesh, it tells the renderer how the surface should interact with the light in the scene.
 DO: Create the Material asset in the Content Browser and name it with the M_ prefix.
 NAMES: UE class UMaterial; UE class UMaterialInterface

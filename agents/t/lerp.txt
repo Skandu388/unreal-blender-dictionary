@@ -1,5 +1,10 @@
-Lerp [General, core]
+Lerp [General, core, Essential]
 PLAIN: Blending smoothly from value A to value B by an amount between 0 and 1, a straight-line mix.
-ASK: Lerp the colour from red to blue using the health value as the alpha.
+DO: Blend two values with a factor from 0 to 1: result = A + (B - A) x alpha.
+NAMES: UE node Lerp; UE func FMath::Lerp; Blender node ShaderNodeMix; Blender node ShaderNodeMath operation Multiply Add
+VERIFY: Lerp from 0 to 10 at alpha 0.25 returns 2.5; alpha 0 gives A and alpha 1 gives B.
+AVOID: Never lerp rotation angles across 360 degrees; use quaternion slerp.
+NEEDS: Slerp; Remap
+names checked in: both
 SEE: Slerp; Smoothstep; Interpolation
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Lerp

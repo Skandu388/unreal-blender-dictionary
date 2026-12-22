@@ -1,4 +1,4 @@
-Inset [Blender, core]
+Inset [Blender, core, Essential]
 PLAIN: A tool that makes a border of new faces inside the selected faces, so the original gets smaller.
 DO: Inset the selected faces by a thickness, then extrude for detail.
 NAMES: Blender operator bpy.ops.mesh.inset; Blender prop thickness

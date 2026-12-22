@@ -1,5 +1,10 @@
-Camera solve [Blender, pro]
+Camera solve [Blender, pro, Reference]
 PLAIN: Working out the real camera's path and lens from tracked points.
-ASK: Run a camera solve and check the error is under 0.5 pixels.
+DO: Track enough markers, run the camera solve, and check the solve error before using the camera.
+NAMES: Blender operator bpy.ops.clip.track_markers; Blender operator bpy.ops.clip.solve_camera; Blender operator bpy.ops.clip.setup_tracking_scene
+VERIFY: The solve error is shown after solving; a test cube stays fixed on the footage while the camera moves.
+AVOID: Never solve with markers on moving objects.
+NEEDS: Motion tracking
+names checked in: the manual
 SEE: Motion tracking; Lens distortion; Matchmove
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Camera%20solve

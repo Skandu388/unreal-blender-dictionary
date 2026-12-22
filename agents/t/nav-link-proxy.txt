@@ -1,5 +1,10 @@
-Nav Link Proxy [Unreal, pro]
+Nav Link Proxy [Unreal, pro, Useful]
 PLAIN: An object that connects two disconnected parts of the navmesh so AI can jump or drop between them.
-ASK: Add a nav link proxy so enemies can drop from the balcony to the courtyard.
+DO: Place a Nav Link Proxy between two navmesh edges so AI can jump or drop across a gap.
+NAMES: UE class ANavLinkProxy; UE class ARecastNavMesh
+VERIFY: Press P: a link arrow joins both sides; an AI test path crosses the gap.
+AVOID: Do not use a link where the navmesh already connects.
+NEEDS: Nav Mesh Bounds Volume
+names checked in: the installed engine
 SEE: NavMesh; Nav Modifier Volume
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Nav%20Link%20Proxy

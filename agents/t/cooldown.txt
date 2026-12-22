@@ -1,4 +1,4 @@
-Cooldown [General, core]
+Cooldown [General, core, Useful]
 PLAIN: The minimum time a player must wait after using an ability before using it again.
 DO: Assign a Cooldown Gameplay Effect to the ability, or use a Timer in plain Blueprints.
 NAMES: UE property UGameplayAbility::CooldownGameplayEffectClass; UE function UGameplayAbility::CommitAbilityCooldown; UE function UGameplayAbility::CheckCooldown

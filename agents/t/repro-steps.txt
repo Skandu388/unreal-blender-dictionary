@@ -1,4 +1,4 @@
-Repro steps [General, core]
+Repro steps [General, core, Reference]
 PLAIN: The exact steps that make a bug happen again.
 DO: Number the steps from a fresh start: build, level, input, then the wrong result and the expected result.
 NAMES: none needed

@@ -1,5 +1,10 @@
-Blutility [Unreal, pro]
+Blutility [Unreal, pro, Reference]
 PLAIN: Editor tools made with Blueprints, including Editor Utility Widgets and Editor Utility Blueprints.
-ASK: Make a Blutility that sets LODs on the selected meshes.
+DO: Make editor tools as Editor Utility Widgets or Actions and keep them in a tools folder.
+NAMES: UE class UEditorUtilityWidget; UE class UEditorUtilityWidgetBlueprint
+VERIFY: The tool opens from the editor and its button runs the action.
+AVOID: Do not put editor utilities in a shipped build.
+NEEDS: Editor Utility Widget
+names checked in: the installed engine
 SEE: Editor Utility Widget; Blueprint
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Blutility

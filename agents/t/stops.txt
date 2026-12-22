@@ -1,4 +1,4 @@
-Stops [General, core]
+Stops [General, core, Reference]
 PLAIN: One doubling or halving of light; opening up one stop makes the image twice as bright.
 DO: Change light or exposure by whole stops: double or halve the value.
 NAMES: UE prop AutoExposureBias; Blender prop ColorManagedViewSettings.exposure

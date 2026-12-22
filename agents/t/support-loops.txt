@@ -1,4 +1,4 @@
-Support loops [Blender, pro]
+Support loops [Blender, pro, Reference]
 PLAIN: An extra ring of edges placed close to an edge you want to stay sharp, so smoothing does not round it off.
 DO: Add loops next to edges to keep them crisp under subdivision.
 NAMES: Blender operator mesh.loopcut_slide

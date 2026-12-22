@@ -1,4 +1,5 @@
-Cascaded shadow maps [Unreal, pro]
+Cascaded shadow maps [Unreal, pro, Reference]
+USE INSTEAD: Virtual Shadow Maps
 PLAIN: A way to shadow the sun by using several shadow maps, sharp near the camera and coarse far away.
 DO: Set the cascade count and distance on the directional light.
 NAMES: UE prop DynamicShadowCascades; UE prop DynamicShadowDistanceMovableLight; UE prop CascadeDistributionExponent; UE prop CascadeTransitionFraction; UE cvar r.Shadow.CSM.MaxCascades

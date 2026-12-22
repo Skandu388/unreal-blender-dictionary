@@ -1,4 +1,4 @@
-Material editor [Unreal, core]
+Material editor [Unreal, core, Useful]
 PLAIN: The window where you build a Material by connecting nodes.
 DO: Open the Material asset in the Material Editor to edit the graph, then press Apply to compile.
 NAMES: UE class FMaterialEditor

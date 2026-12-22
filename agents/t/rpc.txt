@@ -1,4 +1,4 @@
-RPC [Unreal, core]
+RPC [Unreal, core, Useful]
 PLAIN: A function call sent over the network to run on another machine: Server (client to server), Client (server to one owner), Multicast (server to everyone).
 DO: Declare UFUNCTION(Server|Client|NetMulticast, Reliable|Unreliable) with the _Implementation function.
 NAMES: UE specifier Server; UE specifier Client; UE specifier NetMulticast; UE specifier Reliable; UE specifier Unreliable

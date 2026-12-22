@@ -1,4 +1,4 @@
-Smart Object [Unreal, pro]
+Smart Object [Unreal, pro, Useful]
 PLAIN: A world object, such as a bench or workstation, that advertises that something can be done here and can be reserved by an AI.
 ASK: Place a Smart Object bench so NPCs can sit on it.
 SEE: State Tree; Behavior Tree; Mass entity framework

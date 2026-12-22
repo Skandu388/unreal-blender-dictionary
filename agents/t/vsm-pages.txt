@@ -1,5 +1,10 @@
-VSM pages [Unreal, expert]
+VSM pages [Unreal, expert, Reference]
 PLAIN: The 128 by 128 pixel tiles that make up a Virtual Shadow Map; only tiles needed on screen are drawn.
-ASK: Show the VSM page stats to see how many tiles are used.
+DO: Use the VSM visualize to count pages and cut cost.
+NAMES: UE cvar r.Shadow.Virtual.MaxPhysicalPages; UE cvar r.Shadow.Virtual.Visualize
+VERIFY: Pages used must stay below the pool.
+AVOID: Do not raise the pool blindly.
+NEEDS: Virtual Shadow Maps
+names checked in: the installed engine
 SEE: Virtual Shadow Maps; Clipmap; VSM invalidation
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=VSM%20pages

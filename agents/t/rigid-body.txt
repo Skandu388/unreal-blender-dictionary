@@ -1,4 +1,4 @@
-Rigid body [Blender, core]
+Rigid body [Blender, core, Reference]
 PLAIN: A physics simulation of solid objects that fall, collide and stack without bending.
 ASK: Add rigid bodies to the crates and bake the stack falling.
 SEE: Collision modifier; Bake; Force field

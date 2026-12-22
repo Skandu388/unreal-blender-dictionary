@@ -1,5 +1,10 @@
-Overlays [Blender, core]
+Overlays [Blender, core, Reference]
 PLAIN: Extra information drawn on top of the 3D viewport: grid, outlines, wireframe, normals, statistics, bones and more.
-ASK: Switch on the Face Orientation overlay to find flipped faces.
+DO: Turn overlays on or off per viewport to inspect grid, wireframe, normals and statistics.
+NAMES: Blender prop View3DOverlay.show_overlays; Blender prop View3DOverlay.show_wireframes; Blender prop View3DOverlay.show_stats
+VERIFY: Read space.overlay.show_overlays; capture a screenshot showing the chosen overlay.
+AVOID: Do not leave debug overlays on in presentation screenshots.
+NEEDS: 3D Viewport
+names checked in: both
 SEE: Gizmo; Viewport shading; Scene statistics
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Overlays

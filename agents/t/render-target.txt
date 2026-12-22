@@ -1,5 +1,10 @@
-Render target [Unreal, pro]
+Render target [Unreal, pro, Reference]
 PLAIN: A texture the game draws into while running, used for mirrors, minimaps and dynamic effects.
-ASK: Draw the security camera into a render target and show it on the monitor.
+DO: Create a render target texture as the destination of a scene capture.
+NAMES: UE class UTextureRenderTarget2D; UE class USceneCaptureComponent2D
+VERIFY: The target texture asset exists with the set size and shows the captured image.
+AVOID: Do not make it larger than needed; memory use grows.
+NEEDS: Scene Capture
+names checked in: the installed engine
 SEE: Back buffer; Scene Capture; GBuffer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Render%20target

@@ -1,4 +1,4 @@
-Temporal accumulation [General, pro]
+Temporal accumulation [General, pro, Useful]
 PLAIN: Blending the results of many successive frames to improve quality.
 ASK: The noise settles over time due to temporal accumulation; reset on camera cuts.
 SEE: TAA; Ghosting

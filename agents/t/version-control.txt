@@ -1,4 +1,4 @@
-Version control [General, core]
+Version control [General, core, Essential]
 PLAIN: Tracking and organising the versions of files over time, so a team can work together without overwriting each other.
 DO: Store every file in a repository, commit often by path and record why each change was made.
 NAMES: git status; git log

@@ -1,4 +1,4 @@
-Animation Montage [Unreal, core]
+Animation Montage [Unreal, core, Essential]
 PLAIN: An Unreal asset that plays one or several clips as an event, such as an attack or a reload, with sections and slots, triggered from code or Blueprint.
 DO: Create an Animation Montage from an Animation Sequence and play it from Blueprint with Play Montage or Montage_Play.
 NAMES: UE class UAnimMontage; UE function Montage_Play; UE function Montage_JumpToSection; UE function Montage_Stop; UE node Play Montage; UE struct FCompositeSection

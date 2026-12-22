@@ -1,4 +1,4 @@
-Character artist [General, core]
+Character artist [General, core, Reference]
 PLAIN: An artist who makes the 3D models of characters and creatures.
 DO: Order each character model with a triangle budget, a skeleton and the texture sets it needs.
 NAMES: none needed

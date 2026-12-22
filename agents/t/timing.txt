@@ -1,4 +1,4 @@
-Timing [General, core]
+Timing [General, core, Essential]
 PLAIN: How many frames an action takes; it sets speed and carries weight and mood.
 DO: Choose how many frames each action takes and change it on the curve or by moving keys.
 NAMES: Blender prop RenderSettings.fps

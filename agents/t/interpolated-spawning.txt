@@ -1,4 +1,4 @@
-Interpolated spawning [Unreal, pro]
+Interpolated spawning [Unreal, pro, Useful]
 PLAIN: Spreading particles made in one frame along the object's path between frames, so fast movement does not leave gaps.
 ASK: Turn on interpolated spawning so the fast projectile trail has no gaps.
 SEE: Spawn per unit; Trail

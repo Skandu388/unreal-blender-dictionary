@@ -1,4 +1,4 @@
-Seamless travel [Unreal, pro]
+Seamless travel [Unreal, pro, Reference]
 PLAIN: Moving all players to a new map without dropping their connections, using a short transition level.
 DO: Set bUseSeamlessTravel on the Game Mode and call ServerTravel.
 NAMES: UE property AGameModeBase::bUseSeamlessTravel; UE function UWorld::ServerTravel

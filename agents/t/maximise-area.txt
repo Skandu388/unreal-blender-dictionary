@@ -1,4 +1,4 @@
-Maximise area [Blender, core]
+Maximise area [Blender, core, Reference]
 PLAIN: Makes the area under the mouse fill the window, and again to go back.
 DO: Toggle the area to fill the window and back.
 NAMES: Blender operator bpy.ops.screen.screen_full_area

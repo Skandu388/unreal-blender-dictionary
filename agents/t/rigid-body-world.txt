@@ -1,4 +1,4 @@
-Rigid Body World [Blender, core]
+Rigid Body World [Blender, core, Useful]
 PLAIN: The scene setting in Blender that holds all rigid body objects and the physics rules for them.
 DO: Set the world's substeps and solver iterations and the cache range of the scene.
 NAMES: Blender prop RigidBodyWorld.substeps_per_frame; Blender prop RigidBodyWorld.solver_iterations; Blender prop RigidBodyWorld.point_cache; Blender prop RigidBodyWorld.enabled

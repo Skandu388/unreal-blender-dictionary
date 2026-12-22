@@ -1,4 +1,4 @@
-Rec.2020 [General, pro]
+Rec.2020 [General, pro, Reference]
 PLAIN: A very wide colour range defined for ultra-high-definition television.
 ASK: Master the HDR version in Rec.2020.
 SEE: Gamut; HDR output; DCI-P3

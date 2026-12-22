@@ -1,4 +1,4 @@
-Gizmo [Both, core]
+Gizmo [Both, core, Reference]
 PLAIN: The on-screen handles in the 3D Viewport, such as the move, rotate and scale arrows, the navigation widget in the corner and the handles of lights and cameras.
 DO: Switch viewport gizmos on or off per kind with the space properties.
 NAMES: Blender prop SpaceView3D.show_gizmo; Blender prop SpaceView3D.show_gizmo_navigate; Blender prop SpaceView3D.show_gizmo_object_translate

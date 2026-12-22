@@ -1,4 +1,4 @@
-Do Once [Unreal, core]
+Do Once [Unreal, core, Useful]
 PLAIN: A node that lets execution through once, then blocks it until its Reset input is triggered.
 DO: Put a Do Once node in the execution path and Reset it when the action may run again.
 NAMES: UE node DoOnce

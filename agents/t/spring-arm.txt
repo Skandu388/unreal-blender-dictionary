@@ -1,4 +1,4 @@
-Spring Arm [Unreal, core]
+Spring Arm [Unreal, core, Essential]
 PLAIN: A Component that holds a camera at a distance behind a character and pulls it closer when walls get in the way.
 DO: Attach a USpringArmComponent to the root with TargetArmLength and the camera to its socket.
 NAMES: UE class USpringArmComponent; UE property USpringArmComponent::TargetArmLength; UE property USpringArmComponent::bDoCollisionTest; UE property USpringArmComponent::bUsePawnControlRotation

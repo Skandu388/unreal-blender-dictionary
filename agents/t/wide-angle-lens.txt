@@ -1,5 +1,10 @@
-Wide angle lens [General, core]
+Wide angle lens [General, core, Useful]
 PLAIN: A lens with a short focal length that sees a large angle of the scene.
-ASK: Shoot the room with a 18mm wide angle lens.
+DO: Use a short focal length for a broad view with strong perspective.
+NAMES: Blender prop Camera.lens; UE prop UCineCameraComponent.CurrentFocalLength; UE prop FCameraLensSettings.MinFocalLength
+VERIFY: Read the value back; a screenshot shows a broad view with stretched edges.
+AVOID: Never place faces near the frame edge.
+NEEDS: Focal length
+names checked in: both
 SEE: Normal lens; Telephoto lens; Focal length
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Wide%20angle%20lens

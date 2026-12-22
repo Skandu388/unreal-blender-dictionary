@@ -1,4 +1,4 @@
-Force [General, core]
+Force [General, core, Essential]
 PLAIN: Anything that pushes a particle: gravity, wind, a swirl, or a pull toward a point.
 DO: Add force modules (GravityForce, DragForce, CurlNoiseForce, WindForce) to Particle Update before Solve Forces and Velocity.
 NAMES: UE module GravityForce; UE module DragForce; UE module CurlNoiseForce; UE module WindForce; UE module SolveForcesAndVelocity

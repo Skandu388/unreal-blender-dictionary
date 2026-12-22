@@ -1,4 +1,4 @@
-Project from View [Blender, pro]
+Project from View [Blender, pro, Reference]
 PLAIN: A Blender unwrap that flattens the model exactly as seen on screen, like a projector.
 DO: Run Project from View with the 3D viewport aligned to the feature.
 NAMES: Blender operator bpy.ops.uv.project_from_view

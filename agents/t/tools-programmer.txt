@@ -1,5 +1,9 @@
-Tools programmer [General, pro]
+Tools programmer [General, pro, Reference]
 PLAIN: A programmer who writes the custom software that supports making the game, such as tools to import or convert art and to edit levels.
-ASK: Ask the tools programmer for a texture size checker.
+DO: Hand over the repeated manual step as a ticket: input, output, and the check that proves the tool works.
+NAMES: none needed
+VERIFY: The ticket states input, output and a check.
+AVOID: Never ask for a tool for a one-off task.
+no names checked
 SEE: Technical artist; Build engineer; Engine programmer
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Tools%20programmer

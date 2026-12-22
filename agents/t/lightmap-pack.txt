@@ -1,4 +1,4 @@
-Lightmap Pack [Blender, pro]
+Lightmap Pack [Blender, pro, Reference]
 PLAIN: A Blender unwrap that gives every face its own place in the UV map, as baked lighting needs.
 DO: Run Lightmap Pack to give each face its own cell in the UV square.
 NAMES: Blender operator bpy.ops.uv.lightmap_pack

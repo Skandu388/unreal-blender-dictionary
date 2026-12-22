@@ -1,4 +1,4 @@
-Deform bone [Blender, core]
+Deform bone [Blender, core, Essential]
 PLAIN: A bone that is allowed to move the mesh, as opposed to a helper or control bone that only the animator uses.
 DO: Enable Deform on the bones that move the mesh and disable it on controls and helpers.
 NAMES: Blender prop Bone.use_deform

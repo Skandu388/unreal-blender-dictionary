@@ -1,4 +1,4 @@
-Niagara Fluid Collision [Unreal, expert]
+Niagara Fluid Collision [Unreal, expert, Useful]
 PLAIN: Setting how a grid fluid reacts to solid objects, so smoke flows around a character instead of through him.
 ASK: Add fluid collision for the character so the smoke flows around him.
 SEE: Niagara Fluids; Grid3D collection; Signed distance field

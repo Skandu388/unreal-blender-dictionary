@@ -1,4 +1,4 @@
-PCSS [General, pro]
+PCSS [General, pro, Useful]
 PLAIN: A shadow method where the edge gets softer the farther the shadow falls from the thing casting it, like a real shadow from a large lamp.
 DO: Make shadow edges sharp at the contact and softer with distance by giving the light a source size.
 NAMES: UE property SourceRadius; UE property LightSourceAngle

@@ -1,4 +1,4 @@
-Vignetting [General, core]
+Vignetting [General, core, Reference]
 PLAIN: Darkening at the edges of the picture to draw eyes toward the centre.
 DO: Set a small vignette in post process and check it does not darken the subject.
 NAMES: UE struct FPostProcessSettings VignetteIntensity

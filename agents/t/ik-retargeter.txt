@@ -1,5 +1,10 @@
-IK Retargeter [Unreal, core]
+IK Retargeter [Unreal, core, Useful]
 PLAIN: The Unreal asset that copies animation from one character to another by matching their IK Rigs.
-ASK: Use the IK Retargeter to put the walk on the new character.
+DO: Create an IK Rig per skeleton and an IK Retargeter asset, then choose source and target rigs and match the chains.
+NAMES: UE class UIKRetargeter; UE class UIKRigDefinition
+VERIFY: Playing the source animation in the retargeter preview moves the target without bending the wrong bones.
+AVOID: Do not retarget before both rigs share a matching pose.
+NEEDS: Skeleton
+names checked in: the installed engine
 SEE: Skeleton; Skeletal Mesh; IK Rig
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=IK%20Retargeter

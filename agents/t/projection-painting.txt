@@ -1,4 +1,4 @@
-Projection painting [Both, pro]
+Projection painting [Both, pro, Useful]
 PLAIN: Painting from a chosen viewpoint, such as the camera, so the picture is projected onto the model.
 DO: Paint from the camera view onto the model with an image as paint source.
 NAMES: Blender node ShaderNodeTexImage; Blender operator bpy.ops.image.save

@@ -1,4 +1,4 @@
-Constraint [Unreal, pro]
+Constraint [Unreal, pro, Useful]
 PLAIN: A rule that joins two bodies and limits how they move relative to each other, like a hinge, a ball joint or a spring.
 ASK: Add a physics constraint as a hinge so the door swings only 90 degrees.
 SEE: Physics Asset; Ragdoll; Stiffness

@@ -1,4 +1,4 @@
-Knife [Blender, core]
+Knife [Blender, core, Useful]
 PLAIN: Cuts new edges into a mesh by drawing a line across it.
 DO: Cut new edges across faces with the Knife tool.
 NAMES: Blender operator mesh.knife_tool

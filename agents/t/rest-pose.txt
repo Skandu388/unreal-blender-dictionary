@@ -1,4 +1,4 @@
-Rest pose [Blender, core]
+Rest pose [Blender, core, Useful]
 PLAIN: The starting transform of a bone or whole armature, set by each bone's head, tail and roll in Armature Edit Mode.
 ASK: Rig the character in a clean rest pose before painting weights.
 SEE: Bone; Auto weights; Bind pose

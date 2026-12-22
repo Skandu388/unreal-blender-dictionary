@@ -1,4 +1,4 @@
-Cylinder projection [General, core]
+Cylinder projection [General, core, Reference]
 PLAIN: Wrapping the texture around the model like a label on a can.
 DO: Run a cylinder UV projection on the selected faces.
 NAMES: Blender operator bpy.ops.uv.cylinder_project

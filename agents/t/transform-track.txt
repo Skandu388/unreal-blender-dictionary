@@ -1,5 +1,10 @@
-Transform Track [Unreal, core]
+Transform Track [Unreal, core, Essential]
 PLAIN: A track that moves, rotates and scales an object over time.
-ASK: Add a Transform Track to the camera and move it forward over 3 seconds.
+DO: Add a Transform track to the actor and key location, rotation and scale.
+NAMES: UE class UMovieScene3DTransformTrack
+VERIFY: Scrubbing moves the actor between the keyed values; keys appear on the track.
+AVOID: Never key an actor that has an unrelated attach parent animated elsewhere.
+NEEDS: Track
+names checked in: the installed engine
 SEE: Keyframe; Possessable; Spawnable
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Transform%20Track

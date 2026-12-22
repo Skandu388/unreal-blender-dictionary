@@ -1,4 +1,4 @@
-Displacement mapping [Unreal, core]
+Displacement mapping [Unreal, core, Reference]
 PLAIN: Using a height picture to really move the surface in and out, so the outline changes.
 DO: Plug the height texture into the Displacement output of the material, with Displacement method set to true displacement, and read back the scale.
 NAMES: Blender prop Material.displacement_method; Blender node Displacement; UE struct FMeshDisplacementMap; UE struct FDisplacementScaling

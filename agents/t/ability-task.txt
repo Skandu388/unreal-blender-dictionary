@@ -1,4 +1,4 @@
-Ability Task [Unreal, pro]
+Ability Task [Unreal, pro, Useful]
 PLAIN: A small asynchronous step inside a Gameplay Ability, such as wait for a button release or play a montage.
 DO: Subclass UAbilityTask or use built-ins such as WaitDelay and call EndTask.
 NAMES: UE class UAbilityTask; UE class UAbilityTask_WaitDelay; UE function UAbilityTask::EndTask

@@ -1,4 +1,4 @@
-Temporal anti-aliasing [General, core]
+Temporal anti-aliasing [General, core, Useful]
 PLAIN: Anti-aliasing that blends several previous frames, each slightly shifted, to smooth edges and shimmer.
 DO: Choose the anti-aliasing method in the project and test thin features for ghosting.
 NAMES: UE cvar r.AntiAliasingMethod

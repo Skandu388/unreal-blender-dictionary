@@ -1,4 +1,4 @@
-Conform [General, pro]
+Conform [General, pro, Reference]
 PLAIN: Rebuilding the edited film from the original full-quality material after the film was cut using small, low-quality copies.
 ASK: Conform the cut from the edit decision list using the full-quality renders.
 SEE: DI; Proxy

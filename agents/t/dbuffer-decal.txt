@@ -1,4 +1,4 @@
-DBuffer decal [Unreal, expert]
+DBuffer decal [Unreal, expert, Reference]
 PLAIN: A decal method that writes into extra buffers before lighting, so decals are lit properly and can change base colour, normal and roughness.
 ASK: Switch the decals to DBuffer so they take lighting and roughness correctly.
 SEE: Deferred decal; Mesh decal; Deferred rendering

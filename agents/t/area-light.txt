@@ -1,4 +1,4 @@
-Area light [Blender, core]
+Area light [Blender, core, Essential]
 PLAIN: A Blender light with a real size and shape (square, rectangle, disk or ellipse) that gives soft shadows; the bigger it is, the softer the shadows.
 DO: Add a Blender area light and set its shape and size to match the real source, such as a window.
 NAMES: Blender type AreaLight; Blender prop AreaLight.shape; Blender prop AreaLight.size; Blender prop AreaLight.spread; Blender prop AreaLight.energy

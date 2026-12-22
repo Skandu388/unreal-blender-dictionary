@@ -1,5 +1,10 @@
-Grease Pencil object [Blender, core]
+Grease Pencil object [Blender, core, Reference]
 PLAIN: An object type for drawing lines and shapes directly in 3D space, used for 2D animation and sketches.
-ASK: Add a Grease Pencil object and sketch the character pose on the front view.
+DO: Add a Grease Pencil object and draw strokes in 3D space for storyboards or sketches.
+NAMES: Blender operator bpy.ops.object.grease_pencil_add
+VERIFY: The new object appears in the scene's object list with type Grease Pencil and strokes are visible in the viewport.
+AVOID: Never draw without choosing the plane in 3D space first.
+NEEDS: Storyboard
+names checked in: the manual
 SEE: Grease Pencil modifier; Grease Pencil Draw mode; Layer (Grease Pencil)
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Grease%20Pencil%20object

@@ -1,4 +1,4 @@
-Variable (Blueprint) [Unreal, core]
+Variable (Blueprint) [Unreal, core, Essential]
 PLAIN: A named slot that stores a value such as a number, true/false or a reference to an object.
 DO: Add the variable in My Blueprint, set type, default, and flags.
 NAMES: UE specifier BlueprintReadWrite; UE specifier EditAnywhere

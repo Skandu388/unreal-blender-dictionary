@@ -1,4 +1,4 @@
-Arena [General, core]
+Arena [General, core, Useful]
 PLAIN: The space where a fight or main combat event takes place.
 DO: Build the combat space as a closed, readable area: one entry, a vista before the fight, cover shapes inside.
 NAMES: none needed

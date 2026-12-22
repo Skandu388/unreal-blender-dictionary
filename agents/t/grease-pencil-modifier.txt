@@ -1,4 +1,4 @@
-Grease Pencil modifier [Blender, pro]
+Grease Pencil modifier [Blender, pro, Reference]
 PLAIN: Modifiers for Grease Pencil strokes, in four groups: Generate (e.g.
 ASK: Add a Noise Grease Pencil modifier to make the lines wobble.
 SEE: Modifier; Line Art; Grease Pencil object

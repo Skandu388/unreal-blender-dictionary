@@ -1,4 +1,4 @@
-Effect strip [Blender, pro]
+Effect strip [Blender, pro, Reference]
 PLAIN: A strip that creates an effect, such as a transition, colour or text, from other strips.
 ASK: Add a cross effect strip between the clips.
 SEE: Strip; Transition

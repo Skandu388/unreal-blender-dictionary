@@ -1,4 +1,4 @@
-Exposure compensation [General, pro]
+Exposure compensation [General, pro, Essential]
 PLAIN: A shift of brightness up or down by a number of stops on top of the automatic or set exposure.
 DO: Add a bias in stops to the exposure rather than moving lights.
 NAMES: UE struct FPostProcessSettings AutoExposureBias; Blender prop ColorManagedViewSettings.exposure

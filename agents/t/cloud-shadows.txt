@@ -1,4 +1,4 @@
-Cloud shadows [Unreal, pro]
+Cloud shadows [Unreal, pro, Useful]
 PLAIN: Moving dark patches on the ground from clouds blocking the sun.
 DO: Add Volumetric Clouds and set the directional light's cloud shadow strength.
 NAMES: UE prop CloudShadowStrength; UE class AVolumetricCloud

@@ -1,5 +1,11 @@
-Purge [Blender, core]
+Purge [Blender, core, Reference]
 PLAIN: A command that deletes all data-blocks that nothing uses.
-ASK: Purge unused data recursively to shrink the file.
+DO: Run Purge Unused Data, recursively, to delete data-blocks with no users.
+NAMES: Blender operator bpy.ops.outliner.orphans_purge; Blender menu File > Clean Up > Purge Unused Data
+SET: do_recursive = True
+VERIFY: Count bpy.data.materials, meshes and images before and after; unused counts must drop to zero.
+AVOID: Never purge before protecting a block with a fake user.
+NEEDS: Orphan data; Users and fake user
+names checked in: both
 SEE: Orphan data; Users and fake user; Autosave
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Purge

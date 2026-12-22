@@ -1,4 +1,4 @@
-Gameplay Cue Notify [Unreal, pro]
+Gameplay Cue Notify [Unreal, pro, Useful]
 PLAIN: The asset or class that plays the actual sound and effects for a Gameplay Cue.
 ASK: Add a GameplayCue.Hit.Fire cue notify that plays a burst of sparks and a sizzle.
 SEE: Gameplay Cue; Gameplay Effect; Gameplay Ability System

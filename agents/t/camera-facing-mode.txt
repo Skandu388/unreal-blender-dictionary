@@ -1,4 +1,4 @@
-Camera facing mode [Unreal, pro]
+Camera facing mode [Unreal, pro, Useful]
 PLAIN: A sprite renderer setting that decides how each flat particle turns toward the camera.
 ASK: Set the facing mode to face camera position for the smoke.
 SEE: Sprite renderer; Billboard

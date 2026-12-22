@@ -1,4 +1,4 @@
-Pixel shader [General, core]
+Pixel shader [General, core, Reference]
 PLAIN: The shader step that runs for every pixel and decides its colour.
 DO: Put per-pixel work in the material's colour pins and keep the instruction count low, since it runs for every covered pixel.
 NAMES: UE command viewmode shadercomplexity

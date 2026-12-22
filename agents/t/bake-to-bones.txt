@@ -1,5 +1,11 @@
-Bake to bones [Blender, pro]
+Bake to bones [Blender, pro, Useful]
 PLAIN: Blender's Bake Action used on a posed armature: it records the final pose of the bones, constraints included, as keys.
-ASK: Bake the action to the deform bones with visual keying, then export.
+DO: In Pose Mode run Bake Action with Visual Keying and Clear Constraints so the final pose is keyed on the bones.
+NAMES: Blender operator bpy.ops.nla.bake; Blender prop visual_keying; Blender prop clear_constraints; Blender prop only_selected; Blender prop bake_types
+SET: bake_types = POSE
+VERIFY: The new action has a key on every frame for the deform bones, and constraints on them are removed.
+AVOID: Do not bake with Only Selected off if only some bones are meant.
+NEEDS: Baking animation
+names checked in: both
 SEE: Baking animation; Deform bone; FBX
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Bake%20to%20bones

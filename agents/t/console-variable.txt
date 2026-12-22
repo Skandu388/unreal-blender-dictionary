@@ -1,4 +1,4 @@
-Console variable [Unreal, core]
+Console variable [Unreal, core, Essential]
 PLAIN: A named setting you can change while the game or editor runs by typing its name and a value into the console.
 DO: Declare with TAutoConsoleVariable or FAutoConsoleVariableRef and set with the console or in an ini under [SystemSettings].
 NAMES: UE class TAutoConsoleVariable; UE class FAutoConsoleVariableRef; UE function IConsoleManager::FindConsoleVariable

@@ -1,4 +1,4 @@
-Particle count budget [General, core]
+Particle count budget [General, core, Essential]
 PLAIN: The most particles an effect, or the whole scene, is allowed to use at once.
 DO: Assign a Niagara Effect Type to each system and cap the allowed count and significance.
 NAMES: UE class UNiagaraEffectType; UE cvar fx.Niagara.QualityLevel

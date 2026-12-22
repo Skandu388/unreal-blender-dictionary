@@ -1,5 +1,10 @@
-Rack focus [General, core]
+Rack focus [General, core, Useful]
 PLAIN: Shifting the focus from one subject to another within a shot.
-ASK: Rack focus from the foreground gun to the villain.
+DO: Shift the focus from one subject to another by keying the focus distance or the focus object.
+NAMES: Blender prop CameraDOFSettings.focus_distance; Blender prop CameraDOFSettings.focus_object; UE prop UCineCameraComponent.CurrentFocusDistance
+VERIFY: At the start frame subject A is sharp and B blurred; at the end frame it is reversed.
+AVOID: Never change focus without enough blur difference to see it.
+NEEDS: Focus pull
+names checked in: both
 SEE: Focus pull; Depth of field
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Rack%20focus

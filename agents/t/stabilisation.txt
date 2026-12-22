@@ -1,4 +1,4 @@
-Stabilisation [Blender, pro]
+Stabilisation [Blender, pro, Reference]
 PLAIN: Smoothing shaky footage using tracked motion.
 ASK: Stabilise the footage with 2D stabilisation.
 SEE: Motion tracking; Overscan

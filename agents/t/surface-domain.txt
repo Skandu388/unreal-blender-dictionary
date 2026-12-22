@@ -1,4 +1,4 @@
-Surface domain [Unreal, core]
+Surface domain [Unreal, core, Reference]
 PLAIN: The normal Material type, for things you see on meshes in the world.
 DO: Leave Material Domain on Surface for any mesh shaded by lights.
 NAMES: UE enum EMaterialDomain MD_Surface; UE prop UMaterial::MaterialDomain

@@ -1,4 +1,4 @@
-Convert to mesh [Blender, core]
+Convert to mesh [Blender, core, Reference]
 PLAIN: Turns a curve, text or metaball into a normal mesh.
 DO: Convert the curve, text or metaball object to a mesh object.
 NAMES: Blender operator object.convert

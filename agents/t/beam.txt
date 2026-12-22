@@ -1,4 +1,4 @@
-Beam [General, pro]
+Beam [General, pro, Useful]
 PLAIN: A straight or curved line of energy between two points, such as a laser or lightning.
 ASK: Make a beam from the staff tip to the target with a gentle flicker.
 SEE: Ribbon renderer; Trail

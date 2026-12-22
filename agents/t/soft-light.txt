@@ -1,4 +1,4 @@
-Soft light [General, core]
+Soft light [General, core, Useful]
 PLAIN: Light from a large source, which wraps around objects and gives soft-edged shadows.
 DO: Use a large light source so shadow edges blur.
 NAMES: UE prop SourceRadius; Blender prop AreaLight.size; Blender prop PointLight.shadow_soft_size

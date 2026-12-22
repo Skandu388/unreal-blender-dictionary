@@ -1,5 +1,10 @@
-Matte [General, core]
+Matte [General, core, Reference]
 PLAIN: An image or mask that decides which parts of a picture are shown when two or more picture elements are combined into one.
-ASK: Pull a travelling matte of the actor so I can put the city behind him.
+DO: Draw a mask and use it as a matte to pick the part of the picture an effect applies to.
+NAMES: Blender operator bpy.ops.mask.primitive_circle_add; Blender node CompositorNodeMask
+VERIFY: The matte output is white where the effect applies and black elsewhere.
+AVOID: Never use a hard edge where soft edges are needed; feather it.
+NEEDS: Alpha
+names checked in: the manual
 SEE: Chroma key; Garbage matte; Roto
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Matte

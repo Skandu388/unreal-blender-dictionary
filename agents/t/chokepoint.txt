@@ -1,4 +1,4 @@
-Chokepoint [General, core]
+Chokepoint [General, core, Useful]
 PLAIN: A narrow place in a level that players must pass through, like a bridge or corridor.
 DO: Narrow a route to a single passage and measure its width against the player capsule.
 NAMES: none needed

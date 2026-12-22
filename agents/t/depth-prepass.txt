@@ -1,4 +1,4 @@
-Depth prepass [General, pro]
+Depth prepass [General, pro, Reference]
 PLAIN: A first, cheap pass that draws only depth, so the later colour pass can skip hidden pixels.
 DO: Keep the depth prepass setting stable and measure with the engine stats before changing it.
 NAMES: UE cvar r.EarlyZPass

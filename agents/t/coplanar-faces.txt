@@ -1,4 +1,4 @@
-Coplanar faces [General, core]
+Coplanar faces [General, core, Reference]
 PLAIN: Faces lying in the same plane at the same spot.
 DO: Merge coplanar neighbouring faces with Limited Dissolve.
 NAMES: Blender operator mesh.dissolve_limited

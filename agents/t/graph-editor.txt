@@ -1,4 +1,4 @@
-Graph Editor [Blender, core]
+Graph Editor [Blender, core, Essential]
 PLAIN: The window that shows animation as curves, where you edit timing and ease by moving points and handles.
 DO: Shape the motion in the Graph Editor by changing handles, easing and interpolation.
 NAMES: Blender prop Keyframe.interpolation; Blender prop Keyframe.easing

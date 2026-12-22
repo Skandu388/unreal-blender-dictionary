@@ -1,4 +1,4 @@
-Primitive Component [Unreal, core]
+Primitive Component [Unreal, core, Useful]
 PLAIN: A Scene Component that can be seen and/or bumped into, for example a Static Mesh or a collision box.
 DO: Use UPrimitiveComponent for anything with collision or rendering; set its collision there.
 NAMES: UE class UPrimitiveComponent; UE function UPrimitiveComponent::SetCollisionEnabled; UE function UPrimitiveComponent::SetSimulatePhysics

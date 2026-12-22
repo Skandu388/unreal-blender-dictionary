@@ -1,4 +1,4 @@
-Light card [Unreal, pro]
+Light card [Unreal, pro, Reference]
 PLAIN: A bright shape placed on the LED wall, or in its virtual stage, to light actors with a chosen shape of light.
 ASK: Add a Light card above the actor for a rim light.
 SEE: LED volume; ICVFX; Outer frustum

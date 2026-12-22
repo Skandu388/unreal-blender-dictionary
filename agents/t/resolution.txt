@@ -1,9 +1,10 @@
-Resolution [Blender, core]
+Resolution [Blender, core, Useful]
 PLAIN: In Dyntopo, how fine the mesh detail is made.
-DO: Raise the curve resolution until the curve reads as round.
-NAMES: Blender prop Curve.resolution_u; Blender prop Curve.render_resolution_u
-VERIFY: A screenshot shows no visible facets along the curve.
-AVOID: Never raise resolution beyond what the silhouette needs.
-names checked in: the manual
+DO: Fix the output size in pixels and keep texture sizes to powers of two where the engine expects them.
+NAMES: Blender prop RenderSettings.resolution_x; Blender prop RenderSettings.resolution_y; UE cvar r.ScreenPercentage
+VERIFY: Read the saved image size: it equals the set width and height.
+AVOID: Never raise render resolution to hide a low-resolution texture.
+NEEDS: Pixel; Texel
+names checked in: both
 SEE: Pixel; Aspect ratio; Curve
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Resolution

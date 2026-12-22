@@ -1,4 +1,4 @@
-Uniform scale [General, core]
+Uniform scale [General, core, Useful]
 PLAIN: Resizing the same amount in all three directions, so the shape stays in proportion.
 ASK: Use a uniform scale of 1.5 so the barrel keeps its shape.
 SEE: Non-uniform scale; Scale

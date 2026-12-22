@@ -1,5 +1,10 @@
-Weightmap [Unreal, core]
+Weightmap [Unreal, core, Essential]
 PLAIN: A mask picture that says how much of each ground material (grass, rock, mud) appears at each spot.
-ASK: Export the weightmaps so I can adjust the rock mask in an image editor.
+DO: Treat each landscape layer as a greyscale weightmap and read the layer weights back from the component.
+NAMES: UE property WeightmapTextures (ULandscapeComponent); UE property WeightmapLayerAllocations
+VERIFY: WeightmapTextures count on the component is above zero for every painted layer.
+AVOID: Do not exceed the layers the material samples.
+NEEDS: Paint layer
+names checked in: the installed engine
 SEE: Paint layer; Layer Info; Landscape Material
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Weightmap

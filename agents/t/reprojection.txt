@@ -1,5 +1,10 @@
-Reprojection [Both, pro]
+Reprojection [Both, pro, Useful]
 PLAIN: Moving detail from a dense sculpt onto a new mesh by projecting it along the surface.
-ASK: Reproject the sculpt detail onto the retopo mesh with a Shrinkwrap set to Project.
+DO: Reproject the high-res sculpt onto a new low-poly mesh with Multires Reshape or Shrinkwrap.
+NAMES: Blender operator bpy.ops.object.multires_reshape; Blender modifier Shrinkwrap; Blender modifier Multiresolution
+VERIFY: New mesh shows the sculpt's form at its highest level; silhouette matches the source.
+AVOID: Never reproject onto a mesh whose UVs or topology differ greatly from the source.
+NEEDS: Reshape (Multires)
+names checked in: the manual
 SEE: Retopology; Multiresolution; Shrinkwrap
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Reprojection

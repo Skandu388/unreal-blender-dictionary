@@ -1,4 +1,4 @@
-Gameplay Effect [Unreal, pro]
+Gameplay Effect [Unreal, pro, Useful]
 PLAIN: A data asset that changes attributes or adds tags, either at once (damage) or over time (poison, buff).
 DO: Create a Gameplay Effect Blueprint and apply with ApplyGameplayEffectToSelf.
 NAMES: UE class UGameplayEffect; UE function UAbilitySystemComponent::ApplyGameplayEffectToSelf; UE function UAbilitySystemComponent::ApplyGameplayEffectToTarget

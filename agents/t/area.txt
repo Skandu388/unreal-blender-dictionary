@@ -1,4 +1,4 @@
-Area [Blender, core]
+Area [Blender, core, Reference]
 PLAIN: A rectangular piece of the Blender window that holds one editor.
 DO: Split, join or resize screen areas through the screen operators, and read back the layout.
 NAMES: Blender operator bpy.ops.screen.area_split; Blender operator bpy.ops.screen.area_join; Blender API bpy.types.Area

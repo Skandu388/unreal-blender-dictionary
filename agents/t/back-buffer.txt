@@ -1,5 +1,10 @@
-Back buffer [General, pro]
+Back buffer [General, pro, Reference]
 PLAIN: The hidden image a program draws the next frame into while the monitor shows the finished one (the front buffer).
-ASK: Explain what the back buffer does and why it prevents half-drawn frames.
+DO: Treat it as an internal image; read the last finished frame, never the buffer being drawn.
+NAMES: none needed
+VERIFY: A capture taken after the frame finishes shows a complete picture with no half-drawn areas.
+AVOID: Do not read pixels while a frame is still drawing.
+NEEDS: Swap chain
+no names checked
 SEE: Swap chain; Screen tearing; Vsync
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Back%20buffer

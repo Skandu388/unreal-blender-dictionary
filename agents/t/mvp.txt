@@ -1,4 +1,4 @@
-MVP [General, core]
+MVP [General, core, Reference]
 PLAIN: Minimum viable product: the version with only the features needed for early users to try it and give feedback.
 DO: Build only the smallest playable core loop and test it with a person before extending.
 NAMES: none needed

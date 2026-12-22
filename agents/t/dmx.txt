@@ -1,4 +1,4 @@
-DMX [Unreal, expert]
+DMX [Unreal, expert, Reference]
 PLAIN: DMX (DMX512) is a standard signal that theatre and stage lighting uses.
 ASK: Drive the stage lights with DMX from Unreal.
 SEE: ICVFX; LED volume

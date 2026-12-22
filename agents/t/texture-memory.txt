@@ -1,4 +1,4 @@
-Texture memory [General, core]
+Texture memory [General, core, Essential]
 PLAIN: The memory a texture takes on the graphics card, set by its size, format and compression.
 ASK: Cut texture memory by compressing the textures and lowering the 4K ones to 2K.
 SEE: VRAM; Mipmap; Bandwidth

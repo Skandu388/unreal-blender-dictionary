@@ -1,4 +1,4 @@
-Choose an effect by its cost [Unreal, core]
+Choose an effect by its cost [Unreal, core, Essential]
 PLAIN: When a scene looks flat, naming one exact feature works better than asking for better graphics.
 DO: Add effects from cheapest to costliest (colour grading, chromatic aberration, skinned mesh, Control Rig, Groom Cards then Strands, Niagara then GPU, haptics), one rung at a time, measuring each.
 NAMES: UE console stat unit; UE console stat gpu; UE class UControlRig; UE class UGroomAsset; UE class UNiagaraSystem; UE class APostProcessVolume

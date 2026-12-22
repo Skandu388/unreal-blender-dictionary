@@ -1,5 +1,10 @@
-Niagara cost [Unreal, pro]
+Niagara cost [Unreal, pro, Useful]
 PLAIN: How much processor or graphics-card time the particle effects of a scene use.
-ASK: Open the Niagara Effect Type for the explosion and set a max distance and a max instance count, then check stat niagara.
+DO: Open stat niagara to find the costly systems, then set limits through the effect type and the scalability settings.
+NAMES: UE console command stat niagara; UE class UNiagaraEffectType; UE property UNiagaraEffectType::CullReaction; UE console variable fx.Niagara.QualityLevel
+VERIFY: stat niagara lists system times; the heaviest drops after limits.
+AVOID: Never cull effects the player must see to read gameplay.
+NEEDS: stat niagara
+names checked in: the installed engine
 SEE: stat niagara; Overdraw; Scalability settings
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Niagara%20cost

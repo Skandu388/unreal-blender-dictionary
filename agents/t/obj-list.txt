@@ -1,5 +1,10 @@
-obj list [Unreal, expert]
+obj list [Unreal, expert, Reference]
 PLAIN: A console command that lists loaded objects by class with their size.
-ASK: Run obj list class=Texture2D to see the loaded textures.
+DO: Run obj list Class=Texture2D to count and size loaded objects of that class.
+NAMES: UE console command obj list; UE console command obj list Class=Texture2D
+VERIFY: The output lists object counts and sizes sorted by class or size.
+AVOID: Never run it during loading.
+NEEDS: memreport
+names checked in: the installed engine
 SEE: memreport; Size Map; Memory budget
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=obj%20list

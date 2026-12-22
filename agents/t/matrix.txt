@@ -1,4 +1,4 @@
-Matrix [General, pro]
+Matrix [General, pro, Useful]
 PLAIN: A grid of numbers (for 3D, usually 4 by 4) that carries out a move, turn and resize on points, all in one go, when you multiply them together.
 ASK: Multiply the child's matrix by the parent's to get its world matrix.
 SEE: Identity; Homogeneous coordinates; Inheritance of transforms

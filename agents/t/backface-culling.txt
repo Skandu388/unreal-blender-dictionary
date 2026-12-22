@@ -1,4 +1,4 @@
-Backface culling [Both, core]
+Backface culling [Both, core, Useful]
 PLAIN: Not drawing the back side of a polygon, because the camera normally never sees it, to save work.
 DO: Enable backface culling on the Blender material for one-sided meshes, and untick Two Sided on the Unreal material.
 NAMES: Blender prop Material.use_backface_culling; UE prop UMaterial::TwoSided

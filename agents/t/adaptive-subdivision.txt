@@ -1,5 +1,10 @@
-Adaptive subdivision [Blender, expert]
+Adaptive subdivision [Blender, expert, Reference]
 PLAIN: A Cycles-only setting of the Subdivision Surface modifier that subdivides objects based on their distance to the camera, so fine displacement gets detail where it is seen.
-ASK: Use adaptive subdivision in Cycles with a displacement shader for the ground.
+DO: Use adaptive subdivision for Cycles displacement so dicing follows the screen.
+NAMES: Blender modifier Subdivision Surface; Blender prop dicing_rate
+VERIFY: Render shows fine displacement near camera and fewer polygons far away.
+AVOID: Never use adaptive subdivision in EEVEE; Cycles only.
+NEEDS: Displacement map
+names checked in: the manual
 SEE: Displacement map; Subdivision level; Tessellation
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Adaptive%20subdivision

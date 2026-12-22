@@ -1,5 +1,10 @@
-Stride length [Unreal, pro]
+Stride length [Unreal, pro, Reference]
 PLAIN: The distance one step covers in a walk or run.
-ASK: Match the stride length to the 300 cm per second move speed.
+DO: Set the distance of one step so the speed equals stride length times step rate, and fit the foot motion.
+NAMES: UE struct FAnimNode_StrideWarping
+VERIFY: The foot travel per cycle on the ground equals the distance the root moves per cycle.
+AVOID: Do not scale the play rate to fix sliding; warp the stride.
+NEEDS: Foot sliding; Walk cycle
+names checked in: the installed engine
 SEE: Foot sliding; Walk cycle; Root motion
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Stride%20length

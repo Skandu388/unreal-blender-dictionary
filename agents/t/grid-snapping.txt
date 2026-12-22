@@ -1,4 +1,4 @@
-Grid snapping [General, core]
+Grid snapping [General, core, Useful]
 PLAIN: Making moves land on fixed steps of a grid.
 DO: Enable snapping to grid or increments while moving.
 NAMES: Blender prop ToolSettings.use_snap; Blender prop ToolSettings.snap_elements

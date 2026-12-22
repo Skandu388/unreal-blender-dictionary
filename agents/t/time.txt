@@ -1,4 +1,4 @@
-Time [Unreal, core]
+Time [Unreal, core, Useful]
 PLAIN: A node giving seconds since the game started, used to animate things.
 DO: Add a Time node as the animation clock for scroll, pulse or rotation inputs.
 NAMES: UE class UMaterialExpressionTime

@@ -1,4 +1,4 @@
-BSDF [General, pro]
+BSDF [General, pro, Reference]
 PLAIN: A BRDF extended to also include light passing through.
 ASK: Use a Principled BSDF for the surface, not a plain diffuse.
 SEE: BRDF; Transmission; Principled BSDF

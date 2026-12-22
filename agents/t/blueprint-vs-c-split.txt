@@ -1,4 +1,4 @@
-Blueprint vs C++ split [Unreal, core]
+Blueprint vs C++ split [Unreal, core, Useful]
 PLAIN: The choice about which logic lives in Blueprints and which in C++.
 ASK: Keep the movement core in C++ and expose tweakable values to Blueprint.
 SEE: Blueprint class; Blueprint nativization; Tech debt

@@ -1,4 +1,4 @@
-Subsystem [Unreal, core]
+Subsystem [Unreal, core, Essential]
 PLAIN: A ready-made singleton service the engine creates and destroys for you at a chosen lifetime.
 DO: Subclass the matching USubsystem type and fetch it with the Get Subsystem node.
 NAMES: UE class USubsystem; UE class UEngineSubsystem; UE class UGameInstanceSubsystem; UE class UWorldSubsystem; UE class ULocalPlayerSubsystem

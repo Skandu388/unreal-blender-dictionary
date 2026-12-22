@@ -1,4 +1,4 @@
-Emitter Spawn [Unreal, pro]
+Emitter Spawn [Unreal, pro, Useful]
 PLAIN: The stack group that runs once when the emitter starts.
 ASK: Set the loop duration in Emitter Spawn so the effect repeats every two seconds.
 SEE: Emitter Update; Niagara stack; Particle Spawn

@@ -1,4 +1,4 @@
-Texture set [General, pro]
+Texture set [General, pro, Useful]
 PLAIN: The part of a model with its own UVs and its own set of maps (colour, normal, roughness and so on).
 DO: Give each material region its own UV set and its own set of maps.
 NAMES: Blender node ShaderNodeTexImage

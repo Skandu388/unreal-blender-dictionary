@@ -1,4 +1,4 @@
-Dope Sheet [Blender, core]
+Dope Sheet [Blender, core, Essential]
 PLAIN: A Blender editor mode that shows the keyframes of a single action, the container that holds one animation, and lets you change or clear an object's active action.
 DO: Edit keyframe timing in the Dope Sheet by selecting and moving keys on the frame grid.
 NAMES: Blender operator bpy.ops.action.select_all

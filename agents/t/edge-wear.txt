@@ -1,4 +1,4 @@
-Edge wear [General, pro]
+Edge wear [General, pro, Useful]
 PLAIN: A mask that marks worn edges, used to chip paint or show bare metal.
 DO: Use a curvature mask to place edge wear and cavity dirt only on sharp edges and in cracks.
 NAMES: Blender node Geometry output Pointiness

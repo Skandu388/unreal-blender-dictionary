@@ -1,4 +1,4 @@
-Texture a whole level with one trim sheet [Both, pro]
+Texture a whole level with one trim sheet [Both, pro, Essential]
 PLAIN: Instead of giving every wall and prop its own texture, one sheet holds many strips (edges, planks, tiles, rope, metal) and each model's UVs are placed over the strip that suits it.
 DO: Make one tiling set and one trim sheet, unwrap each piece and place islands on the right strip at equal texel density, then build one master material with a Material Instance per surface.
 NAMES: Blender operator bpy.ops.mesh.mark_seam; Blender operator bpy.ops.uv.unwrap; Blender operator bpy.ops.uv.smart_project; Blender operator bpy.ops.uv.pack_islands; UE class UMaterialInstanceConstant

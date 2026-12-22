@@ -1,4 +1,4 @@
-Snake Hook [Blender, core]
+Snake Hook [Blender, core, Useful]
 PLAIN: A brush that pulls the surface out along the stroke into long snake-like forms, picking up and letting go of geometry as it goes.
 DO: Pull out long forms such as horns or tentacles with the Snake Hook brush asset.
 NAMES: Blender brush asset Snake Hook

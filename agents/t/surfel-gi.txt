@@ -1,4 +1,4 @@
-Surfel GI [General, expert]
+Surfel GI [General, expert, Reference]
 PLAIN: Lighting worked out by covering surfaces with many tiny flat discs and storing the light that lands on each disc.
 DO: Name the technique when asked: lighting stored on tiny surface discs; Unreal does not use this name.
 NAMES: none needed

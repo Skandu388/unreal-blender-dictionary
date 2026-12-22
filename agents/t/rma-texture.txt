@@ -1,4 +1,5 @@
-RMA texture [General, pro]
+RMA texture [General, pro, Reference]
+SAME AS: Channel packing
 PLAIN: A packed texture that stores roughness (R), metallic (M) and ambient occlusion (A) in the red, green and blue channels, the letters giving the order.
 DO: Pack roughness in red, metallic in green and AO in blue; import as Masks.
 NAMES: UE value TC_Masks; UE property UTexture::SRGB; Blender node ShaderNodeCombineColor

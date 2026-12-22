@@ -1,5 +1,10 @@
-GC clustering [Unreal, expert]
+GC clustering [Unreal, expert, Reference]
 PLAIN: Grouping related objects so garbage collection can treat them as a unit.
-ASK: Enable GC clustering for the level's static objects.
+DO: Check that clustering is enabled and keep related objects in the same cluster so garbage collection treats them as one.
+NAMES: UE console variable gc.CreateGCClusters; UE console variable gc.MinGCClusterSize
+VERIFY: obj list shows fewer separate objects of the clustered class during GC.
+AVOID: Never cluster objects whose lifetimes differ.
+NEEDS: Memory leak
+names checked in: the installed engine
 SEE: Garbage collection; Hitch; Pooling
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=GC%20clustering

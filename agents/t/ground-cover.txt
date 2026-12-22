@@ -1,4 +1,4 @@
-Ground cover [Unreal, core]
+Ground cover [Unreal, core, Useful]
 PLAIN: Small plants, leaves and pebbles spread over the ground.
 DO: Add a Landscape Grass Type asset, list grass varieties in it, and connect a Landscape Grass node to the landscape material.
 NAMES: UE class ULandscapeGrassType; UE node Landscape Grass (UMaterialExpressionLandscapeGrassOutput); UE cvar grass.Enable; UE cvar grass.densityScale

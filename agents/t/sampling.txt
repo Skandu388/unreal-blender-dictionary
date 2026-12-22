@@ -1,5 +1,10 @@
-Sampling [Blender, core]
+Sampling [Blender, core, Useful]
 PLAIN: The number of random tries per pixel that Cycles uses; more samples give a cleaner image.
-ASK: Raise the render sampling to 256 samples per pixel to reduce the grain.
+DO: Take more samples where the result is noisy or aliased, and keep a fixed seed while comparing.
+NAMES: Blender prop CyclesRenderSettings.samples; Blender prop CyclesRenderSettings.use_denoising; UE cvar r.MSAACount
+VERIFY: Render the same view at two sample counts: the higher count has lower noise measured on a flat region.
+AVOID: Never compare noise between renders with different seeds.
+NEEDS: Noise (render); Aliasing
+names checked in: both
 SEE: Aliasing; Filtering; Noise (render)
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Sampling

@@ -1,4 +1,4 @@
-UENUM [Unreal, core]
+UENUM [Unreal, core, Useful]
 PLAIN: A macro that makes a list of named options (an enum) visible to Blueprints and the editor.
 DO: Declare UENUM(BlueprintType) enum class EName : uint8 with UMETA names.
 NAMES: UE macro UENUM; UE macro UMETA; UE specifier BlueprintType

@@ -1,5 +1,10 @@
-Time of day [Unreal, pro]
+Time of day [Unreal, pro, Useful]
 PLAIN: A system that moves the sun and sky through the day.
-ASK: Build a time of day system that rotates the sun and recaptures the sky.
+DO: Rotate the sun with a time-of-day driver.
+NAMES: UE class UDirectionalLightComponent; UE prop bAtmosphereSunLight
+VERIFY: The sun position must follow the time value.
+AVOID: Do not forget to recapture the Sky Light.
+NEEDS: Atmosphere Sun Light
+names checked in: the installed engine
 SEE: Sky Atmosphere; Real time capture; Golden hour
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Time%20of%20day

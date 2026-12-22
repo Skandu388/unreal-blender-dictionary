@@ -1,4 +1,4 @@
-Join Geometry [Blender, core]
+Join Geometry [Blender, core, Useful]
 PLAIN: A node that merges several shapes into one.
 DO: Connect all shapes into one Join Geometry node input.
 NAMES: Blender node Join Geometry

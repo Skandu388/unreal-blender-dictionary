@@ -1,4 +1,4 @@
-BC4 [General, pro]
+BC4 [General, pro, Reference]
 PLAIN: A compression format for a single greyscale channel, 4 bits per pixel.
 DO: Use BC4 for a single grey channel such as height or roughness.
 NAMES: UE value TC_Alpha; UE value TC_Grayscale

@@ -1,4 +1,4 @@
-Kitbash [General, pro]
+Kitbash [General, pro, Useful]
 PLAIN: Building a new model by combining ready-made parts such as panels, pipes and vents from kits or earlier work.
 DO: Assemble the model from existing parts, then unify scale, materials and bevels.
 NAMES: Blender operator object.join; Blender operator object.duplicate_move_linked

@@ -1,4 +1,4 @@
-Collection [Blender, core]
+Collection [Blender, core, Essential]
 PLAIN: A named group of objects, like a folder, that can be nested, colour-tagged, hidden or switched off for rendering, or turned into an instance.
 DO: Create a collection, link it to the scene collection and move the objects into it.
 NAMES: Blender API bpy.data.collections.new; Blender prop Collection.children; Blender operator bpy.ops.object.move_to_collection

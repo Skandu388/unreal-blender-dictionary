@@ -1,4 +1,4 @@
-Determinism [Unreal, expert]
+Determinism [Unreal, expert, Reference]
 PLAIN: An effect that plays out exactly the same every time given the same starting values.
 ASK: Make this effect deterministic with a fixed random seed so every render matches.
 SEE: Warm-up; Niagara System

@@ -1,5 +1,10 @@
-Face Sets [Blender, pro]
+Face Sets [Blender, pro, Useful]
 PLAIN: Coloured groups of faces in Sculpt Mode that you can hide, show or use to limit brushes and masks to one part.
-ASK: Create a face set for each armour plate so I can hide them one at a time.
+DO: Define face sets to separate parts, then hide, isolate or extract them.
+NAMES: Blender operator bpy.ops.sculpt.face_sets_create; Blender operator bpy.ops.sculpt.face_sets_init; Blender operator bpy.ops.sculpt.face_set_change_visibility
+VERIFY: Distinct face set colors in viewport; hiding one set leaves the others visible.
+AVOID: Never rely on face sets surviving a voxel remesh.
+NEEDS: Initialize Face Sets
+names checked in: the manual
 SEE: Mask; Sculpt Mode
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Face%20Sets

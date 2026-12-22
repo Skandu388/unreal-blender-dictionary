@@ -1,4 +1,4 @@
-PCF [General, pro]
+PCF [General, pro, Useful]
 PLAIN: A way to soften the edge of a shadow by checking several nearby points in the shadow map instead of one, so the edge is not a hard staircase.
 DO: Enable percentage-closer filtering so the shadow edge samples several nearby depths instead of one.
 NAMES: none needed

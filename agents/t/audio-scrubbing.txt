@@ -1,5 +1,10 @@
-Audio scrubbing [Blender, pro]
+Audio scrubbing [Blender, pro, Useful]
 PLAIN: Hearing the sound while dragging the playhead.
-ASK: Turn on audio scrubbing to sync the lips.
+DO: Enable audio scrubbing, then drag the playhead to hear the sound at the current position.
+NAMES: Blender prop Scene.use_audio_scrub
+VERIFY: Dragging the playhead over a sound strip plays audible sound; with the option off it is silent.
+AVOID: Never rely on scrubbing for final sync; check in playback.
+NEEDS: Sound strip
+names checked in: the manual
 SEE: Playback sync; Sound strip; Lip sync
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Audio%20scrubbing

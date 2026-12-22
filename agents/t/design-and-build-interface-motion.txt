@@ -1,4 +1,4 @@
-Design and build interface motion [Both, core]
+Design and build interface motion [Both, core, Essential]
 PLAIN: Motion in an interface (a menu sliding in, a button reacting, a card changing) is there to tell the player or visitor what just happened, not to decorate.
 DO: For each state change write the motion's purpose in one sentence, animate position, scale, rotation or opacity, pick the shortest readable duration with ease out, and add a reduced-motion version.
 NAMES: UE class UWidgetAnimation; UE class UUserWidget; UE class UInvalidationBox

@@ -1,5 +1,10 @@
-Auto generate collision [Unreal, pro]
+Auto generate collision [Unreal, pro, Useful]
 PLAIN: An import option that makes simple collision for the mesh on import.
-ASK: On import, keep Import Collision According To Mesh Name on, because the FBX has UBX_ shapes.
+DO: Leave Import Collision According To Mesh Name on and let Auto generate fill the gap only when the file has no collision.
+NAMES: UE property bAutoGenerateCollision; UE property bImportCollisionAccordingToMeshName; UE property bCollision
+VERIFY: After import the mesh reports its simple collision count; named shapes are not replaced.
+AVOID: Do not let Auto generate overwrite named shapes.
+NEEDS: Collision naming convention
+names checked in: the installed engine
 SEE: UCX_; Simple collision; Import settings
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Auto%20generate%20collision

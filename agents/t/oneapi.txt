@@ -1,4 +1,4 @@
-oneAPI [Blender, expert]
+oneAPI [Blender, expert, Reference]
 PLAIN: Intel's GPU compute interface used by Cycles on Intel Arc cards.
 ASK: Pick oneAPI for the Arc GPU.
 SEE: HIP; CUDA; Metal

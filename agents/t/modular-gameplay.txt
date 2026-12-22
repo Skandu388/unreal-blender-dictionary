@@ -1,4 +1,4 @@
-Modular gameplay [Unreal, expert]
+Modular gameplay [Unreal, expert, Reference]
 PLAIN: A design where features are separate packages that can be added or removed without editing core code.
 ASK: Structure the game as modular gameplay so modes are plugins.
 SEE: Game Features plugin; Composition over inheritance; Plugin

@@ -1,4 +1,4 @@
-Location Based Ribbon [Unreal, expert]
+Location Based Ribbon [Unreal, expert, Reference]
 PLAIN: A ribbon effect whose strip follows positions, so it stretches between or along places in the world instead of being drawn by particle age.
 ASK: Use a location based ribbon so the streak follows the sword tip.
 SEE: Ribbon renderer; Ribbon ID; Ribbon Width

@@ -1,5 +1,10 @@
-Shadow linking [Blender, pro]
+Shadow linking [Blender, pro, Reference]
 PLAIN: A Cycles feature that chooses which objects block the light from a given lamp.
-ASK: Use shadow linking so the pillar does not block the key light.
+DO: Set an object as blocker for a light using the blocker collection.
+NAMES: Blender operator bpy.ops.object.light_linking_blockers_link; Blender prop Object.light_linking
+VERIFY: Render; unlinked objects must not shadow.
+AVOID: Do not forget receivers.
+NEEDS: Light linking
+names checked in: the manual
 SEE: Light linking; Cast shadows; Flag
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Shadow%20linking

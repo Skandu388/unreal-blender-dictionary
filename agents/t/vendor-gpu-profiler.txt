@@ -1,5 +1,10 @@
-Vendor GPU profiler [General, expert]
+Vendor GPU profiler [General, expert, Reference]
 PLAIN: A profiling program made by a graphics card maker, such as NVIDIA Nsight or AMD Radeon GPU Profiler.
-ASK: Use Nsight to see why this pass is slow on the NVIDIA card.
+DO: Use the graphics card maker's profiler on a captured frame when ProfileGPU is not enough, and note the driver version.
+NAMES: none needed
+VERIFY: The capture shows per-draw GPU times and the driver version is recorded.
+AVOID: Never compare captures from different drivers.
+NEEDS: ProfileGPU
+no names checked
 SEE: RenderDoc; PIX; GPU time
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Vendor%20GPU%20profiler

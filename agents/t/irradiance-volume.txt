@@ -1,4 +1,5 @@
-Irradiance volume [General, pro]
+Irradiance volume [General, pro, Reference]
+USE INSTEAD: Lumen unit
 PLAIN: A box of evenly spaced points that remember how much light reaches each spot, so moving things inside it can be lit to match.
 DO: Place an irradiance volume over a static room and bake it so moving characters are lit by their position inside.
 NAMES: none needed

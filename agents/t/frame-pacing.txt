@@ -1,5 +1,10 @@
-Frame pacing [General, pro]
+Frame pacing [General, pro, Useful]
 PLAIN: How evenly the pictures are delivered over time.
-ASK: The game feels uneven; check frame pacing and cap the rate to match the display.
+DO: Compare the gaps between frames, not the average, and look for gaps above the frame budget.
+NAMES: UE console command stat unitgraph; UE tool CSV Profiler
+VERIFY: stat unitgraph shows a flat line; spikes are counted in the CSV.
+AVOID: Never lock fps higher than the machine sustains.
+NEEDS: 1% lows
+names checked in: the installed engine
 SEE: Hitch; Frame time; 1% lows
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Frame%20pacing

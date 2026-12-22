@@ -1,4 +1,4 @@
-Pure function [Unreal, core]
+Pure function [Unreal, core, Reference]
 PLAIN: A Blueprint function node that only calculates a result and promises not to change anything.
 DO: Mark a function Pure with BlueprintPure so it has no execution pins and no side effects.
 NAMES: UE specifier BlueprintPure; UE specifier BlueprintCallable

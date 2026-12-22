@@ -1,4 +1,4 @@
-Chaos Vehicles [Unreal, pro]
+Chaos Vehicles [Unreal, pro, Useful]
 PLAIN: Unreal's vehicle system for cars and other wheeled things, with engine, gears and suspension.
 ASK: Set up a Chaos Vehicle with four wheels and a soft suspension.
 SEE: Centre of mass; Friction; Chaos Physics

@@ -1,4 +1,4 @@
-CAD [General, pro]
+CAD [General, pro, Reference]
 PLAIN: Computer-aided design: software for drawing exact engineering and product shapes.
 DO: Import CAD as tessellated meshes with the Datasmith CAD importer, then clean topology.
 NAMES: UE plugin DatasmithCADImporter

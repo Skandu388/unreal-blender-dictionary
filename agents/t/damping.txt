@@ -1,4 +1,4 @@
-Damping [General, core]
+Damping [General, core, Useful]
 PLAIN: Slowing of motion over time, as if by air resistance.
 DO: Set linear and angular damping on the body so velocity decays over time without contact.
 NAMES: UE func SetLinearDamping; UE func SetAngularDamping; Blender prop RigidBodyObject.linear_damping; Blender prop RigidBodyObject.angular_damping

@@ -1,4 +1,4 @@
-Make an ice attack feel juicy [General, core]
+Make an ice attack feel juicy [General, core, Essential]
 PLAIN: One icicle looks weak.
 DO: Build the ice attack from charge burst, many ground spikes growing toward the enemy with smaller tilted spikes beside them, cracked floor, big finish, shatter and lingering frost.
 NAMES: UE class UNiagaraSystem; UE class UNiagaraMeshRendererProperties; UE class UDecalComponent; UE function APlayerController::ClientStartCameraShake; UE class UCameraShakeBase

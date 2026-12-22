@@ -1,4 +1,4 @@
-Proportions [General, core]
+Proportions [General, core, Essential]
 PLAIN: The sizes of parts in relation to each other and to the whole.
 DO: Check part-to-part ratios against the reference with a measuring grid or orthographic overlay.
 NAMES: Blender prop SpaceView3D.region_3d

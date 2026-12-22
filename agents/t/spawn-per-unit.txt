@@ -1,4 +1,4 @@
-Spawn per unit [Unreal, pro]
+Spawn per unit [Unreal, pro, Useful]
 PLAIN: A Niagara spawn mode that makes particles by distance moved instead of by time, so a moving effect leaves an even trail.
 ASK: Use spawn per unit so the tyre marks stay evenly spaced at any speed.
 SEE: Spawn rate; Trail

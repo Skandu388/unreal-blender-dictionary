@@ -1,4 +1,4 @@
-Light leak [General, core]
+Light leak [General, core, Useful]
 PLAIN: Unwanted light appearing in a dark space through a wall, floor or seam that should be solid.
 DO: Close the gap where light shows in a dark area, or thicken the wall mesh.
 NAMES: UE view mode Lighting Only; UE prop ShadowBias; UE prop ShadowSlopeBias

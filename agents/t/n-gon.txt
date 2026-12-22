@@ -1,4 +1,4 @@
-N-gon [General, core]
+N-gon [General, core, Reference]
 PLAIN: A face with more than four corners.
 DO: Select faces with more than four sides and rebuild them as quads.
 NAMES: Blender operator mesh.select_face_by_sides

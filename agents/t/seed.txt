@@ -1,4 +1,4 @@
-Seed [General, core]
+Seed [General, core, Useful]
 PLAIN: The starting number for a random generator.
 ASK: Keep the seed at 42 so the rocks land the same way each run.
 SEE: Random; Deterministic

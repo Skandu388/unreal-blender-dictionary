@@ -1,4 +1,4 @@
-Keymap [Blender, core]
+Keymap [Blender, core, Reference]
 PLAIN: The list of which keys and mouse buttons do what.
 DO: Change a shortcut through the keyconfigs and read the keymap item back.
 NAMES: Blender API bpy.context.window_manager.keyconfigs; Blender prop KeyMap.keymap_items

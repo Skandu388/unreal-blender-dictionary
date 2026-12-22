@@ -1,4 +1,4 @@
-Conflict [General, core]
+Conflict [General, core, Reference]
 PLAIN: Two changes touch the same part of the same file, so the system cannot combine them on its own.
 DO: Open each conflicted file, keep both intended changes, remove all conflict markers, then build and test before committing.
 NAMES: git status; git merge --abort

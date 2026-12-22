@@ -1,4 +1,4 @@
-Snapping to faces [Blender, core]
+Snapping to faces [Blender, core, Useful]
 PLAIN: A setting where points you move or draw stick to the surface of the face under the mouse.
 DO: Snap new retopology vertices onto the sculpt surface with Snap Target set to Face.
 NAMES: Blender prop ToolSettings.use_snap; Blender prop ToolSettings.snap_elements; Blender prop ToolSettings.use_snap_self

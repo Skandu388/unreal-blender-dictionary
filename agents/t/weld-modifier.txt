@@ -1,4 +1,4 @@
-Weld modifier [Blender, pro]
+Weld modifier [Blender, pro, Useful]
 PLAIN: Merges nearby vertices automatically, either by distance or by connected parts.
 DO: Add a Weld modifier to merge nearby vertices.
 NAMES: Blender modifier Weld

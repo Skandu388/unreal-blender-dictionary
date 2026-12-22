@@ -1,4 +1,4 @@
-Fireflies [Blender, core]
+Fireflies [Blender, core, Useful]
 PLAIN: Bright single-pixel speckles in a render, caused by rare, extremely bright light samples.
 DO: Clamp samples, raise the light-sampling threshold or increase samples until speckles go.
 NAMES: Blender prop CyclesRenderSettings.sample_clamp_indirect; Blender prop CyclesRenderSettings.sample_clamp_direct; Blender prop CyclesRenderSettings.light_sampling_threshold; Blender prop CyclesRenderSettings.use_light_tree

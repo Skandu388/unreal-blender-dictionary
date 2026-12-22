@@ -1,4 +1,4 @@
-Flow behavior (Blender fluid) [Blender, pro]
+Flow behavior (Blender fluid) [Blender, pro, Reference]
 PLAIN: The Blender fluid Flow setting that says whether the object adds fluid (Inflow), removes it (Outflow) or becomes fluid itself (Geometry).
 ASK: Set the tap to Inflow and the drain object to Outflow.
 SEE: Mantaflow flow; Mantaflow domain

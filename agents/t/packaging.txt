@@ -1,4 +1,4 @@
-Packaging [Unreal, core]
+Packaging [Unreal, core, Essential]
 PLAIN: Turning your project into a standalone game that can be installed and run, by cooking the assets for a platform and compiling the code.
 DO: Use Platforms > Windows > Package Project, or run RunUAT BuildCookRun.
 NAMES: UE command RunUAT; UE variable BuildCookRun

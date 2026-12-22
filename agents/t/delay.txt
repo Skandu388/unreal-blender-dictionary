@@ -1,4 +1,4 @@
-Delay [Unreal, core]
+Delay [Unreal, core, Useful]
 PLAIN: A latent node that waits a given number of seconds, then continues.
 DO: Use the Delay node for a one-shot wait; it is latent and cannot be restarted.
 NAMES: UE function UKismetSystemLibrary::Delay; UE function UKismetSystemLibrary::RetriggerableDelay

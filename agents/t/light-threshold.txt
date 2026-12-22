@@ -1,5 +1,10 @@
-Light threshold [Blender, expert]
+Light threshold [Blender, expert, Reference]
 PLAIN: The minimum brightness for a light to count; it sets the distance where each light's reach is cut off.
-ASK: Lower the light threshold so the small lamp reaches further.
+DO: Set the EEVEE light threshold to cut off the far light influence.
+NAMES: Blender prop SceneEEVEE.light_threshold
+VERIFY: Read it back; far lights must stop.
+AVOID: Do not set it too high.
+NEEDS: Light culling
+names checked in: the manual
 SEE: Attenuation radius; EEVEE; Light culling
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Light%20threshold

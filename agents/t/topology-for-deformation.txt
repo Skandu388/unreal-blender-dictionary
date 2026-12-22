@@ -1,4 +1,4 @@
-Topology for deformation [General, pro]
+Topology for deformation [General, pro, Essential]
 PLAIN: Edge loops placed so a model bends well around joints and faces without collapsing.
 DO: Place loops around joints, the eyes and the mouth so they bend cleanly.
 NAMES: Blender operator mesh.loopcut_slide

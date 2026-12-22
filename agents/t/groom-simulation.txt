@@ -1,4 +1,4 @@
-Groom simulation [Unreal, pro]
+Groom simulation [Unreal, pro, Useful]
 PLAIN: Making hair move with physics, so it swings with movement and wind.
 ASK: Turn on groom simulation with more damping so the hair swings less.
 SEE: Groom; Hair strands; Damping

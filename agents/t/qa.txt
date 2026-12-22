@@ -1,4 +1,4 @@
-QA [General, core]
+QA [General, core, Useful]
 PLAIN: Quality assurance: the testers and the process of testing the game to find and document problems.
 DO: Run the test plan on the build, log each failure with repro steps, and report pass or fail per area.
 NAMES: none needed

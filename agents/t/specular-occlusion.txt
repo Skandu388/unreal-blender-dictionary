@@ -1,4 +1,4 @@
-Specular occlusion [Unreal, expert]
+Specular occlusion [Unreal, expert, Reference]
 PLAIN: Darkening of reflections where a surface is shielded from the surroundings, such as in crevices.
 ASK: Apply specular occlusion so the reflections do not glow inside the crack.
 SEE: Ambient occlusion; Reflection capture; Light leak

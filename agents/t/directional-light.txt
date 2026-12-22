@@ -1,4 +1,4 @@
-Directional light [Unreal, core]
+Directional light [Unreal, core, Essential]
 PLAIN: A light that shines from very far away in one direction, like the sun, so every surface gets the same angle of light.
 DO: Add one directional light and aim it with its rotation, then set intensity in lux.
 NAMES: UE class ADirectionalLight; UE class UDirectionalLightComponent; UE prop LightSourceAngle; UE prop DynamicShadowDistanceMovableLight; Blender type SunLight; Blender prop SunLight.angle

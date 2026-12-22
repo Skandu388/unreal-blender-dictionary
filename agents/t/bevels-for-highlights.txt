@@ -1,4 +1,5 @@
-Bevels for highlights [Blender, core]
+Bevels for highlights [Blender, core, Reference]
+SAME AS: Bevel
 PLAIN: Small rounded or angled edges added so that a hard edge catches a highlight instead of looking razor sharp.
 DO: Add a Bevel modifier on hard-surface edges so they catch light, limited to angled edges.
 NAMES: Blender modifier Bevel; Blender prop BevelModifier.width

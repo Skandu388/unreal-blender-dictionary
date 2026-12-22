@@ -1,4 +1,4 @@
-Hole [Blender, core]
+Hole [Blender, core, Reference]
 PLAIN: A missing area in a surface, so the surface has an open edge.
 DO: Find and close open boundaries.
 NAMES: Blender operator mesh.fill_holes; Blender operator mesh.select_non_manifold

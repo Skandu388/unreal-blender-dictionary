@@ -1,5 +1,10 @@
-Portal light [Blender, pro]
+Portal light [Blender, pro, Reference]
 PLAIN: A marker over a window or opening that tells the renderer where outside light comes in, so indoor scenes lit by a sky get cleaner, faster light.
-ASK: Add a portal to the window area light so Cycles samples the sky through it.
+DO: Mark an area light as a portal over the window.
+NAMES: Blender prop CyclesLightSettings.is_portal
+VERIFY: Noise inside must fall.
+AVOID: Do not use a portal in EEVEE.
+NEEDS: Interior lighting
+names checked in: the manual
 SEE: Area light; HDRI; Interior lighting
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Portal%20light

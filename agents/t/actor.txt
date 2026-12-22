@@ -1,4 +1,4 @@
-Actor [Unreal, core]
+Actor [Unreal, core, Essential]
 PLAIN: Anything you can place in a level: a light, a door, a character, a trigger box.
 DO: Create a new Actor by subclassing AActor and place or spawn it in the level.
 NAMES: UE class AActor; UE function UWorld::SpawnActor; UE property AActor::Tags

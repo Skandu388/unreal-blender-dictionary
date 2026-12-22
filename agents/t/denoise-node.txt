@@ -1,5 +1,10 @@
-Denoise node [Blender, pro]
+Denoise node [Blender, pro, Useful]
 PLAIN: A compositor node that denoises an image using albedo and normal passes as helpers.
-ASK: Add a denoise node with the albedo and normal.
+DO: Add a Denoise node in the compositor and feed it the Albedo and Normal passes.
+NAMES: Blender node Denoise (CompositorNodeDenoise), inputs Image, Albedo, Normal, HDR, Prefilter; Blender prop view_layer.cycles.denoising_store_passes
+VERIFY: The node's output shows smooth flat areas while texture detail stays; the Denoising Data passes exist in the render.
+AVOID: Do not feed an already denoised image into it.
+NEEDS: Denoiser; OpenImageDenoise
+names checked in: the manual
 SEE: Denoiser; Compositor; OpenImageDenoise
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Denoise%20node

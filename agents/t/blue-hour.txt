@@ -1,4 +1,4 @@
-Blue hour [General, core]
+Blue hour [General, core, Useful]
 PLAIN: The twilight just before sunrise or after sunset, when the sky turns a deep blue.
 DO: Set a dim sun just below the horizon with a cool tinted sky and warm practical lights.
 NAMES: UE class UDirectionalLightComponent; UE class USkyAtmosphereComponent; UE class USkyLightComponent

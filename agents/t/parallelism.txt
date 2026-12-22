@@ -1,5 +1,10 @@
-Parallelism [General, core]
+Parallelism [General, core, Reference]
 PLAIN: Many calculations running at the same time instead of one after another.
-ASK: Use parallelism: split the crowd update into independent chunks that run on all cores.
+DO: Split independent work into tasks that run on several threads, and measure the gain.
+NAMES: UE func ParallelFor; UE func FPlatformMisc::NumberOfWorkerThreadsToSpawn
+VERIFY: Time the job with one worker and with several: the time falls, and the output is identical in both runs.
+AVOID: Never share writable data between tasks without a lock or per-task copies.
+NEEDS: Thread; Core
+names checked in: the installed engine
 SEE: Core; Thread; GPU
 PAGE: https://skandu388.github.io/unreal-blender-dictionary/?q=Parallelism

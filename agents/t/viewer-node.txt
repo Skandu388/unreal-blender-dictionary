@@ -1,4 +1,4 @@
-Viewer node [Blender, pro]
+Viewer node [Blender, pro, Useful]
 PLAIN: A node that shows the data on its input in the 3D viewport and the Spreadsheet, so you can look inside a node tree.
 ASK: Connect a Viewer node to the random value to see it per point in the spreadsheet.
 SEE: Spreadsheet; Fields; Geometry Nodes

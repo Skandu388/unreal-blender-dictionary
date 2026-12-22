@@ -1,4 +1,4 @@
-Lookdev [General, core]
+Lookdev [General, core, Essential]
 PLAIN: The work of checking how an asset's materials look under controlled lighting before it goes into a scene.
 DO: Place the asset in a neutral light rig and review it in clay, grey and chrome checks.
 NAMES: Blender node Environment Texture; Blender prop ViewLayer.material_override; UE view mode Lit

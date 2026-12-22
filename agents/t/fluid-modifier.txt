@@ -1,4 +1,4 @@
-Fluid modifier [Blender, pro]
+Fluid modifier [Blender, pro, Reference]
 PLAIN: Simulates liquid or smoke; it holds the domain, flow and effector settings.
 ASK: Set up a Fluid modifier as a domain with a liquid flow object.
 SEE: Force field; Bake; Modifier stack

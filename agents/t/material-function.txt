@@ -1,4 +1,4 @@
-Material Function [Unreal, core]
+Material Function [Unreal, core, Essential]
 PLAIN: A reusable chunk of material nodes saved as its own asset, like a small tool you can drop into any Material.
 DO: Move a repeated node group into a Material Function and call it with a Material Function Call node.
 NAMES: UE class UMaterialFunction; UE class UMaterialExpressionMaterialFunctionCall

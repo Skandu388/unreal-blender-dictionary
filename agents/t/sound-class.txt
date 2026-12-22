@@ -1,4 +1,4 @@
-Sound Class [Unreal, pro]
+Sound Class [Unreal, pro, Useful]
 PLAIN: A group tag for sounds, such as music or effects, with shared volume.
 ASK: Put music in its own Sound Class.
 SEE: Sound Mix; Submix
